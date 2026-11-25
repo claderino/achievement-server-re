@@ -389,6 +389,19 @@ bool Daemon::Cooldown() { return true; }
 
 bool Daemon::Run(int runMode) {
     u64 loadStart = GetTickCount64();
+    // The original DaemonMain creates the console for the selected run mode before
+    // any config work and calls Open() on it. Mode 2 (the default when a console
+    // exists / --window) loads bsConsole_sv64.dll and shows the daemon window.
+    blood::Console* console = blood::CreateConsole(runMode);
+    if (!console || !console->Open()) {
+        LogLine(0, kDaemonFile, 0x7d, L"[%s], cannot open console, run-mode:%d",
+                GetLogTag(), runMode);
+        return false;
+    }
+    struct ConsoleGuard {
+        blood::Console* c;
+        ~ConsoleGuard() { if (c) c->Close(); }
+    } consoleGuard{console};
     srand((unsigned)time(NULL));
     if (runMode == 0) SetCurrentDirectoryW(exeDir_);
     if (!config_) {
@@ -422,6 +435,11 @@ bool Daemon::Run(int runMode) {
         LogLine(0, kDaemonFile, 0x130, L"[achievement-daemon], failed to initialize network.");
         return false;
     }
+    // The original sets the window caption to "<name> <version>" once the window
+    // console is up (the window thread creates its HWND asynchronously).
+    wchar_t windowTitle[128];
+    _snwprintf_s(windowTitle, 128, _TRUNCATE, L"%s %s", GetName(), version_);
+    console->SetTitle(windowTitle);
     SetStatus(4);
     // The original logs the application "start" (0x14e) before the framework
     // "start ... loading time" (0x212) line.

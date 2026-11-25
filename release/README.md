@@ -35,7 +35,10 @@ start.bat --conf=<dir>          :: runs with a custom config dir (e.g. a test co
 
 The daemon reads `<conf>\achievementd.config.xml` (via `--conf=`), loads
 `<config-path>` (iplist) and `<data-path>` XML data, and connects to the DB named by
-the `cert` file.
+the `cert` file. When launched with a console (e.g. from Explorer), it defaults to
+window mode and opens the `bsConsole_sv64.dll` window titled
+`Blade&Soul OuterWorld AchievementDaemon 0.0.210.567`, exactly like the original;
+`--text` selects text-console mode (used by the e2e runner).
 
 ## Verified
 
