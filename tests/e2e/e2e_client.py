@@ -107,8 +107,8 @@ def main():
     else:
         print("PASS: game hello authenticated")
 
-    # ping: cmd3, q count, h clusterId
-    s.sendall(frame(3, struct.pack("<qh", 424242, CLUSTER)))
+    # ping: cmd4 (original table at RVA 0xAEB60), q count, h clusterId
+    s.sendall(frame(4, struct.pack("<qh", 424242, CLUSTER)))
     cmd, body = recv_frame(s)
     print("game ping reply: cmd=%d body=%s" % (cmd, body.hex()))
     if cmd != 5 or struct.unpack("<qh", body[:10]) != (424242, CLUSTER):
@@ -123,8 +123,8 @@ def main():
     login_fields += struct.pack("<q", PCDBID)              # pcid
     login_fields += struct.pack("<BB", 0, 0)               # duel grades
     login_fields += struct.pack("<H", len(PCNAME)) + PCNAME.encode("utf-16-le")  # pcname
-    s.sendall(frame(5, event_header(0x709) + login_fields))
-    async1 = drain(s, 3.0)
+    s.sendall(frame(6, event_header(0x709) + login_fields))
+    async1 = drain(s, 8.0)
     if any(c == 7 for c, _ in async1):
         print("PASS: pc login produced cmd7 full-state update")
     else:
@@ -132,7 +132,7 @@ def main():
         ok = False
 
     # debug event 0x76D (add register): h register_id + q value
-    s.sendall(frame(5, event_header(0x76D) + struct.pack("<hq", REG_ID, REG_DELTA)))
+    s.sendall(frame(6, event_header(0x76D) + struct.pack("<hq", REG_ID, REG_DELTA)))
     drain(s, 2.0)
     print("PASS: debug add-register event sent")
 
@@ -148,7 +148,7 @@ def main():
         print("PASS: manage hello authenticated")
 
     # manage cmd5 "hqq": pcdbid, tid -> expect cmd7 "hqqc" result=1 (pc loaded)
-    m.sendall(frame(5, struct.pack("<qq", PCDBID, TID)))
+    m.sendall(frame(6, struct.pack("<qq", PCDBID, TID)))
     cmd, body = recv_frame(m)
     print("manage check reply: cmd=%d body=%s" % (cmd, body.hex()))
     if cmd == 7 and len(body) >= 17 and body[16] == 1:

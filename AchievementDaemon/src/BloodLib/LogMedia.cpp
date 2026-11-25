@@ -53,10 +53,13 @@ void LogMedia::FlushQueue() {
     LogBuffer* list = head;
     head = tail = NULL;
     LeaveCriticalSection(&appendLock);
+    if (!list) return;
+    // WriteLog receives the whole detached chain and formats every record in it;
+    // calling WriteLog once per record duplicates every line in the file.
+    WriteLog(list);
     while (list) {
         LogBuffer* next = NULL;
         if (index >= 0 && index < 9) next = list->next[index];
-        WriteLog(list);
         if (index >= 0 && index < 9) list->next[index] = NULL;
         list->Release();
         list = next;

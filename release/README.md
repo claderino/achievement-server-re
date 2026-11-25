@@ -12,8 +12,9 @@ release/
 │   ├── XmlReader_sv64.dll        <- original companion DLL (SHA-256 identical to production)
 │   ├── bsConsole_sv64.dll        <- original companion DLL (SHA-256 identical to production)
 │   ├── GeoData_sv64.dll, dbghelp.dll, AchievementDaemon.man   <- copied from production bin
-│   ├── achievementd.config.xml   <- production-equivalent config (ports 22200/32200,
-│   │                                paths rooted at this release folder)
+│   ├── achievementd.config.xml   <- BYTE-IDENTICAL to the production config (SHA-256
+│   │                                8D90103A...); ports 22200/32200 and all root,
+│   │                                log, config, data and cert paths are the original ones
 │   ├── cert.example.cfg          <- template ODBC string (test DB); the config points at
 │   │                                D:\service\DBConfig\Achievementd.cfg like production
 │   ├── console_launch.exe        <- AllocConsole wrapper (daemon needs a console window)

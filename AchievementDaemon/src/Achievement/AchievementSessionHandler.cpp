@@ -104,14 +104,17 @@ void SendHelloFailure(blood::Session* session, u16 reason) {
 } // namespace
 
 // Game table RVA 0xAEB60; manage table RVA 0xAEB20.
+// RVA 0xAEB60 (game) / 0xAEB20 (manage): the original table has four-byte gaps, so
+// ping=4, event=6, batch=7 and manage ping=4, pc-login check=6 (verified against the
+// original binary's handler pointers and live command replies).
 GamePacketHandler g_gameHandlers[12] = {
-    nullptr, &HandleGameHello, nullptr, &HandleGamePing,
-    nullptr, &HandleGameEvent, &HandleGameClientRequests,
-    nullptr, nullptr, nullptr, nullptr, nullptr
+    nullptr, &HandleGameHello, nullptr, nullptr,
+    &HandleGamePing, nullptr, &HandleGameEvent, &HandleGameClientRequests,
+    nullptr, nullptr, nullptr, nullptr
 };
 GamePacketHandler g_manageHandlers[8] = {
-    nullptr, &HandleManageHello, nullptr, &HandleManagePing,
-    nullptr, &HandleManageCheckPcLogin, nullptr, nullptr
+    nullptr, &HandleManageHello, nullptr, nullptr,
+    &HandleManagePing, nullptr, &HandleManageCheckPcLogin, nullptr
 };
 
 // ---------------------------------------------------------------------------------------------

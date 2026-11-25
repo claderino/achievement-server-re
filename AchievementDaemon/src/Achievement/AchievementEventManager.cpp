@@ -381,7 +381,8 @@ bool AchievementEventManager::PostEvent(AchievementEvent* event) {
         if (found != impl_->routes.end()) {
             workerId = found->second.workerId;
             if (event->EventId() == 1801) ++found->second.pendingCount;
-        } else if (event->EventId() == 1801 && !impl_->workers.empty()) {
+        } else if ((event->EventId() == 1801 || event->EventId() == 1805 ||
+                    event->EventId() == 1806) && !impl_->workers.empty()) {
             u64 best = std::numeric_limits<u64>::max();
             for (size_t i = 0; i < impl_->workerCounts.size(); ++i) {
                 if (impl_->workerCounts[i] < best) {

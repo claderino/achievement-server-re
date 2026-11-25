@@ -31,7 +31,7 @@ echo [build] compiling...
   /Fo"%OUT%\\" %CPPFILES% ^
   /Fe:"%OUT%\AchievementDaemon.exe" ^
   /link /MAP:"%OUT%\AchievementDaemon.map" /LIBPATH:"%MSVC%\lib\x64" /LIBPATH:"%WINLIB%\ucrt\x64" /LIBPATH:"%WINLIB%\um\x64" ^
-  ws2_32.lib odbc32.lib advapi32.lib version.lib user32.lib gdi32.lib shell32.lib shlwapi.lib ole32.lib
+  ws2_32.lib iphlpapi.lib odbc32.lib advapi32.lib version.lib user32.lib gdi32.lib shell32.lib shlwapi.lib ole32.lib
 if errorlevel 1 ( echo BUILD FAILED & exit /b 1 )
 copy /y "%~dp0config\achievementd.config.xml" "%OUT%\" >nul
 copy /y "%~dp0config\AchievementDaemon.man" "%OUT%\" >nul

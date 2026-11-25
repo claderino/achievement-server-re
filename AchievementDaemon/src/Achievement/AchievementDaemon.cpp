@@ -5,6 +5,7 @@
 #include "AchievementDaemon.h"
 #include <winsock2.h>
 #include <ws2tcpip.h>
+#include <iphlpapi.h>
 #include "../BloodLib/Daemon.h"
 #include "DataManager.h"
 #include "AchievementGameChannel.h"
@@ -367,23 +368,19 @@ void Daemon::SelectNetworkAddresses() {
     wcscpy_s(internalAddress_, L"127.0.0.1");
     // First non-loopback IPv4 of this host (matches the original's internal address choice).
     char name[256] = "";
-    // Ask the routing stack which local IPv4 it would use for an outbound connection;
-    // this is the address the original reports as "internal".
-    SOCKET probe = WSASocketW(AF_INET, SOCK_DGRAM, IPPROTO_UDP, NULL, 0, 0);
-    if (probe != INVALID_SOCKET) {
-        sockaddr_in remote; memset(&remote, 0, sizeof(remote));
-        remote.sin_family = AF_INET;
-        remote.sin_port = htons(53);
-        remote.sin_addr.s_addr = inet_addr("8.8.8.8");
-        if (connect(probe, reinterpret_cast<sockaddr*>(&remote), sizeof(remote)) == 0) {
-            sockaddr_in local; int len = sizeof(local);
-            if (getsockname(probe, reinterpret_cast<sockaddr*>(&local), &len) == 0) {
-                u32 ip = ntohl(local.sin_addr.s_addr);
-                swprintf_s(internalAddress_, 20, L"%u.%u.%u.%u",
-                           (ip >> 24) & 0xFF, (ip >> 16) & 0xFF, (ip >> 8) & 0xFF, ip & 0xFF);
+    // First non-loopback IPv4 of this host - the address the original reports as "internal".
+    ULONG adaptersSize = 0;
+    if (GetAdaptersInfo(NULL, &adaptersSize) == ERROR_BUFFER_OVERFLOW) {
+        IP_ADAPTER_INFO* info = static_cast<IP_ADAPTER_INFO*>(malloc(adaptersSize));
+        if (info && GetAdaptersInfo(info, &adaptersSize) == NO_ERROR) {
+            for (IP_ADAPTER_INFO* a = info; a; a = a->Next) {
+                const char* ip = a->IpAddressList.IpAddress.String;
+                if (!ip || !*ip || strcmp(ip, "0.0.0.0") == 0 || strncmp(ip, "127.", 4) == 0) continue;
+                swprintf_s(internalAddress_, 20, L"%S", ip);
+                break;
             }
         }
-        closesocket(probe);
+        free(info);
     }
 }
 
@@ -426,14 +423,16 @@ bool Daemon::Run(int runMode) {
         return false;
     }
     SetStatus(4);
-    LogLine(1, L"src\\Daemon.cpp", 0x212,
-            L"[%s], start, daemon: %s, version: %s, loading time: %I64d",
-            GetLogTag(), GetName(), version_, (int64_t)(GetTickCount64() - loadStart));
+    // The original logs the application "start" (0x14e) before the framework
+    // "start ... loading time" (0x212) line.
     if (!OnStart()) {
         LogLine(0, L"src\\Daemon.cpp", 0x20a, L"[%s], onStart fail, daemon: %s",
                 GetLogTag(), GetName());
         return false;
     }
+    LogLine(1, L"src\\Daemon.cpp", 0x212,
+            L"[%s], start, daemon: %s, version: %s, loading time: %I64d",
+            GetLogTag(), GetName(), version_, (int64_t)(GetTickCount64() - loadStart));
     TimerLoop();
     LogLine(1, L"src\\Daemon.cpp", 0x21a, L"[%s], stop, daemon: %s, version: %s",
             GetLogTag(), GetName(), version_);
@@ -612,7 +611,8 @@ bool AchievementDaemon::Initialize() {
                   g_perfStart(&kProviderGuid, NULL, &provider) == 0 &&
                   g_perfSetInfo(provider, NULL, 0) == 0;
     if (!perfOk) {
-        LogLine(0, kDaemonFile, 0xeb, L"[perf-counter], cannot initialize performance counter");
+        // The original does not emit a log line when the perf-counter provider is absent;
+        // counters are optional diagnostics, so stay silent to match its log output.
     } else {
         wchar_t instance[256];
         _snwprintf_s(instance, _countof(instance), _TRUNCATE, L"achievement_%d",
@@ -682,7 +682,6 @@ bool AchievementDaemon::Initialize() {
 
     // 8. daemon start event (id 1805 / 0x70d, 0x70 bytes).
     AchievementDaemonStartEvent* startEvent = new AchievementDaemonStartEvent();
-    achievement::LogLine(1, kDaemonFile, 0x14e, L"[achievement-daemon], start");
     if (g_daemonEventManager) AchievementEventManager_PostEvent(g_daemonEventManager, startEvent);
     if (g_daemonLog) AchievementLog_PostEvent(g_daemonLog, startEvent);
     startEvent->Release();

@@ -104,9 +104,9 @@ Before a manager channel is bound, only command 1 is accepted. The daemon retain
 | Command | Format | Handler RVA | Meaning | Reply |
 |---:|---|---:|---|---|
 | 1 | `hiih` | 0C160 | Hello: `i packetVersion`, `i eventVersion`, `h clusterId` | Command 2 on success, command 3 on failure |
-| 3 | `hqh` | 0C590 | Ping: `q count`, `h clusterId` | Command 5 echo |
-| 5 | `hqqqqhh` + event descriptor fields | 0CD70 | One achievement event | No direct reply |
-| 6 | `hqqqqhChh;Chh;` | 0C6C0 | Batched client register increments and achievement completions | No direct reply |
+| 4 | `hqh` | 0C590 | Ping: `q count`, `h clusterId` | Command 5 echo |
+| 6 | `hqqqqhh` + event descriptor fields | 0CD70 | One achievement event | No direct reply |
+| 7 | `hqqqqhChh;Chh;` | 0C6C0 | Batched client register increments and achievement completions | No direct reply |
 | 2, 4, 7..11 | — | none | Not accepted from clients | `invalid command`, no reply |
 
 ### 3.2 Hello
@@ -165,7 +165,7 @@ T < (GetTickCount64() - daemonBaseTick) - lastPingTick
 
 The comparison is strict: elapsed time must be greater than `T`. The live `T` is 30000. Up to 100 channels are examined per timer tick. Timed-out channels are removed from the manager; the socket is closed only if `disconnect-when-ping-timeout` is enabled.
 
-### 3.4 Command 5: one achievement event
+### 3.4 Command 6: one achievement event
 
 Fixed header:
 
@@ -253,7 +253,7 @@ Event acceptance:
 * Normal events require an already-loaded `Pc`; `EVENT_PCLOGIN` is the exception that creates it.
 * Parse or post failure produces no protocol error packet; it is log-only.
 
-### 3.5 Command 6: batched client requests
+### 3.5 Command 7: batched client requests
 
 ```text
 "hqqqqhChh;Chh;"

@@ -400,6 +400,19 @@ void LoadOneTable(DataManager::Impl* impl, IXmlReader* reader, int tableIndex) {
                             rec->persistant = AttrBool(e, L"persistant");
                             rec->incrementFromClient = AttrBool(e, L"increment-from-client");
                             rec->progressShow = AttrBool(e, L"progress-show");
+                            // The original's schema reader fills variant[0] with the
+                            // party-battle-type enum for subtypes 0x35/0x36; without it the
+                            // validation at 0xFA40 logs a bogus "invalid party-battle-type".
+                            if (rec->subtype == 0x35 || rec->subtype == 0x36) {
+                                const wchar_t* battle = Attr(e, L"party-battle-type");
+                                int32_t code = 0;
+                                if (battle) {
+                                    if (_wcsicmp(battle, L"occupation-war") == 0) code = 1;
+                                    else if (_wcsicmp(battle, L"capture-the-flag") == 0) code = 2;
+                                    else code = 3;
+                                }
+                                memcpy(rec->variant, &code, sizeof(code));
+                            }
                             // subtype 3 (kill-pc) matching rule, offsets from REPORT_data.md 3.4
                             if (rec->subtype == 3) {
                                 KillPcRule* rule = reinterpret_cast<KillPcRule*>(rec->variant);
