@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_573" broadcast-category="field" category="normal" district-1="deasamak" id="573" max-repeat="1" save-type="all">
+    <acquisition level="22" preceding-quest-1="q_epic_505" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ch_shaman_029" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="3">
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_bignailde_05" object2="zoneenv2:e_onoff_bignailde_05" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_bignailde_04" object2="zoneenv2:e_onoff_bignailde_04" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_bignailde_03" object2="zoneenv2:e_onoff_bignailde_03" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_bignailde_02" object2="zoneenv2:e_onoff_bignailde_02" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_bignailde_01" object2="zoneenv2:e_onoff_bignailde_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="573_final_set1">
+        <case object="npc:ch_shaman_029" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

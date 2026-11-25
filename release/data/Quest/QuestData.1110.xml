@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1110" category="normal" district-1="suwal" id="1110" max-repeat="1" save-type="all">
+    <acquisition level="37" preceding-quest-1="q_epic_908" preceding-quest-check="and" preceding-quest-mission-step-1="4">
+      <case loot-item="Quest_Scroll_SoowolPyungwon_0027" object2="npc:me_hyeolpung_0002" party-broadcast="n" prob="50" progress-mission="y" type="loot"/>
+      <case loot-item="Quest_Scroll_SoowolPyungwon_0027" object2="npc:me_hyeolpung_0001" party-broadcast="n" prob="50" progress-mission="y" type="loot"/>
+      <case loot-item="Quest_Scroll_SoowolPyungwon_0027" object2="npc:me_hyeolpung_0003" party-broadcast="n" prob="50" progress-mission="y" type="loot"/>
+      <case loot-item="Quest_Scroll_SoowolPyungwon_0027" object2="npc:me_pigtribeb_0003" party-broadcast="n" prob="50" progress-mission="y" type="loot"/>
+      <case loot-item="Quest_Scroll_SoowolPyungwon_0027" object2="npc:ME_PigTribeB_0008" party-broadcast="n" prob="50" progress-mission="y" type="loot"/>
+      <case loot-item="Quest_Scroll_SoowolPyungwon_0027" object2="npc:ME_HyeolPung_0005" party-broadcast="n" prob="50" progress-mission="y" type="loot"/>
+      <case loot-item="Quest_Scroll_SoowolPyungwon_0027" object2="npc:ME_HyeolPung_0006" party-broadcast="n" prob="50" progress-mission="y" type="loot"/>
+      <case loot-item="Quest_Scroll_SoowolPyungwon_0027" object2="npc:ME_HyeolPung_0007" party-broadcast="n" prob="50" progress-mission="y" type="loot"/>
+      <case acquire-quest="y" item="Quest_Scroll_SoowolPyungwon_0027" party-broadcast="n" type="talk-to-item"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1" reward-1="1110_final_set1">
+        <case grocery="Quest_Scroll_SoowolPyungwon_0027" object="npc:ch_cheongnyeonhoe_0002" party-broadcast="n" progress-mission="y" required-item-1="Quest_Scroll_SoowolPyungwon_0027" required-item-depot="bag" required-item-loss="y" type="talk"/>
+        <completion-loss item-1="Quest_Scroll_SoowolPyungwon_0027"/>
+      </mission>
+    </mission-step>
+    <giveup-loss item-1="Quest_Scroll_SoowolPyungwon_0027"/>
+  </quest>
+</table>

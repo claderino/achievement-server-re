@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1328" category="normal" id="1328" max-repeat="1" save-type="all">
+    <acquisition level="50" mastery-level="1">
+      <case acquire-quest="y" party-broadcast="n" type="talk-to-self"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case party-battle-type="occupation-war" party-broadcast="n" progress-mission="y" type="party-battle"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1328_final_set1">
+        <case fee="n" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

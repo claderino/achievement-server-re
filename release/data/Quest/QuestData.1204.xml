@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1204" broadcast-category="field" category="normal" district-1="suwal" id="1204" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" level="40" preceding-quest-1="q_sub_1203" preceding-quest-2="q_epic_921" preceding-quest-check="and" preceding-quest-mission-step-2="8">
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:ch_shaman_0003" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:ch_shaman_0003" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:CE_Board_0004" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:me_unbalancezombie_0002" object2="npc:me_unbalancezombie_0002" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1204_final_set1" reward-2="1204_final_set2">
+        <case completion-count="1" completion-count-op="lt" object="npc:ch_shaman_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="1" object="npc:ch_shaman_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="0" fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

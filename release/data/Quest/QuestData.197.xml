@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_197" broadcast-category="always" category="normal" district-1="suwal" id="197" max-repeat="1" retired="y" save-type="all" tutorial="y">
+  </quest>
+  <!--<acquisition level="11" production-id="production-type-2" production-exp="0" reward-1="197_final_set1"><case type="talk-to-item" item="General_Grocery_ProduceRecipe_0076" acquire-quest="y" required-item-depot="bag" required-item-1="General_Grocery_ProduceRecipe_0076" required-item-loss="y" grocery="General_Grocery_ProduceRecipe_0076" /></acquisition>-->
+</table>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1213" broadcast-category="field" category="normal" id="1213" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition level="50" mastery-level="0" preceding-quest-1="q_epic_1429" preceding-quest-2="q_epic_293" preceding-quest-3="q_sub_1211" preceding-quest-check="or">
+      <case acquire-quest="y" object="npc:ch_c3_muyeongdan_0002" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:mh_c3_nogonggu_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1213_final_set1" reward-2="1213_final_set2">
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+        <case object="npc:ch_c3_muyeongdan_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

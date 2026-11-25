@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_368" broadcast-category="field" category="normal" district-1="jeryoungrim" id="368" max-repeat="1" save-type="all">
+    <acquisition level="9" preceding-quest-1="q_sub_373" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ctzn_jinf_cheongryeongctzn_millyeona_001" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="7">
+        <case drop-gadget="y" gadget-required="empty" object="zoneenv:e_onoff_bomberheap_01" object2="zoneenv2:e_onoff_bomberheap_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object="npc:mob_2leg_mlnd_spctr_mushroom_walker_001" object2="npc:mob_2leg_mlnd_spctr_mushroom_walker_001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission id="2" required-register-value="4">
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_silkmush_01" object2="zoneenv2:e_onoff_silkmush_01" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_silkmush_02" object2="zoneenv2:e_onoff_silkmush_02" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_silkmush_03" object2="zoneenv2:e_onoff_silkmush_03" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_silkmush_04" object2="zoneenv2:e_onoff_silkmush_04" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_silkmush_05" object2="zoneenv2:e_onoff_silkmush_05" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_silkmush_06" object2="zoneenv2:e_onoff_silkmush_06" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_silkmush_07" object2="zoneenv2:e_onoff_silkmush_07" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_silkmush_08" object2="zoneenv2:e_onoff_silkmush_08" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_silkmush_09" object2="zoneenv2:e_onoff_silkmush_09" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_silkmush_10" object2="zoneenv2:e_onoff_silkmush_10" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_silkmush_11" object2="zoneenv2:e_onoff_silkmush_11" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_silkmush_12" object2="zoneenv2:e_onoff_silkmush_12" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_silkmush_13" object2="zoneenv2:e_onoff_silkmush_13" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_silkmush_14" object2="zoneenv2:e_onoff_silkmush_14" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_silkmush_15" object2="zoneenv2:e_onoff_silkmush_15" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="3" required-register-value="1" reward-1="368_final_set1">
+        <case object="npc:ctzn_jinf_cheongryeongctzn_millyeona_001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

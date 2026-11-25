@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_523" broadcast-category="field" category="epic" completed-list="y" district-1="deasamak" id="523" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case drop-gadget="y" gadget-required="empty" object="zoneenv:e_onoff_jujube_01" object2="zoneenv2:e_onoff_jujube_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case gadget="Q_TorchlightB" gadget-required="carry-and-remove" object="zoneenv:e_onoff_kilnpot_01" object2="zoneenv2:e_onoff_kilnpot_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object="zoneenv:e_onoff_jujube_01" object2="zoneenv2:e_onoff_jujube_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="523_final_set1">
+        <case object="npc:ch_pottery_011" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_524"/>
+    </completion>
+  </quest>
+</table>

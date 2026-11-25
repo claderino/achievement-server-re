@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1512" broadcast-category="field" category="epic" completed-list="y" id="1512" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:zone_GeonWon_GaeBang_Act7_1" party-broadcast="n" progress-mission="y" quest-decision="qd_1512_01" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" zone-1="zone_GeonWon_GaeBang_Act7_1">
+      <mission id="2" required-register-value="1">
+        <case object="zone:zone_GeonWon_GaeBang_Act7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1512_02" type="enter-zone"/>
+        <case object="npc:CH_WA_Citizen_0025" party-broadcast="n" progress-mission="y" quest-decision="qd_1512_15" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1512_11" rollback="leave-zone" zone-1="zone_GeonWon_GaeBang_Act7_1">
+      <mission id="5" required-register-value="2">
+        <case idx="3" object="npc:ch_wa_heajuk_a1_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_1512_2" type="npc-bleeding-occured"/>
+        <case object="zone:zone_GeonWon_GaeBang_Act7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1512_03" type="enter-zone"/>
+        <case idx="3" object="npc:ch_wa_heajuk_a1_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_1512_1" type="npc-bleeding-occured"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_1512_21" rollback-step-id="3" zone-1="zone_GeonWon_GaeBang_Act7_1"/>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_WA_Citizen_0044" party-broadcast="n" progress-mission="y" quest-decision="qd_1512_3" type="talk"/>
+        <case object="zone:zone_GeonWon_GaeBang_Act7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1512_04" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_1512_17" zone-1="zone_GeonWon_GaeBang_Act7_1">
+      <mission id="8" required-register-value="1">
+        <case object="npc:ME_WA_Dummy_0021" party-broadcast="n" progress-mission="y" type="approach"/>
+        <case object="zone:zone_GeonWon_GaeBang_Act7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1512_05" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" rollback="leave-zone">
+      <mission id="9" required-register-value="1">
+        <case idx="3" object="npc:ch_wa_bff_murimfactionboss_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1512_4" type="npc-bleeding-occured"/>
+        <case object="zone:zone_GeonWon_GaeBang_Act7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1512_06" type="enter-zone"/>
+        <case idx="3" object="npc:ch_wa_bff_murimfactionboss_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_1512_4" type="npc-bleeding-occured"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_1512_013" rollback-step-id="8" zone-1="zone_GeonWon_GaeBang_Act7_1"/>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1513"/>
+    </completion>
+    <transit id="1" zone="zone_GeonWon_GaeBang_D">
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="12" zone-index="1"/>
+    </transit>
+    <mission-step hide="n" id="10" quest-decision="qd_1512_12" zone-1="zone_GeonWon_GaeBang_Act7_1">
+      <mission id="10" required-register-value="1">
+        <case object="npc:ch_wa_bff_murimfactionboss_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_GeonWon_GaeBang_Act7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1512_07" type="enter-zone"/>
+        <case object="npc:ch_wa_bff_murimfactionboss_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step hide="n" id="11" rollback="leave-zone" zone-1="zone_GeonWon_GaeBang_Act7_1">
+      <mission id="11" required-register-value="1">
+        <case object="zone:zone_GeonWon_GaeBang_Act7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1512_08" type="enter-zone"/>
+        <case object2="npc:CH_WA_Chawoonhang_0024" party-broadcast="y" progress-mission="y" quest-decision="qd_1512_18" type="killed"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_1512_20" rollback-step-id="10" zone-1="zone_GeonWon_GaeBang_Act7_1"/>
+    </mission-step>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1" reward-1="1512_final_set1">
+        <case object="npc:ch_wa_bff_murimfactionboss_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_1512_13" type="talk"/>
+        <case object="zone:zone_GeonWon_GaeBang_Act7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1512_010" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_WA_Citizen_0044" party-broadcast="n" progress-mission="y" quest-decision="qd_1512_16" type="talk"/>
+        <case object="zone:zone_GeonWon_GaeBang_Act7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1512_011" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" rollback="leave-zone">
+      <mission id="6" required-register-value="1">
+        <case object="npc:ME_WA_Dummy_0020" party-broadcast="n" progress-mission="y" quest-decision="qd_1512_14" type="approach"/>
+        <case object="zone:zone_GeonWon_GaeBang_Act7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1512_012" type="enter-zone"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_1512_21" rollback-step-id="3" zone-1="zone_GeonWon_GaeBang_Act7_1"/>
+    </mission-step>
+    <mission-step id="4" rollback="leave-zone">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ME_WA_Dummy_0019" party-broadcast="n" progress-mission="y" quest-decision="qd_1512_19" type="approach"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_1512_21" rollback-step-id="3" zone-1="zone_GeonWon_GaeBang_Act7_1"/>
+    </mission-step>
+  </quest>
+</table>

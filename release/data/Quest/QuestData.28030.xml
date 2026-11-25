@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+	<quest alias="sq_28030" category="tendency-simple" id="28030" max-repeat="-1" save-type="except-completion-and-logout-save">
+		<mission-step id="1">
+			<mission id="1" required-attraction="tendency-field:CheonSangBunJi" tendency-id="1" variation-required-field-play-point-1="0" variation-required-register-value-1="4" variation-reward-field-play-point-1="47" variation-reward-tendency-score-1="47">
+				<case multi-object-1="zoneenv2:e_chest_6400_B_sukpan_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+			</mission>
+		</mission-step>
+	</quest>
+</table>

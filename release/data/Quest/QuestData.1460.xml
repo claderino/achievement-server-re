@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1460" broadcast-category="field" category="epic" completed-list="y" id="1460" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1" quest-decision="qd_1460_1" zone-1="Zone_Bimure_p1">
+      <mission id="1" required-register-value="1">
+        <case item="Quest_Scroll_BackChung_0082" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+        <case object="zone:Zone_Bimure_p1" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1460_2" rollback="leave-zone" zone-1="Zone_Bimure_p1">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_CT_PungEmpire_0003" party-broadcast="n" progress-mission="y" required-item-depot="none" required-item-loss="n" type="talk"/>
+        <case object="zone:Zone_Bimure_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1460_13" type="enter-zone"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_Bimure_p1"/>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_1460_3" rollback="leave-zone" zone-1="Zone_Bimure_p1">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CE_SA_Dummy_0033" party-broadcast="n" progress-mission="y" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_Bimure_p1"/>
+    </mission-step>
+    <mission-step id="4" rollback="leave-zone">
+      <mission id="4" required-register-value="3">
+        <case idx="1" object="npc:CH_SA_TaeGwang_0009" party-broadcast="n" progress-mission="y" type="npc-bleeding-occured"/>
+        <case idx="1" object="npc:CH_SA_EnAnk_0008" party-broadcast="n" progress-mission="y" type="npc-bleeding-occured"/>
+        <case idx="1" object="npc:CH_SA_NamGung_0009" party-broadcast="n" progress-mission="y" type="npc-bleeding-occured"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_Bimure_p1"/>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1460_5" rollback="leave-zone" zone-1="Zone_Bimure_p1">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CH_SA_DoCheonPung_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_Bimure_p1"/>
+    </mission-step>
+    <mission-step id="6" rollback="leave-zone" zone-1="Zone_Bimure_p1">
+      <mission id="6" required-register-value="1">
+        <case idx="1" object="npc:CH_SA_DoCheonPung_0001" party-broadcast="n" progress-mission="y" type="npc-bleeding-occured"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_Bimure_p1"/>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_1460_6" rollback="leave-zone" zone-1="Zone_Bimure_p1">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_CT_PungEmpire_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Bimure_p1" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_Bimure_p1"/>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_1460_8" rollback="leave-zone" zone-1="Zone_Bimure_p1">
+      <mission id="8" required-register-value="1">
+        <case object2="npc:CE_SA_Dummy_0008" party-broadcast="n" progress-mission="y" type="pc-social"/>
+        <case object="zone:Zone_Bimure_p1" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <case object="npc:CE_SA_Dummy_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_Bimure_p1"/>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1460_10" rollback="leave-zone" zone-1="Zone_Bimure_p1">
+      <mission id="9" required-register-value="1">
+        <case object="npc:CH_SA_JeGukGun_0070" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Bimure_p1" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_Bimure_p1"/>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case object="npc:CH_SA_PungEmpire_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_YuCheon_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0071" party-broadcast="n" type="approach"/>
+        <case object="zone:Zone_Sinre" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <completion-loss item-1="quest_scroll_backchung_0082"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11" quest-decision="qd_1460_12" zone-1="Zone_Sinre">
+      <mission id="11" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1460_final_set1">
+        <case object="npc:CH_SA_YuCheon_0010" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_PungEmpire_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0071" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1433"/>
+    </completion>
+    <transit id="1" zone="Zone_Bimure">
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

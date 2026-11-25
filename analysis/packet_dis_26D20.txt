@@ -1,0 +1,269 @@
+﻿; Packet_DecomposeFields  sub_26D20  module=PacketBuffer.cpp  (ends before sub_271A0)
+  26D20   mov      qword ptr [rsp + 8], rcx                      
+  26D25   push     rbx                                           
+  26D26   push     rbp                                           
+  26D27   push     rsi                                           
+  26D28   push     rdi                                           
+  26D29   push     r14                                           
+  26D2B   sub      rsp, 0x60                                     
+  26D2F   mov      ebp, edx                                      
+  26D31   mov      r14, r9                                       
+  26D34   mov      rsi, r8                                       
+  26D37   add      rbp, rcx                                      
+  26D3A   mov      rax, rcx                                      
+  26D3D   mov      rbx, rcx                                      
+  26D40   test     r9, r9                                        
+  26D43   jne      0x26d57                                       
+  26D45   or       rcx, 0xffffffffffffffff                       
+  26D49   xor      eax, eax                                      
+  26D4B   mov      rdi, r8                                       
+  26D4E   repne scasb al, byte ptr [rdi]                            
+  26D50   not      rcx                                           
+  26D53   lea      r14, [rcx - 1]                                
+  26D57   cmp      byte ptr [r8], 0                              
+  26D5B   mov      qword ptr [rsp + 0x58], r12                   
+  26D60   mov      qword ptr [rsp + 0x50], r13                   
+  26D65   mov      qword ptr [rsp + 0x48], r15                   
+  26D6A   je       0x27002                                       
+  26D70   mov      rdi, qword ptr [rsp + 0xb0]                   
+  26D78   mov      r15, r8                                       
+  26D7B   lea      rdx, [rip - 0x26d82]                             ; rva_00000000(??)
+  26D82   add      rdi, -8                                       
+  26D86   neg      r15                                           
+  26D89   xor      r12d, r12d                                    
+  26D8C   nop      dword ptr [rax]                               
+  26D90   lea      rax, [r15 + rsi]                              
+  26D94   cmp      r14, rax                                      
+  26D97   jbe      0x27002                                       
+  26D9D   movsx    eax, byte ptr [rsi]                           
+  26DA0   add      eax, -0x3b                                    
+  26DA3   cmp      eax, 0x3a                                     
+  26DA6   ja       0x2710c                                       
+  26DAC   cdqe                                                   
+  26DAE   movzx    eax, byte ptr [rdx + rax + 0x27160]           
+  26DB6   mov      ecx, dword ptr [rdx + rax*4 + 0x27138]        
+  26DBD   add      rcx, rdx                                      
+  26DC0   jmp      rcx                                           
+  26DC2   lea      rdx, [rbx + 1]                                
+  26DC6   cmp      rbp, rdx                                      
+  26DC9   jb       0x270fa                                       
+  26DCF   movzx    eax, byte ptr [rbx]                           
+  26DD2   mov      rcx, qword ptr [rdi + 8]                      
+  26DD6   add      rdi, 8                                        
+  26DDA   mov      byte ptr [rcx], al                            
+  26DDC   mov      rbx, rdx                                      
+  26DDF   jmp      0x26fef                                       
+  26DE4   lea      rdx, [rbx + 2]                                
+  26DE8   cmp      rbp, rdx                                      
+  26DEB   jb       0x270fa                                       
+  26DF1   movzx    eax, word ptr [rbx]                           
+  26DF4   mov      rcx, qword ptr [rdi + 8]                      
+  26DF8   add      rdi, 8                                        
+  26DFC   mov      word ptr [rcx], ax                            
+  26DFF   mov      rbx, rdx                                      
+  26E02   jmp      0x26fef                                       
+  26E07   lea      rdx, [rbx + 4]                                
+  26E0B   cmp      rbp, rdx                                      
+  26E0E   jb       0x270fa                                       
+  26E14   mov      eax, dword ptr [rbx]                          
+  26E16   mov      rcx, qword ptr [rdi + 8]                      
+  26E1A   add      rdi, 8                                        
+  26E1E   mov      dword ptr [rcx], eax                          
+  26E20   mov      rbx, rdx                                      
+  26E23   jmp      0x26fef                                       
+  26E28   lea      rdx, [rbx + 8]                                
+  26E2C   cmp      rbp, rdx                                      
+  26E2F   jb       0x270fa                                       
+  26E35   mov      rax, qword ptr [rbx]                          
+  26E38   mov      rcx, qword ptr [rdi + 8]                      
+  26E3C   add      rdi, 8                                        
+  26E40   mov      qword ptr [rcx], rax                          
+  26E43   mov      rbx, rdx                                      
+  26E46   jmp      0x26fef                                       
+  26E4B   lea      rdx, [rbx + 0x10]                             
+  26E4F   cmp      rbp, rdx                                      
+  26E52   jb       0x270fa                                       
+  26E58   mov      rax, qword ptr [rbx]                          
+  26E5B   mov      rcx, qword ptr [rdi + 8]                      
+  26E5F   add      rdi, 8                                        
+  26E63   mov      qword ptr [rcx], rax                          
+  26E66   mov      rax, qword ptr [rbx + 8]                      
+  26E6A   mov      rbx, rdx                                      
+  26E6D   mov      qword ptr [rcx + 8], rax                      
+  26E71   jmp      0x26fef                                       
+  26E76   lea      rdx, [rbx + 2]                                
+  26E7A   cmp      rbp, rdx                                      
+  26E7D   jb       0x270fa                                       
+  26E83   movzx    r8d, word ptr [rbx]                           
+  26E87   mov      r13, qword ptr [rdi + 8]                      
+  26E8B   movzx    eax, word ptr [rdi + 0x10]                    
+  26E8F   add      rdi, 0x10                                     
+  26E93   mov      word ptr [r13], r12w                          
+  26E98   test     r8w, r8w                                      
+  26E9C   js       0x27055                                       
+  26EA2   movsx    ecx, r8w                                      
+  26EA6   cwde                                                   
+  26EA7   inc      ecx                                           
+  26EA9   cmp      eax, ecx                                      
+  26EAB   jl       0x27046                                       
+  26EB1   movsx    rax, r8w                                      
+  26EB5   lea      r12, [rax + rax]                              
+  26EB9   lea      rbx, [r12 + rbx + 2]                          
+  26EBE   cmp      rbp, rbx                                      
+  26EC1   jb       0x27027                                       
+  26EC7   mov      r8, r12                                       
+  26ECA   mov      rcx, r13                                      
+  26ECD   call     0x4f8de                                          ; sub_4F8DE
+  26ED2   xor      eax, eax                                      
+  26ED4   mov      word ptr [r12 + r13], ax                      
+  26ED9   jmp      0x26fec                                       
+  26EDE   lea      rdx, [rbx + 2]                                
+  26EE2   cmp      rbp, rdx                                      
+  26EE5   jb       0x270fa                                       
+  26EEB   movzx    r12d, word ptr [rbx]                          
+  26EEF   mov      rcx, qword ptr [rdi + 8]                      
+  26EF3   mov      r13, qword ptr [rdi + 0x10]                   
+  26EF7   add      rdi, 0x10                                     
+  26EFB   test     r12w, r12w                                    
+  26EFF   js       0x27094                                       
+  26F05   cmp      word ptr [r13], r12w                          
+  26F0A   jl       0x27085                                       
+  26F10   movsx    r8, r12w                                      
+  26F14   lea      rbx, [r8 + rbx + 2]                           
+  26F19   cmp      rbp, rbx                                      
+  26F1C   jb       0x27076                                       
+  26F22   call     0x4f8de                                          ; sub_4F8DE
+  26F27   mov      word ptr [r13], r12w                          
+  26F2C   jmp      0x26fec                                       
+  26F31   lea      rdx, [rbx + 5]                                
+  26F35   cmp      rbp, rdx                                      
+  26F38   jb       0x270fa                                       
+  26F3E   mov      rax, qword ptr [rdi + 8]                      
+  26F42   movzx    ecx, byte ptr [rbx]                           
+  26F45   mov      r9, qword ptr [rdi + 0x18]                    
+  26F49   movzx    r13d, word ptr [rbx + 1]                      
+  26F4E   movzx    r12d, word ptr [rbx + 3]                      
+  26F53   mov      qword ptr [rsp + 0xa0], rax                   
+  26F5B   mov      rax, qword ptr [rdi + 0x10]                   
+  26F5F   add      rdi, 0x20                                     
+  26F63   mov      byte ptr [rsp + 0x98], cl                     
+  26F6A   mov      qword ptr [rsp + 0x30], rax                   
+  26F6F   mov      rax, qword ptr [rdi]                          
+  26F72   mov      qword ptr [rsp + 0xa8], rax                   
+  26F7A   test     cl, cl                                        
+  26F7C   jle      0x270e8                                       
+  26F82   test     r13w, r13w                                    
+  26F86   js       0x270d6                                       
+  26F8C   test     r12w, r12w                                    
+  26F90   js       0x270c4                                       
+  26F96   cmp      word ptr [rax], r12w                          
+  26F9A   jl       0x270b2                                       
+  26FA0   movsx    r8, r12w                                      
+  26FA4   add      rbx, r8                                       
+  26FA7   lea      rax, [rbx + 4]                                
+  26FAB   cmp      rbp, rax                                      
+  26FAE   jb       0x270a3                                       
+  26FB4   mov      rdx, qword ptr [rdx]                          
+  26FB7   mov      rcx, r9                                       
+  26FBA   call     0x4f8de                                          ; sub_4F8DE
+  26FBF   mov      rax, qword ptr [rsp + 0xa8]                   
+  26FC7   mov      r10, qword ptr [rsp + 0xa0]                   
+  26FCF   movzx    r11d, byte ptr [rsp + 0x98]                   
+  26FD8   add      rbx, 5                                        
+  26FDC   mov      byte ptr [r10], r11b                          
+  26FDF   mov      word ptr [rax], r12w                          
+  26FE3   mov      rax, qword ptr [rsp + 0x30]                   
+  26FE8   mov      word ptr [rax], r13w                          
+  26FEC   xor      r12d, r12d                                    
+  26FEF   lea      rdx, [rip - 0x26ff6]                             ; rva_00000000(??)
+  26FF6   inc      rsi                                           
+  26FF9   cmp      byte ptr [rsi], 0                             
+  26FFC   jne      0x26d90                                       
+  27002   sub      rbx, qword ptr [rsp + 0x90]                   
+  2700A   movzx    eax, bx                                       
+  2700D   mov      r15, qword ptr [rsp + 0x48]                   
+  27012   mov      r13, qword ptr [rsp + 0x50]                   
+  27017   mov      r12, qword ptr [rsp + 0x58]                   
+  2701C   add      rsp, 0x60                                     
+  27020   pop      r14                                           
+  27022   pop      rdi                                           
+  27023   pop      rsi                                           
+  27024   pop      rbp                                           
+  27025   pop      rbx                                           
+  27026   ret                                                    
+  27027   lea      r9, [rip + 0x6a852]                              ; L"length overflow"
+  2702E   mov      r8d, 0x116                                    
+  27034   lea      rdx, [rip + 0x6a775]                             ; L"src\PacketBuffer.cpp"
+  2703B   xor      ecx, ecx                                      
+  2703D   call     0x1cee0                                          ; LogWrite
+  27042   xor      eax, eax                                      
+  27044   jmp      0x2700d                                       
+  27046   lea      r9, [rip + 0x6a7fb]                              ; L"string buffer is too small"
+  2704D   mov      r8d, 0x111                                    
+  27053   jmp      0x27062                                       
+  27055   lea      r9, [rip + 0x6a7c4]                              ; L"length underflow"
+  2705C   mov      r8d, 0x10c                                    
+  27062   lea      rdx, [rip + 0x6a747]                             ; L"src\PacketBuffer.cpp"
+  27069   xor      ecx, ecx                                      
+  2706B   call     0x1cee0                                          ; LogWrite
+  27070   movzx    eax, r12w                                     
+  27074   jmp      0x2700d                                       
+  27076   lea      r9, [rip + 0x6a873]                              ; L"buffer overflow"
+  2707D   mov      r8d, 0x136                                    
+  27083   jmp      0x27034                                       
+  27085   lea      r9, [rip + 0x6a83c]                              ; L"not enough buffer"
+  2708C   mov      r8d, 0x131                                    
+  27092   jmp      0x27034                                       
+  27094   lea      r9, [rip + 0x6a805]                              ; L"src size underflow"
+  2709B   mov      r8d, 0x12c                                    
+  270A1   jmp      0x27034                                       
+  270A3   lea      r9, [rip + 0x6a846]                              ; L"buffer overflow"
+  270AA   mov      r8d, 0x164                                    
+  270B0   jmp      0x27034                                       
+  270B2   lea      r9, [rip + 0x6a80f]                              ; L"not enough buffer"
+  270B9   mov      r8d, 0x15f                                    
+  270BF   jmp      0x27034                                       
+  270C4   lea      r9, [rip + 0x6a7d5]                              ; L"src size underflow"
+  270CB   mov      r8d, 0x15a                                    
+  270D1   jmp      0x27034                                       
+  270D6   lea      r9, [rip + 0x6a86b]                              ; L"src count underflow"
+  270DD   mov      r8d, 0x155                                    
+  270E3   jmp      0x27034                                       
+  270E8   lea      r9, [rip + 0x6a821]                              ; L"invalid property type id"
+  270EF   mov      r8d, 0x150                                    
+  270F5   jmp      0x27034                                       
+  270FA   lea      r9, [rip + 0x6a86f]                              ; L"Decompose overflow."
+  27101   mov      r8d, 0x19d                                    
+  27107   jmp      0x27062                                       
+  2710C   movsx    eax, byte ptr [rsi]                           
+  2710F   lea      r9, [rip + 0x6a67a]                              ; L"Unknown type %C"
+  27116   lea      rdx, [rip + 0x6a693]                             ; L"src\PacketBuffer.cpp"
+  2711D   mov      r8d, 0x193                                    
+  27123   xor      ecx, ecx                                      
+  27125   mov      dword ptr [rsp + 0x20], eax                   
+  27129   call     0x1cee0                                          ; LogWrite
+  2712E   movzx    eax, r12w                                     
+  27132   jmp      0x2700d                                       
+  27137   nop                                                    
+  27138   dd 00026FF6, 00026DE4, 00026EDE, 00026F31, 00026DC2, 00026E07, 00026E4B, 00026E28, 00026E76, 0002710C
+  27160   add      byte ptr [rcx], cl                            
+  27162   or       dword ptr [rcx], ecx                          
+  27164   or       dword ptr [rcx], ecx                          
+  27166   or       dword ptr [rcx], ecx                          
+  27168   add      dword ptr [rcx], ecx                          
+  2716A   add      dword ptr [rcx], ecx                          
+  2716C   or       dword ptr [rcx], ecx                          
+  2716E   or       dword ptr [rcx], ecx                          
+  27170   add      cl, byte ptr [rcx]                            
+  27172   or       dword ptr [rcx], ecx                          
+  27174   or       dword ptr [rbx], eax                          
+  27176   add      al, 9                                         
+  27178   or       dword ptr [rcx], ecx                          
+  2717A   add      dword ptr [rcx], ecx                          
+  2717C   or       dword ptr [rcx], ecx                          
+  2717E   or       dword ptr [rcx], ecx                          
+  27180   or       dword ptr [rcx], ecx                          
+  27182   or       dword ptr [rcx], ecx                          
+  27184   or       dword ptr [rcx], ecx                          
+  27186   or       dword ptr [rdx], eax                          
+  27188   add      al, 5                                         

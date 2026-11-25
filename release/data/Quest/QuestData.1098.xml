@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1098" broadcast-category="field" category="normal" district-1="suwal" id="1098" max-repeat="1" save-type="all">
+    <acquisition level="37" preceding-quest-1="q_epic_909" preceding-quest-check="and" preceding-quest-mission-step-1="13">
+      <case acquire-quest="y" object="npc:ch_pigfarm_0021" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="3">
+        <case object="zoneenv:e_onoff_lostbowl_03" object2="zoneenv2:e_onoff_lostbowl_03" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zoneenv:e_onoff_lostbowl_02" object2="zoneenv2:e_onoff_lostbowl_02" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zoneenv:e_onoff_lostbowl_01" object2="zoneenv2:e_onoff_lostbowl_01" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case drop-gadget="y" object="npc:ch_pigfarm_0022" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="1098_final_set1">
+        <case gadget="Q_GourdBottleC_2" gadget-required="carry-and-remove" object="npc:ch_pigfarm_0021" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case drop-gadget="y" gadget-required="empty" object="npc:ch_pigfarm_0022" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

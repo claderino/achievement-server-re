@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1095" broadcast-category="field" category="normal" district-1="suwal" id="1095" max-repeat="1" save-type="all">
+    <acquisition level="37" preceding-quest-1="q_epic_909" preceding-quest-check="and" preceding-quest-mission-step-1="6">
+      <case acquire-quest="y" object="npc:ch_heungbu_0006" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1" zone-1="zone_JeKukGubYangDae">
+      <mission id="1" required-register-value="1">
+        <case idx="1" object="npc:mh_guard_0008" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1095_1" type="npc-bleeding-occured"/>
+        <case object="npc:mh_guard_0008" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_JeKukGubYangDae" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1095_2" type="enter-zone"/>
+        <case idx="1" object="npc:MH_Guard_0012" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1095_1" type="npc-bleeding-occured"/>
+        <case object="npc:MH_Guard_0012" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_JeKukGubYangDae_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1095_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1095_final_set1">
+        <case object="npc:ch_heungbu_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

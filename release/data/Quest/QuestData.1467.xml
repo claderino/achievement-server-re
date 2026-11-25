@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1467" broadcast-category="field" category="normal" id="1467" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition level="45" preceding-quest-1="q_epic_1420" preceding-quest-2="q_epic_1545" preceding-quest-check="or">
+      <case acquire-quest="y" completion-count="1" object="npc:CH_SA_JeGukGun_0179" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:CH_SA_JeGukGun_0179" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:ME_SA_InsectTribeStagBeetle_0001" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1467_final_set1" reward-2="1467_final_set2">
+        <case completion-count="0" fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+        <case completion-count="1" object="npc:CH_SA_JeGukGun_0179" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="1" completion-count-op="lt" object="npc:CH_SA_JeGukGun_0179" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

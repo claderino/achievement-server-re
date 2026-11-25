@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_529" category="epic" completed-list="y" district-1="deasamak" id="529" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case drop-gadget="n" object="npc:ch_unguksoldier_0009" party-broadcast="n" progress-mission="y" type="talk" visible-object="y"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_529_2" rollback="none" zone-1="zone_PoisonDg">
+      <mission id="2" required-register-value="1">
+        <case object="zone:zone_PoisonDg" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_529_1" type="enter-zone"/>
+        <case object="npc:ch_ildong_0001" party-broadcast="y" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="529_final_set1">
+        <case object="npc:ce_hwerang_006" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set name="가능">
+            <filter field="level" op="ge" subject2="case:talked:pc" type="prop" value="33"/>
+          </filter-set>
+        </case>
+        <case object="npc:ce_hwerang_006" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set name="불가능">
+            <filter field="level" op="le" subject2="case:talked:pc" type="prop" value="32"/>
+          </filter-set>
+        </case>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_530"/>
+    </completion>
+  </quest>
+</table>

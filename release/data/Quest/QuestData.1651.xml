@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1651" broadcast-category="field" category="epic" completed-list="y" id="1651" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="3" quest-decision="qd_1651_01" rollback="none" zone-1="zone_YeonokVillage_Epic8_1">
+      <mission id="3" required-register-value="1">
+        <case object="zone:zone_YeonokVillage_Epic8_1" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+        <case object2="zoneenv2:e_button_6537_yongmak_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object="zone:zone_ChungunTree_Epic8_5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1650_015" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" rollback="leave-zone">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ME_WA_Epic8_MyeongGye_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1651_10" type="talk"/>
+        <case object="zone:zone_YeonokVillage_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1651_02" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="zone_YeonokVillage_Epic8_1"/>
+    </mission-step>
+    <mission-step id="5" rollback="leave-zone">
+      <mission id="5" required-register-value="1">
+        <case object2="zoneenv2:e_Gate_6552_door_02" party-broadcast="n" progress-mission="y" quest-decision="qd_1651_1" type="manipulate"/>
+        <case object="zone:zone_YeonokVillage_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1651_03" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="zone_YeonokVillage_Epic8_1"/>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1651_11" rollback="leave-zone" zone-1="zone_YeonokVillage_Epic8_1">
+      <mission id="6" required-register-value="8">
+        <case object2="npc:ME_WA_Epic8_0179" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:zone_YeonokVillage_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1651_04" type="enter-zone"/>
+        <case acquire-quest="n" drop-gadget="n" object2="npc:ME_WA_Epic8_0178" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_0177" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_0176" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_0175" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_0180" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="zone_YeonokVillage_Epic8_1"/>
+    </mission-step>
+    <mission-step id="7" rollback="leave-zone">
+      <mission id="7" required-register-value="1">
+        <case object2="zoneenv2:6552_foot_7" party-broadcast="n" progress-mission="y" quest-decision="qd_1651_2" type="env-entered"/>
+        <case object="zone:zone_YeonokVillage_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1651_05" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="zone_YeonokVillage_Epic8_1"/>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_1651_3" rollback="leave-zone" zone-1="zone_YeonokVillage_Epic8_1">
+      <mission id="8" required-register-value="4">
+        <case object2="npc:ME_WA_Epic8_0181" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:zone_YeonokVillage_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1651_06" type="enter-zone"/>
+        <case object2="npc:ME_WA_Epic8_0179" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case drop-gadget="n" object2="npc:ME_WA_Epic8_0177" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_0175" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="zone_YeonokVillage_Epic8_1"/>
+    </mission-step>
+    <mission-step id="9" rollback="leave-zone">
+      <mission id="9" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_0134" party-broadcast="n" progress-mission="y" quest-decision="qd_1651_4" type="talk"/>
+        <case object="zone:zone_YeonokVillage_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1651_07" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="zone_YeonokVillage_Epic8_1"/>
+    </mission-step>
+    <mission-step id="10" rollback="leave-zone">
+      <mission id="10" required-register-value="1">
+        <case object2="zoneenv2:6552_foot_3" party-broadcast="n" progress-mission="y" quest-decision="qd_1651_5" type="env-entered"/>
+        <case object="zone:zone_YeonokVillage_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1651_08" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="zone_YeonokVillage_Epic8_1"/>
+    </mission-step>
+    <mission-step id="11" rollback="leave-zone">
+      <mission id="11" required-register-value="1">
+        <case object2="zoneenv2:e_wall_6552_door_01" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zone:zone_YeonokVillage_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1651_09" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="zone_YeonokVillage_Epic8_1"/>
+    </mission-step>
+    <mission-step id="12" rollback="leave-zone">
+      <mission id="12" required-register-value="1">
+        <case convoy="epic_1651_con_1" object="npc:ME_WA_Epic8_JinSeoYeon_0005" party-broadcast="n" progress-mission="y" quest-decision="qd_1651_6" type="talk"/>
+        <case object="zone:zone_YeonokVillage_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1651_010" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="zone_YeonokVillage_Epic8_1"/>
+    </mission-step>
+    <mission-step id="13" quest-decision="qd_1651_7" rollback="leave-zone" zone-1="zone_YeonokVillage_Epic8_1">
+      <mission id="13" required-register-value="1">
+        <case convoy="epic_1651_con_1" object="npc:ME_WA_Epic8_JinSeoYeon_0005" party-broadcast="n" progress-mission="y" type="convoy-arrived"/>
+        <case object="zone:zone_YeonokVillage_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1651_011" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="zone_YeonokVillage_Epic8_1">
+        <case convoy="epic_1651_con_1" object="zone:zone_YeonokVillage_Epic8_1" party-broadcast="n" progress-mission="reaction-only" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="14" rollback="leave-zone">
+      <mission id="14" required-register-value="1">
+        <case object="npc:ME_WA_Epic8_MyeongGye_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1651_8" type="talk"/>
+        <case object="zone:zone_YeonokVillage_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1651_012" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="zone_YeonokVillage_Epic8_1"/>
+    </mission-step>
+    <mission-step id="15" rollback="leave-zone">
+      <mission id="15" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1651_final_set1">
+        <case object="npc:ME_WA_Epic8_JinSeoYeon_0005" party-broadcast="n" progress-mission="y" quest-decision="qd_1651_9" type="talk"/>
+        <case object="zone:zone_YeonokVillage_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1651_013" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="zone_YeonokVillage_Epic8_1"/>
+    </mission-step>
+    <transit id="2" zone="zone_YeonokVillage_D">
+      <destination mission-step-id="15" zone-index="1"/>
+      <destination mission-step-id="14" zone-index="1"/>
+      <destination mission-step-id="13" zone-index="1"/>
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_1652"/>
+    </completion>
+    <mission-step id="1" rollback="none">
+      <mission id="1" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_ChinChin_0011" party-broadcast="n" progress-mission="y" quest-decision="qd_1651_13" type="approach"/>
+        <case object="zone:zone_ChungunTree_Epic8_5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1650_014" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_ChinChin_0011" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_ChungunTree_Epic8_5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1650_015" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_ChungunTree_D">
+      <destination mission-step-id="2" zone-index="5"/>
+      <destination mission-step-id="1" zone-index="5"/>
+      <destination mission-step-id="3" zone-index="5"/>
+    </transit>
+  </quest>
+</table>

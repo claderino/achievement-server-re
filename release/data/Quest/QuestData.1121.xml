@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1121" broadcast-category="field" category="normal" district-1="suwal" id="1121" max-repeat="1" reset-type="none" save-type="all">
+    <acquisition level="43" preceding-quest-1="q_sub_1122" preceding-quest-2="q_sub_1508" preceding-quest-check="or">
+      <case acquire-quest="y" object="npc:ch_donghae_b_0001" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1" reward-1="1121_final_set1">
+        <case object="npc:ch_donghae_b_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

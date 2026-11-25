@@ -1,0 +1,141 @@
+﻿; (unnamed)  sub_07C60  module=AchievementEventManager.cpp  (ends before sub_07E80)
+  07C60   mov      qword ptr [rsp + 8], rbx                      
+  07C65   mov      qword ptr [rsp + 0x10], rbp                   
+  07C6A   mov      qword ptr [rsp + 0x20], rsi                   
+  07C6F   mov      byte ptr [rsp + 0x18], r8b                    
+  07C74   push     rdi                                           
+  07C75   push     r12                                           
+  07C77   push     r13                                           
+  07C79   push     r14                                           
+  07C7B   push     r15                                           
+  07C7D   sub      rsp, 0x30                                     
+  07C81   lea      r14, [rcx + 0x1a0]                            
+  07C88   mov      r15, rdx                                      
+  07C8B   mov      rsi, rcx                                      
+  07C8E   mov      rdx, qword ptr [r14 + 8]                      
+  07C92   mov      rbx, qword ptr [r14]                          
+  07C95   cmp      rbx, rdx                                      
+  07C98   je       0x7cc0                                        
+  07C9A   mov      rax, rdx                                      
+  07C9D   mov      rcx, rbx                                      
+  07CA0   sub      rax, rdx                                      
+  07CA3   sar      rax, 3                                        
+  07CA7   lea      rdi, [rax*8]                                  
+  07CAF   mov      r8, rdi                                       
+  07CB2   call     qword ptr [rip + 0x4a6d0]                        ; __imp_MSVCR100.dll!memmove = 1625276256
+  07CB8   lea      r11, [rdi + rbx]                              
+  07CBC   mov      qword ptr [r14 + 8], r11                      
+  07CC0   lea      rbp, [rsi + 0x1c0]                            
+  07CC7   mov      rdx, qword ptr [rbp + 8]                      
+  07CCB   mov      rbx, qword ptr [rbp]                          
+  07CCF   cmp      rbx, rdx                                      
+  07CD2   je       0x7cfa                                        
+  07CD4   mov      rax, rdx                                      
+  07CD7   mov      rcx, rbx                                      
+  07CDA   sub      rax, rdx                                      
+  07CDD   sar      rax, 3                                        
+  07CE1   lea      rdi, [rax*8]                                  
+  07CE9   mov      r8, rdi                                       
+  07CEC   call     qword ptr [rip + 0x4a696]                        ; __imp_MSVCR100.dll!memmove = 1625276256
+  07CF2   lea      r11, [rbx + rdi]                              
+  07CF6   mov      qword ptr [rbp + 8], r11                      
+  07CFA   lea      r12, [rsi + 0x1e0]                            
+  07D01   mov      rdx, qword ptr [r12 + 8]                      
+  07D06   mov      rbx, qword ptr [r12]                          
+  07D0A   cmp      rbx, rdx                                      
+  07D0D   je       0x7d36                                        
+  07D0F   mov      rax, rdx                                      
+  07D12   mov      rcx, rbx                                      
+  07D15   sub      rax, rdx                                      
+  07D18   sar      rax, 3                                        
+  07D1C   lea      rdi, [rax*8]                                  
+  07D24   mov      r8, rdi                                       
+  07D27   call     qword ptr [rip + 0x4a65b]                        ; __imp_MSVCR100.dll!memmove = 1625276256
+  07D2D   lea      r11, [rbx + rdi]                              
+  07D31   mov      qword ptr [r12 + 8], r11                      
+  07D36   lea      r13, [rsi + 0x200]                            
+  07D3D   mov      rdx, qword ptr [r13 + 8]                      
+  07D41   mov      rbx, qword ptr [r13]                          
+  07D45   cmp      rbx, rdx                                      
+  07D48   je       0x7d70                                        
+  07D4A   mov      rax, rdx                                      
+  07D4D   mov      rcx, rbx                                      
+  07D50   sub      rax, rdx                                      
+  07D53   sar      rax, 3                                        
+  07D57   lea      rdi, [rax*8]                                  
+  07D5F   mov      r8, rdi                                       
+  07D62   call     qword ptr [rip + 0x4a620]                        ; __imp_MSVCR100.dll!memmove = 1625276256
+  07D68   lea      r11, [rbx + rdi]                              
+  07D6C   mov      qword ptr [r13 + 8], r11                      
+  07D70   add      rsi, 0x220                                    
+  07D77   mov      rdx, qword ptr [rsi + 8]                      
+  07D7B   mov      rbx, qword ptr [rsi]                          
+  07D7E   cmp      rbx, rdx                                      
+  07D81   je       0x7da9                                        
+  07D83   mov      rax, rdx                                      
+  07D86   mov      rcx, rbx                                      
+  07D89   sub      rax, rdx                                      
+  07D8C   sar      rax, 3                                        
+  07D90   lea      rdi, [rax*8]                                  
+  07D98   mov      r8, rdi                                       
+  07D9B   call     qword ptr [rip + 0x4a5e7]                        ; __imp_MSVCR100.dll!memmove = 1625276256
+  07DA1   lea      r11, [rbx + rdi]                              
+  07DA5   mov      qword ptr [rsi + 8], r11                      
+  07DA9   mov      r8, rbp                                       
+  07DAC   mov      rdx, r14                                      
+  07DAF   mov      rcx, r15                                      
+  07DB2   call     0x163c0                                          ; sub_163C0
+  07DB7   mov      r9, rsi                                       
+  07DBA   mov      r8, r13                                       
+  07DBD   mov      rdx, r12                                      
+  07DC0   mov      rcx, r15                                      
+  07DC3   call     0x16540                                          ; sub_16540
+  07DC8   mov      rcx, qword ptr [r15 + 0x40]                   
+  07DCC   mov      rdx, r14                                      
+  07DCF   call     0x3cd0                                           ; sub_03CD0
+  07DD4   mov      rcx, qword ptr [r15 + 0x40]                   
+  07DD8   mov      rdx, rbp                                      
+  07DDB   test     al, al                                        
+  07DDD   sete     dil                                           
+  07DE1   call     0x41f0                                           ; sub_041F0
+  07DE6   mov      rcx, qword ptr [r15 + 0x40]                   
+  07DEA   test     al, al                                        
+  07DEC   mov      rdx, r12                                      
+  07DEF   sete     al                                            
+  07DF2   or       dil, al                                       
+  07DF5   call     0x46f0                                           ; sub_046F0
+  07DFA   mov      rcx, qword ptr [r15 + 0x40]                   
+  07DFE   test     al, al                                        
+  07E00   mov      rdx, r13                                      
+  07E03   sete     bl                                            
+  07E06   call     0x4c60                                           ; sub_04C60
+  07E0B   mov      rcx, qword ptr [r15 + 0x40]                   
+  07E0F   test     al, al                                        
+  07E11   mov      rdx, rsi                                      
+  07E14   sete     al                                            
+  07E17   or       bl, al                                        
+  07E19   call     0x54e0                                           ; sub_054E0
+  07E1E   mov      byte ptr [r15 + 0xce], dil                    
+  07E25   test     al, al                                        
+  07E27   mov      byte ptr [r15 + 0xcf], bl                     
+  07E2E   sete     al                                            
+  07E31   cmp      byte ptr [rsp + 0x70], 0                      
+  07E36   mov      byte ptr [r15 + 0xd0], al                     
+  07E3D   je       0x7e5a                                        
+  07E3F   mov      r9, r12                                       
+  07E42   mov      r8, rbp                                       
+  07E45   mov      rdx, r14                                      
+  07E48   mov      rcx, r15                                      
+  07E4B   mov      qword ptr [rsp + 0x28], rsi                   
+  07E50   mov      qword ptr [rsp + 0x20], r13                   
+  07E55   call     0x176a0                                          ; sub_176A0
+  07E5A   mov      rbx, qword ptr [rsp + 0x60]                   
+  07E5F   mov      rbp, qword ptr [rsp + 0x68]                   
+  07E64   mov      rsi, qword ptr [rsp + 0x78]                   
+  07E69   add      rsp, 0x30                                     
+  07E6D   pop      r15                                           
+  07E6F   pop      r14                                           
+  07E71   pop      r13                                           
+  07E73   pop      r12                                           
+  07E75   pop      rdi                                           
+  07E76   ret                                                    

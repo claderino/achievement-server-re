@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_25161" attraction-1="raid-dungeon:raid_VortexTemple" broadcast-category="field" category="attraction" completed-list="n" id="25161" max-repeat="-1" retired="n" save-type="nothing">
+    <acquisition level="50" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:me_wc_stormtemplenamed_0004" party-broadcast="y" progress-mission="y" team-broadcast="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="25161_final_set1">
+        <case party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+  <!--<acquisition level="50" recommended-level="50" preceding-quest-check="and" /><mission-step id="1"><mission id="1" name2="Mission.Name2.25161_1" required-register-value="1"><case party-broadcast="y" type="killed" object2="npc:ME_WC_StormTempleNamed_0004" progress-mission="y" team-broadcast="y" /></mission></mission-step><mission-step id="2"><mission id="2" required-register-value="1" reward-1="25161_final_set1"><case party-broadcast="n" type="talk-to-self" msg="q_25161_1" item="q_1635_1_icon" progress-mission="y" /></mission></mission-step>-->
+</table>

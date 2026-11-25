@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_268" broadcast-category="field" category="epic" completed-list="n" id="268" max-repeat="1" retired="y" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="5" quest-decision="qd_268_1" zone-1="Zone_PiMatStreet_p">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CH_CT_HaoBang_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_268_2" zone-1="Zone_PiMatStreet_p">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CH_CT_HaoBang_0009" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" rollback="none">
+      <mission id="7" required-register-value="1">
+        <case idx="3" object="npc:CH_CT_HaoBang_0009" party-broadcast="n" progress-mission="y" quest-decision="qd_268_3" type="npc-bleeding-occured"/>
+        <case object="zone:Zone_PiMatStreet_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_268_11" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" rollback="none">
+      <mission id="8" required-register-value="1">
+        <case object="npc:CH_CT_Iorak_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_268_4" type="npc-manipulate"/>
+        <case object="zone:Zone_PiMatStreet_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_268_12" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" rollback="none">
+      <mission id="9" required-register-value="1">
+        <case object2="npc:CH_CT_HaoBang_0002" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:5121_footswitch_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_268_6" type="env-entered"/>
+        <case object="zone:Zone_PiMatStreet_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_268_13" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case object="npc:CH_CT_HaoDong_0009" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_ThiefCat_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case object="npc:CH_CT_JeongHaDo_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_ThiefCat_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12" quest-decision="qd_268_8" zone-1="Zone_DoSungSuBiDae">
+      <mission id="12" required-register-value="1">
+        <case object="npc:CH_CT_JeGukGun_0015" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_DoSungSuBiDae" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_268_7" type="enter-zone"/>
+        <case object="npc:CH_CT_JeGukGun_0253" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0252" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0237" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13">
+      <mission id="13" required-register-value="1">
+        <case object2="npc:CH_CT_JeGukGun_0237" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:Zone_DoSungSuBiDae" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_268_9" type="enter-zone"/>
+        <case object="npc:CH_CT_JeGukGun_0253" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0252" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0015" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="14">
+      <mission id="14" required-register-value="1" reward-1="268_final_set1">
+        <case object="npc:CH_CT_JeGukGun_0015" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_DoSungSuBiDae" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_268_10" type="enter-zone"/>
+        <case object="npc:CE_CT_ThiefCat_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0253" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0252" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="Zone_PiMatStreet">
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_269"/>
+    </completion>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="zoneenv2:e_chest_cashbox_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object="npc:CE_CT_ThiefCat_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0047" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0046" party-broadcast="n" type="approach"/>
+        <case object2="zoneenv2:e_chest_cashbox_05" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_cashbox_04" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_cashbox_03" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_cashbox_02" party-broadcast="y" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="npc:CH_CT_Citizen_0522" party-broadcast="n" progress-mission="y" type="pc-social"/>
+        <case object="npc:CE_CT_ThiefCat_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0047" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0046" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:CH_CT_Citizen_0034" party-broadcast="n" progress-mission="y" type="pc-social"/>
+        <case object="npc:CH_CT_Citizen_0522" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_CT_MerChant_0119" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_Citizen_0034" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

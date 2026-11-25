@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_497" broadcast-category="field" category="epic" completed-list="y" district-1="jeryoungrim" id="497" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1" reward-1="497_middle_set1">
+        <case object="npc:ch_namsoyu_001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_chryoungchn_dochunpung_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_303_31" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="zone:zone_chryoungchn_dochunpung_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_303_33" type="enter-zone"/>
+        <tutorial-case progress-mission="y" type="equip-item"/>
+        <case object="npc:ch_namsoyu_001" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+        <case loot-item="Quest_EquipGem_Gam1_1009" object="zoneenv:e_chest_trashbox_01" object2="zoneenv2:e_chest_trashbox_01" party-broadcast="n" progress-mission="reaction-only" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="497_final_set1">
+        <case object="npc:ch_namsoyu_001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_chryoungchn_dochunpung_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_303_33" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_ChRyoungCHN_DoChunPung_1_sp">
+      <destination mission-step-id="1" zone-index="3"/>
+      <destination mission-step-id="2" zone-index="3"/>
+      <destination mission-step-id="3" zone-index="3"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_304"/>
+    </completion>
+  </quest>
+</table>

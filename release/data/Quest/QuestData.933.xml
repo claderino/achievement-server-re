@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_933" broadcast-category="field" category="epic" completed-list="y" id="933" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1" quest-decision="qd_933_26" zone-1="StartZone_Epic5thCurtain_p1">
+      <mission id="1" required-register-value="1">
+        <case object2="zoneenv2:1253_footswitch_03" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="zone:StartZone_Epic5thCurtain_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_933_27" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_933_2" zone-1="StartZone_Epic5thCurtain_p1">
+      <mission id="3" required-register-value="2">
+        <case object="npc:CH_SA_mumyang_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_933_19" type="npc-manipulate"/>
+        <case object="zone:StartZone_Epic5thCurtain_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_933_27" type="enter-zone"/>
+        <case object="npc:CH_SA_youmyang_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_933_41" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_933_29" zone-1="StartZone_Epic5thCurtain_p1">
+      <mission id="4" required-register-value="1">
+        <case gadget-required="dont-care" object2="npc:CH_SA_youmyang_0002" party-broadcast="n" progress-mission="y" type="pc-social"/>
+        <case object="zone:StartZone_Epic5thCurtain_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_933_30" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_933_31" zone-1="StartZone_Epic5thCurtain_p1">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CH_SA_GuakChill_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:StartZone_Epic5thCurtain_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_933_32" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_SA_GuakChill_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:StartZone_Epic5thCurtain_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_933_33" type="enter-zone"/>
+        <case object="npc:CH_SA_mumyang_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_youmyang_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_933_6" zone-1="StartZone_Epic5thCurtain_p1">
+      <mission id="8" required-register-value="1">
+        <case object="npc:CH_SA_MuSung_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:StartZone_Epic5thCurtain_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_933_34" type="enter-zone"/>
+        <case object2="zoneenv2:1253_footswitch_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_933_5" type="env-entered"/>
+        <case object="npc:CH_SA_HongMun_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_HongMun_0008" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="StartZone_Default">
+      <destination mission-step-id="2" zone-index="4"/>
+      <destination mission-step-id="3" zone-index="4"/>
+      <destination mission-step-id="4" zone-index="4"/>
+      <destination mission-step-id="5" zone-index="4"/>
+      <destination mission-step-id="6" zone-index="4"/>
+      <destination mission-step-id="7" zone-index="4"/>
+      <destination mission-step-id="8" zone-index="4"/>
+      <destination mission-step-id="9" zone-index="4"/>
+      <destination mission-step-id="10" zone-index="4"/>
+      <destination mission-step-id="1" zone-index="4"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_998"/>
+    </completion>
+    <mission-step id="2" quest-decision="qd_933_39" zone-1="StartZone_Epic5thCurtain_p1">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_SA_GuakChill_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:StartZone_Epic5thCurtain_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_933_28" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_933_35" zone-1="StartZone_Epic5thCurtain_p1">
+      <mission id="9" required-register-value="1">
+        <case object="npc:CH_SA_MuSung_0002" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object="zone:StartZone_Epic5thCurtain_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_933_36" type="enter-zone"/>
+        <case object="npc:CH_SA_GuakChill_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_mumyang_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_HongMun_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_HongMun_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_youmyang_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10" quest-decision="qd_933_37" zone-1="StartZone_Epic5thCurtain_p1">
+      <mission id="10" required-register-value="1" reward-1="933_final_set1">
+        <case object="npc:CH_SA_GuakChill_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:StartZone_Epic5thCurtain_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_933_38" type="enter-zone"/>
+        <case object="npc:CH_SA_MuSung_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_youmyang_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_HongMun_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_HongMun_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_mumyang_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_YeongMok_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object2="npc:ME_SA_Pig_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zone:StartZone_Epic5thCurtain_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_933_42" type="enter-zone"/>
+        <case object="npc:CH_SA_HongMun_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_HongMun_0005" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_HongMun_0006" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

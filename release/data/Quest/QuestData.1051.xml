@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest activated-faction="factionmain1" alias="q_sub_1051" attraction-1="faction-battle-field-zone:BuYuDo" attraction-2="dungeon:Dungeon_Buyudo" broadcast-category="field" category="normal" id="1051" main-faction="factionmain1" max-repeat="1" reset-type="daily">
+    <acquisition faction="factionmain1" level="48" preceding-quest-1="q_sub_1169" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ce_ct_board_0035" party-broadcast="n" type="talk">
+        <filter-set>
+          <filter subject2="case:talked:pc" type="active-faction" value="factionmain1"/>
+        </filter-set>
+      </case>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:me_ct_junoboss_0002" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+      <mission id="2" required-register-value="1">
+        <case object2="npc:me_ct_junoboss_0001" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+      <mission id="3" required-register-value="1">
+        <case object2="npc:me_ct_desertdragon_0003" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="4" required-register-value="1" reward-1="1051_final_set1" reward-2="1051_final_set2">
+        <case grocery="general_grocery_coin_0123" object="npc:ch_murimmaeng_0041" party-broadcast="n" progress-mission="y" required-item-1="general_grocery_coin_0123" required-item-depot="bag" required-item-loss="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

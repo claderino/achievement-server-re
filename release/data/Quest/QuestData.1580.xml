@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1580" broadcast-category="field" category="normal" id="1580" max-repeat="1" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_epic_1516" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ch_sb_geonwon_0007" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:me_sb_anthrocrocodile3_0007" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission id="2" required-register-value="1">
+        <case object2="npc:me_sb_anthrocrocodile3_0008" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="3" required-register-value="1" reward-1="1580_final_set1">
+        <case object="npc:ch_sb_geonwon_0007" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

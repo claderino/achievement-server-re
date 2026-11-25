@@ -1,0 +1,8 @@
+﻿name|value
+database_name|AchievementDB
+server_name|WIN-TCL813L8OKK\SQLEXPRESS
+product_version|16.0.1000.6
+compatibility_level|100
+collation|Thai_CI_AS
+recovery_model|SIMPLE
+log_reuse_wait_desc|NOTHING

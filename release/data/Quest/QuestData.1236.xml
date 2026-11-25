@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1236" broadcast-category="field" category="normal" id="1236" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition level="18" preceding-quest-1="q_epic_317" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:CH_JaKyoungDan_037" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1" retired="y">
+      <mission id="1" required-register-value="1">
+        <case object="npc:Ctzn_JinF_CheongRyeongCtzn_RyuBekEon_001" party-broadcast="n" progress-mission="y" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" retired="y">
+      <mission id="2" required-register-value="1">
+        <case object="npc:Ctzn_JinF_CheongRyeongCtzn_RyuBekEon_001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" retired="n">
+      <mission id="3" required-register-value="1">
+        <tutorial-case progress-mission="y" type="window-open"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" retired="n">
+      <mission id="4" required-register-value="1" reward-1="1236_final_set1">
+        <case object="npc:CH_JaKyoungDan_037" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1611" category="epic" completed-list="y" id="1611" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:Zone_Sinre_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1520_57" type="enter-zone"/>
+        <case grocery="quest_scroll_geonwon_0002" item="quest_scroll_geonwon_0002" party-broadcast="n" progress-mission="y" required-item-1="quest_scroll_geonwon_0002" required-item-depot="bag" required-item-loss="y" type="talk-to-item"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="zone:Zone_Sinre_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1520_57" type="enter-zone"/>
+        <case object="npc:ch_sb_jeonghado_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_1611_10" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:ch_sb_tanposa_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1611_12" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="zone:Zone_Kyukre_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_51" type="enter-zone"/>
+        <case idx="1" object="npc:ch_sb_tanposa_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1611_13" type="npc-bleeding-occured"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="zone:Zone_Kyukre_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_52" type="enter-zone"/>
+        <case object="npc:ch_sb_jinsoa_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_sb_tanposa_0001" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:ch_sb_jeonghado_0004" party-broadcast="n" progress-mission="y" quest-decision="qd_1611_1" type="talk"/>
+        <case object2="zoneenv2:5786_foot_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_8" type="env-entered"/>
+        <case object="npc:ch_sb_tanposa_0001" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object2="zoneenv2:5787_foot_1" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="zone:Zone_Noire_in_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_9" type="enter-zone"/>
+        <case object="npc:me_sb_jintaepyeong_0007" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case object="zone:Zone_Noire_in_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_53" type="enter-zone"/>
+        <case object="npc:ch_sb_jinsoa_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_1611_2" type="talk"/>
+        <case object="npc:me_sb_jintaepyeong_0007" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" rollback="leave-zone">
+      <mission id="9" required-register-value="1">
+        <case idx="1" object="npc:me_sb_jintaepyeong_0007" party-broadcast="n" progress-mission="y" quest-decision="qd_1611_3" type="npc-bleeding-occured"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8" zone-1="Zone_Noire_in_epic7_p1"/>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case object="zone:Zone_Noire_in_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_54" type="enter-zone"/>
+        <case object="npc:ch_sb_jeonghado_0006" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_noire_out_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_58" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case object="zone:zone_noire_out_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_58" type="enter-zone"/>
+        <case object="zone:Zone_Noire_in_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_54" type="enter-zone"/>
+        <case object="npc:ce_sb_jintaepyeong_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ce_sb_jintaepyeong_0006" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_4" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1">
+        <case object="zone:zone_noire_out_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_58" type="enter-zone"/>
+        <case object="zone:Zone_Noire_in_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_55" type="enter-zone"/>
+        <case object="npc:ch_sb_jinsoa_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_1611_5" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13" rollback="leave-zone">
+      <mission id="13" required-register-value="1">
+        <case object="zone:zone_noire_out_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_58" type="enter-zone"/>
+        <case object2="npc:me_sb_blackdragon_0138" party-broadcast="n" progress-mission="y" quest-decision="qd_1611_7" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="12" zone-1="Zone_Noire_in_epic7_p1"/>
+    </mission-step>
+    <mission-step id="14">
+      <mission id="14" required-register-value="1">
+        <case object="zone:zone_noire_out_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_58" type="enter-zone"/>
+        <case object="zone:Zone_Noire_in_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_56" type="enter-zone"/>
+        <case object="npc:ch_sb_jinsoa_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_1611_11" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="15">
+      <mission id="15" required-register-value="1">
+        <case object="zone:zone_noire_out_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_58" type="enter-zone"/>
+        <case object="zone:Zone_Noire_in_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_57" type="enter-zone"/>
+        <case object="npc:ch_sb_jeonghado_0006" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="16">
+      <mission id="16" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1611_final_set1">
+        <case object="zone:zone_noire_out_epic7_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1611_58" type="enter-zone"/>
+        <case object="npc:ch_sb_gunmahye_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_1611_14" type="talk"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="Zone_Sinre">
+      <destination mission-step-id="1" zone-index="2"/>
+      <destination mission-step-id="2" zone-index="2"/>
+    </transit>
+    <transit id="2" zone="Zone_Kyukre">
+      <destination mission-step-id="3" zone-index="2"/>
+      <destination mission-step-id="4" zone-index="2"/>
+      <destination mission-step-id="5" zone-index="2"/>
+    </transit>
+    <transit id="3" zone="Zone_Noire_base">
+      <destination mission-step-id="6" zone-index="2"/>
+      <destination mission-step-id="7" zone-index="2"/>
+      <destination mission-step-id="8" zone-index="2"/>
+      <destination mission-step-id="9" zone-index="2"/>
+      <destination mission-step-id="10" zone-index="2"/>
+      <destination mission-step-id="11" zone-index="2"/>
+      <destination mission-step-id="12" zone-index="2"/>
+      <destination mission-step-id="13" zone-index="2"/>
+      <destination mission-step-id="14" zone-index="2"/>
+      <destination mission-step-id="15" zone-index="2"/>
+    </transit>
+    <transit id="4" zone="Zone_Noire_epic_D">
+      <destination mission-step-id="6" zone-index="2"/>
+      <destination mission-step-id="7" zone-index="2"/>
+      <destination mission-step-id="8" zone-index="2"/>
+      <destination mission-step-id="9" zone-index="2"/>
+      <destination mission-step-id="10" zone-index="2"/>
+      <destination mission-step-id="11" zone-index="2"/>
+      <destination mission-step-id="12" zone-index="2"/>
+      <destination mission-step-id="13" zone-index="2"/>
+      <destination mission-step-id="14" zone-index="2"/>
+      <destination mission-step-id="15" zone-index="2"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_1612"/>
+    </completion>
+  </quest>
+</table>

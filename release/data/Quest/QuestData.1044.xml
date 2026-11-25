@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1044" attraction-1="classic-field-zone:SnakeScalesVally_Classic" attraction-2="Dungeon:Dungeon_SnakeScalesVally" broadcast-category="field" category="normal" id="1044" max-repeat="1" save-type="all">
+    <acquisition level="45" preceding-quest-1="q_epic_293" preceding-quest-2="q_epic_1429" preceding-quest-check="or">
+      <case acquire-quest="y" object="npc:CH_CT_Devin_0001" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_CT_Spy_0001" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1044_final_set1">
+        <case object="npc:CH_CT_Slave_0024" progress-mission="y" type="talk"/>
+        <case gadget="Q_Torchlight_0011" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_sealstone_ice_01" progress-mission="n" type="manipulate"/>
+        <case gadget="Q_Torchlight_0011" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_sealstone_ice_02" progress-mission="n" type="manipulate"/>
+        <case gadget="Q_Torchlight_0011" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_sealstone_ice_03" progress-mission="n" type="manipulate"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

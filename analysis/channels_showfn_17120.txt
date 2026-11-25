@@ -1,0 +1,310 @@
+﻿; (unnamed)  sub_17120  module=AchievementSessionHandler.cpp  (ends before sub_17620)
+  17120   mov      rax, rsp                                      
+  17123   push     rbp                                           
+  17124   push     rdi                                           
+  17125   push     r12                                           
+  17127   lea      rbp, [rax - 0x68]                             
+  1712B   sub      rsp, 0x150                                    
+  17132   mov      qword ptr [rsp + 0x48], 0xfffffffffffffffe    
+  1713B   mov      qword ptr [rax + 0x10], rbx                   
+  1713F   mov      qword ptr [rax + 0x18], rsi                   
+  17143   mov      rax, qword ptr [rip + 0x8d076]                   ; __security_cookie
+  1714A   xor      rax, rsp                                      
+  1714D   mov      qword ptr [rbp + 0x40], rax                   
+  17151   mov      rsi, rcx                                      
+  17154   xor      r12d, r12d                                    
+  17157   mov      qword ptr [rsp + 0x60], r12                   
+  1715C   mov      qword ptr [rsp + 0x58], r12                   
+  17161   mov      qword ptr [rsp + 0x68], r12                   
+  17166   mov      qword ptr [rsp + 0x70], r12                   
+  1716B   lea      rax, [rip + 0x3ce3e]                             ; rdata_00053FB0 -> sub_011D0
+  17172   mov      qword ptr [rsp + 0x78], rax                   
+  17177   mov      qword ptr [rbp - 0x78], r12                   
+  1717B   mov      qword ptr [rbp - 0x70], r12                   
+  1717F   mov      qword ptr [rbp - 0x60], r12                   
+  17183   mov      qword ptr [rbp - 0x58], r12                   
+  17187   lea      rax, [rip + 0x3cdda]                             ; rdata_00053F68 -> sub_01170
+  1718E   mov      qword ptr [rbp - 0x68], rax                   
+  17192   mov      dword ptr [rbp - 0x2c], 0xffffffff            
+  17199   mov      dword ptr [rbp + 0x38], 0xffffffff            
+  171A0   mov      dword ptr [rsp + 0x50], r12d                  
+  171A5   mov      eax, 7                                        
+  171AA   mov      word ptr [rbp - 0x80], ax                     
+  171AE   lea      rdx, [rip + 0x75863]                             ; "hiqqqihcChq;Chhq;Chhiq;"
+  171B5   test     rdx, rdx                                      
+  171B8   je       0x171c9                                       
+  171BA   lea      r8d, [r12 + 2]                                
+  171BF   lea      rcx, [rbp - 0x68]                             
+  171C3   call     qword ptr [rip + 0x3cda7]                        ; rdata_00053F70 -> PacketUtil_ctor
+  171C9   lea      rax, [rsp + 0x78]                             
+  171CE   mov      qword ptr [rsp + 0x58], rax                   
+  171D3   lea      rdx, [rbp - 0x68]                             
+  171D7   lea      rcx, [rsp + 0x58]                             
+  171DC   call     0x1d400                                          ; sub_1D400
+  171E1   movsx    eax, word ptr [rsi + 0xcc]                    
+  171E8   mov      dword ptr [rsp + 0x38], r12d                  
+  171ED   mov      dword ptr [rsp + 0x30], eax                   
+  171F1   mov      eax, dword ptr [rsi + 0xc8]                   
+  171F7   mov      dword ptr [rsp + 0x28], eax                   
+  171FB   mov      rax, qword ptr [rsi + 0x58]                   
+  171FF   mov      qword ptr [rsp + 0x20], rax                   
+  17204   mov      r9, qword ptr [rsi + 0x40]                    
+  17208   mov      r8, qword ptr [rsi + 0x38]                    
+  1720C   mov      edx, 6                                        
+  17211   lea      rcx, [rsp + 0x50]                             
+  17216   call     0x15630                                          ; sub_15630
+  1721B   mov      rax, qword ptr [rsp + 0x60]                   
+  17220   test     rax, rax                                      
+  17223   je       0x17235                                       
+  17225   movsx    eax, word ptr [rax]                           
+  17228   mov      ecx, 0xfa0                                    
+  1722D   sub      ecx, eax                                      
+  1722F   cmp      cx, 2                                         
+  17233   jae      0x17243                                       
+  17235   lea      rdx, [rbp - 0x68]                             
+  17239   lea      rcx, [rsp + 0x58]                             
+  1723E   call     0x1d400                                          ; sub_1D400
+  17243   lea      rdx, [rsp + 0x58]                             
+  17248   lea      rcx, [rbp - 0x68]                             
+  1724C   call     0x1d950                                          ; PacketUtil_BeginRepeat
+  17251   mov      rax, qword ptr [rsi + 0x70]                   
+  17255   cmp      qword ptr [rsi + 0x68], rax                   
+  17259   je       0x172fe                                       
+  1725F   mov      rbx, qword ptr [rsi + 0x68]                   
+  17263   mov      rdi, rax                                      
+  17266   cmp      rbx, rax                                      
+  17269   je       0x172fe                                       
+  1726F   nop                                                    
+  17270   cmp      byte ptr [rbx + 0x15], 0                      
+  17274   je       0x172f1                                       
+  17276   mov      rax, qword ptr [rsp + 0x60]                   
+  1727B   test     rax, rax                                      
+  1727E   je       0x17290                                       
+  17280   movsx    eax, word ptr [rax]                           
+  17283   mov      ecx, 0xfa0                                    
+  17288   sub      ecx, eax                                      
+  1728A   cmp      cx, 0xa                                       
+  1728E   jae      0x1729e                                       
+  17290   lea      rdx, [rbp - 0x68]                             
+  17294   lea      rcx, [rsp + 0x58]                             
+  17299   call     0x1d400                                          ; sub_1D400
+  1729E   movsx    r8d, word ptr [rbx + 0x10]                    
+  172A3   mov      r9, qword ptr [rbx + 8]                       
+  172A7   mov      edx, 2                                        
+  172AC   lea      rcx, [rsp + 0x50]                             
+  172B1   call     0x15630                                          ; sub_15630
+  172B6   movsxd   r11, dword ptr [rbp + 0x38]                   
+  172BA   test     r11d, r11d                                    
+  172BD   js       0x172d9                                       
+  172BF   movsxd   rax, dword ptr [rbp - 0x2c]                   
+  172C3   mov      ecx, dword ptr [rbp + rax*4 - 0x38]           
+  172C7   inc      ecx                                           
+  172C9   mov      rax, r11                                      
+  172CC   shl      rax, 5                                        
+  172D0   mov      dword ptr [rbp + rax - 0x10], ecx             
+  172D4   mov      edx, dword ptr [rbp - 0x2c]                   
+  172D7   jmp      0x172e6                                       
+  172D9   movsxd   rdx, dword ptr [rbp - 0x2c]                   
+  172DD   mov      ecx, dword ptr [rbp + rdx*4 - 0x38]           
+  172E1   inc      ecx                                           
+  172E3   mov      dword ptr [rbp - 0x54], ecx                   
+  172E6   movsxd   rax, edx                                      
+  172E9   mov      rcx, qword ptr [rbp + rax*8 - 0x50]           
+  172EE   inc      word ptr [rcx]                                
+  172F1   add      rbx, 0x18                                     
+  172F5   cmp      rbx, rdi                                      
+  172F8   jne      0x17270                                       
+  172FE   lea      rcx, [rbp - 0x68]                             
+  17302   call     0x1dc20                                          ; PacketUtil_EndRepeat
+  17307   mov      r11, qword ptr [rsp + 0x60]                   
+  1730C   test     r11, r11                                      
+  1730F   je       0x17322                                       
+  17311   movsx    eax, word ptr [r11]                           
+  17315   mov      ecx, 0xfa0                                    
+  1731A   sub      ecx, eax                                      
+  1731C   cmp      cx, 2                                         
+  17320   jae      0x17330                                       
+  17322   lea      rdx, [rbp - 0x68]                             
+  17326   lea      rcx, [rsp + 0x58]                             
+  1732B   call     0x1d400                                          ; sub_1D400
+  17330   lea      rdx, [rsp + 0x58]                             
+  17335   lea      rcx, [rbp - 0x68]                             
+  17339   call     0x1d950                                          ; PacketUtil_BeginRepeat
+  1733E   mov      rax, qword ptr [rsi + 0x90]                   
+  17345   cmp      qword ptr [rsi + 0x88], rax                   
+  1734C   je       0x173f7                                       
+  17352   mov      rbx, qword ptr [rsi + 0x88]                   
+  17359   mov      rdi, rax                                      
+  1735C   cmp      rbx, rax                                      
+  1735F   je       0x173f7                                       
+  17365   mov      rax, qword ptr [rsp + 0x60]                   
+  1736A   test     rax, rax                                      
+  1736D   je       0x1737f                                       
+  1736F   movsx    eax, word ptr [rax]                           
+  17372   mov      ecx, 0xfa0                                    
+  17377   sub      ecx, eax                                      
+  17379   cmp      cx, 0xc                                       
+  1737D   jae      0x1738d                                       
+  1737F   lea      rdx, [rbp - 0x68]                             
+  17383   lea      rcx, [rsp + 0x58]                             
+  17388   call     0x1d400                                          ; sub_1D400
+  1738D   movsx    r9d, word ptr [rbx + 0x12]                    
+  17392   movsx    r8d, word ptr [rbx + 0x10]                    
+  17397   mov      rax, qword ptr [rbx + 8]                      
+  1739B   mov      qword ptr [rsp + 0x20], rax                   
+  173A0   mov      edx, 3                                        
+  173A5   lea      rcx, [rsp + 0x50]                             
+  173AA   call     0x15630                                          ; sub_15630
+  173AF   movsxd   r11, dword ptr [rbp + 0x38]                   
+  173B3   test     r11d, r11d                                    
+  173B6   js       0x173d2                                       
+  173B8   movsxd   rax, dword ptr [rbp - 0x2c]                   
+  173BC   mov      ecx, dword ptr [rbp + rax*4 - 0x38]           
+  173C0   inc      ecx                                           
+  173C2   mov      rax, r11                                      
+  173C5   shl      rax, 5                                        
+  173C9   mov      dword ptr [rbp + rax - 0x10], ecx             
+  173CD   mov      edx, dword ptr [rbp - 0x2c]                   
+  173D0   jmp      0x173df                                       
+  173D2   movsxd   rdx, dword ptr [rbp - 0x2c]                   
+  173D6   mov      ecx, dword ptr [rbp + rdx*4 - 0x38]           
+  173DA   inc      ecx                                           
+  173DC   mov      dword ptr [rbp - 0x54], ecx                   
+  173DF   movsxd   rax, edx                                      
+  173E2   mov      rcx, qword ptr [rbp + rax*8 - 0x50]           
+  173E7   inc      word ptr [rcx]                                
+  173EA   add      rbx, 0x18                                     
+  173EE   cmp      rbx, rdi                                      
+  173F1   jne      0x17365                                       
+  173F7   lea      rcx, [rbp - 0x68]                             
+  173FB   call     0x1dc20                                          ; PacketUtil_EndRepeat
+  17400   mov      r11, qword ptr [rsp + 0x60]                   
+  17405   test     r11, r11                                      
+  17408   je       0x1741b                                       
+  1740A   movsx    eax, word ptr [r11]                           
+  1740E   mov      ecx, 0xfa0                                    
+  17413   sub      ecx, eax                                      
+  17415   cmp      cx, 2                                         
+  17419   jae      0x17429                                       
+  1741B   lea      rdx, [rbp - 0x68]                             
+  1741F   lea      rcx, [rsp + 0x58]                             
+  17424   call     0x1d400                                          ; sub_1D400
+  17429   lea      rdx, [rsp + 0x58]                             
+  1742E   lea      rcx, [rbp - 0x68]                             
+  17432   call     0x1d950                                          ; PacketUtil_BeginRepeat
+  17437   mov      rax, qword ptr [rsi + 0xb0]                   
+  1743E   cmp      qword ptr [rsi + 0xa8], rax                   
+  17445   je       0x17501                                       
+  1744B   mov      rbx, qword ptr [rsi + 0xa8]                   
+  17452   mov      rdi, rax                                      
+  17455   cmp      rbx, rax                                      
+  17458   je       0x17501                                       
+  1745E   nop                                                    
+  17460   mov      rax, qword ptr [rsp + 0x60]                   
+  17465   test     rax, rax                                      
+  17468   je       0x1747a                                       
+  1746A   movsx    eax, word ptr [rax]                           
+  1746D   mov      ecx, 0xfa0                                    
+  17472   sub      ecx, eax                                      
+  17474   cmp      cx, 0x10                                      
+  17478   jae      0x17488                                       
+  1747A   lea      rdx, [rbp - 0x68]                             
+  1747E   lea      rcx, [rsp + 0x58]                             
+  17483   call     0x1d400                                          ; sub_1D400
+  17488   movsx    r9d, word ptr [rbx + 0x12]                    
+  1748D   movsx    r8d, word ptr [rbx + 0x10]                    
+  17492   mov      rax, qword ptr [rbx + 8]                      
+  17496   mov      qword ptr [rsp + 0x28], rax                   
+  1749B   mov      eax, dword ptr [rbx + 0x14]                   
+  1749E   mov      dword ptr [rsp + 0x20], eax                   
+  174A2   mov      edx, 4                                        
+  174A7   lea      rcx, [rsp + 0x50]                             
+  174AC   call     0x15630                                          ; sub_15630
+  174B1   movsxd   r11, dword ptr [rbp + 0x38]                   
+  174B5   test     r11d, r11d                                    
+  174B8   js       0x174d4                                       
+  174BA   movsxd   rax, dword ptr [rbp - 0x2c]                   
+  174BE   mov      ecx, dword ptr [rbp + rax*4 - 0x38]           
+  174C2   inc      ecx                                           
+  174C4   mov      rax, r11                                      
+  174C7   shl      rax, 5                                        
+  174CB   mov      dword ptr [rbp + rax - 0x10], ecx             
+  174CF   mov      edx, dword ptr [rbp - 0x2c]                   
+  174D2   jmp      0x174e1                                       
+  174D4   movsxd   rdx, dword ptr [rbp - 0x2c]                   
+  174D8   mov      ecx, dword ptr [rbp + rdx*4 - 0x38]           
+  174DC   inc      ecx                                           
+  174DE   mov      dword ptr [rbp - 0x54], ecx                   
+  174E1   movsxd   rax, edx                                      
+  174E4   mov      rcx, qword ptr [rbp + rax*8 - 0x50]           
+  174E9   inc      word ptr [rcx]                                
+  174EC   mov      qword ptr [rbx + 8], r12                      
+  174F0   mov      dword ptr [rbx + 0x14], r12d                  
+  174F4   add      rbx, 0x20                                     
+  174F8   cmp      rbx, rdi                                      
+  174FB   jne      0x17460                                       
+  17501   lea      rcx, [rbp - 0x68]                             
+  17505   call     0x1dc20                                          ; PacketUtil_EndRepeat
+  1750A   mov      rcx, qword ptr [rsp + 0x58]                   
+  1750F   test     rcx, rcx                                      
+  17512   je       0x1751f                                       
+  17514   mov      rax, qword ptr [rcx]                          
+  17517   mov      rdx, qword ptr [rsp + 0x60]                   
+  1751C   call     qword ptr [rax + 8]                           
+  1751F   mov      rax, qword ptr [rip + 0xa0282]                   ; data_000B77A8 = 14087056
+  17526   movzx    ebx, word ptr [rsi + 0xcc]                    
+  1752D   movzx    edx, bx                                       
+  17530   mov      rcx, qword ptr [rax + 0x758]                  
+  17537   call     0xc0b0                                           ; sub_0C0B0
+  1753C   mov      rdi, rax                                      
+  1753F   test     rax, rax                                      
+  17542   jne      0x17568                                       
+  17544   movsx    eax, bx                                       
+  17547   mov      dword ptr [rsp + 0x20], eax                   
+  1754B   lea      r9, [rip + 0x629be]                              ; L"[achievement-game], channel get failed, cluster-id:%d"
+  17552   mov      r8d, 0x1f6                                    
+  17558   lea      rdx, [rip + 0x61f21]                             ; L"AchievementSessionHandler.cpp"
+  1755F   xor      ecx, ecx                                      
+  17561   call     0x1cee0                                          ; LogWrite
+  17566   jmp      0x175e7                                       
+  17568   mov      rax, qword ptr [rax]                          
+  1756B   mov      rcx, rdi                                      
+  1756E   call     qword ptr [rax + 0x30]                        
+  17571   mov      rsi, rax                                      
+  17574   test     rax, rax                                      
+  17577   je       0x175d1                                       
+  17579   mov      r8, qword ptr [rax + 0x120]                   
+  17580   mov      rdx, qword ptr [rax + 0x108]                  
+  17587   mov      rcx, qword ptr [rsp + 0x68]                   
+  1758C   call     0x271a0                                          ; sub_271A0
+  17591   mov      r11, qword ptr [rsp + 0x68]                   
+  17596   mov      qword ptr [rsp + 0x40], r11                   
+  1759B   lea      rcx, [rsi + 0x18]                             
+  1759F   call     qword ptr [rip + 0x3acdb]                        ; __imp_KERNEL32.dll!EnterCriticalSection
+  175A5   lea      rdx, [rsp + 0x40]                             
+  175AA   mov      rcx, rsi                                      
+  175AD   call     0x2a8b0                                          ; sub_2A8B0
+  175B2   lea      rcx, [rsi + 0x18]                             
+  175B6   call     qword ptr [rip + 0x3acd4]                        ; __imp_KERNEL32.dll!LeaveCriticalSection
+  175BC   mov      r8d, 0x34                                     
+  175C2   lea      rdx, [rip + 0x61d17]                             ; L"<server>\BloodLib\include\Channel.h"
+  175C9   mov      rcx, rsi                                      
+  175CC   call     0x14c0                                           ; RefCnt_Release
+  175D1   mov      r8d, 0x1fb                                    
+  175D7   lea      rdx, [rip + 0x61ea2]                             ; L"AchievementSessionHandler.cpp"
+  175DE   mov      rcx, rdi                                      
+  175E1   call     0x14c0                                           ; RefCnt_Release
+  175E6   nop                                                    
+  175E7   lea      rcx, [rsp + 0x58]                             
+  175EC   call     0x1d1d0                                          ; Packet_Release
+  175F1   mov      rcx, qword ptr [rbp + 0x40]                   
+  175F5   xor      rcx, rsp                                      
+  175F8   call     0x4f320                                          ; __security_check_cookie
+  175FD   lea      r11, [rsp + 0x150]                            
+  17605   mov      rbx, qword ptr [r11 + 0x28]                   
+  17609   mov      rsi, qword ptr [r11 + 0x30]                   
+  1760D   mov      rsp, r11                                      
+  17610   pop      r12                                           
+  17612   pop      rdi                                           
+  17613   pop      rbp                                           
+  17614   ret                                                    

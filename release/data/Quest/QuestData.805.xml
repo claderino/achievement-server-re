@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_805" broadcast-category="field" category="normal" district-1="deasamak" id="805" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" level="31" preceding-quest-1="q_epic_527" preceding-quest-check="and">
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:ch_muun_0002" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:ch_muun_0002" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:ce_board_0013" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="12">
+        <case object="npc:MH_HwangPungDan_0014" object2="npc:MH_HwangPungDan_0014" party-broadcast="y" prob="100" progress-mission="y" quest-symbol-drop-prob="10" type="loot"/>
+        <case object="npc:MH_HwangPungDan_0013" object2="npc:MH_HwangPungDan_0013" party-broadcast="y" prob="100" progress-mission="y" quest-symbol-drop-prob="10" type="loot"/>
+        <case object="npc:MH_BigulBogul_0003" object2="npc:MH_BigulBogul_0003" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="70" type="loot"/>
+        <case object="npc:MH_BigulBogul_0002" object2="npc:MH_BigulBogul_0002" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="70" type="loot"/>
+        <case object="npc:ME_HwangSaDan_0008" object2="npc:ME_HwangSaDan_0008" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="70" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="805_final_set1" reward-2="805_final_set2">
+        <case completion-count="1" completion-count-op="lt" object="npc:ch_muun_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="1" object="npc:ch_muun_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="0" fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

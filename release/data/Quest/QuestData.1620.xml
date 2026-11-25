@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1620" broadcast-category="field" category="normal" completed-list="n" id="1620" max-repeat="1" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_sub_1619" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ch_sb_jinseoyeon_0014" party-broadcast="n" progress-mission="y" quest-decision="qd_1619_9" type="talk"/>
+      <case acquire-quest="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_sb_songwon_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_1620_1" type="talk"/>
+        <case object="npc:ch_sb_songwon_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_99" type="talk"/>
+        <case object2="zoneenv2:6184_foot_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_16" type="env-entered"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1619_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_98" type="enter-zone"/>
+        <case object="zone:zone_gw_bimildonggul_juria_sub2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1618_55" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_SB_Juria_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_sb_songwon_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_99" type="talk"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1619_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_98" type="enter-zone"/>
+        <case object="zone:zone_gw_gonlyunpa_juria_sub4_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_15" type="enter-zone"/>
+        <case object="zone:zone_gw_gonlyunpa_juriaroom_sub4_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_17" type="enter-zone"/>
+        <case object="zone:zone_gw_bimildonggul_juria_sub2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1618_55" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_sb_songwon_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object2="zoneenv2:6188_foot_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_8" type="env-entered"/>
+        <case object="npc:ch_sb_songwon_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_99" type="talk"/>
+        <case object="zone:zone_gw_gonlyunpa_juria_sub4_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_15" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1619_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_98" type="enter-zone"/>
+        <case object="zone:zone_gw_bimildonggul_juria_sub2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1618_55" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_sb_jinseoyeon_0015" party-broadcast="n" progress-mission="y" quest-decision="qd_1620_2" type="talk"/>
+        <case object="npc:ch_sb_songwon_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_99" type="talk"/>
+        <case object="zone:zone_gw_gonlyunpa_juria_sub4_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_15" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1619_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunPa_JeonGak_sub4_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_97" type="enter-zone"/>
+        <case object="zone:zone_gw_bimildonggul_juria_sub2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1618_55" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" rollback="leave-zone">
+      <mission id="5" required-register-value="1">
+        <case object="npc:ch_sb_gonryun_0015" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_sb_songwon_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_99" type="talk"/>
+        <case object="zone:zone_gw_gonlyunpa_juria_sub4_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_15" type="enter-zone"/>
+        <case object="zone:zone_gw_gonlyunpa_juriaroom_sub4_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_52" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1619_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_98" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="4" zone-1="zone_gw_gonlyunpa_juriaroom_sub4_2"/>
+    </mission-step>
+    <mission-step id="6" rollback="leave-zone">
+      <mission id="6" required-register-value="1">
+        <case object="npc:ch_sb_juria_0005" party-broadcast="n" progress-mission="y" quest-decision="qd_1620_3" type="talk"/>
+        <case object="npc:ch_sb_songwon_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_99" type="talk"/>
+        <case object="zone:zone_gw_gonlyunpa_juria_sub4_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_15" type="enter-zone"/>
+        <case object="zone:zone_gw_gonlyunpa_juria_sub4_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_52" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1619_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_98" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="4" zone-1="zone_gw_gonlyunpa_juriaroom_sub4_2"/>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_1620_18" rollback="none" zone-1="zone_gw_gonlyunpa_juria_sub4_2">
+      <mission id="7" required-register-value="5">
+        <case object="npc:ch_sb_songwon_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_99" type="talk"/>
+        <case object="zone:zone_gw_gonlyunpa_juria_sub4_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_14" type="enter-zone"/>
+        <case object2="npc:me_sb_warlocksummoned_0004" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_warlocksummoned_0003" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_warlocksummoned_0002" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1619_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunPa_JeonGak_sub4_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_96" type="enter-zone"/>
+        <case object="zone:zone_gw_bimildonggul_juria_sub2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1618_55" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case object="npc:CH_SB_SonGwon_0007" party-broadcast="n" progress-mission="y" quest-decision="qd_1620_19" type="talk"/>
+        <case object="npc:ch_sb_songwon_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_99" type="talk"/>
+        <case object="zone:zone_GW_GonLyunPa_Juria_sub4_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_53" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1619_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunPa_JeonGak_sub4_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_96" type="enter-zone"/>
+        <case object="zone:zone_gw_bimildonggul_juria_sub2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1618_55" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1620_13" rollback="leave-zone" zone-1="zone_gw_gonlyunpa_juria_sub4_2">
+      <mission id="9" required-register-value="3">
+        <case object="npc:ch_sb_gonryun_0037" party-broadcast="n" progress-mission="y" quest-decision="qd_1620_12" type="npc-manipulate"/>
+        <case object="npc:ch_sb_gonryun_0036" party-broadcast="n" progress-mission="y" quest-decision="qd_1620_11" type="npc-manipulate"/>
+        <case object="npc:ch_sb_gonryun_0035" party-broadcast="n" progress-mission="y" quest-decision="qd_1620_10" remove-grocery="y" type="npc-manipulate"/>
+        <case object="npc:ch_sb_songwon_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_99" type="talk"/>
+        <case object="npc:ch_sb_gonryun_0037" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ch_sb_gonryun_0036" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ch_sb_gonryun_0035" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="zone:zone_GW_GonLyunPa_Juria_sub4_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_54" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1619_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunPa_JeonGak_sub4_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_96" type="enter-zone"/>
+        <case object="zone:zone_gw_bimildonggul_juria_sub2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1618_55" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="9" zone-1="zone_GW_GonLyunPa_Juria_sub4_2"/>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case object="npc:CH_SB_SonGwon_0007" party-broadcast="n" progress-mission="y" quest-decision="qd_1620_9" type="talk"/>
+        <case object="npc:ch_sb_songwon_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_99" type="talk"/>
+        <case object="zone:zone_GW_GonLyunPa_Juria_sub4_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_55" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1619_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunPa_JeonGak_sub4_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_96" type="enter-zone"/>
+        <case object="zone:zone_gw_bimildonggul_juria_sub2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1618_55" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case object2="zoneenv2:e_chest_6185_GonLyunMaRyeong_02" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="npc:ch_sb_songwon_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_99" type="talk"/>
+        <case object="zone:zone_GW_GonLyunPa_Juria_sub4_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_56" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1619_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_98" type="enter-zone"/>
+        <case object="zone:zone_gw_bimildonggul_juria_sub2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1618_55" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1">
+        <case object="zone:zone_GW_GonLyunPa_JeonGak_sub4_2" party-broadcast="n" progress-mission="y" quest-decision="qd_1620_7" type="enter-zone"/>
+        <case object="npc:ch_sb_songwon_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_99" type="talk"/>
+        <case object="zone:zone_GW_GonLyunPa_Juria_sub4_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_57" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1619_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_98" type="enter-zone"/>
+        <case object="zone:zone_gw_bimildonggul_juria_sub2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1618_55" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13" rollback="leave-zone">
+      <mission id="13" required-register-value="1">
+        <case object="npc:CE_SB_Dummy_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1620_5" type="approach"/>
+        <case object="npc:ch_sb_songwon_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_99" type="talk"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1619_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunJeolByeok_Juria_sub3_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_98" type="enter-zone"/>
+        <case object="zone:zone_GW_GonLyunPa_Juria_sub4_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_57" type="enter-zone"/>
+      </mission>
+      <mission-step-fail dispose-quest="n" rollback-step-id="12" zone-1="zone_GW_GonLyunPa_JeonGak_sub4_2"/>
+    </mission-step>
+    <mission-step id="14">
+      <mission id="14" required-register-value="1">
+        <case object="npc:ch_sb_songwon_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="15">
+      <mission id="15" required-register-value="1">
+        <case object="npc:ch_sb_jinsoa_0006" party-broadcast="n" progress-mission="y" quest-decision="qd_1620_6" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="16">
+      <mission id="16" required-register-value="1" reward-1="1620_final_set1">
+        <case object="npc:ch_sb_songwon_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_gw_bimildonggul_juria_sub5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1620_58" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_GW_GonLyunPa_D">
+      <destination mission-step-id="13" zone-index="2"/>
+      <destination mission-step-id="12" zone-index="2"/>
+      <destination mission-step-id="11" zone-index="2"/>
+      <destination mission-step-id="10" zone-index="2"/>
+      <destination mission-step-id="9" zone-index="2"/>
+      <destination mission-step-id="8" zone-index="2"/>
+      <destination mission-step-id="7" zone-index="2"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_GW_GonLyunPa_JuriaRoom_D">
+      <destination mission-step-id="6" zone-index="2"/>
+      <destination mission-step-id="5" zone-index="2"/>
+      <destination mission-step-id="4" zone-index="2"/>
+      <destination mission-step-id="3" zone-index="2"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+    <transit id="3" zone="zone_GW_GonLyunPa_JeonGak_D">
+      <destination mission-step-id="12" zone-index="2"/>
+      <destination mission-step-id="11" zone-index="2"/>
+      <destination mission-step-id="10" zone-index="2"/>
+      <destination mission-step-id="9" zone-index="2"/>
+      <destination mission-step-id="8" zone-index="2"/>
+      <destination mission-step-id="7" zone-index="2"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+    </transit>
+    <transit id="4" zone="zone_gw_bimildonggul_d">
+      <destination mission-step-id="16" zone-index="2"/>
+      <destination mission-step-id="15" zone-index="2"/>
+      <destination mission-step-id="14" zone-index="2"/>
+      <destination mission-step-id="13" zone-index="2"/>
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest activated-faction="factionmain1" alias="q_sub_941" broadcast-category="field" category="normal" id="941" main-faction="factionmain1" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" faction="factionmain1" level="13" preceding-quest-1="q_sub_939" preceding-quest-2="q_sub_940" preceding-quest-check="or">
+      <case acquire-quest="y" completion-count="1" object="npc:CH_JR_MuRimMeng_0001" party-broadcast="n" type="talk">
+        <filter-set>
+          <filter subject2="case:talked:pc" type="active-faction" value="factionmain1"/>
+        </filter-set>
+      </case>
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:CH_JR_MuRimMeng_0001" party-broadcast="n" type="talk">
+        <filter-set>
+          <filter subject2="case:talked:pc" type="active-faction" value="factionmain1"/>
+        </filter-set>
+      </case>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="3">
+        <case object2="zoneenv2:e_chest_2300youngsek_06" party-broadcast="y" progress-mission="y" type="manipulate">
+          <filter-set>
+            <filter subject2="case:manipulated:pc" type="active-faction" value="factionmain1"/>
+          </filter-set>
+        </case>
+        <case object2="zoneenv2:e_chest_2300youngsek_05" party-broadcast="y" progress-mission="y" type="manipulate">
+          <filter-set>
+            <filter subject2="case:manipulated:pc" type="active-faction" value="factionmain1"/>
+          </filter-set>
+        </case>
+        <case object2="zoneenv2:e_chest_2300youngsek_04" party-broadcast="y" progress-mission="y" type="manipulate">
+          <filter-set>
+            <filter subject2="case:manipulated:pc" type="active-faction" value="factionmain1"/>
+          </filter-set>
+        </case>
+        <case object2="zoneenv2:e_chest_2300youngsek_03" party-broadcast="y" progress-mission="y" type="manipulate">
+          <filter-set>
+            <filter subject2="case:manipulated:pc" type="active-faction" value="factionmain1"/>
+          </filter-set>
+        </case>
+        <case object2="zoneenv2:e_chest_2300youngsek_02" party-broadcast="y" progress-mission="y" type="manipulate">
+          <filter-set>
+            <filter subject2="case:manipulated:pc" type="active-faction" value="factionmain1"/>
+          </filter-set>
+        </case>
+        <case object2="zoneenv2:e_chest_2300youngsek_01" party-broadcast="y" progress-mission="y" type="manipulate">
+          <filter-set>
+            <filter subject2="case:manipulated:pc" type="active-faction" value="factionmain1"/>
+          </filter-set>
+        </case>
+        <case object="npc:CH_JR_MuRimMeng_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="941_final_set1" reward-2="941_final_set2">
+        <case completion-count="1" completion-count-op="lt" object="npc:CH_JR_MuRimMeng_0001" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set>
+            <filter subject2="case:talked:pc" type="active-faction" value="factionmain1"/>
+          </filter-set>
+        </case>
+        <case completion-count="1" object="npc:CH_JR_MuRimMeng_0001" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set>
+            <filter subject2="case:talked:pc" type="active-faction" value="factionmain1"/>
+          </filter-set>
+        </case>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

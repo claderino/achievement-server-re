@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_505" category="epic" completed-list="y" district-1="deasamak" id="505" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step completion-type="or" id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_DS_MuRimMaeng_0001" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set name="무림맹 가입 상태">
+            <filter field="faction" op="eq" subject2="case:talked:pc" type="prop" value="1"/>
+          </filter-set>
+        </case>
+        <case object="npc:CH_DS_MuRimMaeng_0001" party-broadcast="n" type="talk">
+          <filter-set name="가입 안한 상태">
+            <filter field="faction" op="eq" subject2="case:talked:pc" type="prop" value="0"/>
+          </filter-set>
+        </case>
+      </mission>
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_DS_HonChunGyo_0001" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set name="혼천교 가입 상태">
+            <filter field="faction" op="eq" subject2="case:talked:pc" type="prop" value="2"/>
+          </filter-set>
+        </case>
+        <case object="npc:CH_DS_HonChunGyo_0001" party-broadcast="n" type="talk">
+          <filter-set name="가입 안한 상태">
+            <filter field="faction" op="eq" subject2="case:talked:pc" type="prop" value="0"/>
+          </filter-set>
+        </case>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_shaman_023" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_BaekMoo" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_505_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_unguksoldier_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_505_2" type="talk"/>
+        <case object="zone:zone_BaekMoo" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_505_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="5" required-register-value="1">
+        <case object="npc:ch_shaman_023" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_BaekMoo" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_505_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="6" required-register-value="1">
+        <case object2="npc:me_hades_0002" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case drop-gadget="y" gadget="Q_DrumA" gadget-required="not-a" object2="npc:me_thunderdrum_0001" party-broadcast="n" progress-mission="reaction-only" type="killed"/>
+        <case gadget="Q_DrumA" gadget-required="carry-and-remove" object2="zoneenv2:e_onoff_sealedrock_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case gadget="Q_DrumA" gadget-required="carry-and-remove" object2="zoneenv2:e_onoff_sealedrock_02" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case gadget="Q_DrumA" gadget-required="carry-and-remove" object2="zoneenv2:e_onoff_sealedrock_03" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case gadget="Q_DrumA" gadget-required="carry-and-remove" object2="zoneenv2:e_onoff_sealedrock_04" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case gadget="Q_DrumA" gadget-required="carry-and-remove" object2="zoneenv2:e_onoff_sealedrock_05" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object="zone:zone_BaekMoo" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_505_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="7" required-register-value="1">
+        <case object="npc:ch_shaman_023" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_BaekMoo" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_505_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="8" required-register-value="1">
+        <case object2="zoneenv2:e_onoff_drycorpse_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_onoff_drycorpse_02" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object="zone:zone_BaekMoo" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_505_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="9" required-register-value="1" reward-1="505_final_set1">
+        <case object="npc:ch_shaman_023" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_BaekMoo" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_505_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_506"/>
+    </completion>
+  </quest>
+</table>

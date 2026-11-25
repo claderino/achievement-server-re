@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_405" broadcast-category="field" category="normal" district-1="jeryoungrim" id="405" max-repeat="1" save-type="all">
+    <acquisition level="3" preceding-quest-1="q_epic_304" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ctzn_jinf_jakyungdan_changmilan_001" type="talk"/>
+    </acquisition>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="1">
+        <case loot-item="Quest_Scroll_Jeryunglim_0014" object2="npc:mob_jinm_chunggak_plunder_kff_q_002" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case loot-item="Quest_Scroll_Jeryunglim_0014" object2="npc:mh_chunggak_0087" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case loot-item="Quest_Scroll_Jeryunglim_0014" object2="npc:mh_chunggak_0086" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" retired="y">
+      <mission id="2" required-register-value="1">
+        <case item="Quest_Scroll_Jeryunglim_0014" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="405_final_set1">
+        <case grocery="Quest_Scroll_Jeryunglim_0014" object="npc:ctzn_jinf_jakyungdan_changmilan_001" party-broadcast="n" progress-mission="y" remove-grocery="y" required-item-1="Quest_Scroll_Jeryunglim_0014" required-item-depot="bag" required-item-loss="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <giveup-loss item-1="Quest_Scroll_Jeryunglim_0014" item-count-1="0"/>
+  </quest>
+</table>

@@ -1,0 +1,912 @@
+RTTI inventory of AchievementDaemon.exe 0.0.210.567 - 89 classes with vtables, 103 type descriptors
+(slot = vtable index; the function that stores a vtable address is its constructor/creator)
+
+class AchievementAttachEquipGemPieceEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BB38   type descriptor B5D80   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1B1B0 [ProcessAchievementItemEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementAttachGemToWeaponEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BB98   type descriptor B5D10   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1B6D0 [ProcessAchievementItemEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementAwakeningItemEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BB08   type descriptor B5DC0   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1B030 [ProcessAchievementItemEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementClusterConnectedEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BCE8   type descriptor B5B90   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_18610 [ProcessAchievementEvent.cpp]
+      set by     sub_0C160 [AchievementSessionHandler.cpp]  (size 1071)
+
+class AchievementClusterDisconnectedEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BD18   type descriptor B5B50   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_18620 [ProcessAchievementEvent.cpp]
+      set by     sub_086F0 [AchievementEventManager.cpp]  (size 473)
+      set by     sub_088D0 [AchievementEventManager.cpp]  (size 455)
+
+class AchievementCompleteRequestFromClientEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B7A8   type descriptor B61E0   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_19C70 [ProcessAchievementEvent.cpp]
+      set by     sub_0C6C0 [PacketUtil.cpp]  (size 1710)
+
+class AchievementCompleteTakeRewardEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BC58   type descriptor B5C28   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_182E0 [AchievementSessionHandler.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementCounterSet : CounterSet
+   vtable 74EA8   type descriptor B5508   slots=1
+      slot  0 (+0x000) sub_016B0 [DataReaderLib_StlMemory.h]
+      set by     AchievementDaemon_Initialize [AchievementDaemon.cpp]  (size 1828)
+
+class AchievementDaemon : Daemon
+   vtable 74EB8   type descriptor B54E0   slots=16
+      slot  0 (+0x000) sub_01980 [AchievementDaemon.cpp]
+      slot  1 (+0x008) sub_01720 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_01700 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_01710 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_01730 [DataReaderLib_StlMemory.h]
+      slot  5 (+0x028) sub_01740 [DataReaderLib_StlMemory.h]
+      slot  6 (+0x030) sub_01750 [DataReaderLib_StlMemory.h]
+      slot  7 (+0x038) sub_02C00 [AchievementDaemon.cpp]
+      slot  8 (+0x040) sub_01B30 [LogNetwork.cpp]
+      slot  9 (+0x048) sub_4D190 [AssociativeTable.cpp]
+      slot 10 (+0x050) AchievementDaemon_Initialize [AchievementDaemon.cpp]
+      slot 11 (+0x058) sub_02430 [AchievementDaemon.cpp]
+      slot 12 (+0x060) sub_02560 [AchievementDaemon.cpp]
+      slot 13 (+0x068) sub_026B0 [AchievementDaemon.cpp]
+      slot 14 (+0x070) sub_02A10 [DaemonConfig.cpp]
+      slot 15 (+0x078) sub_4D190 [AssociativeTable.cpp]
+      set by     sub_01810 [AchievementDaemon.cpp]  (size 355)
+      set by     sub_019C0 [AchievementDaemon.cpp]  (size 169)
+
+class AchievementDaemonStartEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BD48   type descriptor B5B18   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_18610 [ProcessAchievementEvent.cpp]
+      set by     AchievementDaemon_Initialize [AchievementDaemon.cpp]  (size 1828)
+
+class AchievementDaemonStopEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BD78   type descriptor B5AE0   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_18610 [ProcessAchievementEvent.cpp]
+      set by     sub_026B0 [AchievementDaemon.cpp]  (size 736)
+
+class AchievementDebugCommandAddRegisterEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BDD8   type descriptor B5A68   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1A580 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementDebugCommandDeleteAchievementEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BE38   type descriptor B59E0   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1A620 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementDebugCommandDeleteAllEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BE68   type descriptor B59A0   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1A630 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementDebugCommandSetRegisterEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BE08   type descriptor B5A28   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1A5D0 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementDecomposeItemEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BB68   type descriptor B5D48   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1B340 [ProcessAchievementItemEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementDefendNpcSkillEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B748   type descriptor B6268   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_197F0 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementDetachPostAttachmentEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B898   type descriptor B60C0   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1A120 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementDuelBotChallengeAttractionResultEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BA48   type descriptor B5EB0   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1AC50 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementDuelResultEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B928   type descriptor B6020   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1A640 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementEquipItemEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B5C8   type descriptor B6428   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_18B70 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementEvent : DynamicRefCntObj, RefCntObject
+   vtable 77B58   type descriptor B56C8   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_4F320+0x20 [CRT.cpp]
+      set by     AchievementDaemon_Initialize [AchievementDaemon.cpp]  (size 1828)
+      set by     sub_026B0 [AchievementDaemon.cpp]  (size 736)
+      set by     sub_06580 [AutoKeyTable.cpp]  (size 51)
+      set by     sub_065C0 [AutoKeyTable.cpp]  (size 48)
+      set by     sub_086F0 [AchievementEventManager.cpp]  (size 473)
+      set by     sub_088D0 [AchievementEventManager.cpp]  (size 455)
+      set by     sub_0C160 [AchievementSessionHandler.cpp]  (size 1071)
+      set by     sub_0C6C0 [PacketUtil.cpp]  (size 1710)
+      set by     sub_0D650 [AchievementSessionHandler.cpp]  (size 511)
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+      set by     sub_15500 [AchievementEvent.cpp]  (size 127)
+      set by     sub_155A0 [AchievementEvent.cpp]  (size 118)
+
+class AchievementEventThread : Thread
+   vtable 78ED0   type descriptor B5768   slots=5
+      slot  0 (+0x000) sub_06D70 [AchievementEventList.cpp]
+      slot  1 (+0x008) sub_06A10+0x10 [AchievementEventList.cpp]
+      slot  2 (+0x010) sub_06A90 [AchievementEventList.cpp]
+      slot  3 (+0x018) sub_07220 [AchievementEventManager.cpp]
+      slot  4 (+0x020) sub_06A30 [AchievementEventList.cpp]
+      set by     sub_06AA0 [AchievementEventList.cpp]  (size 706)
+      set by     sub_06DF0 [AchievementEventList.cpp]  (size 581)
+
+class AchievementExchangeFactionScoreEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B868   type descriptor B6100   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1A010 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementExpandInventoryEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B628   type descriptor B63B8   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_192F0 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementGameChannel : Channel, DynamicRefCntObj, RefCntObject
+   vtable 7B288   type descriptor B5860   slots=8
+      slot  0 (+0x000) sub_0B260 [AchievementSessionHandler.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_25AB0 [Channel.cpp]
+      slot  5 (+0x028) sub_25B70 [Channel.cpp]
+      slot  6 (+0x030) sub_25D20 [Channel.cpp]
+      slot  7 (+0x038) sub_0ABF0 [AchievementLog.cpp]
+      set by     sub_0B260 [AchievementSessionHandler.cpp]  (size 33)
+      set by     sub_0C160 [AchievementSessionHandler.cpp]  (size 1071)
+
+class AchievementGameSessionHandler : SessionHandler
+   vtable 74E18   type descriptor B5598   slots=7
+      slot  0 (+0x000) sub_019B0 [AchievementDaemon.cpp]
+      slot  1 (+0x008) sub_18610 [ProcessAchievementEvent.cpp]
+      slot  2 (+0x010) sub_18610 [ProcessAchievementEvent.cpp]
+      slot  3 (+0x018) sub_0AE30 [AchievementSessionHandler.cpp]
+      slot  4 (+0x020) sub_0AE80 [AchievementSessionHandler.cpp]
+      slot  5 (+0x028) sub_0AEE0 [AchievementSessionHandler.cpp]
+      slot  6 (+0x030) sub_0B0C0 [AchievementSessionHandler.cpp]
+      set by     sub_01810 [AchievementDaemon.cpp]  (size 355)
+
+class AchievementGetContributionScoreEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B9B8   type descriptor B5F70   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1A820 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementGetFieldPlayPointEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BA78   type descriptor B5E78   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1ACC0 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementGiveFactionScoreToRefinerEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B9E8   type descriptor B5F30   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1AB20 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementGrowthItemEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BAD8   type descriptor B5DF8   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1AE50 [ProcessAchievementItemEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementHelpRestorationEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B958   type descriptor B5FE8   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1A6E0 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementHelpResurrectEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B988   type descriptor B5FB0   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1A780 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementIncrementRegisterFromClientEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B778   type descriptor B6220   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_19B90 [ProcessAchievementEvent.cpp]
+      set by     sub_0C6C0 [PacketUtil.cpp]  (size 1710)
+
+class AchievementKillBossNpcEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B538   type descriptor B64B8   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_18640 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementKillNpcEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B568   type descriptor B6488   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_18900 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementKillPcEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B598   type descriptor B6458   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) ProcessAchievementEvent_CheckMatchingRule [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementLog : Thread
+   vtable 792B8   type descriptor B57B8   slots=5
+      slot  0 (+0x000) sub_09BF0 [StringBuilder.cpp]
+      slot  1 (+0x008) sub_06A10+0x10 [AchievementEventList.cpp]
+      slot  2 (+0x010) sub_09A90 [Timer.cpp]
+      slot  3 (+0x018) sub_0A100 [StringBuilder.cpp]
+      slot  4 (+0x020) sub_06A30 [AchievementEventList.cpp]
+      set by     sub_09AA0 [StringBuilder.cpp]  (size 329)
+      set by     sub_09C10 [StringBuilder.cpp]  (size 178)
+
+class AchievementManageChannel : Channel, DynamicRefCntObj, RefCntObject
+   vtable 7B2D8   type descriptor B5810   slots=8
+      slot  0 (+0x000) sub_0AC10 [AchievementLog.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_25AB0 [Channel.cpp]
+      slot  5 (+0x028) sub_25B70 [Channel.cpp]
+      slot  6 (+0x030) sub_25D20 [Channel.cpp]
+      slot  7 (+0x038) sub_0AC00 [AchievementLog.cpp]
+      set by     sub_0D3E0 [AchievementSessionHandler.cpp]  (size 468)
+
+class AchievementManageSessionHandler : SessionHandler
+   vtable 74E58   type descriptor B5560   slots=7
+      slot  0 (+0x000) sub_019B0 [AchievementDaemon.cpp]
+      slot  1 (+0x008) sub_18610 [ProcessAchievementEvent.cpp]
+      slot  2 (+0x010) sub_18610 [ProcessAchievementEvent.cpp]
+      slot  3 (+0x018) sub_0CE20 [AchievementSessionHandler.cpp]
+      slot  4 (+0x020) sub_0CE60 [AchievementSessionHandler.cpp]
+      slot  5 (+0x028) sub_0CEC0 [AchievementSessionHandler.cpp]
+      slot  6 (+0x030) sub_0CF70 [AchievementSessionHandler.cpp]
+      set by     sub_01810 [AchievementDaemon.cpp]  (size 355)
+
+class AchievementManipulateEnv2Event : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B8F8   type descriptor B6058   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_19ED0 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementPartyBattleResultEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BA18   type descriptor B5EF8   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1AA40 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementPcDeadEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B838   type descriptor B6140   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_19E20 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementPcExhaustionEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B808   type descriptor B6170   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_19DC0 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementPcIsLoginedEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BDA8   type descriptor B5AA8   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_18610 [ProcessAchievementEvent.cpp]
+      set by     sub_0D650 [AchievementSessionHandler.cpp]  (size 511)
+
+class AchievementPcLevelUpEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B7D8   type descriptor B61A8   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_19EB0 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementPcLoginEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BC88   type descriptor B5BF8   slots=5
+      slot  0 (+0x000) sub_154E0 [ParseAchievementEvent.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_183E0 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+      set by     sub_15500 [AchievementEvent.cpp]  (size 127)
+
+class AchievementPcLogoutEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BCB8   type descriptor B5BC8   slots=5
+      slot  0 (+0x000) sub_15580 [AchievementEvent.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_185C0 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+      set by     sub_155A0 [AchievementEvent.cpp]  (size 118)
+
+class AchievementQuestAcquireEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B658   type descriptor B6380   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_18610 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementQuestCompleteEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B6B8   type descriptor B6310   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_19310 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementQuestDisposeEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B6E8   type descriptor B62D8   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_18610 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementQuestProgressEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B688   type descriptor B6348   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_18610 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementRepairItemEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BC28   type descriptor B5C68   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1BDF0 [ProcessAchievementItemEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementSkillTraningSubjectCompleteEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BAA8   type descriptor B5E30   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1AD30 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementTeleportEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B8C8   type descriptor B6090   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1A0A0 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementTransformItemEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BBC8   type descriptor B5CD8   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1B940 [ProcessAchievementItemEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementUseGroceryEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B5F8   type descriptor B63F0   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_19040 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementUseSkillToNpcEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8B718   type descriptor B62A0   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_19540 [ProcessAchievementEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementZeroDurabilityEvent : AchievementEvent, DynamicRefCntObj, RefCntObject
+   vtable 8BBF8   type descriptor B5CA0   slots=5
+      slot  0 (+0x000) sub_06580 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_1BD00 [ProcessAchievementItemEvent.cpp]
+      set by     sub_127F0 [ParseAchievementEvent.cpp]  (size 7176)
+
+class AchievementdFlushTimer : Timer, DynamicEventObject, EventObject, RefCntObject
+   vtable 7B328   type descriptor B57E0   slots=9
+      slot  0 (+0x000) sub_01660 [DataReaderLib_StlMemory.h]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_0AC40 [AchievementLog.cpp]
+      slot  5 (+0x028) sub_0AC50 [AchievementSessionHandler.cpp]
+      slot  6 (+0x030) sub_0AC30 [AchievementLog.cpp]
+      slot  7 (+0x038) sub_0AC30 [AchievementLog.cpp]
+      slot  8 (+0x040) sub_18610 [ProcessAchievementEvent.cpp]
+      set by     sub_0AEE0 [AchievementSessionHandler.cpp]  (size 469)
+
+class Aes128 : Crypto
+   vtable 953B8   type descriptor B6680   slots=8
+      slot  0 (+0x000) sub_34750+0x40 [Crypto.cpp]
+      slot  1 (+0x008) sub_34750 [Crypto.cpp]
+      slot  2 (+0x010) sub_0AC30 [AchievementLog.cpp]
+      slot  3 (+0x018) sub_346F0 [Crypto.cpp]
+      slot  4 (+0x020) sub_346F0 [Crypto.cpp]
+      slot  5 (+0x028) sub_34700 [Crypto.cpp]
+      slot  6 (+0x030) sub_347A0 [Crypto.cpp]
+      slot  7 (+0x038) sub_347C0 [Crypto.cpp]
+      set by     sub_319A0 [Crypto.cpp]  (size 574)
+      set by     sub_34710 [Crypto.cpp]  (size 61)
+      set by     sub_34890 [Crypto.cpp]  (size 181)
+      set by     sub_38850 [Crypto.cpp]  (size 116)
+
+class Blowfish : Crypto
+   vtable 954A8   type descriptor B6738   slots=8
+      slot  0 (+0x000) sub_3A9B0 [Crypto.cpp]
+      slot  1 (+0x008) sub_3A970 [Crypto.cpp]
+      slot  2 (+0x010) sub_3A750 [Crypto.cpp]
+      slot  3 (+0x018) sub_3A760 [Crypto.cpp]
+      slot  4 (+0x020) sub_346F0 [Crypto.cpp]
+      slot  5 (+0x028) sub_3A770 [Crypto.cpp]
+      slot  6 (+0x030) sub_3AE80 [Crypto.cpp]
+      slot  7 (+0x038) sub_3AFC0 [Crypto.cpp]
+      set by     sub_34890 [Crypto.cpp]  (size 181)
+
+class CheckPingTimer : Timer, DynamicEventObject, EventObject, RefCntObject
+   vtable 74F88   type descriptor B5460   slots=9
+      slot  0 (+0x000) sub_01660 [DataReaderLib_StlMemory.h]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_01760 [DataReaderLib_StlMemory.h]
+      slot  5 (+0x028) sub_01770 [DataReaderLib_StlMemory.h]
+      slot  6 (+0x030) sub_2AFE0 [DelayedRelease.cpp]
+      slot  7 (+0x038) sub_2AFE0 [DelayedRelease.cpp]
+      slot  8 (+0x040) sub_18610 [ProcessAchievementEvent.cpp]
+      set by     sub_02560 [AchievementDaemon.cpp]  (size 325)
+
+class CounterSet : -
+   vtable 74E98   type descriptor B5538   slots=1
+      slot  0 (+0x000) sub_016B0 [DataReaderLib_StlMemory.h]
+      set by     sub_016B0 [DataReaderLib_StlMemory.h]  (size 71)
+
+class CryptoEncoder : -
+   vtable 95450   type descriptor B6710   slots=4
+      slot  0 (+0x000) sub_38AD0 [Crypto.cpp]
+      slot  1 (+0x008) sub_4F320+0x20 [CRT.cpp]
+      slot  2 (+0x010) sub_4F320+0x20 [CRT.cpp]
+      slot  3 (+0x018) sub_4F320+0x20 [CRT.cpp]
+      set by     sub_32B70 [Crypto.cpp]  (size 166)
+      set by     sub_32C20 [Crypto.cpp]  (size 163)
+      set by     sub_38AD0 [Crypto.cpp]  (size 20)
+      set by     sub_38D10 [Crypto.cpp]  (size 112)
+
+class CryptoMode : -
+   vtable 95400   type descriptor B66C0   slots=4
+      slot  0 (+0x000) sub_38810 [Crypto.cpp]
+      slot  1 (+0x008) sub_4F320+0x20 [CRT.cpp]
+      slot  2 (+0x010) sub_4F320+0x20 [CRT.cpp]
+      slot  3 (+0x018) sub_4F320+0x20 [CRT.cpp]
+      set by     sub_38810 [Crypto.cpp]  (size 50)
+
+class Ctr : CryptoMode
+   vtable 95428   type descriptor B66A0   slots=4
+      slot  0 (+0x000) sub_38810 [Crypto.cpp]
+      slot  1 (+0x008) sub_3BA50 [Crypto.cpp]
+      slot  2 (+0x010) sub_3BB80 [Crypto.cpp]
+      slot  3 (+0x018) sub_3BC40 [Crypto.cpp]
+      set by     sub_38850 [Crypto.cpp]  (size 116)
+
+class DataLogger@Data : DrLog
+   vtable 7F138   type descriptor B58E8   slots=1
+      slot  0 (+0x000) sub_0E6F0 [Crypto.cpp]
+
+class DrNullDataTable : DrDataTable, DrTable
+   vtable 7F098   type descriptor B5910   slots=19
+      slot  0 (+0x000) sub_0E600 [AchievementSessionHandler.cpp]
+      slot  1 (+0x008) sub_0E610 [AchievementSessionHandler.cpp]
+      slot  2 (+0x010) sub_47770 [QuestTableImpl.cpp]
+      slot  3 (+0x018) sub_47770 [QuestTableImpl.cpp]
+      slot  4 (+0x020) sub_47770 [QuestTableImpl.cpp]
+      slot  5 (+0x028) sub_18610 [ProcessAchievementEvent.cpp]
+      slot  6 (+0x030) sub_18610 [ProcessAchievementEvent.cpp]
+      slot  7 (+0x038) sub_47770 [QuestTableImpl.cpp]
+      slot  8 (+0x040) sub_47770 [QuestTableImpl.cpp]
+      slot  9 (+0x048) sub_18610 [ProcessAchievementEvent.cpp]
+      slot 10 (+0x050) sub_0E610 [AchievementSessionHandler.cpp]
+      slot 11 (+0x058) sub_47770 [QuestTableImpl.cpp]
+      slot 12 (+0x060) sub_18610 [ProcessAchievementEvent.cpp]
+      slot 13 (+0x068) sub_0E610 [AchievementSessionHandler.cpp]
+      slot 14 (+0x070) sub_0E610 [AchievementSessionHandler.cpp]
+      slot 15 (+0x078) sub_18610 [ProcessAchievementEvent.cpp]
+      slot 16 (+0x080) sub_0E610 [AchievementSessionHandler.cpp]
+      slot 17 (+0x088) sub_0E610 [AchievementSessionHandler.cpp]
+      slot 18 (+0x090) sub_18610 [ProcessAchievementEvent.cpp]
+
+class DrTable : -
+   vtable 7F028   type descriptor B5980   slots=12
+      slot  0 (+0x000) sub_0E600 [AchievementSessionHandler.cpp]
+      slot  1 (+0x008) sub_4F320+0x20 [CRT.cpp]
+      slot  2 (+0x010) sub_4F320+0x20 [CRT.cpp]
+      slot  3 (+0x018) sub_4F320+0x20 [CRT.cpp]
+      slot  4 (+0x020) sub_4F320+0x20 [CRT.cpp]
+      slot  5 (+0x028) sub_4F320+0x20 [CRT.cpp]
+      slot  6 (+0x030) sub_4F320+0x20 [CRT.cpp]
+      slot  7 (+0x038) sub_4F320+0x20 [CRT.cpp]
+      slot  8 (+0x040) sub_4F320+0x20 [CRT.cpp]
+      slot  9 (+0x048) sub_4F320+0x20 [CRT.cpp]
+      slot 10 (+0x050) sub_4F320+0x20 [CRT.cpp]
+      slot 11 (+0x058) sub_4F320+0x20 [CRT.cpp]
+      set by     sub_0E600 [AchievementSessionHandler.cpp]  (size 14)
+      set by     sub_47680 [QuestTableImpl.cpp]  (size 219)
+      set by     sub_4E5E0 [AutoKeyTable.cpp]  (size 11)
+      set by     sub_4E6E0 [AutoKeyTable.cpp]  (size 38)
+      set by     sub_51860 [CRT.cpp]  (size 15)
+
+class DynamicRefCntObj : RefCntObject
+   vtable 77B30   type descriptor B56F0   slots=4
+      slot  0 (+0x000) sub_06550 [AutoKeyTable.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      set by     sub_06540 [AutoKeyTable.cpp]  (size 16)
+      set by     sub_06550 [AutoKeyTable.cpp]  (size 33)
+      set by     sub_06580 [AutoKeyTable.cpp]  (size 51)
+      set by     sub_065C0 [AutoKeyTable.cpp]  (size 48)
+      set by     sub_15500 [AchievementEvent.cpp]  (size 127)
+      set by     sub_155A0 [AchievementEvent.cpp]  (size 118)
+      set by     sub_25A20 [Channel.cpp]  (size 137)
+
+class FragmentPacketSplitter : PacketSplitter
+   vtable 53FB0   type descriptor B5358   slots=3
+      slot  0 (+0x000) sub_011D0 [FragmentPacket.cpp]
+      slot  1 (+0x008) sub_012F0 [FragmentPacket.cpp]
+      slot  2 (+0x010) sub_01360 [FragmentPacket.cpp]
+      set by     sub_17120 [AchievementSessionHandler.cpp]  (size 1269)
+      set by     sub_176A0 [AchievementSessionHandler.cpp]  (size 1657)
+
+class NIC : -
+   vtable 95268   type descriptor B65B8   slots=1
+      slot  0 (+0x000) sub_31FE0 [Crypto.cpp]
+      set by     sub_31F50 [Crypto.cpp]  (size 139)
+      set by     sub_31FE0 [Crypto.cpp]  (size 51)
+
+class OaepEncoder : CryptoEncoder
+   vtable 95478   type descriptor B66E8   slots=4
+      slot  0 (+0x000) sub_38D10 [Crypto.cpp]
+      slot  1 (+0x008) sub_38D80 [Crypto.cpp]
+      slot  2 (+0x010) sub_38CC0 [Crypto.cpp]
+      slot  3 (+0x018) sub_38CF0 [Crypto.cpp]
+      set by     sub_32330 [Crypto.cpp]  (size 328)
+
+class Pc : Timer, DynamicEventObject, EventObject, RefCntObject
+   vtable 8CA38   type descriptor B64F0   slots=9
+      slot  0 (+0x000) sub_15730 [AchievementEvent.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_01650 [DataReaderLib_StlMemory.h]
+      slot  5 (+0x028) sub_4D190 [AssociativeTable.cpp]
+      slot  6 (+0x030) sub_2AFE0 [DelayedRelease.cpp]
+      slot  7 (+0x038) sub_15620 [AchievementEvent.cpp]
+      slot  8 (+0x040) sub_18610 [ProcessAchievementEvent.cpp]
+      set by     sub_15660 [AchievementEvent.cpp]  (size 202)
+      set by     sub_15750 [AchievementEvent.cpp]  (size 253)
+
+class PcUpdateQueue : TimerQueue
+   vtable 78F00   type descriptor B5740   slots=1
+      slot  0 (+0x000) sub_27C20 [DelayedRelease.cpp]
+      set by     sub_06AA0 [AchievementEventList.cpp]  (size 706)
+
+class RefCntObject : -
+   vtable 74D60   type descriptor B56A0   slots=4
+      slot  0 (+0x000) sub_242F0 [LogFile.cpp]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_4F320+0x20 [CRT.cpp]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      set by     sub_013D0 [DataReaderLib_StlMemory.h]  (size 133)
+
+class RepeatPacketComposer : PacketComposer, PacketFormatIterator
+   vtable 53F68   type descriptor B53B0   slots=8
+      slot  0 (+0x000) sub_01170 [PacketUtil.h]
+      slot  1 (+0x008) PacketUtil_ctor [PacketUtil.h]
+      slot  2 (+0x010) sub_01170+0x20 [PacketUtil.h]
+      slot  3 (+0x018) sub_01170+0x40 [PacketUtil.h]
+      slot  4 (+0x020) sub_1DE90 [PacketUtil.cpp]
+      slot  5 (+0x028) PacketUtil_CurrentFormat [PacketUtil.cpp]
+      slot  6 (+0x030) sub_01160 [PacketUtil.h]
+      slot  7 (+0x038) PacketUtil_SkipRepeatBlockAt [PacketUtil.cpp]
+      set by     sub_17120 [AchievementSessionHandler.cpp]  (size 1269)
+      set by     sub_176A0 [AchievementSessionHandler.cpp]  (size 1657)
+
+class RepeatPacketDecomposer : PacketDecomposer, PacketFormatIterator
+   vtable 7B238   type descriptor B5890   slots=8
+      slot  0 (+0x000) sub_0ABE0 [AchievementLog.cpp]
+      slot  1 (+0x008) PacketUtil_ctor [PacketUtil.h]
+      slot  2 (+0x010) sub_01130 [PacketUtil.h]
+      slot  3 (+0x018) sub_01140 [PacketUtil.h]
+      slot  4 (+0x020) sub_18610 [ProcessAchievementEvent.cpp]
+      slot  5 (+0x028) sub_01150 [PacketUtil.h]
+      slot  6 (+0x030) sub_01160 [PacketUtil.h]
+      slot  7 (+0x038) PacketUtil_SkipRepeatBlock [PacketUtil.cpp]
+      set by     sub_0C6C0 [PacketUtil.cpp]  (size 1710)
+
+class Ripemd128 : CryptoHash
+   vtable 954F0   type descriptor B6758   slots=3
+      slot  0 (+0x000) sub_0E610 [AchievementSessionHandler.cpp]
+      slot  1 (+0x008) sub_346F0 [Crypto.cpp]
+      slot  2 (+0x010) sub_3CA70 [Crypto.cpp]
+      set by     sub_32330 [Crypto.cpp]  (size 328)
+      set by     sub_32B70 [Crypto.cpp]  (size 166)
+      set by     sub_32C20 [Crypto.cpp]  (size 163)
+      set by     sub_38D10 [Crypto.cpp]  (size 112)
+
+class Ripemd160 : CryptoHash
+   vtable 95398   type descriptor B6638   slots=3
+      slot  0 (+0x000) sub_2AFE0 [DelayedRelease.cpp]
+      slot  1 (+0x008) sub_31510 [Listener.cpp]
+      slot  2 (+0x010) sub_34430 [Crypto.cpp]
+      set by     sub_319A0 [Crypto.cpp]  (size 574)
+      set by     sub_31BE0 [Crypto.cpp]  (size 868)
+      set by     sub_34420 [Crypto.cpp]  (size 11)
+
+class Rsa : Crypto
+   vtable 952F8   type descriptor B65F8   slots=8
+      slot  0 (+0x000) sub_4F320+0x20 [CRT.cpp]
+      slot  1 (+0x008) sub_4F320+0x20 [CRT.cpp]
+      slot  2 (+0x010) sub_4F320+0x20 [CRT.cpp]
+      slot  3 (+0x018) sub_0E610 [AchievementSessionHandler.cpp]
+      slot  4 (+0x020) sub_0E610 [AchievementSessionHandler.cpp]
+      slot  5 (+0x028) sub_31520 [Listener.cpp]
+      slot  6 (+0x030) sub_4F320+0x20 [CRT.cpp]
+      slot  7 (+0x038) sub_4F320+0x20 [CRT.cpp]
+      set by     sub_32330 [Crypto.cpp]  (size 328)
+
+class RsaPublic : Rsa, Crypto
+   vtable 95348   type descriptor B65D8   slots=9
+      slot  0 (+0x000) sub_32CD0 [Crypto.cpp]
+      slot  1 (+0x008) sub_18610 [ProcessAchievementEvent.cpp]
+      slot  2 (+0x010) sub_32480 [Crypto.cpp]
+      slot  3 (+0x018) sub_0E610 [AchievementSessionHandler.cpp]
+      slot  4 (+0x020) sub_0E610 [AchievementSessionHandler.cpp]
+      slot  5 (+0x028) sub_31520 [Listener.cpp]
+      slot  6 (+0x030) sub_32DA0 [Crypto.cpp]
+      slot  7 (+0x038) sub_32E00 [Crypto.cpp]
+      slot  8 (+0x040) sub_32B70 [Crypto.cpp]
+      set by     sub_31BE0 [Crypto.cpp]  (size 868)
+      set by     sub_32B70 [Crypto.cpp]  (size 166)
+      set by     sub_32C20 [Crypto.cpp]  (size 163)
+
+class SessionHandler : -
+   vtable 74DD8   type descriptor B55D0   slots=7
+      slot  0 (+0x000) sub_019B0 [AchievementDaemon.cpp]
+      slot  1 (+0x008) sub_18610 [ProcessAchievementEvent.cpp]
+      slot  2 (+0x010) sub_18610 [ProcessAchievementEvent.cpp]
+      slot  3 (+0x018) sub_4F320+0x20 [CRT.cpp]
+      slot  4 (+0x020) sub_4F320+0x20 [CRT.cpp]
+      slot  5 (+0x028) sub_4F320+0x20 [CRT.cpp]
+      slot  6 (+0x030) sub_4F320+0x20 [CRT.cpp]
+      set by     sub_01810 [AchievementDaemon.cpp]  (size 355)
+      set by     sub_019A0 [AchievementDaemon.cpp]  (size 11)
+      set by     sub_019B0 [AchievementDaemon.cpp]  (size 14)
+      set by     sub_019C0 [AchievementDaemon.cpp]  (size 169)
+
+class Thread : -
+   vtable 78EA0   type descriptor B5798   slots=5
+      slot  0 (+0x000) sub_06A40 [AchievementEventList.cpp]
+      slot  1 (+0x008) sub_06A10+0x10 [AchievementEventList.cpp]
+      slot  2 (+0x010) sub_4F320+0x20 [CRT.cpp]
+      slot  3 (+0x018) sub_4F320+0x20 [CRT.cpp]
+      slot  4 (+0x020) sub_06A30 [AchievementEventList.cpp]
+      set by     sub_06A10 [AchievementEventList.cpp]  (size 11)
+      set by     sub_06A40 [AchievementEventList.cpp]  (size 14)
+      set by     sub_06DF0 [AchievementEventList.cpp]  (size 581)
+      set by     sub_09C10 [StringBuilder.cpp]  (size 178)
+      set by     sub_1BFB0 [ProcessAchievementItemEvent.cpp]  (size 70)
+      set by     sub_1CFF0 [Log.cpp]  (size 61)
+      set by     sub_2B470 [PacketBuffer.cpp]  (size 107)
+      set by     sub_2B4E0 [PacketBuffer.cpp]  (size 104)
+      set by     sub_2B990 [PipeConsole.cpp]  (size 166)
+      set by     sub_2CE70 [WindowConsole.cpp]  (size 130)
+      set by     sub_51870 [CRT.cpp]  (size 72)
+
+class Timer : DynamicEventObject, EventObject, RefCntObject
+   vtable 74D88   type descriptor B5628   slots=9
+      slot  0 (+0x000) sub_01660 [DataReaderLib_StlMemory.h]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_01650 [DataReaderLib_StlMemory.h]
+      slot  5 (+0x028) sub_4F320+0x20 [CRT.cpp]
+      slot  6 (+0x030) sub_4F320+0x20 [CRT.cpp]
+      slot  7 (+0x038) sub_4F320+0x20 [CRT.cpp]
+      slot  8 (+0x040) sub_18610 [ProcessAchievementEvent.cpp]
+      set by     sub_01630 [DataReaderLib_StlMemory.h]  (size 32)
+      set by     sub_01660 [DataReaderLib_StlMemory.h]  (size 50)
+      set by     sub_15750 [AchievementEvent.cpp]  (size 253)
+
+class TrustedPacketBufferHandler : PacketBufferHandler
+   vtable 74F48   type descriptor B5488   slots=7
+      slot  0 (+0x000) sub_3A760 [Crypto.cpp]
+      slot  1 (+0x008) sub_25200 [PacketBufferHandler.cpp]
+      slot  2 (+0x010) sub_25250 [PacketBufferHandler.cpp]
+      slot  3 (+0x018) sub_18610 [ProcessAchievementEvent.cpp]
+      slot  4 (+0x020) sub_4D010 [AssociativeTable.cpp]
+      slot  5 (+0x028) sub_25280 [PacketBufferHandler.cpp]
+      slot  6 (+0x030) sub_25340 [PacketBufferHandler.cpp]
+      set by     sub_02430 [AchievementDaemon.cpp]  (size 303)
+      set by     sub_25200 [PacketBufferHandler.cpp]  (size 80)
+
+class UpdatePerfCounter : Timer, DynamicEventObject, EventObject, RefCntObject
+   vtable 74FD8   type descriptor B5438   slots=9
+      slot  0 (+0x000) sub_01660 [DataReaderLib_StlMemory.h]
+      slot  1 (+0x008) sub_015B0 [DataReaderLib_StlMemory.h]
+      slot  2 (+0x010) sub_015E0 [DataReaderLib_StlMemory.h]
+      slot  3 (+0x018) sub_015C0 [DataReaderLib_StlMemory.h]
+      slot  4 (+0x020) sub_017C0 [DataReaderLib_StlMemory.h]
+      slot  5 (+0x028) sub_017D0 [DataReaderLib_StlMemory.h]
+      slot  6 (+0x030) sub_4D010 [AssociativeTable.cpp]
+      slot  7 (+0x038) sub_4D010 [AssociativeTable.cpp]
+      slot  8 (+0x040) sub_18610 [ProcessAchievementEvent.cpp]
+      set by     sub_02560 [AchievementDaemon.cpp]  (size 325)
+
+class type_info : -
+   vtable 539B8   type descriptor A41A0   slots=1
+      slot  0 (+0x000) sub_4F348 [CRT.cpp]
+
+type descriptors WITHOUT a vtable in this image (14): Channel, Crypto, CryptoHash, Daemon, DrDataTable, DrLog, DynamicEventObject, EventObject, PacketBufferHandler, PacketComposer, PacketDecomposer, PacketFormatIterator, PacketSplitter, TimerQueue

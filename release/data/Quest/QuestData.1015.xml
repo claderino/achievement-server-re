@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1015" broadcast-category="field" category="normal" district-1="suwal" id="1015" max-repeat="1" save-type="all">
+    <acquisition level="36" preceding-quest-1="q_epic_905" preceding-quest-2="q_sub_1012" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:CH_WolChon_0010" party-broadcast="n" type="talk" visible-object="n"/>
+      <case object="npc:CH_Hunter_0008" party-broadcast="n" type="approach" visible-object="n"/>
+      <case object="npc:CH_Hunter_0007" party-broadcast="n" type="approach" visible-object="n"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_SinRyong_0052" party-broadcast="n" progress-mission="y" type="talk" visible-object="n"/>
+        <case object="npc:CH_WolChon_0010" party-broadcast="n" type="approach" visible-object="n"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case gadget-required="dont-care" object="zoneenv:e_chest_riverrock_01" object2="zoneenv2:e_chest_riverrock_01" party-broadcast="n" type="manipulate"/>
+        <case gadget-required="dont-care" object="zoneenv:e_chest_riverrock_02" object2="zoneenv2:e_chest_riverrock_02" party-broadcast="n" type="manipulate"/>
+        <case gadget-required="dont-care" object="zoneenv:e_chest_riverrock_03" object2="zoneenv2:e_chest_riverrock_03" party-broadcast="n" type="manipulate"/>
+        <case gadget-required="dont-care" object="zoneenv:e_chest_riverrock_04" object2="zoneenv2:e_chest_riverrock_04" party-broadcast="n" type="manipulate"/>
+        <case gadget-required="dont-care" object="zoneenv:e_chest_riverboulder_01" object2="zoneenv2:e_chest_riverboulder_01" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_chest_riverboulder_02" object2="zoneenv2:e_chest_riverboulder_02" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:CH_SinRyong_0052" party-broadcast="n" type="approach" visible-object="n"/>
+        <case object="npc:CH_WolChon_0010" party-broadcast="n" type="approach" visible-object="n"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="1015_final_set1">
+        <case object="npc:CH_Merchant_0012" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1644" broadcast-category="field" category="epic" completed-list="y" id="1644" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reset-teleport-recycle-time="n">
+        <case object="zone:zone_Jububsa_Epic8_2" party-broadcast="n" progress-mission="y" quest-decision="qd_1644_01" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="NPC:MH_WA_Epic8_Monk_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_1644_16" type="talk"/>
+        <case object="zone:zone_Jububsa_Epic8_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1644_02" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1644_1" rollback="none" zone-1="zone_Jububsa_Daewoong_Epic8_1">
+      <mission id="4" required-register-value="1">
+        <case object="NPC:MH_WA_Epic8_JinMeong_0001" party-broadcast="n" progress-mission="y" remove-grocery="y" type="approach"/>
+        <case object="zone:zone_Jububsa_Daewoong_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1644_03" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" rollback="none">
+      <mission id="5" required-register-value="1">
+        <case duel-type="none" object="NPC:MH_WA_Epic8_JinMeong_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1644_3" type="talk"/>
+        <case object="zone:zone_Jububsa_Daewoong_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1644_04" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="NPC:MH_WA_Epic8_JinMeong_0004" party-broadcast="n" progress-mission="y" quest-decision="qd_1644_4" type="approach"/>
+        <case object="zone:Zone_Jububsa_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1644_05" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_1644_5" rollback="leave-zone" zone-1="Zone_Jububsa_Epic8_1">
+      <mission id="7" required-register-value="12">
+        <case object2="npc:MH_WA_Epic8_Demon_0005" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_WA_Epic8_Demon_0004" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_WA_Epic8_Demon_0003" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_WA_Epic8_Demon_0002" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_WA_Epic8_Demon_0001" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:Zone_Jububsa_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1644_06" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="Zone_Jububsa_Epic8_1"/>
+    </mission-step>
+    <mission-step id="8" rollback="leave-zone">
+      <mission id="8" required-register-value="1">
+        <case object="NPC:MH_WA_Epic8_JinMeong_0004" party-broadcast="n" progress-mission="y" quest-decision="qd_1644_6" type="talk"/>
+        <case object="zone:Zone_Jububsa_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1644_07" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="Zone_Jububsa_Epic8_1"/>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1644_8" rollback="leave-zone" zone-1="Zone_Jububsa_Epic8_1">
+      <mission id="9" required-register-value="3">
+        <case multi-object-1="M_6518_e_Chest_6518_piller_01_e_1644" multi-object-2="M_6518_e_Chest_6518_piller_02_e_1644" multi-object-3="M_6518_e_Chest_6518_piller_03_e_1644" object2="zoneenv2:e_Chest_6518_piller_03" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case multi-object-1="M_6518_e_Chest_6518_piller_01_e_1644" multi-object-2="M_6518_e_Chest_6518_piller_02_e_1644" multi-object-3="M_6518_e_Chest_6518_piller_03_e_1644" object2="zoneenv2:e_Chest_6518_piller_02" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case multi-object-1="M_6518_e_Chest_6518_piller_01_e_1644" multi-object-2="M_6518_e_Chest_6518_piller_02_e_1644" multi-object-3="M_6518_e_Chest_6518_piller_03_e_1644" object2="zoneenv2:e_Chest_6518_piller_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="zone:Zone_Jububsa_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1644_08" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="Zone_Jububsa_Epic8_1"/>
+    </mission-step>
+    <mission-step id="11" rollback="leave-zone">
+      <mission id="11" required-register-value="1">
+        <case object2="npc:MH_WA_Epic8_Demon_0021" party-broadcast="n" progress-mission="y" quest-decision="qd_1644_9" type="killed"/>
+        <case object="zone:Zone_Jububsa_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1644_09" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="Zone_Jububsa_Epic8_1"/>
+    </mission-step>
+    <mission-step id="13" rollback="none">
+      <mission id="13" required-register-value="1">
+        <case object="NPC:MH_WA_Epic8_JinMeong_0008" party-broadcast="n" progress-mission="y" quest-decision="qd_1644_14" type="talk"/>
+        <case object="NPC:MH_WA_Epic8_Monk_0004" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+        <case object="zone:zone_Jububsa_Daewoong_Epic8_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1644_011" type="enter-zone"/>
+        <case object="npc:MH_WA_Epic8_CheolMuGoe_0001" party-broadcast="n" progress-mission="reaction-only" remove-grocery="y" type="talk"/>
+        <case object="npc:MH_WA_Epic8_Monk_0003" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="14">
+      <mission id="14" required-register-value="1">
+        <case object="NPC:MH_WA_Epic8_CheolMuGoe_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1644_15" type="talk"/>
+        <case object="zone:zone_Jububsa_Daewoong_Epic8_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1644_012" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="15">
+      <mission id="15" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1644_final_set1">
+        <case object="NPC:MH_WA_Epic8_JinMeong_0008" party-broadcast="n" progress-mission="y" quest-decision="qd_1644_18" type="talk"/>
+        <case object="zone:zone_Jububsa_Daewoong_Epic8_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1644_013" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12" rollback="leave-zone">
+      <mission id="12" required-register-value="1">
+        <case object="zone:Zone_Jububsa_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1644_010" type="enter-zone"/>
+        <case object="NPC:MH_WA_Epic8_JinMeong_0007" party-broadcast="n" progress-mission="y" quest-decision="qd_1644_17" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="Zone_Jububsa_Epic8_1"/>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1645"/>
+    </completion>
+    <transit id="1" zone="zone_Jububsa_D">
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_Jububsa_Daewoong_D">
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+    </transit>
+    <transit id="3" zone="zone_Jububsa_D">
+      <destination mission-step-id="6" zone-index="2"/>
+      <destination mission-step-id="7" zone-index="2"/>
+      <destination mission-step-id="8" zone-index="2"/>
+      <destination mission-step-id="9" zone-index="2"/>
+      <destination mission-step-id="10" zone-index="2"/>
+      <destination mission-step-id="11" zone-index="2"/>
+      <destination mission-step-id="12" zone-index="2"/>
+    </transit>
+    <transit id="4" zone="zone_Jububsa_Daewoong_D">
+      <destination mission-step-id="13" zone-index="2"/>
+      <destination mission-step-id="14" zone-index="2"/>
+      <destination mission-step-id="15" zone-index="2"/>
+    </transit>
+    <mission-step id="10" rollback="leave-zone">
+      <mission id="10" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_JinMeong_0004" party-broadcast="n" progress-mission="y" quest-decision="qd_1644_19" type="npc-manipulate"/>
+        <case object="zone:Zone_Jububsa_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1644_014" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="Zone_Jububsa_Epic8_1"/>
+    </mission-step>
+    <mission-step completion-type="or" hide="y" id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="zoneenv2:6578_Foot_1" party-broadcast="n" progress-mission="y" quest-decision="qd_1644_015" type="env-entered"/>
+        <case object="zone:zone_GrayDesert" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

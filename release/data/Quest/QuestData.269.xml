@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_269" broadcast-category="field" category="epic" completed-list="n" id="269" max-repeat="1" retired="y" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="zoneenv2:5165_footswitch_01" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="npc:CH_CT_JeGukGun_0253" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0252" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_ThiefCat_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_ThiefCat_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_ChaDoPa_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_ChaDoPa_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_ChaDoPa_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_KwaeDoBang_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_KwaeDoBang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BulSaPa_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BulSaPa_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BulSaPa_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BulSaPa_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_UnPoSamGoe_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_UnPoSamGoe_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_UnPoSamGoe_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_CT_PungWeol_0017" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CE_CT_ThiefCat_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_CT_PungWeol_0018" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_PungWeol_0017" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_269_2" zone-1="Zone_PungWallGwan_p1">
+      <mission id="4" required-register-value="1">
+        <case idx="1" object="npc:CH_CT_BokUn_0027" party-broadcast="n" progress-mission="y" type="npc-bleeding-occured"/>
+        <case object="zone:Zone_PungWallGwan_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_269_1" type="enter-zone"/>
+        <case object="npc:CH_CT_PungWeol_0021" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungWeol_0018" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" rollback="none">
+      <mission id="5" required-register-value="1">
+        <case idx="1" object="npc:CH_CT_PungWeol_0046" party-broadcast="n" progress-mission="y" quest-decision="qd_269_3" type="npc-bleeding-occured"/>
+        <case object="npc:CH_CT_BokUn_0001" party-broadcast="n" type="approach"/>
+        <case object="zone:Zone_PungWallGwan_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_269_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" rollback="none">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CH_CT_YeHaRang_0006" party-broadcast="n" progress-mission="y" quest-decision="qd_269_4" type="npc-manipulate"/>
+        <case object="npc:CH_CT_BokUn_0001" party-broadcast="n" type="approach"/>
+        <case object="zone:Zone_PungWallGwan_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_269_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case drop-gadget="y" object="npc:CH_CT_JeGukGun_0020" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CE_CT_ThiefCat_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_ThiefCat_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case gadget="Q_Bottle_0001" gadget-required="carry-and-remove" object="npc:CH_CT_SungBae_0002" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object="npc:CH_CT_JeGukGun_0020" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+        <case object="npc:CH_CT_JeGukGun_0026" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_ThiefCat_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BokUn_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BokUn_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BokUn_0005" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="9" required-register-value="1" reward-1="269_final_set1">
+        <case object="npc:CH_CT_JeGukGun_0026" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_BokUn_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BokUn_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BokUn_0005" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_SungBae_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="Zone_PungWallGwan">
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_270"/>
+    </completion>
+  </quest>
+</table>

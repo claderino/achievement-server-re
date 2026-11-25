@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1148" broadcast-category="field" category="normal" district-1="suwal" id="1148" max-repeat="1" save-type="all">
+    <acquisition level="38" preceding-quest-1="q_epic_914" preceding-quest-check="and" preceding-quest-mission-step-1="0">
+      <case acquire-quest="y" drop-gadget="n" object="npc:ce_crocodilesharktribeb_0005" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="2" quest-decision="qd_1148_1" time-limit="120" time-limit-type="until" zone-1="zone_WalHo_2">
+      <mission id="2" required-register-value="12">
+        <case gadget="spearguna_lv40_f" gadget-required="carry" object-1="npc:me_seamonster_0001" object2-1="npc:me_seamonster_0001" party-broadcast="n" progress-mission="reaction-only" skill="gadget_spearguna_lv40_f" skill3="gadget_spearguna_lv40_f" type="skill"/>
+        <case gadget="spearguna_lv40_f" gadget-required="carry" object-1="npc:me_seamonster_0001" object2-1="npc:me_seamonster_0001" party-broadcast="n" progress-mission="reaction-only" skill="gadget_spearguna_lv40_f_shoot" skill3="gadget_spearguna_lv40_f_shoot" type="skill"/>
+        <case object="zoneenv:e_chest_mikkibrazier_01" object2="zoneenv2:e_chest_mikkibrazier_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object="npc:CE_CrocodileSharkTribe_0002" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+        <case object="npc:ME_SeaMonster_0001" object2="npc:ME_SeaMonster_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_1148_2" zone-1="zone_WalHo_2"/>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="1148_final_set1">
+        <case object="npc:CE_CrocodileSharkTribe_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case drop-gadget="y" object="npc:CE_CrocodileSharkTribe_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

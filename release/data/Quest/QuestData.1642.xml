@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1642" broadcast-category="field" category="epic" completed-list="y" id="1642" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="6">
+        <case object2="npc:ME_WA_Epic8_0097" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_WA_Epic8_0096" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_WA_Epic8_0095" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_WA_Epic8_0094" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_WA_Epic8_0098" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_WA_Epic8_0091" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_WA_Epic8_0088" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_WA_Epic8_0101" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="zone:Zone_6506_JaKyungDan_ChoSo" progress-mission="y" quest-decision="qd_1642_01" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" rollback="leave-zone">
+      <mission id="3" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_EunGwangIl_0007" party-broadcast="n" progress-mission="y" quest-decision="qd_1642_2" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_6506_JaKyungDan_ChoSo"/>
+    </mission-step>
+    <mission-step id="4" rollback="leave-zone">
+      <mission id="4" required-register-value="1">
+        <case completion-count-op="ge" object="npc:ME_WA_Epic8_0249" progress-mission="y" quest-decision="qd_1642_3" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_6506_JaKyungDan_ChoSo"/>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1642_4" rollback="leave-zone" zone-1="Zone_6506_JaKyungDan_ChoSo">
+      <mission id="5" required-register-value="3">
+        <case idx="1" object="npc:MH_WA_Epic8_0206" progress-mission="y" quest-decision="qd_1642_12" type="npc-bleeding-occured"/>
+        <case idx="1" object="npc:MH_WA_Epic8_0205" party-broadcast="n" progress-mission="y" quest-decision="qd_1642_11" type="npc-bleeding-occured"/>
+        <case idx="1" object="npc:MH_WA_Epic8_0204" party-broadcast="n" progress-mission="y" quest-decision="qd_1642_10" type="npc-bleeding-occured"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_6506_JaKyungDan_ChoSo"/>
+    </mission-step>
+    <mission-step id="7" rollback="leave-zone" zone-1="Zone_6506_JaKyungDan_ChoSo">
+      <mission id="7" required-register-value="1">
+        <case idx="1" object="npc:MH_WA_Epic8_0212" progress-mission="y" quest-decision="qd_1642_5" type="npc-bleeding-occured"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_6506_JaKyungDan_ChoSo"/>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_1642_6" rollback="leave-zone" zone-1="Zone_6506_JaKyungDan_ChoSo">
+      <mission id="8" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_EunGwangIl_0007" progress-mission="y" quest-decision="qd_1642_6" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_6506_JaKyungDan_ChoSo"/>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1642_7" rollback="leave-zone" zone-1="Zone_6506_JaKyungDan_ChoSo">
+      <mission id="9" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1642_final_set1">
+        <case object="npc:MH_WA_Epic8_ChinChin_0005" progress-mission="y" quest-decision="qd_1642_7" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="zone:Zone_6506_JaKyungDan_ChoSo"/>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1643"/>
+    </completion>
+    <mission-step id="6" rollback="leave-zone" zone-1="Zone_6506_JaKyungDan_ChoSo">
+      <mission id="6" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_0212" party-broadcast="n" progress-mission="y" quest-decision="qd_1642_9" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_6506_JaKyungDan_ChoSo"/>
+    </mission-step>
+  </quest>
+</table>

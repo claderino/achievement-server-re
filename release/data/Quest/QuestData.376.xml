@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_376" broadcast-category="field" category="normal" district-1="jeryoungrim" id="376" max-repeat="1" retired="y" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_epic_311" preceding-quest-check="and" preceding-quest-mission-step-1="2"/>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="1"/>
+    </mission-step>
+    <mission-step completion-type="and" id="3">
+      <mission id="3" required-register-value="1"/>
+    </mission-step>
+    <mission-step completion-type="and" id="4">
+      <mission id="4" required-register-value="1" reward-1="376_final_set1"/>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="2"/>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1440" category="epic" completed-list="y" id="1440" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:zone_SooRyunGool_re" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1440_2" rollback="leave-zone" zone-1="zone_SooRyunGool_re">
+      <mission id="2" required-register-value="1">
+        <case gadget="Q_StoneA_4" gadget-required="carry-and-remove" object2-1="npc:CH_SA_MuSeong_0001" party-broadcast="n" progress-mission="y" skill3="Gadget_Q_StoneA_3" type="skill"/>
+        <case drop-gadget="y" gadget="Q_StoneA_4" gadget-required="not-a" object2="zoneenv2:e_chest_stonere_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1"/>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_1440_3" rollback="leave-zone" zone-1="zone_SooRyunGool_re">
+      <mission id="3" required-register-value="1">
+        <case object2="zoneenv2:5303_foot_2" party-broadcast="n" progress-mission="y" type="env-entered"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1"/>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1440_5" rollback="leave-zone" zone-1="zone_SooRyunGool_re">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_SA_CheonJinGwon_0014" party-broadcast="n" progress-mission="y" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1"/>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1440_7" rollback="leave-zone" zone-1="zone_SooRyunGool_re">
+      <mission id="5" required-register-value="1">
+        <case object2="npc:CH_SA_JinSeoYeon_0011" party-broadcast="n" progress-mission="y" quest-decision="qd_1440_10" type="pc-social"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1"/>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1440_9" rollback="leave-zone" zone-1="zone_SooRyunGool_re">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CE_SA_Sword_0001" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1"/>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_SA_HyunDam_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_1440_12" type="talk"/>
+        <case object="zone:zone_BaekRimSa_lodingtip" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1440_11" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case object2="zoneenv2:e_Chest_backbrazierA_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="npc:CH_SA_HyunDam_0002" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="zone:zone_BaekRimSa_BonDang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1440_13" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" zone-1="zone_baekrimsa_bondang">
+      <mission id="9" required-register-value="1" reward-1="1440_final_set1">
+        <case object="npc:CH_SA_HyunDam_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_BaekRimSa_BonDang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1440_14" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_SooRyunGool_Daily">
+      <destination mission-step-id="6" zone-index="3"/>
+      <destination mission-step-id="5" zone-index="3"/>
+      <destination mission-step-id="4" zone-index="3"/>
+      <destination mission-step-id="3" zone-index="3"/>
+      <destination mission-step-id="2" zone-index="3"/>
+      <destination mission-step-id="1" zone-index="3"/>
+    </transit>
+    <transit id="2" zone="zone_BaekRimSa">
+      <destination mission-step-id="1" zone-index="4"/>
+      <destination mission-step-id="2" zone-index="4"/>
+      <destination mission-step-id="3" zone-index="4"/>
+      <destination mission-step-id="4" zone-index="4"/>
+      <destination mission-step-id="5" zone-index="4"/>
+      <destination mission-step-id="6" zone-index="4"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_1441"/>
+    </completion>
+    <transit id="3" zone="zone_BaekRimSa_An1">
+      <destination mission-step-id="7" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

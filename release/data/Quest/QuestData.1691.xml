@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1691" broadcast-category="field" category="normal" id="1691" max-repeat="1" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_epic_1643" preceding-quest-check="and">
+      <case acquire-quest="y" party-broadcast="n" type="talk-to-self"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:Zone_6507_JaKyungDan_ChoSo_Default" party-broadcast="n" progress-mission="y" quest-decision="qd_1691_01" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" rollback="leave-zone">
+      <mission id="3" required-register-value="2">
+        <case object2="zoneenv2:e_chest_6577_box_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="zone:Zone_6507_JaKyungDan_ChoSo_Default" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1691_03" type="enter-zone"/>
+        <case object2="zoneenv2:e_chest_6577_closet_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_6507_JaKyungDan_ChoSo_Default"/>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1691_1" zone-1="Zone_6507_JaKyungDan_ChoSo_Default">
+      <mission id="2" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_OST_0007" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_6507_JaKyungDan_ChoSo_Default" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1691_02" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object2="zoneenv2:e_chest_6577_tombstone_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_OST_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1691_2" zone-1="Zone_6577_OST">
+      <mission id="6" required-register-value="1">
+        <case object="zone:Zone_6577_OST" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1691_06" type="enter-zone"/>
+        <case object="npc:ME_WA_Epic8_OSTDummy_0001" party-broadcast="n" progress-mission="y" type="approach"/>
+        <case object="npc:MH_WA_Epic8_OST_0005" party-broadcast="n" progress-mission="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_1691_3" rollback="leave-zone" zone-1="Zone_6577_OST">
+      <mission id="7" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_OST_0008" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="Zone_6577_OST"/>
+    </mission-step>
+    <mission-step id="8" rollback="leave-zone">
+      <mission id="8" required-register-value="4">
+        <case object2="zoneenv2:e_chest_6577_clothes_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_6577_diary_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_6577_shose_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_6577_doll_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="Zone_6577_OST"/>
+    </mission-step>
+    <mission-step id="10" quest-decision="qd_1691_5" rollback="leave-zone" zone-1="Zone_6577_OST">
+      <mission id="10" required-register-value="1">
+        <case object2="zoneenv2:e_chest_6577_brazier_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="Zone_6577_OST"/>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1691_4" rollback="leave-zone" zone-1="Zone_6577_OST">
+      <mission-step-fail rollback-step-id="6" zone-1="Zone_6577_OST"/>
+      <mission id="9" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_OST_0008" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1" reward-1="1691_final_set1">
+        <case object="npc:MH_WA_Epic8_OST_0007" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+        <case object="zone:Zone_6507_JaKyungDan_ChoSo_Default" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1691_11" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

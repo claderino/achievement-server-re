@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_931" category="epic" completed-list="y" district-1="suwal" id="931" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <completion>
+      <next-quest quest="q_epic_909"/>
+    </completion>
+    <mission-step id="1">
+      <mission id="1" required-register-value="3">
+        <case object2="npc:me_generalworldb_0004" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_931_1" type="killed"/>
+        <case object="npc:ce_firewood_0001" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:ch_pungjeohoe_0033" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_pungjeohoe_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_931_2" zone-1="zone_doejinongjang_2">
+      <mission id="3" required-register-value="3">
+        <case gadget="q_baga" gadget-required="carry" object2="zoneenv2:e_pot_trough_06" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case gadget="q_baga" gadget-required="carry" object2="zoneenv2:e_pot_trough_05" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case gadget="q_baga" gadget-required="carry" object2="zoneenv2:e_pot_trough_04" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case gadget="q_baga" gadget-required="carry" object2="zoneenv2:e_pot_trough_03" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case gadget="q_baga" gadget-required="carry" object2="zoneenv2:e_pot_trough_02" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case gadget="q_baga" gadget-required="carry" object2="zoneenv2:e_pot_trough_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object2="zoneenv2:e_chest_seedpacket_02" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object2="zoneenv2:e_chest_seedpacket_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_pungjeohoe_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case convoy="epic_931_con" object="npc:ch_scholar_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_NongJangBubKiYenGuSo_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_931_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_931_4" rollback="leave-zone" zone-1="zone_NongJangBubKiYenGuSo_Epic">
+      <mission id="6" required-register-value="1">
+        <case convoy="epic_931_con" object="zone:zone_NongJangBubKiYenGuSo_Epic" party-broadcast="n" progress-mission="y" type="convoy-arrived"/>
+        <case object="npc:ce_mudsoldier_0002" party-broadcast="n" progress-mission="reaction-only" type="npc-manipulate"/>
+        <case object="npc:ce_mudsoldier_0001" party-broadcast="n" progress-mission="reaction-only" type="npc-manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_NongJangBubKiYenGuSo_Epic">
+        <case convoy="epic_931_con" object="zone:zone_NongJangBubKiYenGuSo_Epic" party-broadcast="n" progress-mission="reaction-only" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1" reward-1="931_final_set1">
+        <case object="npc:ch_pungjeohoe_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_nongjangbubkiyenguso">
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

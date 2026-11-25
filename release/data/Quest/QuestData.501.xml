@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_501" category="epic" completed-list="y" district-1="deasamak" id="501" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_andumae_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object2="zoneenv2:e_onoff_illusionsmoke_01" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_onoff_illusionsmoke_02" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_onoff_illusionsmoke_03" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_onoff_musinenter_01" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_onoff_sealeddoor_01" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_door_3031fence_01" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_door_3021fence_01" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="5" required-register-value="1">
+        <case object="npc:ch_andumae_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_501_1" type="talk">
+          <filter-set>
+            <filter field="level" op="ge" subject2="case:talked:pc" type="prop" value="20"/>
+          </filter-set>
+        </case>
+        <case object="npc:ch_andumae_0001" party-broadcast="n" type="talk">
+          <filter-set name="deny">
+            <filter field="level" op="le" subject2="case:talked:pc" type="prop" value="19"/>
+          </filter-set>
+        </case>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CH_SungGunDang_0007" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_HanSiRangHouse2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_501_2" type="enter-zone"/>
+        <case object="npc:ch_andumae_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_501_1" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="7" required-register-value="1">
+        <case object2="npc:mh_samagyo_0025" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object2="npc:mh_samagyo_0024" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object="zone:zone_HanSiRangHouse2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_501_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_501_4" rollback="none" zone-1="zone_OeToLi_Phase">
+      <mission id="8" required-register-value="1">
+        <case object="npc:CH_HanSiRang_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_501_3" type="npc-manipulate"/>
+        <case object="zone:zone_HanSiRangHouse2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_501_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_501_10" zone-1="zone_hansiranghouse">
+      <mission id="10" required-register-value="1" reward-1="501_final_set1">
+        <case object="npc:CH_UnGukSoldier_001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_HanSiRangHouse" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_501_7" type="enter-zone"/>
+        <case object="npc:CH_SungGunDang_0007" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_540"/>
+    </completion>
+    <transit id="1" zone="zone_toemunjean">
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+    </transit>
+    <mission-step id="2">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ctzn_jinm_cheongryeongctzn_gwancheolsu_001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission id="3" required-register-value="1">
+        <case object="npc:ctzn_jinf_cheongryeongctzn_nayerin_001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission id="2" required-register-value="1">
+        <case object="npc:ctzn_jinf_cheongryeongctzn_ryubekeon_001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="9" required-register-value="1">
+        <case idx="2" object="npc:mh_samagyo_0047" party-broadcast="n" progress-mission="y" quest-decision="qd_501_5" type="npc-bleeding-occured"/>
+        <case object="zone:zone_oetoli_phase" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_501_4" type="enter-zone"/>
+        <case object="npc:CH_SungGunDang_0007" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <transit id="2" zone="zone_ChRyoungCHN_DoChunPung_1_sp">
+      <destination mission-step-id="3" zone-index="2"/>
+      <destination mission-step-id="2" zone-index="2"/>
+      <destination mission-step-id="1" zone-index="2"/>
+    </transit>
+    <transit id="3" zone="zone_HanSiRangHouse">
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

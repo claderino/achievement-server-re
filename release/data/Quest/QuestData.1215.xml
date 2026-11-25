@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1215" broadcast-category="field" category="epic" completed-list="y" id="1215" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="zoneenv2:1150_footswitch_4" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="zone:StartZone_Simple_Deafult" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1215_1" type="enter-zone"/>
+        <case object="npc:CH_WA_JinYoung_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_HongSukKeun_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WA_YungMook_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1215_final_set1">
+        <case object="npc:CH_WA_HongSukKeun_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:StartZone_Simple_Deafult" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1215_1" type="enter-zone"/>
+        <case object="npc:CH_WA_YungMook_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_MuSung_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_JinYoung_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_GilHong_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_HwaJoong_0001" party-broadcast="n" type="talk"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest job-1="소환사" quest="q_epic_1217"/>
+      <next-quest job-1="암살자" quest="q_epic_1216"/>
+      <next-quest job-1="기공사" quest="q_epic_1521"/>
+      <next-quest job-1="역사" quest="q_epic_1522"/>
+      <next-quest job-1="권사" quest="q_epic_1523"/>
+      <next-quest job-1="검사" quest="q_epic_1524"/>
+      <next-quest job-1="귀검사" quest="q_epic_1525"/>
+      <next-quest job-1="주술사" quest="q_epic_1526"/>
+    </completion>
+  </quest>
+</table>

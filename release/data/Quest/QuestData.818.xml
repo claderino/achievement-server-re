@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_818" broadcast-category="field" category="normal" id="818" max-repeat="1" reset-type="none" save-type="all">
+    <acquisition check-tencent-vitality="n" level="45" preceding-quest-1="q_epic_1439" preceding-quest-check="and" preceding-quest-mission-step-1="1">
+      <case acquire-quest="y" completion-count="0" completion-count-op="ge" object="npc:CH_CT_GolAPa_0001" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="zoneenv2:e_chest_table_03" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_table_02" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_table_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="npc:CH_CT_Mercenary_0004" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2-1="npc:ch_ct_makyori_0001" party-broadcast="n" progress-mission="y" skill="Gadget_Q_WaterPot_0001" skill3="Gadget_Q_WaterPot_0001" type="skill"/>
+        <case drop-gadget="y" object2="zoneenv2:e_Chest_waterjar_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object="npc:CH_CT_Mercenary_0004" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:CH_CT_Citizen_0361" party-broadcast="n" progress-mission="y" type="pc-social"/>
+        <case object="npc:CH_CT_MakYoRi_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" rollback="leave-zone">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_ct_mercenary_0007" party-broadcast="n" progress-mission="y" quest-decision="qd_818_4" type="talk"/>
+        <case object="zone:zone_borderoffice" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_818_3" type="enter-zone"/>
+        <case object="npc:CH_CT_Citizen_0361" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" time-limit="20" time-limit-type="until">
+      <mission id="5" required-register-value="1">
+        <case idx="3" object="npc:ch_ct_mercenary_0007" party-broadcast="n" progress-mission="y" quest-decision="qd_818_5" type="npc-bleeding-occured"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_818_6" rollback-step-id="4" zone-1="zone_borderoffice"/>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1" reward-1="818_final_set1">
+        <case completion-count="0" completion-count-op="ge" object="npc:CH_CT_GolAPa_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

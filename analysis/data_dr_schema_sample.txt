@@ -1,0 +1,101 @@
+﻿== desc 6BE10 alias=achievement ids=1/E elems=7FF6CE76BDA0 n=2 recsize=2AF8 flags=0 ==
+ element 0 6BDA0 name=table flags=0
+  base: ColumnSet=6B6D0 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 6BDD8 name=record flags=1
+  base: ColumnSet=6BD78 columns=7FF6CE76B6F0 n=19 childn=0 aux1=0 buf=7FF6CE7B7B10 hdr=B0/8
+      0 06B6F0 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=AEBC0
+      1 06B748 id                                 type=02 req=01 cnt=01 mincnt=01 min=1 max=11000 off=0008 sz=0002 aux=AEBD0
+      2 06B7A0 step                               type=02 req=01 cnt=01 mincnt=01 min=1 max=8 off=000A sz=0002 aux=AEBE0
+      3 06B7F8 job                                type=17 req=01 cnt=01 mincnt=01 min=0 max=0 off=000C sz=0001 aux=AEBF0
+      4 06B850 deprecated                         type=06 req=00 cnt=01 mincnt=00 min=0 max=0 off=0018 sz=0001 aux=AEC00
+      5 06B8A8 complete-from-client               type=06 req=00 cnt=01 mincnt=00 min=0 max=0 off=0019 sz=0001 aux=AEC10
+      6 06B900 register-ref                       type=0A req=00 cnt=05 mincnt=00 min=0 max=0 off=0020 sz=0008 aux=AEC20
+      7 06B958 register-type                      type=08 req=00 cnt=05 mincnt=00 min=0 max=0 off=0048 sz=0001 aux=AEC70
+      8 06B9B0 register-value                     type=03 req=00 cnt=05 mincnt=00 min=-2147483647 max=2147483647 off=0050 sz=0004 aux=AECC0
+      9 06BA08 progress-show                      type=06 req=00 cnt=01 mincnt=00 min=0 max=0 off=0064 sz=0001 aux=AED10
+     10 06BA60 progress-step-register-clear       type=06 req=00 cnt=05 mincnt=00 min=0 max=0 off=0065 sz=0001 aux=AED20
+     11 06BAB8 step-complete-reward-item          type=0A req=00 cnt=02 mincnt=00 min=0 max=0 off=0070 sz=0008 aux=AED70
+     12 06BB10 step-complete-reward-item-count    type=02 req=00 cnt=02 mincnt=00 min=-32768 max=32767 off=0080 sz=0002 aux=AED90
+     13 06BB68 step-complete-reward-game-cash     type=04 req=00 cnt=01 mincnt=00 min=-9223372036854775807 max=9223372036854775807 off=0088 sz=0008 aux=AEDB0
+     14 06BBC0 step-complete-reward-type          type=08 req=00 cnt=01 mincnt=00 min=0 max=0 off=0090 sz=0001 aux=AEDC0
+     15 06BC18 step-complete-reward-final-item    type=0A req=00 cnt=02 mincnt=00 min=0 max=0 off=0098 sz=0008 aux=AEDD0
+     16 06BC70 step-complete-reward-final-item-count type=02 req=00 cnt=02 mincnt=00 min=-32768 max=32767 off=00A8 sz=0002 aux=AEDF0
+     17 06BCC8 current-step-score                 type=02 req=00 cnt=01 mincnt=00 min=-32768 max=32767 off=00AC sz=0002 aux=AEE10
+     18 06BD20 score-sum                          type=02 req=00 cnt=01 mincnt=00 min=-32768 max=32767 off=00AE sz=0002 aux=AEE20
+== desc 6B6A0 alias=achievement-register ids=2/1F elems=7FF6CE76B630 n=2 recsize=44C flags=0 ==
+ element 0 6B630 name=table flags=0
+  base: ColumnSet=68380 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 6B668 name=record flags=1
+  base: ColumnSet=6B610 columns=7FF6CE7683A0 n=10 childn=56 aux1=7FF6CE76AF10 buf=7FF6CE7B8720 hdr=68/8
+      0 0683A0 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=AEE30
+      1 0683F8 id                                 type=02 req=01 cnt=01 mincnt=01 min=1 max=1100 off=0008 sz=0002 aux=AEE40
+      2 068450 job                                type=17 req=01 cnt=01 mincnt=01 min=0 max=0 off=000A sz=0001 aux=AEE50
+      3 0684A8 version                            type=02 req=00 cnt=01 mincnt=01 min=1 max=100 off=0018 sz=0002 aux=AEE60
+      4 068500 max-value                          type=03 req=00 cnt=01 mincnt=00 min=-2147483647 max=2147483647 off=001C sz=0004 aux=AEE70
+      5 068558 for-newbie-care                    type=06 req=00 cnt=01 mincnt=00 min=0 max=0 off=0020 sz=0001 aux=AEE80
+      6 0685B0 persistant                         type=06 req=00 cnt=01 mincnt=00 min=0 max=0 off=0021 sz=0001 aux=AEE90
+      7 068608 increment-from-client              type=06 req=00 cnt=01 mincnt=00 min=0 max=0 off=0022 sz=0001 aux=AEEA0
+      8 068660 progress-show                      type=06 req=00 cnt=01 mincnt=00 min=0 max=0 off=0023 sz=0001 aux=AEEB0
+      9 0686B8 achievement                        type=0A req=00 cnt=08 mincnt=00 min=0 max=0 off=0028 sz=0008 aux=AEEC0
+   child 0 6AF10 name=null aux=0 n=0 size=68 buf=7FF6CE7B9370
+   child 1 6AF30 name=kill-boss-npc aux=7FF6CE768710 n=10 size=80 buf=7FF6CE7B8BD0
+   child 2 6AF50 name=kill-npc aux=7FF6CE768A80 n=2 size=B0 buf=7FF6CE7B8490
+   child 3 6AF70 name=kill-pc aux=7FF6CE768B30 n=6 size=88 buf=7FF6CE7B8FA0
+   child 4 6AF90 name=equip-item-brand-n aux=7FF6CE768D40 n=3 size=B8 buf=7FF6CE7B8EE0
+   child 5 6AFB0 name=equip-item-n aux=7FF6CE768E50 n=1 size=A8 buf=7FF6CE7B91B0
+   child 6 6AFD0 name=use-grocery aux=7FF6CE768EB0 n=1 size=A8 buf=7FF6CE7B93E0
+   child 7 6AFF0 name=use-grocery-n aux=7FF6CE768F10 n=1 size=A8 buf=7FF6CE7B8370
+   child 8 6B010 name=use-grocery-brand-n aux=7FF6CE768F70 n=1 size=A8 buf=7FF6CE7B9930
+   child 9 6B030 name=time aux=0 n=0 size=68 buf=7FF6CE7B7CC0
+   child 10 6B050 name=use-skill-to-npc aux=7FF6CE768FD0 n=7 size=C0 buf=7FF6CE7B81D0
+   child 11 6B070 name=defend-npc-skill aux=7FF6CE769240 n=6 size=A0 buf=7FF6CE7B9260
+   child 12 6B090 name=pc-exhaustion aux=0 n=0 size=68 buf=7FF6CE7B7C50
+   child 13 6B0B0 name=pc-dead aux=7FF6CE769450 n=2 size=70 buf=7FF6CE7B8160
+   child 14 6B0D0 name=use-gadget-to-npc aux=7FF6CE769500 n=2 size=78 buf=7FF6CE7B8CD0
+   child 15 6B0F0 name=quest-complete aux=7FF6CE7695B0 n=1 size=70 buf=7FF6CE7B8420
+   child 16 6B110 name=quest-complete-count aux=7FF6CE769610 n=2 size=70 buf=7FF6CE7B9620
+   child 17 6B130 name=tendency-quest-complete-count aux=7FF6CE7696C0 n=2 size=80 buf=7FF6CE7B7FF0
+   child 18 6B150 name=duel-win-count aux=7FF6CE769770 n=1 size=70 buf=7FF6CE7B8630
+   child 19 6B170 name=duel-grade aux=7FF6CE7697D0 n=1 size=70 buf=7FF6CE7B85C0
+   child 20 6B190 name=manipulate-env aux=7FF6CE769830 n=2 size=B0 buf=7FF6CE7B8AA0
+   child 21 6B1B0 name=exchange-faction-score-count aux=7FF6CE7698E0 n=2 size=78 buf=7FF6CE7B8930
+   child 22 6B1D0 name=teleport-count aux=7FF6CE769990 n=1 size=70 buf=7FF6CE7B8A30
+   child 23 6B1F0 name=help-restoration aux=7FF6CE7699F0 n=1 size=78 buf=7FF6CE7B9030
+   child 24 6B210 name=help-resurrect aux=7FF6CE769A50 n=1 size=78 buf=7FF6CE7B80E0
+   child 25 6B230 name=get-contribution-count aux=7FF6CE769AB0 n=1 size=A8 buf=7FF6CE7B8880
+   child 26 6B250 name=get-contribution-score aux=7FF6CE769B10 n=1 size=A8 buf=7FF6CE7B8E30
+   child 27 6B270 name=give-faction-score-to-refiner aux=7FF6CE769B70 n=1 size=A8 buf=7FF6CE7B9740
+   child 28 6B290 name=duel-bot-challenge-finished-floor aux=0 n=0 size=68 buf=7FF6CE7B7DA0
+   child 29 6B2B0 name=accumulate-field-play-point aux=0 n=0 size=68 buf=7FF6CE7B8290
+   child 30 6B2D0 name=growth-item aux=7FF6CE769BD0 n=5 size=80 buf=7FF6CE7B8800
+   child 31 6B2F0 name=attach-equip-gem-piece aux=7FF6CE769D90 n=5 size=80 buf=7FF6CE7B8540
+   child 32 6B310 name=decompose-item aux=7FF6CE769F50 n=6 size=78 buf=7FF6CE7B98B0
+   child 33 6B330 name=decompose-item-n aux=7FF6CE76A160 n=1 size=A8 buf=7FF6CE7B9490
+   child 34 6B350 name=decompose-item-equip-type-n aux=7FF6CE76A1C0 n=4 size=80 buf=7FF6CE7B9130
+   child 35 6B370 name=decompose-item-weapon-gem-level-n aux=7FF6CE76A320 n=3 size=80 buf=7FF6CE7B89B0
+   child 36 6B390 name=attach-gem-to-weapon aux=7FF6CE76A430 n=5 size=88 buf=7FF6CE7B7BC0
+   child 37 6B3B0 name=attach-gem-to-weapon-n aux=7FF6CE76A5F0 n=3 size=B8 buf=7FF6CE7B97F0
+   child 38 6B3D0 name=awakening-item aux=7FF6CE76A700 n=3 size=78 buf=7FF6CE7B8B50
+   child 39 6B3F0 name=transform-item-brand aux=7FF6CE76A810 n=4 size=78 buf=7FF6CE7B8C50
+   child 40 6B410 name=transform-item aux=7FF6CE76A970 n=2 size=78 buf=7FF6CE7B7F70
+   child 41 6B430 name=zero-durability aux=7FF6CE76AA20 n=2 size=78 buf=7FF6CE7B7EF0
+   child 42 6B450 name=repair-item aux=7FF6CE76AAD0 n=2 size=78 buf=7FF6CE7B86A0
+   child 43 6B470 name=detach-post-attachment-count aux=7FF6CE76AB80 n=2 size=70 buf=7FF6CE7B9300
+   child 44 6B490 name=detach-post-attachment-money aux=7FF6CE76AC30 n=1 size=70 buf=7FF6CE7B8DC0
+   child 45 6B4B0 name=detach-post-attachment-item aux=7FF6CE76AC90 n=2 size=78 buf=7FF6CE7B90B0
+   child 46 6B4D0 name=detach-post-attachment-item-n aux=7FF6CE76AD40 n=2 size=B0 buf=7FF6CE7B9690
+   child 47 6B4F0 name=inventory-size aux=0 n=0 size=68 buf=7FF6CE7B8D50
+   child 48 6B510 name=wardrobe-size aux=0 n=0 size=68 buf=7FF6CE7B7D30
+   child 49 6B530 name=depot-size aux=0 n=0 size=68 buf=7FF6CE7B95B0
+   child 50 6B550 name=pc-level aux=0 n=0 size=68 buf=7FF6CE7B8300
+   child 51 6B570 name=pc-mastery-level aux=0 n=0 size=68 buf=7FF6CE7B9540
+   child 52 6B590 name=client-only aux=0 n=0 size=68 buf=7FF6CE7B7E10
+   child 53 6B5B0 name=party-battle-win-count aux=7FF6CE76ADF0 n=1 size=70 buf=7FF6CE7B8790
+   child 54 6B5D0 name=party-battle-challenge-count aux=7FF6CE76AE50 n=1 size=70 buf=7FF6CE7B7E80
+   child 55 6B5F0 name=skill-training-subject-complete aux=7FF6CE76AEB0 n=1 size=70 buf=7FF6CE7B8070
+== desc 68350 alias=bossnpc ids=3/10 elems=7FF6CE7682E0 n=2 recsize=0 flags=0 ==
+ element 0 682E0 name=table flags=0
+  base: ColumnSet=68240 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 68318 name=record flags=1
+  base: ColumnSet=682B8 columns=7FF6CE768260 n=1 childn=0 aux1=0 buf=7FF6CE7B6D80 hdr=18/8
+      0 068260 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B00C0

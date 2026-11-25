@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1085" broadcast-category="field" category="normal" district-1="suwal" id="1085" max-repeat="1" save-type="all">
+    <acquisition level="37" preceding-quest-1="q_epic_908" preceding-quest-check="and" preceding-quest-mission-step-1="3">
+      <case acquire-quest="y" object="npc:CH_NolBu_0002" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1" quest-decision="qd_1085_2" time-limit-type="none" zone-1="zone_DoeJiNongJang">
+      <mission id="1" required-register-value="1">
+        <case drop-gadget="y" gadget-required="empty" object="zoneenv:e_onoff_grainbucket_03" object2="zoneenv2:e_onoff_grainbucket_03" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object="zoneenv:e_onoff_grainbucket_02" object2="zoneenv2:e_onoff_grainbucket_02" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object="zoneenv:e_onoff_grainbucket_01" object2="zoneenv2:e_onoff_grainbucket_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case gadget="Q_BowlA" gadget-required="carry-and-remove" object="zoneenv:e_cratch_01" object2="zoneenv2:e_cratch_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object="zoneenv:e_onoff_grainbucket_05" object2="zoneenv2:e_onoff_grainbucket_05" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object="zoneenv:e_onoff_grainbucket_04" object2="zoneenv2:e_onoff_grainbucket_04" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object="npc:ce_crap_0001" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1085_final_set1">
+        <case object="npc:CH_NolBu_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

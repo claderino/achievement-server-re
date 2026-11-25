@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1535" broadcast-category="sextet" category="dungeon" dungeon="Dungeon_MusinTower_1_T_Event" id="1535" max-repeat="1" progress-difficulty-type-2="n" progress-difficulty-type-3="n" reset-by-acquire-time="daily" reset-enable="y" reset-item-1="GB_General_Grocery_Coin_0038" reset-item-count-1="1" save-type="all">
+    <acquisition level="16">
+      <case acquire-quest="y" object2="zoneenv2:2310_portal_4954" party-broadcast="n" type="enter-portal"/>
+      <case acquire-quest="y" object2="zoneenv2:938_Portal_4954" party-broadcast="n" type="enter-portal"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:ME_WC_KangSiFat_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="Zone_MusinTower_1_T_Event_Default">
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

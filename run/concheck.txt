@@ -1,0 +1,1 @@
+GetConsoleWindow=00000000001F0374 GetStdHandle(stdout)=0000000000000070

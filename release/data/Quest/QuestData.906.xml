@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_906" category="epic" completed-list="y" district-1="suwal" id="906" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="5">
+        <case object2="npc:me_bear_0001" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:me_bear_0018" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:CH_DaeEoBang_0043" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_sinryong_0085" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_906_1" zone-1="zone_neukdaegurung">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:ce_dummy_0005" party-broadcast="y" progress-mission="y" type="pc-social"/>
+        <case object="npc:ch_sinryong_0085" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_angsi_0019" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_angsi_0019" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_sinryong_0085" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="npc:ch_sinryong_0084" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object2="zoneenv2:e_onoff_windteambonfire_01" party-broadcast="y" progress-mission="y" quest-decision="qd_906_2" type="manipulate"/>
+        <case object="npc:ch_sinryong_0084" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object="npc:ch_yangsijok_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_sinryong_0084" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="5">
+        <case object2="npc:mh_jegukgun_0284" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_JeGukGun_0345" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_jegukgun_0346" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:ch_angsi_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_angsi_0018" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission id="9" required-register-value="1">
+        <case object="npc:ch_angsi_0016" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_angsi_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_angsi_0018" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="10" required-register-value="1">
+        <case object="npc:ch_angsi_0017" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:ch_angsi_0018" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="11" required-register-value="1">
+        <case object="npc:ch_angsi_0016" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_angsi_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_angsi_0018" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="12" required-register-value="1">
+        <case object="npc:ch_yangsijok_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_angsi_0016" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12">
+      <mission id="13" required-register-value="1" reward-1="906_final_set1">
+        <case object="npc:ch_sinryong_0085" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_angsi_0016" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_907"/>
+    </completion>
+  </quest>
+</table>

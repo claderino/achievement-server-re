@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1430" broadcast-category="field" category="epic" completed-list="y" id="1430" max-repeat="1" save-type="all">
+    <mission-step id="1" quest-decision="qd_1430_1" zone-1="Zone_Hasire">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_SA_YuCheon_0008" party-broadcast="n" progress-mission="y" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0053" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0052" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0051" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0050" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0049" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0048" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1430_2" zone-1="Zone_Hasire">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_SA_YuCheon_0008" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_1430_3" zone-1="Zone_Hasire">
+      <mission id="3" required-register-value="1">
+        <case object2="zoneenv2:5600_foot_2" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object2="zoneenv2:5600_foot_3" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object2="zoneenv2:5600_foot_4" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object2="zoneenv2:5600_foot_5" party-broadcast="n" progress-mission="y" type="env-entered"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object2="zoneenv2:5600_foot_1" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="npc:CE_SA_Tanpi_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CE_SA_Tanpi_0001" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <fixed-reward slot-1="item:Quest_Grocery_BackChung_0025"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case item="Quest_Grocery_BackChung_0025" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_1430_13" zone-1="Zone_hanmukire_P1">
+      <mission id="7" required-register-value="1" reset-teleport-recycle-time="y">
+        <case grocery="Quest_Grocery_BackChung_0025" object="npc:CH_SA_Citizen_0173" party-broadcast="n" progress-mission="y" required-item-1="Quest_Grocery_BackChung_0025" required-item-depot="bag" required-item-loss="y" type="talk"/>
+        <case object="zone:Zone_hanmukire_P1" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <case object="npc:CH_SA_Dealer_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" rollback="leave-zone">
+      <mission id="8" required-register-value="1">
+        <case object="npc:CH_SA_Citizen_0174" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Haoamre_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1430_11" type="enter-zone"/>
+        <case object="npc:CH_Sa_Citizen_0178" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:CH_Sa_Citizen_0176" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:CH_SA_Dealer_0001" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8" zone-1="Zone_Haoamre_p1"/>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1430_9" rollback="leave-zone" time-limit-type="none" zone-1="Zone_Haoamre_p1">
+      <mission id="9" required-register-value="5">
+        <case object="npc:CH_SA_Citizen_0260" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_SA_Citizen_0269" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_SA_Citizen_0268" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_SA_Citizen_0267" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_SA_Citizen_0266" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8" zone-1="Zone_Haoamre_p1"/>
+    </mission-step>
+    <mission-step id="12" rollback="leave-zone">
+      <mission id="12" required-register-value="1">
+        <case object2="npc:MH_SA_HaOBang_0044" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case drop-gadget="y" gadget="q_machinegun_0003" gadget-required="not-a" object2="zoneenv2:e_chest_riflea_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="10" zone-1="Zone_Haoamre_p1"/>
+    </mission-step>
+    <mission-step id="13">
+      <mission id="13" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1430_final_set1">
+        <case object="npc:CH_SA_Citizen_0174" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Haoamre_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1430_8" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <acquisition level="1"/>
+    <completion>
+      <next-quest quest="q_epic_1431"/>
+    </completion>
+    <transit id="1" zone="Zone_Haoamre">
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="13" zone-index="1"/>
+    </transit>
+    <mission-step id="11" rollback="leave-zone">
+      <mission id="11" required-register-value="1">
+        <case drop-gadget="y" gadget="q_machinegun_0003" gadget-required="not-a" object2="zoneenv2:e_chest_riflea_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="10" zone-1="Zone_Haoamre_p1"/>
+    </mission-step>
+    <mission-step id="10" quest-decision="qd_1430_5" rollback="leave-zone" zone-1="Zone_Haoamre_p1">
+      <mission id="10" required-register-value="1">
+        <case object="npc:ch_sa_citizen_0174" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Haoamre_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1430_12" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="10" zone-1="Zone_Haoamre_p1"/>
+    </mission-step>
+    <transit id="2" zone="Zone_hanmukire_D">
+      <destination mission-step-id="7" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

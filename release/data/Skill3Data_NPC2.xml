@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="achievement" type="skill3" version="3.232">
+	<record alias="MH_Assassin_Disturb_Shuriken_DeadZone" id="5900002" type="active-skill" variation-id="1"/>
+	<record alias="ME_Dummy_None_Ground_Fire" id="5900003" type="active-skill" variation-id="1"/>
+	<record alias="ME_Dummy_None_Ground_Ice" id="5900004" type="active-skill" variation-id="1"/>
+	<record alias="ME_JEA_Dummy_None_Ground_Poison" id="5900005" type="active-skill" variation-id="1"/>
+	<record alias="MH_ForceMaster_Deal_Ground_G" id="5900006" type="active-skill" variation-id="1"/>
+	<record alias="MH_KungfuMaster_Attack_Ground_G" id="5900007" type="active-skill" variation-id="1"/>
+	<record alias="MH_BladeMaster_Sword_Ground_G" id="5900008" type="active-skill" variation-id="1"/>
+	<record alias="MH_Destroyer_Protection_Ground_G" id="5900009" type="active-skill" variation-id="1"/>
+	<record alias="MH_Assassin_Disturb_Ground_G" id="5900010" type="active-skill" variation-id="1"/>
+	<record alias="ME_ID_Nucleus_None_Fire1" id="5900015" type="active-skill" variation-id="1"/>
+	<record alias="ME_ID_Nucleus_None_Fire2" id="5900016" type="active-skill" variation-id="1"/>
+	<record alias="ME_ID_Nucleus_None_Explosion" id="5900017" type="active-skill" variation-id="1"/>
+	<record alias="ME_SUA_Dummy_None_Ground_Poison" id="5900018" type="active-skill" variation-id="1"/>
+	<record alias="ME_SUB_Dummy_None_Ground_Poison" id="5900019" type="active-skill" variation-id="1"/>
+	<record alias="ME_CrocodileSharkTribeB_None_Ground_G" id="5900020" type="active-skill" variation-id="1"/>
+	<record alias="ME_DarkCrazyTribeBigA_None_Ground_G" id="5900021" type="active-skill" variation-id="1"/>
+	<record alias="ME_DarkCrazyTribeBigB_None_Ground_G" id="5900022" type="active-skill" variation-id="1"/>
+	<record alias="ME_PigTribeA_None_Ground_G" id="5900023" type="active-skill" variation-id="1"/>
+	<record alias="ME_BearA_None_Ground_G" id="5900024" type="active-skill" variation-id="1"/>
+	<record alias="ME_SUP_Dummy_None_Ground_Poison" id="5900025" type="active-skill" variation-id="1"/>
+	<record alias="ME_SUP2_Dummy_None_Ground_Poison" id="5900026" type="active-skill" variation-id="1"/>
+	<record alias="ME_ID2_Snow_Totem_Area360Heal" id="5900027" type="active-skill" variation-id="1"/>
+	<record alias="ME_ID2_Snow_Totem_speedup" id="5900028" type="active-skill" variation-id="1"/>
+</table>

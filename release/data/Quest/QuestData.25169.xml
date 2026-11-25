@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_25169" broadcast-category="field" category="dungeon" dungeon="Dungeon_SkyPlayground" id="25169" max-repeat="1" progress-difficulty-type-2="n" progress-difficulty-type-3="n" reset-by-acquire-time="none" reset-enable="y" reset-type="none" save-type="nothing">
+    <acquisition level="50">
+      <case acquire-quest="y" object2="zoneenv2:943_portal_1155" party-broadcast="n" type="enter-portal"/>
+      <case acquire-quest="y" object2="zoneenv2:2310_portal_Event" party-broadcast="n" type="enter-portal"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="2" required-register-value="1">
+        <case acquire-quest="y" idx="1" object="npc:ME_SB_BadBoy_0002" party-broadcast="n" type="npc-bleeding-occured"/>
+      </mission>
+      <mission id="1" required-register-value="1">
+        <case acquire-quest="y" idx="1" object="npc:ME_SB_BadBoy_0001" party-broadcast="n" type="npc-bleeding-occured"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_PlayGround_Event_D">
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

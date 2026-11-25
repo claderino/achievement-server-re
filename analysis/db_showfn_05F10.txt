@@ -1,0 +1,19 @@
+﻿; (unnamed)  sub_05F10  module=AchievementDB.cpp  (ends before sub_05F50)
+  05F10   push     rbx                                           
+  05F12   sub      rsp, 0x20                                     
+  05F16   mov      rdx, qword ptr [rcx]                          
+  05F19   mov      rbx, rcx                                      
+  05F1C   test     rdx, rdx                                      
+  05F1F   je       0x5f3b                                        
+  05F21   mov      rcx, qword ptr [rip + 0xb1500]                   ; data_000B7428 = 50399360
+  05F28   lea      r8, [rip + 0x711d1]                              ; L"<server>\BloodLib\include\StlMemory.h"
+  05F2F   mov      r9d, 0x40                                     
+  05F35   mov      rax, qword ptr [rcx]                          
+  05F38   call     qword ptr [rax + 0x38]                        
+  05F3B   xor      eax, eax                                      
+  05F3D   mov      qword ptr [rbx], rax                          
+  05F40   mov      qword ptr [rbx + 8], rax                      
+  05F44   mov      qword ptr [rbx + 0x10], rax                   
+  05F48   add      rsp, 0x20                                     
+  05F4C   pop      rbx                                           
+  05F4D   ret                                                    

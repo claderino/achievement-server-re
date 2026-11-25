@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_301" broadcast-category="field" category="epic" completed-list="y" district-1="jeryoungrim" id="301" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ctzn_jinf_nokmyeonctzn_namsoyu_001" progress-mission="y" type="talk"/>
+        <case object="npc:ctzn_jinf_nokmyeonctzn_namsoyu_001" progress-mission="n" type="approach"/>
+        <case object="zone:zone_chryoungchn" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_301_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="2">
+      <mission id="2" required-register-value="1">
+        <case drop-gadget="y" gadget-required="empty" object="npc:ch_gosuljun_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_chryoungchn" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_301_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="3">
+      <mission id="3" required-register-value="1">
+        <case gadget="Q_AmmBoxA" gadget-required="carry-and-remove" object="npc:ch_okkyungwon_0001" progress-mission="y" type="approach"/>
+        <case drop-gadget="y" gadget-required="empty" object="npc:ch_gosuljun_0001" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+        <case object="zone:zone_chryoungchn" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_301_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="4">
+      <mission id="4" required-register-value="1" reward-1="301_final_set1">
+        <case object="npc:ch_okkyungwon_0001" progress-mission="y" type="talk"/>
+        <case object="zone:zone_chryoungchn" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_301_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_302"/>
+    </completion>
+  </quest>
+</table>

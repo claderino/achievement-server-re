@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="ItemData" release-side="achievement" type="ItemTransformRecipe" version="0.39">
+	<record alias="Transform_00415"/>
+	<record alias="Piece_00001"/>
+	<record alias="Piece_00002"/>
+	<record alias="Piece_00003"/>
+	<record alias="Transform_BMGem_0001"/>
+	<record alias="Transform_BMGem_0017"/>
+	<record alias="Transform_BMGem_0028"/>
+	<record alias="Piece_00004"/>
+	<record alias="Transform_01011"/>
+	<record alias="Piece_00008"/>
+	<record alias="Piece_00009"/>
+	<record alias="Piece_00012"/>
+	<record alias="Piece_00014"/>
+	<record alias="Piece_00015"/>
+	<record alias="Transform_01020"/>
+	<record alias="Piece_00016"/>
+	<record alias="Piece_00017"/>
+	<record alias="Piece_00018"/>
+	<record alias="Piece_00019"/>
+	<record alias="Piece_00020"/>
+	<record alias="Transform_01022"/>
+	<record alias="Transform_01023"/>
+	<record alias="Transform_01024"/>
+	<record alias="Transform_01025"/>
+	<record alias="Piece_00021"/>
+	<record alias="Piece_00022"/>
+	<record alias="Piece_00023"/>
+</table>

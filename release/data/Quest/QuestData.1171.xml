@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest activated-faction="factionmain1" alias="q_sub_1171" attraction-1="faction-battle-field-zone:BuYuDo" attraction-2="dungeon:Dungeon_Buyudo" broadcast-category="field" category="normal" district-1="suwal" id="1171" main-faction="factionmain1" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" faction="factionmain1" level="48" preceding-quest-1="q_sub_1169" preceding-quest-check="and">
+      <case acquire-quest="y" completion-count="0" object="npc:CE_CT_Board_0035" party-broadcast="n" type="talk">
+        <filter-set>
+          <filter subject2="case:talked:pc" type="active-faction" value="factionmain1"/>
+        </filter-set>
+      </case>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="5">
+        <case object2="faction:factionmain2" party-broadcast="y" progress-mission="y" type="killed" valid-zone-1="zone_buyoudo_new"/>
+      </mission>
+      <mission id="2" required-register-value="30">
+        <case object2="npc:mh_honcheongyo_0003" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_honcheongyo_0004" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_honcheongyo_0006" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_honcheongyo_0012" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_honcheongyo_0016" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_honcheongyo_0024" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_honcheongyo_0036" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_honcheongyo_0044" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_honcheongyo_0046" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_honcheongyo_0062" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_honcheongyo_0063" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_honcheongyo_0064" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_honcheongyo_0066" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_honcheongyo_0079" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:CH_HonChunGyo_0042" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:CH_HonChunGyo_0041" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:CH_HonChunGyo_0038" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:CH_HonChunGyo_0039" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:CH_CT_HonChunGyo_0074" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:CH_CT_HonChunGyo_0075" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:CH_CT_HonChunGyo_0077" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="3" required-register-value="1" reward-1="1171_final_set1" reward-2="1171_final_set2">
+        <case completion-count="0" object="npc:ch_murimmaeng_0042" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

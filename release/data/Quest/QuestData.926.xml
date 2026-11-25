@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_926" category="epic" completed-list="y" district-1="suwal" id="926" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <completion>
+      <next-quest quest="q_epic_924"/>
+    </completion>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_gyeongchunmaeng_0038" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case loot-item="Quest_Scroll_SoowolPyungwon_0047" object2="npc:mh_geongchunmaeng_0088" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="50" type="loot"/>
+        <case loot-item="Quest_Scroll_SoowolPyungwon_0047" object2="npc:mh_geongchunmaeng_0087" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="50" type="loot"/>
+        <case loot-item="Quest_Scroll_SoowolPyungwon_0047" object2="npc:mh_geongchunmaeng_0086" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="50" type="loot"/>
+        <case object="npc:ch_gyeongchunmaeng_0038" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case item="Quest_Scroll_SoowolPyungwon_0047" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+        <case object="npc:ch_gyeongchunmaeng_0038" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_gyeongchunmaeng_0038" party-broadcast="n" progress-mission="y" quest-decision="qd_926_1" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="npc:ch_gyeongchunmaeng_0039" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_geongchunmaeng_0010" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:ch_geongchunmaeng_0010" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_gyeongchunmaeng_0039" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="5">
+        <case object2="npc:mh_jegukgun_0154" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_jegukgun_0153" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_jegukgun_0152" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_jegukgun_0149" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:ch_geongchunmaeng_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_gyeongchunmaeng_0039" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission id="8" required-register-value="2">
+        <case object2="zoneenv2:e_chest_soldier_ashes_08" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_soldier_ashes_07" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_soldier_ashes_06" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_soldier_ashes_05" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_soldier_ashes_04" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_soldier_ashes_03" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_soldier_ashes_02" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_soldier_ashes_01" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ch_geongchunmaeng_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_gyeongchunmaeng_0039" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="9" required-register-value="1" reward-1="926_middle_set1">
+        <case object="npc:ch_geongchunmaeng_0010" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_gyeongchunmaeng_0039" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="10" required-register-value="1" reward-1="926_final_set1">
+        <case grocery="Quest_Scroll_SoowolPyungwon_0047" object="npc:ch_gyeongchunmaeng_0039" party-broadcast="n" progress-mission="y" required-item-1="Quest_Scroll_SoowolPyungwon_0047" required-item-depot="bag" required-item-loss="y" type="talk"/>
+        <case object="npc:ch_geongchunmaeng_0010" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

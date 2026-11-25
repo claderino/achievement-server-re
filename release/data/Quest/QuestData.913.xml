@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_913" category="epic" completed-list="y" district-1="suwal" id="913" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_DaeEoBang_0028" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_DaeEoBang_0077" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case gadget="q_bottlec" gadget-required="carry-and-remove" object="npc:CH_DaeEoBang_0077" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case drop-gadget="y" object2="npc:me_potaxpartyc_0005" party-broadcast="y" progress-mission="reaction-only" type="killed"/>
+        <case drop-gadget="y" gadget="q_bottlec" gadget-required="not-a" object2="npc:me_potaxpartyc_0004" party-broadcast="y" progress-mission="reaction-only" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object2="zoneenv2:e_pot_golac_03" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_pot_golac_02" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_pot_golac_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CE_BelliedWaterFrog_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="7" required-register-value="1">
+        <case object2="npc:me_frogtribec_0007" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+      <mission id="6" required-register-value="1">
+        <case object2="npc:me_frogtribec_0001" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_914"/>
+    </completion>
+    <mission-step id="7">
+      <mission id="8" required-register-value="1">
+        <case object="npc:ce_suwajok_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="9" required-register-value="1">
+        <case object2="npc:ce_suwajok_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_913_1" range-max="-1" type="pc-social"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="10" required-register-value="1" reward-1="913_final_set1">
+        <case object="npc:CH_DaeEoBang_0042" party-broadcast="n" progress-mission="y" quest-decision="qd_913_4" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ce_suwajok_0006" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_DaeEoBang_0077" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

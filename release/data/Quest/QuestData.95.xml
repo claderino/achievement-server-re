@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_95" broadcast-category="always" category="normal" district-1="jeryoungrim" id="95" max-repeat="1" production="gathering-type-1" retired="y" save-type="all" tutorial="y">
+  </quest>
+  <!--<acquisition level="11" production-id="gathering-type-1" production-exp="0" preceding-quest-check="and"><case type="talk" acquire-quest="y" object="npc:ch_gather_digger_0004" /></acquisition><mission-step id="1"><mission id="1" required-register-value="1"><case type="manipulate" progress-mission="y" object2="zoneenv2:e_onoff_2310herb_01" /></mission></mission-step><mission-step id="2"><mission id="2" required-register-value="1" reward-1="95_final_set1"><case progress-mission="y" type="talk" object="npc:ch_gather_digger_0004" /></mission></mission-step>-->
+</table>

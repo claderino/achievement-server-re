@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1394" broadcast-category="field" category="normal" id="1394" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_sub_1391" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ch_musintower_jukwoon_0003" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:me_ct_musintower_simhwa_0006" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:me_ct_musintower_simhwa_0005" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="npc:me_ct_musintower_simhwa_0016" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="1394_final_set1" reward-2="1394_final_set2">
+        <case object="npc:ch_musintower_jukwoon_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

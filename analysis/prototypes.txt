@@ -1,0 +1,14 @@
+# Prototypes applied before decompilation (analysis/ghidra/ExportDecomp.java).
+#   <hex rva>|<C prototype>
+# The diagnostics entry points of AchievementDaemon.exe 0.0.210.567.  They are variadic; with a
+# prototype Ghidra names their fixed arguments.  Conventions verified at the call sites
+# (analysis/callsites.py):
+#   LogWrite(level, file, line, fmt, ...)   NO tag / __FUNCTION__ arguments in this build - the
+#                                          tag is baked into every format string ("[tag], ...").
+#   Assert_FailW / Assert_FailA(file, line, message) follow a LogWrite(0, ..., L"== CRASH == ...")
+#                                          at the same file/line.
+1CEE0|void LogWrite(int level, ushort* file, int line, ushort* fmt, ...);
+1CFB0|void LogWrite0(ushort* file, int line, int err, ushort* api, ...);
+1CD60|void LogWriteA(ushort* file, int line, int err, ushort* api, void* va);
+1C330|void Assert_FailW(ushort* file, int line, ushort* msg, ...);
+1F060|void Assert_FailA(char* file, int line, char* msg, ...);

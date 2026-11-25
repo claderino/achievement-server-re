@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="ItemData" release-side="achievement" type="item" version="1.316">
+	<record alias="Test_Grocery_PetFood_0001" equip-type="none" id="12001" item-grade="4" level="1" type="grocery"/>
+	<record alias="Test_Grocery_PetFood_0002" equip-type="none" id="12002" item-grade="5" level="1" type="grocery"/>
+	<record alias="Test_Pet_Type1_0001" equip-type="pet-1" id="12003" item-grade="4" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type1_0002" equip-type="pet-1" id="12004" item-grade="4" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type1_0003" equip-type="pet-1" id="12005" item-grade="4" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type1_0004" equip-type="pet-1" id="12006" item-grade="5" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type1_0005" equip-type="pet-1" id="12007" item-grade="5" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type1_0006" equip-type="pet-1" id="12008" item-grade="5" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type1_0007" equip-type="pet-1" id="12009" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type1_0008" equip-type="pet-1" id="12010" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type1_0009" equip-type="pet-1" id="12011" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type2_0001" equip-type="pet-1" id="12012" item-grade="4" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type2_0002" equip-type="pet-1" id="12013" item-grade="4" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type2_0003" equip-type="pet-1" id="12014" item-grade="4" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type2_0004" equip-type="pet-1" id="12015" item-grade="5" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type2_0005" equip-type="pet-1" id="12016" item-grade="5" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type2_0006" equip-type="pet-1" id="12017" item-grade="5" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type2_0007" equip-type="pet-1" id="12018" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type2_0008" equip-type="pet-1" id="12019" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type2_0009" equip-type="pet-1" id="12020" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type3_0001" equip-type="pet-1" id="12021" item-grade="4" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type3_0002" equip-type="pet-1" id="12022" item-grade="4" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type3_0003" equip-type="pet-1" id="12023" item-grade="4" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type3_0004" equip-type="pet-1" id="12024" item-grade="5" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type3_0005" equip-type="pet-1" id="12025" item-grade="5" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type3_0006" equip-type="pet-1" id="12026" item-grade="5" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type3_0007" equip-type="pet-1" id="12027" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type3_0008" equip-type="pet-1" id="12028" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type3_0009" equip-type="pet-1" id="12029" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type4_0007" equip-type="pet-1" id="12030" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type4_0008" equip-type="pet-1" id="12031" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Pet_Type4_0009" equip-type="pet-1" id="12032" item-grade="7" level="1" type="weapon"/>
+</table>

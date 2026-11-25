@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_932" broadcast-category="field" category="epic" completed-list="y" id="932" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_CT_DoCheonPung_0019" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_933"/>
+    </completion>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_CT_DoCheonPung_0019" party-broadcast="n" type="approach"/>
+        <case object="zone:StartZone_Epic5thCurtain_p1" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_SA_YeongMok_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_SA_BunYang_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <fixed-reward slot-1="item:Quest_Scroll_BackChung_0050"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case item="Quest_Scroll_BackChung_0050" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1" reward-1="932_final_set1">
+        <case grocery="Quest_Scroll_BackChung_0050" object="npc:CH_SA_BunYang_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_933_1" required-item-1="Quest_Scroll_BackChung_0050" required-item-depot="bag" required-item-loss="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="StartZone_Default">
+      <destination mission-step-id="2" zone-index="4"/>
+      <destination mission-step-id="3" zone-index="4"/>
+      <destination mission-step-id="4" zone-index="4"/>
+      <destination mission-step-id="5" zone-index="4"/>
+      <destination mission-step-id="6" zone-index="4"/>
+      <destination mission-step-id="1" zone-index="4"/>
+    </transit>
+  </quest>
+</table>

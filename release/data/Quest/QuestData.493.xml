@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_493" category="epic" completed-list="y" district-1="jeryoungrim" id="493" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="3">
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_01" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_02" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_03" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_04" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_05" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_06" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_07" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_08" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_09" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_10" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_11" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_12" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_13" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_14" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_15" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_16" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_17" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_18" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_19" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_goodmush_20" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object2="npc:mob_hmn_mlnd_bman_hangari_001" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case gadget-required="dont-care" object2="npc:Mob_Hmn_MLnd_BMan_HangARi_002" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case gadget-required="dont-care" object2="npc:Mob_Hmn_MLnd_BMan_HangARi_003" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ctzn_jinm_songrimsa_kildong_001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ctzn_jinm_jakyungdan_seongjinha_001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="4">
+      <mission id="4" required-register-value="1" reward-1="493_final_set1">
+        <case object="npc:ch_docheonpung_003" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_SongRimSa_1_sp">
+      <destination mission-step-id="4" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_317"/>
+    </completion>
+  </quest>
+</table>

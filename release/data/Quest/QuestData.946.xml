@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_946" broadcast-category="field" category="epic" completed-list="y" id="946" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="zoneenv2:e_Chest_1260_tiger_01" party-broadcast="n" progress-mission="y" quest-decision="qd_946_23" type="manipulate"/>
+        <case object="npc:CH_SA_BunYang_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_ChinChin_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_BunA_0007" party-broadcast="n" type="approach"/>
+        <case object="zone:StartZone_Epic5thCurtain" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_946_24" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_WB_Ryu_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_946_2" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" rollback="none">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CH_WB_BeonYang_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_946_3" type="npc-manipulate"/>
+        <case object="npc:CH_WB_BeonA_0001" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="zone:StartZone_Epic6th_train" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_946_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" rollback="none">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CH_WB_ChinChin_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_WB_ChinChin_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_946_5" type="npc-manipulate"/>
+        <case object="zone:StartZone_Epic6th_train" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_946_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object="zone:StartZone_Epic6th_train" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_946_8" type="enter-zone"/>
+        <case object="npc:CH_WB_ChinChin_0002" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object2="npc:CE_WB_Dummy_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_946_7" type="pc-social"/>
+        <case object="npc:CH_WB_BeonYang_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WB_Ryu_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WB_BeonA_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" rollback="none">
+      <mission id="8" required-register-value="1">
+        <case object="npc:CH_WB_Ryu_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_946_9" type="talk"/>
+        <case object="zone:StartZone_Epic6th_train" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_946_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" rollback="none">
+      <mission id="9" required-register-value="1">
+        <case object2="npc:MH_WB_TrainingWood_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_946_11" type="killed"/>
+        <case object="zone:StartZone_Epic6th_train" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_946_12" type="enter-zone"/>
+        <case object="npc:CH_WB_BeonYang_0003" party-broadcast="n" progress-mission="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case object="npc:CH_WB_Ryu_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_946_13" type="talk"/>
+        <case object="zone:StartZone_Epic6th_train" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_946_14" type="enter-zone"/>
+        <case object="npc:CH_WB_BeonYang_0003" party-broadcast="n" progress-mission="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11" rollback="none">
+      <mission id="11" required-register-value="1">
+        <case object="npc:CH_WB_BeonYang_0003" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="zone:StartZone_Epic6th_train" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_946_16" type="enter-zone"/>
+        <case idx="1" object="npc:CH_WB_Ryu_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_946_20" type="npc-bleeding-occured"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13">
+      <mission id="13" required-register-value="1" reward-1="946_final_set1">
+        <case object="npc:CH_WB_ChinChin_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_946_17" type="talk"/>
+        <case object="zone:StartZone_Epic6th_train" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_946_18" type="enter-zone"/>
+        <case object="npc:CH_WB_Ryu_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_947"/>
+    </completion>
+    <transit id="1" zone="StartZone_Default">
+      <destination mission-step-id="2" zone-index="5"/>
+      <destination mission-step-id="3" zone-index="5"/>
+      <destination mission-step-id="4" zone-index="6"/>
+      <destination mission-step-id="1" zone-index="3"/>
+      <destination mission-step-id="5" zone-index="6"/>
+      <destination mission-step-id="6" zone-index="6"/>
+      <destination mission-step-id="7" zone-index="6"/>
+      <destination mission-step-id="8" zone-index="6"/>
+      <destination mission-step-id="9" zone-index="6"/>
+      <destination mission-step-id="10" zone-index="6"/>
+      <destination mission-step-id="11" zone-index="6"/>
+      <destination mission-step-id="12" zone-index="6"/>
+      <destination mission-step-id="13" zone-index="6"/>
+      <destination mission-step-id="1" zone-index="3"/>
+    </transit>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_SA_BunA_0007" party-broadcast="n" progress-mission="y" quest-decision="qd_946_19" type="talk"/>
+        <case object="npc:CH_SA_ChinChin_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WB_Citizen_0101" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1">
+        <case object="npc:CH_WB_Ryu_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_946_15" type="talk"/>
+        <case object="zone:StartZone_Epic6th_train" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_946_21" type="enter-zone"/>
+        <case object="npc:CH_WB_BeonYang_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_WB_Book_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_946_1" type="npc-manipulate"/>
+        <case object="zone:StartZone_Epic6th" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_946_25" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_895" broadcast-category="field" category="normal" id="895" max-repeat="1" reset-type="daily" retired="y" save-type="all">
+  </quest>
+  <!--<acquisition check-tencent-vitality="n" level="45" preceding-quest-check="or" preceding-quest-1="q_epic_1443" preceding-quest-2="q_epic_293"><case type="talk" acquire-quest="y" object="npc:CE_CT_Board_0034" completion-count="1" /><case type="talk" acquire-quest="y" object="npc:CH_CT_Devin_0001" completion-count-op="lt" completion-count="1" /></acquisition><mission-step id="1"><mission id="1" required-register-value="1"><case type="killed" progress-mission="y" party-broadcast="y" object2="npc:MH_CT_BaekCheongPa_0002" /></mission></mission-step><mission-step id="2"><mission id="2" required-register-value="1" reward-1="895_final_set1" reward-2="895_final_set2"><case type="talk-to-self" fee="y" progress-mission="y" /><case type="talk" progress-mission="y" object="npc:CH_CT_Devin_0001" completion-count-op="ge" completion-count="0" /></mission></mission-step>-->
+</table>

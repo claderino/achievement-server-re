@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1513" category="epic" completed-list="y" id="1513" max-repeat="1" save-type="all">
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:me_sb_blackdragon_0005" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_03" type="killed"/>
+        <case object="npc:CE_SB_Scroll_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1513_13" range-max="-1" type="talk"/>
+        <case object="zone:zone_geonwon_heukryong_in1_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_17" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object2="npc:me_sb_blackdragon_0006" party-broadcast="n" progress-mission="y" quest-decision="qd_1513_04" type="killed"/>
+        <case object="zone:zone_geonwon_heukryong_in1_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_18" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object2="npc:mh_sb_blackdragon_0026" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_05" type="killed"/>
+        <case object="npc:CE_SB_Scroll_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_1513_14" type="talk"/>
+        <case object="zone:zone_geonwon_heukryong_in1_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_26" type="enter-zone"/>
+        <case object2="zoneenv2:6140_foot_5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_07" type="env-entered"/>
+      </mission>
+    </mission-step>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:zone_geonwon_heukryong_in1_1" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" zone-1="zone_geonwon_heukryong_in1_1">
+      <mission id="7" required-register-value="1">
+        <case object2="npc:mh_sb_blackdragon_0029" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:zone_geonwon_heukryong_in1_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_20" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case object2="npc:mh_sb_blackdragon_0047" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_08" type="killed"/>
+        <case object="npc:CE_SB_Scroll_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_1513_15" type="talk"/>
+        <case object="zone:zone_geonwon_heukryong_in1_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_27" type="enter-zone"/>
+        <case object2="zoneenv2:6140_foot_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_09" type="env-entered"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="9" required-register-value="1">
+        <case object2="zoneenv2:6140_foot_3" party-broadcast="n" progress-mission="y" quest-decision="qd_1513_16" type="env-entered"/>
+        <case object="zone:zone_geonwon_heukryong_in1_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_21" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10" zone-1="zone_geonwon_heukryong_in1_1">
+      <mission id="10" required-register-value="1">
+        <case object2="npc:me_sb_zakan_0001" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:zone_geonwon_heukryong_in1_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_22" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case object="zone:zone_geonwon_heukryong_in1_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_23" type="enter-zone"/>
+        <case object="zone:zone_GeonWon_HeukRyong_In1_2" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13">
+      <mission id="13" required-register-value="1" reward-1="1513_final_set1">
+        <case object="npc:ch_sb_gunhyang_0011" party-broadcast="n" progress-mission="y" quest-decision="qd_1513_12" type="talk"/>
+        <case object="zone:zone_GeonWon_HeukRyong_In1_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_24" type="enter-zone"/>
+        <case object="zone:zone_geonwon_heukryong_in1_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_23" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1514"/>
+    </completion>
+    <transit id="1" zone="zone_geonwon_heukryong_in1_d">
+      <destination mission-step-id="13" zone-index="1"/>
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+    <acquisition level="1" mastery-level="0" preceding-quest-check="and"/>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_sb_gunhyang_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1513_01" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object2="npc:ME_SB_PileBunkerEmpire_0001" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:zone_geonwon_heukryong_in1_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_19" type="enter-zone"/>
+        <case object2="zoneenv2:6140_foot_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_06" type="env-entered"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1">
+        <case object="npc:ch_sb_gunhyang_0011" party-broadcast="n" progress-mission="y" quest-decision="qd_1513_11" type="approach"/>
+        <case object="zone:zone_geonwon_heukryong_in1_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1513_23" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_20023" broadcast-category="field" category="normal" id="20023" max-repeat="-1" save-type="except-completion">
+    <acquisition level="16">
+      <case acquire-quest="y" grocery="Quest_Scroll_Duel_0001" item="Quest_Scroll_Duel_0001" party-broadcast="n" required-item-1="Quest_Scroll_Duel_0001" required-item-depot="bag" required-item-loss="y" type="talk-to-item"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case duel-type="death-match-1vs1" party-broadcast="n" progress-mission="y" type="duel-finish"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="20023_final_set1">
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+        <case object="npc:CH_SinRyong_0135" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

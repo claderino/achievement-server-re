@@ -1,0 +1,634 @@
+﻿SLOT 06BE10 -> 00007FF6CE77B8A8  'achievement'
+DESC @06BE10 name='achievement' ids=1/E elems=6BDA0 n=2 recsize=2AF8 flags=0
+  elem 0 @06BDA0 name='table' flags=0 childptr=06B6D0 ncol=1 recsize=0
+    col  0 @06B6D0 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634872 max=140698002844608 off=0046 sz=0000 aux=-7FF6CE700000
+  elem 1 @06BDD8 name='record' flags=1 childptr=06BD78 ncol=0 recsize=0
+SLOT 06B6A0 -> 00007FF6CE77D0C8  'achievement-register'
+DESC @06B6A0 name='achievement-register' ids=2/1F elems=6B630 n=2 recsize=44C flags=0
+  elem 0 @06B630 name='table' flags=0 childptr=068380 ncol=1 recsize=0
+    col  0 @068380 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634872 max=140698002845232 off=0046 sz=0000 aux=-7FF6CE700000
+  elem 1 @06B668 name='record' flags=1 childptr=06B610 ncol=0 recsize=0
+SLOT 068350 -> 00007FF6CE77DD20  'bossnpc'
+DESC @068350 name='bossnpc' ids=3/10 elems=682E0 n=2 recsize=0 flags=0
+  elem 0 @0682E0 name='table' flags=0 childptr=068240 ncol=1 recsize=0
+    col  0 @068240 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634872 max=140698002849984 off=0046 sz=0000 aux=-7FF6CE700000
+  elem 1 @068318 name='record' flags=1 childptr=0682B8 ncol=0 recsize=0
+SLOT 067F70 -> 00007FF6CE7843D8  'effect'
+DESC @067F70 name='effect' ids=5/ED elems=67F00 n=2 recsize=C200 flags=0
+  elem 0 @067F00 name='table' flags=0 childptr=064390 ncol=1 recsize=0
+    col  0 @064390 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634860 max=140698002850096 off=C200 sz=0BEB aux=-7FF6CE700000
+  elem 1 @067F38 name='record' flags=1 childptr=067EE0 ncol=0 recsize=0
+SLOT 064360 -> 00007FF6CE757200  'faction'
+DESC @064360 name='faction' ids=6/13 elems=642F0 n=2 recsize=64 flags=0
+  elem 0 @0642F0 name='table' flags=0 childptr=064150 ncol=1 recsize=0
+    col  0 @064150 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634860 max=140698002850128 off=0064 sz=0000 aux=-7FF6CE700000
+  elem 1 @064328 name='record' flags=1 childptr=0642D0 ncol=0 recsize=0
+SLOT 064120 -> 00007FF6CE784A18  'fielditem'
+DESC @064120 name='fielditem' ids=7/38 elems=640B0 n=2 recsize=FFFF flags=0
+  elem 0 @0640B0 name='table' flags=0 childptr=063F60 ncol=1 recsize=0
+    col  0 @063F60 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634860 max=140698002850192 off=FFFF sz=0000 aux=-7FF6CE700000
+  elem 1 @0640E8 name='record' flags=1 childptr=064088 ncol=0 recsize=0
+SLOT 063F30 -> 00007FF6CE784DD8  'filter'
+DESC @063F30 name='filter' ids=8/3A elems=63EC0 n=2 recsize=0 flags=0
+  elem 0 @063EC0 name='table' flags=0 childptr=063850 ncol=1 recsize=0
+    col  0 @063850 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634860 max=140698002850288 off=FFFF sz=FFFF aux=-7FF6CE700000
+  elem 1 @063EF8 name='record' flags=1 childptr=063EA0 ncol=0 recsize=0
+SLOT 063690 -> 00007FF6CE77B618  'item'
+DESC @063690 name='item' ids=1000A/136 elems=63620 n=2 recsize=0 flags=0
+  elem 0 @063620 name='table' flags=0 childptr=0630A0 ncol=1 recsize=0
+    col  0 @0630A0 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634860 max=140698002850352 off=FFFF sz=7FFF aux=-7FF6CE700000
+  elem 1 @063658 name='record' flags=1 childptr=063600 ncol=0 recsize=0
+SLOT 063820 -> 00007FF6CE77CE10  'item-brand'
+DESC @063820 name='item-brand' ids=9/3 elems=637B0 n=2 recsize=0 flags=0
+  elem 0 @0637B0 name='table' flags=0 childptr=0636C0 ncol=1 recsize=0
+    col  0 @0636C0 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634860 max=140698002850320 off=FFFF sz=7FFF aux=-7FF6CE700000
+  elem 1 @0637E8 name='record' flags=1 childptr=063790 ncol=0 recsize=0
+SLOT 063070 -> 00007FF6CE7872B8  'itemtransformrecipe'
+DESC @063070 name='itemtransformrecipe' ids=B/1A elems=63000 n=2 recsize=0 flags=0
+  elem 0 @063000 name='table' flags=0 childptr=062F60 ncol=1 recsize=0
+    col  0 @062F60 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634872 max=140698002850592 off=0046 sz=0000 aux=-7FF6CE700000
+  elem 1 @063038 name='record' flags=1 childptr=062FD8 ncol=0 recsize=0
+SLOT 062F30 -> 00007FF6CE77CEB8  'npc'
+DESC @062F30 name='npc' ids=C/E8 elems=62EC0 n=2 recsize=0 flags=0
+  elem 0 @062EC0 name='table' flags=0 childptr=062CC0 ncol=1 recsize=0
+    col  0 @062CC0 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634872 max=140698002850608 off=0046 sz=0000 aux=-7FF6CE700000
+  elem 1 @062EF8 name='record' flags=1 childptr=062E98 ncol=0 recsize=0
+SLOT 062C90 -> 00007FF6CE77B4C0  'quest'
+DESC @062C90 name='quest' ids=1000D/100 elems=62750 n=24 recsize=7D00 flags=0
+  elem 0 @062750 name='table' flags=0 childptr=061900 ncol=513 recsize=403
+    col  0 @061900 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634860 max=140698002850688 off=7D00 sz=0000 aux=-7FF6CE700000
+    col  1 @061958 None                                   type=08 flags=00 cnt=02 minc=00 min=140698002634872 max=140698002850704 off=0046 sz=0000 aux=-7FF6CE700000
+    col  2 @0619B0 None                                   type=10 flags=00 cnt=08 minc=00 min=140698002672032 max=140698002850720 off=0000 sz=0000 aux=-7FF6CE700000
+    col  3 @061A08 'Φº░∞╣╕τ┐╢'                                  type=18 flags=00 cnt=01 minc=00 min=140698002639576 max=140698002850736 off=0000 sz=0000 aux=-7FF6CE6FFFF9
+    col  4 @061A60 'Σûê∞╣╡τ┐╢'                                  type=19 flags=00 cnt=01 minc=00 min=140698002639528 max=140698002850752 off=0000 sz=0000 aux=-7FF6CE6FFFFC
+    col  5 @061AB8 'Σûê∞╣╡τ┐╢'                                  type=1A flags=00 cnt=01 minc=00 min=140698002528544 max=0            off=0000 sz=0000 aux=-7FF6CE6FFFFD
+    col  6 @061B10 None                                   type=00 flags=00 cnt=00 minc=00 min=25769803776  max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col  7 @061B68 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002850768 max=16842753     off=0000 sz=0000 aux=-7FF0CE700000
+    col  8 @061BC0 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002878352 off=03E0 sz=CE7B aux=-7FF6CE6EFFFA
+    col  9 @061C18 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=88F0 sz=CE78 aux=-7FF6CE700000
+    col 10 @061C70 None                                   type=D0 flags=88 cnt=78 minc=CE min=140698002878320 max=393216       off=0000 sz=0006 aux=-7FF6CE6A0000
+    col 11 @061CC8 None                                   type=00 flags=00 cnt=06 minc=00 min=0            max=140698002877976 off=7058 sz=CE7B aux=0B6EC0
+    col 12 @061D20 'skill'                                type=F8 flags=6F cnt=7B minc=CE min=140698002688088 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 13 @061D78 None                                   type=00 flags=00 cnt=00 minc=00 min=393216       max=140698002688040 off=8810 sz=CE78 aux=088840
+    col 14 @061DD0 None                                   type=F0 flags=87 cnt=78 minc=CE min=140698002878192 max=393216       off=0000 sz=0006 aux=-7FF6CE6A0000
+    col 15 @061E28 None                                   type=00 flags=00 cnt=06 minc=00 min=0            max=140698002878472 off=7078 sz=CE7B aux=0B6ED0
+    col 16 @061E80 'pc-social'                            type=60 flags=6F cnt=7B minc=CE min=140698002687800 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 17 @061ED8 None                                   type=00 flags=00 cnt=00 minc=00 min=393216       max=140698002687712 off=86B8 sz=CE78 aux=088700
+    col 18 @061F30 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002878448 max=25771311104  off=0000 sz=0006 aux=-7FF6CE6A0000
+    col 19 @061F88 None                                   type=00 flags=00 cnt=06 minc=00 min=0            max=140698002878080 off=6FB0 sz=CE7B aux=0B6F48
+    col 20 @061FE0 'transform-item'                       type=30 flags=6F cnt=7B minc=CE min=140698002687672 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 21 @062038 None                                   type=00 flags=00 cnt=00 minc=00 min=393216       max=140698002687448 off=85C0 sz=CE78 aux=0885F0
+    col 22 @062090 None                                   type=90 flags=85 cnt=78 minc=CE min=140698002878464 max=393216       off=0000 sz=0006 aux=-7FF6CE6A0000
+    col 23 @0620E8 None                                   type=00 flags=00 cnt=06 minc=00 min=0            max=140698002878112 off=7050 sz=CE7B aux=0B6EB8
+    col 24 @062140 'acquire-sp'                           type=D8 flags=6E cnt=7B minc=CE min=140698002653088 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 25 @062198 None                                   type=00 flags=00 cnt=00 minc=00 min=393216       max=140698002687136 off=8470 sz=CE78 aux=0884D0
+    col 26 @0621F0 None                                   type=08 flags=C9 cnt=77 minc=CE min=140698002877960 max=393216       off=0000 sz=0006 aux=-7FF6CE6A0000
+    col 27 @062248 None                                   type=00 flags=00 cnt=06 minc=00 min=0            max=140698002878608 off=6E20 sz=CE7B aux=0B7088
+    col 28 @0622A0 'detach-weapon-gem'                    type=A8 flags=6F cnt=7B minc=CE min=140698002653552 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 29 @0622F8 None                                   type=00 flags=00 cnt=00 minc=00 min=393216       max=140698002686816 off=8338 sz=CE78 aux=088390
+    col 30 @062350 None                                   type=28 flags=01 cnt=78 minc=CE min=140698002878056 max=393216       off=0000 sz=0006 aux=-7FF6CE6A0000
+    col 31 @0623A8 'ΦÖ╕∞╣╕τ┐╢'                                  type=00 flags=00 cnt=22 minc=00 min=0            max=140698002878392 off=6E40 sz=CE7B aux=0B6EE0
+    col 32 @062400 None                                   type=30 flags=6E cnt=7B minc=CE min=0            max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 33 @062458 None                                   type=F0 flags=03 cnt=7B minc=CE min=0            max=1            off=0000 sz=0000 aux=07B86C
+    col 34 @0624B0 None                                   type=00 flags=04 cnt=7B minc=CE min=0            max=0            off=0000 sz=0000 aux=07CA40
+    col 35 @062508 None                                   type=10 flags=04 cnt=7B minc=CE min=140698002634628 max=0            off=0000 sz=0000 aux=07CA28
+    col 36 @062560 None                                   type=00 flags=00 cnt=00 minc=00 min=137438953475 max=0            off=0000 sz=0000 aux=062460
+    col 37 @0625B8 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002878616 max=25769803776  off=0000 sz=0000 aux=-7FF0CE700000
+    col 38 @062610 'id'                                   type=01 flags=00 cnt=01 minc=01 min=1            max=9            off=0006 sz=0001 aux=0B0420
+    col 39 @062668 'δí¼∞╣╖τ┐╢'                                  type=90 flags=6E cnt=7B minc=CE min=0            max=140698002686376 off=0001 sz=0000 aux=-7FF6CE700000
+    col 40 @0626C0 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002531984 off=0000 sz=0000 aux=-7FF6CE700000
+    col 41 @062718 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002878040 max=25769803776  off=1900 sz=CE76 aux=-7FF0CE700000
+    col 42 @062770 None                                   type=00 flags=00 cnt=00 minc=00 min=1            max=140698002528984 off=0000 sz=0000 aux=16961E45A31211
+    col 43 @0627C8 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=0000 sz=0000 aux=063EA0
+    col 44 @062820 None                                   type=70 flags=89 cnt=78 minc=CE min=140698002529048 max=0            off=8948 sz=CE78 aux=-7FF6CE700000
+    col 45 @062878 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002688304 off=0000 sz=0000 aux=-7FF6CE700000
+    col 46 @0628D0 None                                   type=07 flags=00 cnt=00 minc=00 min=0            max=0            off=0008 sz=0000 aux=088910
+    col 47 @062928 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002687640 max=9            off=0000 sz=0000 aux=-7FF6CE700000
+    col 48 @062980 'completion-loss'                      type=C0 flags=23 cnt=76 minc=CE min=0            max=0            off=23E0 sz=CE76 aux=-7FF6CE6FFFF6
+    col 49 @0629D8 None                                   type=00 flags=00 cnt=00 minc=00 min=12           max=140698002531328 off=0000 sz=0000 aux=-7FF6CE700000
+    col 50 @062A30 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=0000 sz=0000 aux=062420
+    col 51 @062A88 None                                   type=68 flags=82 cnt=78 minc=CE min=140698002531688 max=0            off=8238 sz=CE78 aux=-7FF6CE700000
+    col 52 @062AE0 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002686480 off=0000 sz=0000 aux=-7FF6CE700000
+    col 53 @062B38 None                                   type=12 flags=00 cnt=00 minc=00 min=0            max=0            off=0013 sz=0000 aux=0881F8
+    col 54 @062B90 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002669208 max=20           off=0000 sz=0000 aux=-7FF6CE700000
+    col 55 @062BE8 'destination'                          type=E8 flags=26 cnt=76 minc=CE min=0            max=0            off=2708 sz=CE76 aux=-7FF6CE6FFFEB
+    col 56 @062C40 None                                   type=00 flags=00 cnt=00 minc=00 min=23           max=140698002532136 off=0000 sz=0000 aux=-7FF6CE700000
+    col 57 @062C98 None                                   type=18 flags=00 cnt=00 minc=00 min=1125281431552 max=0            off=B878 sz=CE77 aux=062750
+    col 58 @062CF0 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=CFF0 sz=CE77 aux=-7FF6CE700000
+    col 59 @062D48 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=72C0 sz=CE75 aux=-7FF6CE700000
+    col 60 @062DA0 None                                   type=01 flags=00 cnt=00 minc=00 min=0            max=0            off=7280 sz=CE75 aux=-7FF6CE700000
+    col 61 @062DF8 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=7200 sz=CE75 aux=-7FF6CE700000
+    col 62 @062E50 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=2CE0 sz=CE76 aux=-7FF6CE700000
+    col 63 @062EA8 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002533568 off=0000 sz=0000 aux=7803931900005
+    col 64 @062F00 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=0002 sz=0000 aux=062E98
+    col 65 @062F58 None                                   type=00 flags=00 cnt=00 minc=00 min=206158430208 max=140698002634872 off=0000 sz=0000 aux=-7FF6CE700000
+    col 66 @062FB0 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002534272 off=0000 sz=0000 aux=-7FF6CE700000
+    col 67 @063008 None                                   type=01 flags=00 cnt=00 minc=00 min=0            max=0            off=0000 sz=0000 aux=062F60
+    col 68 @063060 None                                   type=B8 flags=72 cnt=78 minc=CE min=140698002534400 max=2            off=0000 sz=0000 aux=-7FF6CE700000
+    col 69 @0630B8 None                                   type=30 flags=02 cnt=7B minc=CE min=0            max=-2147483647  off=0000 sz=0000 aux=07B86C
+    col 70 @063110 None                                   type=40 flags=02 cnt=7B minc=CE min=0            max=1            off=0000 sz=0000 aux=0572C0
+    col 71 @063168 None                                   type=50 flags=02 cnt=7B minc=CE min=0            max=0            off=0000 sz=0000 aux=07B878
+    col 72 @0631C0 None                                   type=60 flags=02 cnt=7B minc=CE min=0            max=0            off=0000 sz=0009 aux=086F40
+    col 73 @063218 None                                   type=70 flags=02 cnt=7B minc=CE min=140698002474376 max=0            off=001A sz=0000 aux=07CDF8
+    col 74 @063270 None                                   type=80 flags=02 cnt=7B minc=CE min=140698002649504 max=1            off=0000 sz=0000 aux=07C5B8
+    col 75 @0632C8 None                                   type=90 flags=02 cnt=7B minc=CE min=0            max=0            off=0004 sz=0000 aux=086F10
+    col 76 @063320 None                                   type=A0 flags=02 cnt=7B minc=CE min=0            max=0            off=0022 sz=0000 aux=086EC0
+    col 77 @063378 None                                   type=B0 flags=02 cnt=7B minc=CE min=140698002634628 max=-32768       off=0000 sz=0000 aux=07C558
+    col 78 @0633D0 None                                   type=C0 flags=02 cnt=7B minc=CE min=0            max=0            off=0000 sz=000A aux=086AD8
+    col 79 @063428 None                                   type=E0 flags=02 cnt=7B minc=CE min=140698002634628 max=-32768       off=0000 sz=0000 aux=086A90
+    col 80 @063480 None                                   type=00 flags=03 cnt=7B minc=CE min=0            max=0            off=0000 sz=000A aux=086A48
+    col 81 @0634D8 None                                   type=10 flags=03 cnt=7B minc=CE min=140698002634628 max=-32768       off=0000 sz=0000 aux=086A00
+    col 82 @063530 None                                   type=D0 flags=70 cnt=78 minc=CE min=140698002901776 max=2621440      off=0000 sz=0028 aux=-7FF6CE700000
+    col 83 @063588 None                                   type=00 flags=00 cnt=28 minc=00 min=140698002535120 max=140698002901856 off=CB38 sz=CE7B aux=0BCAC0
+    col 84 @0635E0 'enchant'                              type=98 flags=CA cnt=7B minc=CE min=140698002534592 max=140698002535744 off=0000 sz=0000 aux=-7FF6CE700000
+    col 85 @063638 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634888 max=1            off=0000 sz=0000 aux=-7FF6CE700000
+    col 86 @063690 'item'                                 type=20 flags=36 cnt=76 minc=CE min=0            max=14353780703232 off=0000 sz=0000 aux=-7EC0CE6EFFF6
+    col 87 @0636E8 'ß⌐Æi'                                   type=00 flags=00 cnt=00 minc=00 min=2147483647   max=0            off=0000 sz=0000 aux=-7FF6CD6EFEFD
+    col 88 @063740 'ßû╡Θåà'                                   type=00 flags=00 cnt=00 minc=00 min=70           max=0            off=0000 sz=0000 aux=-7FF6CD6EFFF9
+    col 89 @063798 None                                   type=02 flags=00 cnt=00 minc=00 min=0            max=140698002536128 off=0000 sz=0000 aux=0BCA80
+    col 90 @0637F0 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=0002 sz=0000 aux=063790
+    col 91 @063848 None                                   type=00 flags=00 cnt=00 minc=00 min=206158430208 max=140698002634860 off=0001 sz=0000 aux=-7FF6CE700000
+    col 92 @0638A0 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002634872 off=0000 sz=0000 aux=-7FF6CE700000
+    col 93 @0638F8 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002673096 off=7E58 sz=CE75 aux=-7FF6CE700000
+    col 94 @063950 None                                   type=50 flags=7E cnt=75 minc=CE min=140698002900696 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 95 @0639A8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002901056 off=C888 sz=CE7B aux=0BC768
+    col 96 @063A00 'prop-flag'                            type=D8 flags=C9 cnt=7B minc=CE min=140698002485024 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 97 @063A58 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002672952 off=7180 sz=CE75 aux=084D60
+    col 98 @063AB0 None                                   type=18 flags=4D cnt=78 minc=CE min=140698002900576 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 99 @063B08 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002901416 off=C648 sz=CE7B aux=0BC6A8
+    col 100 @063B60 'party-member'                         type=08 flags=C7 cnt=7B minc=CE min=140698002672800 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 101 @063BB8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002672768 off=CEB8 sz=CE77 aux=07B3E0
+    col 102 @063C10 None                                   type=70 flags=4C cnt=78 minc=CE min=140698002901488 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 103 @063C68 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002901392 off=C738 sz=CE7B aux=0BC978
+    col 104 @063CC0 'npc-brain'                            type=C0 flags=C6 cnt=7B minc=CE min=140698002672592 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 105 @063D18 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002672544 off=4B80 sz=CE78 aux=084BB8
+    col 106 @063D70 None                                   type=A0 flags=FF cnt=77 minc=CE min=140698002900984 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 107 @063DC8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002900600 off=C780 sz=CE7B aux=0BC750
+    col 108 @063E20 'quest-complete'                       type=48 flags=C9 cnt=7B minc=CE min=140698002672408 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 109 @063E78 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002536560 off=B898 sz=CE77 aux=056EB0
+    col 110 @063ED0 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002634888 off=0000 sz=0000 aux=-7FF6CE6FFFFF
+    col 111 @063F28 None                                   type=08 flags=00 cnt=00 minc=00 min=2            max=0            off=0000 sz=0000 aux=084DD8
+    col 112 @063F80 'id'                                   type=03 flags=01 cnt=01 minc=01 min=-2147483647  max=65535        off=0008 sz=0004 aux=0B0190
+    col 113 @063FD8 'alias'                                type=07 flags=00 cnt=01 minc=01 min=0            max=70           off=0010 sz=0008 aux=0B01A0
+    col 114 @064030 'use-skill3'                           type=0A flags=00 cnt=04 minc=04 min=0            max=0            off=0018 sz=0008 aux=0B01B0
+    col 115 @064088 'δí¼∞╣╖τ┐╢'                                  type=10 flags=C6 cnt=7B minc=CE min=0            max=140698002634904 off=0000 sz=0000 aux=-7FF6CE700000
+    col 116 @0640E0 None                                   type=01 flags=00 cnt=00 minc=00 min=0            max=0            off=0007 sz=0000 aux=07B888
+    col 117 @064138 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=0101 sz=0101 aux=-7FF6CE6F0001
+    col 118 @064190 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=65544        off=0007 sz=0101 aux=-7FF6CE6FFF9C
+    col 119 @0641E8 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=524304       off=0006 sz=0001 aux=-7FF6CE6FFFBA
+    col 120 @064240 None                                   type=00 flags=00 cnt=00 minc=00 min=1099511627776 max=0            off=0008 sz=0001 aux=-7FF6CE700000
+    col 121 @064298 None                                   type=00 flags=00 cnt=00 minc=00 min=3            max=65560        off=C5F0 sz=CE7B aux=-7FF6CE700000
+    col 122 @0642F0 'table'                                type=50 flags=41 cnt=76 minc=CE min=0            max=0            off=42D0 sz=CE76 aux=-7FF6CE700000
+    col 123 @064348 None                                   type=00 flags=00 cnt=00 minc=00 min=81604378630  max=140698002539248 off=0000 sz=0000 aux=-7FF6CE700000
+    col 124 @0643A0 None                                   type=6C flags=B8 cnt=77 minc=CE min=16843011     max=0            off=0000 sz=0000 aux=-7FC6CE700000
+    col 125 @0643F8 None                                   type=78 flags=B8 cnt=77 minc=CE min=16842759     max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 126 @064450 None                                   type=A8 flags=43 cnt=78 minc=CE min=140698002889424 max=1572864      off=0000 sz=0018 aux=-7FF6CE700000
+    col 127 @0644A8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002899720 off=9DB8 sz=CE7B aux=0BC0C8
+    col 128 @064500 'melee-physical-attack-sp-drain'       type=58 flags=AC cnt=7B minc=CE min=140698002670160 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 129 @064558 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002670024 off=41A0 sz=CE78 aux=0841E8
+    col 130 @0645B0 None                                   type=70 flags=41 cnt=78 minc=CE min=140698002897344 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 131 @064608 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002900416 off=BEB8 sz=CE7B aux=0B9FF8
+    col 132 @064660 'hp-damage'                            type=40 flags=AF cnt=7B minc=CE min=140698002669776 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 133 @0646B8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002669696 off=4060 sz=CE78 aux=084098
+    col 134 @064710 None                                   type=40 flags=40 cnt=78 minc=CE min=140698002895640 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 135 @064768 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002895208 off=C500 sz=CE7B aux=0BA298
+    col 136 @0647C0 'hp-drain'                             type=50 flags=A8 cnt=7B minc=CE min=140698002669440 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 137 @064818 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002669376 off=3F20 sz=CE78 aux=083F58
+    col 138 @064870 None                                   type=08 flags=3F cnt=78 minc=CE min=140698002898136 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 139 @0648C8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002898640 off=BF90 sz=CE7B aux=0BABE0
+    col 140 @064920 'return'                               type=88 flags=A3 cnt=7B minc=CE min=140698002669152 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 141 @064978 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002669024 off=3DC0 sz=CE78 aux=083E10
+    col 142 @0649D0 None                                   type=98 flags=3D cnt=78 minc=CE min=140698002896960 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 143 @064A28 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002893432 off=B798 sz=CE7B aux=0BA670
+    col 144 @064A80 'knockback'                            type=C0 flags=9B cnt=7B minc=CE min=140698002668736 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 145 @064AD8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002668648 off=3C50 sz=CE78 aux=083C88
+    col 146 @064B30 None                                   type=38 flags=3C cnt=78 minc=CE min=140698002893936 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 147 @064B88 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002890024 off=BEE8 sz=CE7B aux=0BBD50
+    col 148 @064BE0 'immune-debuff'                        type=B0 flags=B4 cnt=7B minc=CE min=140698002668496 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 149 @064C38 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002668416 off=3B50 sz=CE78 aux=083B98
+    col 150 @064C90 None                                   type=28 flags=3B cnt=78 minc=CE min=140698002896936 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 151 @064CE8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002894680 off=A580 sz=CE7B aux=0BC0B0
+    col 152 @064D40 'item-interval-hp-heal-3'              type=C0 flags=C2 cnt=7B minc=CE min=140698002668064 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 153 @064D98 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002667944 off=3980 sz=CE78 aux=0839D0
+    col 154 @064DF0 None                                   type=50 flags=39 cnt=78 minc=CE min=140698002894968 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 155 @064E48 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002889208 off=C0E0 sz=CE7B aux=0BC3C8
+    col 156 @064EA0 'stagger'                              type=A0 flags=C1 cnt=7B minc=CE min=140698002667640 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 157 @064EF8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002667560 off=3810 sz=CE78 aux=083840
+    col 158 @064F50 None                                   type=00 flags=38 cnt=78 minc=CE min=140698002897488 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 159 @064FA8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002899096 off=BFA8 sz=CE7B aux=0BC038
+    col 160 @065000 'buff-bounce'                          type=58 flags=A3 cnt=7B minc=CE min=140698002667384 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 161 @065058 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002667264 off=36D8 sz=CE78 aux=083720
+    col 162 @0650B0 None                                   type=B8 flags=36 cnt=78 minc=CE min=140698002891752 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 163 @065108 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002900104 off=A5C8 sz=CE7B aux=0BC248
+    col 164 @065160 'external-injury'                      type=00 flags=A4 cnt=7B minc=CE min=140698002666992 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 165 @0651B8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002666912 off=3588 sz=CE78 aux=0835B8
+    col 166 @065210 None                                   type=68 flags=35 cnt=78 minc=CE min=140698002893960 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 167 @065268 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002895952 off=A418 sz=CE7B aux=0BAD18
+    col 168 @0652C0 'prickblood'                           type=88 flags=A6 cnt=7B minc=CE min=140698002666704 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 169 @065318 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002666632 off=3458 sz=CE78 aux=0834A0
+    col 170 @065370 None                                   type=28 flags=34 cnt=78 minc=CE min=140698002896024 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 171 @0653C8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002889928 off=AB98 sz=CE7B aux=0BC338
+    col 172 @065420 'smokescreen'                          type=68 flags=B7 cnt=7B minc=CE min=140698002482712 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 173 @065478 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002666304 off=3318 sz=CE78 aux=083368
+    col 174 @0654D0 None                                   type=F0 flags=32 cnt=78 minc=CE min=140698002890792 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 175 @065528 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002892688 off=AAA8 sz=CE7B aux=0BACD0
+    col 176 @065580 'modify-ability-9'                     type=D8 flags=AD cnt=7B minc=CE min=140698002665984 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 177 @0655D8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002665864 off=3160 sz=CE78 aux=0831B0
+    col 178 @065630 None                                   type=38 flags=31 cnt=78 minc=CE min=140698002892712 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 179 @065688 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002896216 off=BC60 sz=CE7B aux=0BA988
+    col 180 @0656E0 'modify-ability-20'                    type=E8 flags=B5 cnt=7B minc=CE min=140698002665544 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 181 @065738 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002665424 off=2FA8 sz=CE78 aux=082FF8
+    col 182 @065790 None                                   type=80 flags=2F cnt=78 minc=CE min=140698002896816 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 183 @0657E8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002891080 off=B810 sz=CE7B aux=0BBDF8
+    col 184 @065840 'modify-ability-31'                    type=78 flags=B9 cnt=7B minc=CE min=140698002665104 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 185 @065898 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002664984 off=2DF0 sz=CE78 aux=082E40
+    col 186 @0658F0 None                                   type=C8 flags=2D cnt=78 minc=CE min=140698002893144 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 187 @065948 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002894560 off=AF88 sz=CE7B aux=0BB3A8
+    col 188 @0659A0 'modify-ability-42'                    type=00 flags=AA cnt=7B minc=CE min=140698002664664 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 189 @0659F8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002664544 off=2C38 sz=CE78 aux=082C88
+    col 190 @065A50 None                                   type=10 flags=2C cnt=78 minc=CE min=140698002897512 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 191 @065AA8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002889616 off=A940 sz=CE7B aux=0BB6A8
+    col 192 @065B00 'modify-ability-53'                    type=C8 flags=AB cnt=7B minc=CE min=140698002664224 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 193 @065B58 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002664104 off=2A80 sz=CE78 aux=082AD0
+    col 194 @065BB0 None                                   type=58 flags=2A cnt=78 minc=CE min=140698002891584 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 195 @065C08 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002897632 off=B300 sz=CE7B aux=0BC350
+    col 196 @065C60 'modify-ability-64'                    type=D0 flags=BB cnt=7B minc=CE min=140698002663784 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 197 @065CB8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002663664 off=28C8 sz=CE78 aux=082918
+    col 198 @065D10 None                                   type=A0 flags=28 cnt=78 minc=CE min=140698002892760 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 199 @065D68 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002898712 off=9E18 sz=CE7B aux=0B9F38
+    col 200 @065DC0 'modify-ability-75'                    type=C0 flags=B6 cnt=7B minc=CE min=140698002663344 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 201 @065E18 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002663224 off=2710 sz=CE78 aux=082760
+    col 202 @065E70 None                                   type=E8 flags=26 cnt=78 minc=CE min=140698002896768 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 203 @065EC8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002893072 off=9C80 sz=CE7B aux=0BBE70
+    col 204 @065F20 'modify-ability-86'                    type=20 flags=A8 cnt=7B minc=CE min=140698002662904 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 205 @065F78 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002662784 off=2558 sz=CE78 aux=0825A8
+    col 206 @065FD0 None                                   type=30 flags=25 cnt=78 minc=CE min=140698002898736 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 207 @066028 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002897704 off=A970 sz=CE7B aux=0BA490
+    col 208 @066080 'modify-ability-97'                    type=88 flags=C1 cnt=7B minc=CE min=140698002662464 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 209 @0660D8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002662344 off=23A0 sz=CE78 aux=0823F0
+    col 210 @066130 None                                   type=78 flags=23 cnt=78 minc=CE min=140698002899480 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 211 @066188 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002890648 off=B0F0 sz=CE7B aux=0BA700
+    col 212 @0661E0 'modify-ability-108'                   type=B0 flags=AE cnt=7B minc=CE min=140698002662024 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 213 @066238 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002661904 off=21E8 sz=CE78 aux=082238
+    col 214 @066290 None                                   type=C0 flags=21 cnt=78 minc=CE min=140698002899960 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 215 @0662E8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002898232 off=9A10 sz=CE7B aux=0BA070
+    col 216 @066340 'modify-ability-119'                   type=50 flags=9C cnt=7B minc=CE min=140698002661584 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 217 @066398 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002661464 off=2030 sz=CE78 aux=082080
+    col 218 @0663F0 None                                   type=08 flags=20 cnt=78 minc=CE min=140698002897128 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 219 @066448 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002896648 off=AE20 sz=CE7B aux=0BA760
+    col 220 @0664A0 'modify-ability-130'                   type=E8 flags=BB cnt=7B minc=CE min=140698002661144 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 221 @0664F8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002661024 off=1E78 sz=CE78 aux=081EC8
+    col 222 @066550 None                                   type=50 flags=1E cnt=78 minc=CE min=140698002897296 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 223 @0665A8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002896168 off=9FE0 sz=CE7B aux=0BC428
+    col 224 @066600 'modify-ability-141'                   type=80 flags=AB cnt=7B minc=CE min=140698002660704 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 225 @066658 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002660584 off=1CC0 sz=CE78 aux=081D10
+    col 226 @0666B0 None                                   type=98 flags=1C cnt=78 minc=CE min=140698002891848 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 227 @066708 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002893552 off=AE80 sz=CE7B aux=0BA370
+    col 228 @066760 'modify-ability-152'                   type=40 flags=C4 cnt=7B minc=CE min=140698002660264 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 229 @0667B8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002660144 off=1B08 sz=CE78 aux=081B58
+    col 230 @066810 None                                   type=E0 flags=1A cnt=78 minc=CE min=140698002896240 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 231 @066868 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002891032 off=A088 sz=CE7B aux=0BC008
+    col 232 @0668C0 'modify-ability-163'                   type=20 flags=AB cnt=7B minc=CE min=140698002659824 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 233 @066918 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002659704 off=1950 sz=CE78 aux=0819A0
+    col 234 @066970 None                                   type=28 flags=19 cnt=78 minc=CE min=140698002894584 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 235 @0669C8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002896984 off=BE28 sz=CE7B aux=0B9B48
+    col 236 @066A20 'modify-ability-174'                   type=C8 flags=B1 cnt=7B minc=CE min=140698002659384 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 237 @066A78 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002659264 off=1798 sz=CE78 aux=0817E8
+    col 238 @066AD0 None                                   type=70 flags=17 cnt=78 minc=CE min=140698002889256 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 239 @066B28 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002892208 off=C560 sz=CE7B aux=0BA598
+    col 240 @066B80 'modify-ability-185'                   type=A8 flags=A4 cnt=7B minc=CE min=140698002658944 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 241 @066BD8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002658824 off=15E0 sz=CE78 aux=081630
+    col 242 @066C30 None                                   type=B8 flags=15 cnt=78 minc=CE min=140698002898592 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 243 @066C88 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002895736 off=A568 sz=CE7B aux=0BACE8
+    col 244 @066CE0 'modify-ability-196'                   type=B8 flags=B2 cnt=7B minc=CE min=140698002658504 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 245 @066D38 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002658384 off=1428 sz=CE78 aux=081478
+    col 246 @066D90 None                                   type=00 flags=14 cnt=78 minc=CE min=140698002893360 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 247 @066DE8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002891008 off=A8F8 sz=CE7B aux=0BC2D8
+    col 248 @066E40 'modify-ability-207'                   type=D0 flags=AF cnt=7B minc=CE min=140698002658064 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 249 @066E98 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002657944 off=1270 sz=CE78 aux=0812C0
+    col 250 @066EF0 None                                   type=48 flags=12 cnt=78 minc=CE min=140698002891488 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 251 @066F48 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002891056 off=9E78 sz=CE7B aux=0BA898
+    col 252 @066FA0 'modify-ability-218'                   type=D8 flags=B6 cnt=7B minc=CE min=140698002657624 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 253 @066FF8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002657504 off=10B8 sz=CE78 aux=081108
+    col 254 @067050 None                                   type=90 flags=10 cnt=78 minc=CE min=140698002889880 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 255 @0670A8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002892352 off=9BA8 sz=CE7B aux=0BB048
+    col 256 @067100 'modify-ability-229'                   type=30 flags=BC cnt=7B minc=CE min=140698002657184 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 257 @067158 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002657064 off=0F00 sz=CE78 aux=080F50
+    col 258 @0671B0 None                                   type=D8 flags=0E cnt=78 minc=CE min=140698002895448 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 259 @067208 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002894776 off=A6B8 sz=CE7B aux=0BA1A8
+    col 260 @067260 'modify-ability-240'                   type=18 flags=B0 cnt=7B minc=CE min=140698002656744 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 261 @0672B8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002656624 off=0D48 sz=CE78 aux=080D98
+    col 262 @067310 None                                   type=20 flags=0D cnt=78 minc=CE min=140698002898376 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 263 @067368 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002897824 off=B510 sz=CE7B aux=0BA8B0
+    col 264 @0673C0 'modify-ability-251'                   type=30 flags=9E cnt=7B minc=CE min=140698002656304 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 265 @067418 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002656184 off=0B90 sz=CE78 aux=080BE0
+    col 266 @067470 None                                   type=68 flags=0B cnt=78 minc=CE min=140698002889328 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 267 @0674C8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002890672 off=BBB8 sz=CE7B aux=0BA190
+    col 268 @067520 'modify-ability-262'                   type=78 flags=C2 cnt=7B minc=CE min=140698002655864 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 269 @067578 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002655744 off=09D8 sz=CE78 aux=080A28
+    col 270 @0675D0 None                                   type=B0 flags=09 cnt=78 minc=CE min=140698002898040 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 271 @067628 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002898184 off=B270 sz=CE7B aux=0BBDB0
+    col 272 @067680 'modify-ability-273'                   type=38 flags=A5 cnt=7B minc=CE min=140698002655424 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 273 @0676D8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002655304 off=0820 sz=CE78 aux=080870
+    col 274 @067730 None                                   type=F8 flags=07 cnt=78 minc=CE min=140698002893216 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 275 @067788 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002896192 off=B738 sz=CE7B aux=0BB660
+    col 276 @0677E0 'modify-ability-284'                   type=50 flags=9F cnt=7B minc=CE min=140698002654984 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 277 @067838 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002654864 off=0668 sz=CE78 aux=0806B8
+    col 278 @067890 None                                   type=40 flags=06 cnt=78 minc=CE min=140698002891368 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 279 @0678E8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002896312 off=B930 sz=CE7B aux=0BBF78
+    col 280 @067940 'initialize-recycle-group'             type=28 flags=AC cnt=7B minc=CE min=140698002654576 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 281 @067998 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002654400 off=04B0 sz=CE78 aux=0804F0
+    col 282 @0679F0 None                                   type=88 flags=04 cnt=78 minc=CE min=140698002893408 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 283 @067A48 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002890216 off=C5A8 sz=CE7B aux=0BB090
+    col 284 @067AA0 'poison'                               type=80 flags=A8 cnt=7B minc=CE min=140698002654144 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 285 @067AF8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002654032 off=0338 sz=CE78 aux=080370
+    col 286 @067B50 None                                   type=20 flags=03 cnt=78 minc=CE min=140698002898688 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 287 @067BA8 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002894176 off=A0A0 sz=CE7B aux=0BB618
+    col 288 @067C00 'grade'                                type=C0 flags=BF cnt=7B minc=CE min=140698002653840 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 289 @067C58 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002653704 off=01D0 sz=CE78 aux=080240
+    col 290 @067CB0 None                                   type=A8 flags=01 cnt=78 minc=CE min=140698002897728 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 291 @067D08 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002893648 off=B480 sz=CE7B aux=0BB888
+    col 292 @067D60 'revive-except-rule'                   type=B8 flags=A0 cnt=7B minc=CE min=140698002653480 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 293 @067DB8 None                                   type=00 flags=00 cnt=00 minc=00 min=1572864      max=140698002653368 off=00A8 sz=CE78 aux=0800E0
+    col 294 @067E10 None                                   type=90 flags=00 cnt=78 minc=CE min=140698002897224 max=1572864      off=0000 sz=0018 aux=-7FF6CE580000
+    col 295 @067E68 None                                   type=00 flags=00 cnt=18 minc=00 min=0            max=140698002890480 off=A7F0 sz=CE7B aux=0B9D10
+    col 296 @067EC0 'mastery-stat-equip'                   type=08 flags=9F cnt=7B minc=CE min=140698002539440 max=140698002539616 off=0000 sz=0000 aux=-7FF6CE700000
+    col 297 @067F18 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634888 max=1            off=0000 sz=0000 aux=-7FF6CE700000
+    col 298 @067F70 'effect'                               type=00 flags=7F cnt=76 minc=CE min=200000000    max=9955734192128 off=0000 sz=0000 aux=-7F09CE6FFFFB
+    col 299 @067FC8 'ß⌐Æi'                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=0000 sz=0000 aux=-7FF6CD6EFEF8
+    col 300 @068020 'ßû╡Θåà'                                   type=00 flags=00 cnt=00 minc=00 min=70           max=0            off=0000 sz=0000 aux=-7FF6CD6EFFF9
+    col 301 @068078 'ß╖▓ßá╛'                                   type=60 flags=F1 cnt=77 minc=CE min=6            max=0            off=0000 sz=0000 aux=-7FF6CE6EFFFF
+    col 302 @0680D0 '∩╛ÆσÄô'                                   type=44 flags=B8 cnt=77 minc=CE min=0            max=0            off=0000 sz=0000 aux=-7FF6CE6EFFFA
+    col 303 @068128 'Γ¥╡┬▓'                                   type=44 flags=B8 cnt=77 minc=CE min=0            max=0            off=0000 sz=0000 aux=-7FF6CE6EFFFA
+    col 304 @068180 None                                   type=05 flags=00 cnt=00 minc=00 min=140698002634904 max=0            off=0000 sz=0000 aux=0B99D8
+    col 305 @0681D8 'record'                               type=78 flags=81 cnt=76 minc=CE min=0            max=0            off=81A0 sz=CE76 aux=-7FF6CE6FFFFF
+    col 306 @068230 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=206158430208 off=0000 sz=0000 aux=-7EB0CE700000
+    col 307 @068288 None                                   type=00 flags=00 cnt=00 minc=00 min=524304       max=0            off=0001 sz=0000 aux=-7FF6CE700000
+    col 308 @0682E0 'table'                                type=40 flags=82 cnt=76 minc=CE min=0            max=0            off=82B8 sz=CE76 aux=-7FF6CE700000
+    col 309 @068338 None                                   type=00 flags=00 cnt=00 minc=00 min=68719476739  max=140698002555616 off=0000 sz=0000 aux=-7FF6CE700000
+    col 310 @068390 None                                   type=78 flags=B8 cnt=77 minc=CE min=16842759     max=0            off=0000 sz=0000 aux=-7FC6CE700000
+    col 311 @0683E8 None                                   type=6C flags=B8 cnt=77 minc=CE min=16843010     max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 312 @068440 None                                   type=48 flags=7E cnt=75 minc=CE min=16843031     max=0            off=A410 sz=CE7A aux=-7FF6CE700000
+    col 313 @068498 None                                   type=B8 flags=D0 cnt=77 minc=CE min=16842754     max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 314 @0684F0 None                                   type=A0 flags=D0 cnt=77 minc=CE min=65539        max=140698002634628 off=0000 sz=0000 aux=-7FF6CE700000
+    col 315 @068548 None                                   type=80 flags=D0 cnt=77 minc=CE min=65542        max=140698002634820 off=0000 sz=0000 aux=-7FF6CE700000
+    col 316 @0685A0 None                                   type=68 flags=D0 cnt=77 minc=CE min=65542        max=140698002634820 off=0000 sz=0000 aux=-7FF6CE700000
+    col 317 @0685F8 None                                   type=38 flags=D0 cnt=77 minc=CE min=65542        max=140698002634820 off=0000 sz=0000 aux=-7FF6CE700000
+    col 318 @068650 None                                   type=68 flags=B7 cnt=77 minc=CE min=65542        max=140698002634820 off=0000 sz=0000 aux=-7FF6CE700000
+    col 319 @0686A8 None                                   type=A8 flags=B8 cnt=77 minc=CE min=524298       max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 320 @068700 None                                   type=F0 flags=CF cnt=77 minc=CE min=16842762     max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 321 @068758 None                                   type=30 flags=45 cnt=75 minc=CE min=65542        max=140698002634820 off=0000 sz=0000 aux=-7FF6CE700000
+    col 322 @0687B0 None                                   type=D0 flags=CF cnt=77 minc=CE min=65542        max=140698002634820 off=0000 sz=0000 aux=-7FF6CE700000
+    col 323 @068808 None                                   type=B8 flags=CF cnt=77 minc=CE min=65537        max=140698002634628 off=0000 sz=0000 aux=-7FF6CE700000
+    col 324 @068860 None                                   type=98 flags=CF cnt=77 minc=CE min=65542        max=140698002634820 off=0000 sz=0000 aux=-7FF6CE700000
+    col 325 @0688B8 None                                   type=78 flags=CF cnt=77 minc=CE min=65544        max=140698002474376 off=E548 sz=CE7A aux=-7FF6CE700000
+    col 326 @068910 None                                   type=48 flags=CF cnt=77 minc=CE min=65537        max=140698002634628 off=0000 sz=0000 aux=-7FF6CE700000
+    col 327 @068968 None                                   type=18 flags=CF cnt=77 minc=CE min=65537        max=140698002634628 off=0000 sz=0000 aux=-7FF6CE700000
+    col 328 @0689C0 None                                   type=F8 flags=CE cnt=77 minc=CE min=65542        max=140698002634820 off=0000 sz=0000 aux=-7FF6CE700000
+    col 329 @068A18 None                                   type=D8 flags=CE cnt=77 minc=CE min=65538        max=140698002634628 off=0000 sz=0000 aux=-7FF6CE700000
+    col 330 @068A70 None                                   type=B8 flags=CE cnt=77 minc=CE min=524298       max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 331 @068AC8 None                                   type=00 flags=72 cnt=75 minc=CE min=65546        max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 332 @068B20 None                                   type=00 flags=72 cnt=75 minc=CE min=65546        max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 333 @068B78 None                                   type=58 flags=7E cnt=75 minc=CE min=65559        max=140698002475112 off=A490 sz=CE7A aux=-7FF6CE700000
+    col 334 @068BD0 None                                   type=90 flags=CE cnt=77 minc=CE min=65559        max=140698002474952 off=A410 sz=CE7A aux=-7FF6CE700000
+    col 335 @068C28 None                                   type=78 flags=CE cnt=77 minc=CE min=65537        max=140698002634628 off=0000 sz=0000 aux=-7FF6CE700000
+    col 336 @068C80 None                                   type=60 flags=CE cnt=77 minc=CE min=65537        max=140698002634628 off=0000 sz=0000 aux=-7FF6CE700000
+    col 337 @068CD8 None                                   type=50 flags=CE cnt=77 minc=CE min=262147       max=140698002634628 off=0000 sz=0000 aux=-7FF6CE700000
+    col 338 @068D30 None                                   type=10 flags=CE cnt=77 minc=CE min=524298       max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 339 @068D88 None                                   type=F8 flags=CD cnt=77 minc=CE min=524296       max=140698002474376 off=C350 sz=CE7A aux=-7FF6CE700000
+    col 340 @068DE0 None                                   type=D8 flags=CD cnt=77 minc=CE min=524289       max=140698002634628 off=0000 sz=0000 aux=-7FF6CE700000
+    col 341 @068E38 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002846336 max=524298       off=0000 sz=0000 aux=-7FF6CE700000
+    col 342 @068E90 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634264 max=140698002846464 off=0000 sz=0000 aux=-7FF6CE67FF98
+    col 343 @068EE8 None                                   type=68 flags=00 cnt=08 minc=00 min=0            max=140698002634264 off=0000 sz=0000 aux=-7FF5CE660000
+    col 344 @068F40 None                                   type=00 flags=00 cnt=0A minc=00 min=0            max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 345 @068F98 None                                   type=00 flags=00 cnt=00 minc=00 min=524392       max=0            off=0003 sz=0008 aux=-7FF6CE700000
+    col 346 @068FF0 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=262248       off=0006 sz=0008 aux=-7FF64E700001
+    col 347 @069048 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=65672        off=0001 sz=0101 aux=-7FF6CE700000
+    col 348 @0690A0 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=65680        off=0001 sz=0101 aux=-7FF6CE6FFFF0
+    col 349 @0690F8 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=65681        off=000A sz=0004 aux=-7FF6CE6FFF81
+    col 350 @069150 None                                   type=00 flags=00 cnt=00 minc=00 min=4295753728   max=524440       off=0008 sz=0001 aux=-7FF6CE700000
+    col 351 @0691A8 None                                   type=00 flags=00 cnt=00 minc=00 min=110          max=65720        off=0006 sz=0001 aux=-7FF6CE700000
+    col 352 @069200 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=65721        off=F600 sz=CE7A aux=-7FF6CE700000
+    col 353 @069258 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=4295884800   off=F610 sz=CE7A aux=-7FF6CE700000
+    col 354 @0692B0 '0'                                    type=FF flags=FF cnt=FF minc=7F min=0            max=0            off=F690 sz=CE7A aux=FFFF8008B1900001
+    col 355 @069308 'n'                                    type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=F710 sz=CE7A aux=-7FF6CE700000
+    col 356 @069360 None                                   type=10 flags=00 cnt=00 minc=00 min=0            max=0            off=F720 sz=CE7A aux=-7FF6CE700000
+    col 357 @0693B8 None                                   type=7F flags=00 cnt=00 minc=00 min=0            max=0            off=F730 sz=CE7A aux=FFFF8009318FFF80
+    col 358 @069410 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002843024 max=3            off=F740 sz=CE7A aux=-7FF6CE700000
+    col 359 @069468 'n'                                    type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=F750 sz=CE7A aux=-7FF6CE700000
+    col 360 @0694C0 'n'                                    type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=F760 sz=CE7A aux=-7FF6CE700000
+    col 361 @069518 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=4295426048   off=F770 sz=CE7A aux=-7FF6CE700000
+    col 362 @069570 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=4295753728   off=F780 sz=CE7A aux=-7FF6CE700000
+    col 363 @0695C8 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=4295819264   off=CAD8 sz=CE77 aux=-7FF6CE700000
+    col 364 @069620 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002830056 off=CAA8 sz=CE77 aux=054588
+    col 365 @069678 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002830088 off=CA40 sz=CE77 aux=054588
+    col 366 @0696D0 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=CA28 sz=CE77 aux=-7FF6CE700000
+    col 367 @069728 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=C9F0 sz=CE77 aux=-7FF6CE700000
+    col 368 @069780 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002843048 off=0000 sz=0000 aux=054588
+    col 369 @0697D8 'σû╣ßí╢'                                   type=88 flags=45 cnt=75 minc=CE min=0            max=0            off=0000 sz=0000 aux=-7FF6CE6EFFF8
+    col 370 @069830 'env2'                                 type=0A flags=00 cnt=08 minc=00 min=0            max=0            off=0068 sz=0008 aux=0AF7F0
+    col 371 @069888 'env2-state'                           type=08 flags=00 cnt=08 minc=00 min=0            max=0            off=00A8 sz=0001 aux=0AF870
+    col 372 @0698E0 'npc'                                  type=0A flags=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008 aux=0AF8F0
+    col 373 @069938 'min-exchange-score'                   type=01 flags=00 cnt=01 minc=00 min=-128         max=127          off=0070 sz=0001 aux=0AF900
+    col 374 @069990 'teleport'                             type=0A flags=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008 aux=0AF910
+    col 375 @0699E8 None                                   type=20 flags=F9 cnt=7A minc=CE min=140698002634628 max=-2147483647  off=0000 sz=0000 aux=07CE50
+    col 376 @069A40 None                                   type=50 flags=CE cnt=77 minc=CE min=262147       max=140698002634628 off=0000 sz=0000 aux=-7FF6CE700000
+    col 377 @069A98 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002848160 max=524298       off=0000 sz=0000 aux=-7FF6CE700000
+    col 378 @069AF0 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002640568 max=140698002848288 off=0000 sz=0000 aux=-7FF6CE67FF98
+    col 379 @069B48 None                                   type=68 flags=00 cnt=08 minc=00 min=0            max=140698002639296 off=0000 sz=0000 aux=-7FF5CE640000
+    col 380 @069BA0 None                                   type=00 flags=00 cnt=15 minc=00 min=0            max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 381 @069BF8 None                                   type=00 flags=00 cnt=00 minc=00 min=524392       max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 382 @069C50 None                                   type=00 flags=00 cnt=00 minc=00 min=524400       max=0            off=B784 sz=CE77 aux=-7FF6CE700000
+    col 383 @069CA8 None                                   type=00 flags=00 cnt=00 minc=00 min=65656        max=0            off=B784 sz=CE77 aux=-7FF6CE700000
+    col 384 @069D00 None                                   type=00 flags=00 cnt=00 minc=00 min=65657        max=0            off=B784 sz=CE77 aux=-7FF6CE700000
+    col 385 @069D58 None                                   type=00 flags=00 cnt=00 minc=00 min=65658        max=0            off=000A sz=0001 aux=-7FF6CE700000
+    col 386 @069DB0 None                                   type=00 flags=00 cnt=00 minc=00 min=4295557120   max=524392       off=000A sz=0001 aux=-7FF6CE700000
+    col 387 @069E08 None                                   type=00 flags=00 cnt=00 minc=00 min=4295557120   max=524400       off=0001 sz=0001 aux=-7FF6CE700000
+    col 388 @069E60 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=65656        off=0001 sz=0001 aux=-7FF6CE6FFF81
+    col 389 @069EB8 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=65657        off=0006 sz=0001 aux=-7FF6CE6FFF81
+    col 390 @069F10 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=65658        off=FBC0 sz=CE7A aux=-7FF6CE700000
+    col 391 @069F68 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=4295557120   off=FBD0 sz=CE7A aux=-7FF6CE700000
+    col 392 @069FC0 '0'                                    type=7F flags=00 cnt=00 minc=00 min=0            max=0            off=FBE0 sz=CE7A aux=FFFF8009318FFF80
+    col 393 @06A018 '0'                                    type=7F flags=00 cnt=00 minc=00 min=0            max=0            off=FBF0 sz=CE7A aux=FFFF8009318FFF80
+    col 394 @06A070 'none'                                 type=00 flags=00 cnt=00 minc=00 min=140698002834256 max=26           off=FC00 sz=CE7A aux=-7FF6CE700000
+    col 395 @06A0C8 'n'                                    type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=FC10 sz=CE7A aux=-7FF6CE700000
+    col 396 @06A120 '0'                                    type=7F flags=00 cnt=00 minc=00 min=0            max=0            off=FC20 sz=CE7A aux=FFFF8009318FFF80
+    col 397 @06A178 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=4295622656   off=CE10 sz=CE77 aux=-7FF6CE700000
+    col 398 @06A1D0 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=C5B8 sz=CE77 aux=-7FF6CE700000
+    col 399 @06A228 None                                   type=80 flags=FF cnt=FF minc=FF min=0            max=0            off=C5A0 sz=CE77 aux=07B784
+    col 400 @06A280 None                                   type=80 flags=FF cnt=FF minc=FF min=0            max=0            off=CDF8 sz=CE77 aux=07B784
+    col 401 @06A2D8 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002834256 off=C480 sz=CE77 aux=054588
+    col 402 @06A330 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=C458 sz=CE77 aux=-7FF6CE700000
+    col 403 @06A388 None                                   type=80 flags=FF cnt=FF minc=FF min=0            max=0            off=C558 sz=CE77 aux=07B784
+    col 404 @06A3E0 None                                   type=80 flags=FF cnt=FF minc=FF min=0            max=0            off=0000 sz=0000 aux=07B784
+    col 405 @06A438 'σçë\ua8df'                              type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=0000 sz=0000 aux=-7FF6CE6EFFF6
+    col 406 @06A490 'Γ╖ò∩▒│'                                   type=84 flags=B7 cnt=77 minc=CE min=127          max=0            off=0000 sz=0000 aux=-7FF6CE6EFFFF
+    col 407 @06A4E8 'Σóè∞ÑÆ'                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=0000 sz=0000 aux=-7FF6CE6EFFF6
+    col 408 @06A540 'ΣÜÄß│ª'                                   type=84 flags=B7 cnt=77 minc=CE min=127          max=0            off=0000 sz=0000 aux=-7FF6CE6EFFFF
+    col 409 @06A598 '∩╛ûß╕â'                                   type=84 flags=B7 cnt=77 minc=CE min=127          max=0            off=0000 sz=0000 aux=-7FF6CE6EFFFF
+    col 410 @06A5F0 'weapon-brand'                         type=0A flags=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008 aux=0AFE40
+    col 411 @06A648 'weapon-grade'                         type=01 flags=00 cnt=01 minc=00 min=-128         max=127          off=0070 sz=0001 aux=0AFE50
+    col 412 @06A6A0 'weapon-gem'                           type=0A flags=00 cnt=08 minc=00 min=0            max=0            off=0078 sz=0008 aux=0AFE60
+    col 413 @06A6F8 None                                   type=E0 flags=FE cnt=7A minc=CE min=0            max=0            off=0000 sz=0009 aux=07CE10
+    col 414 @06A750 None                                   type=F0 flags=FE cnt=7A minc=CE min=140698002474376 max=0            off=001A sz=0000 aux=07CDF8
+    col 415 @06A7A8 None                                   type=00 flags=FF cnt=7A minc=CE min=140698002474376 max=0            off=0003 sz=0000 aux=07C370
+    col 416 @06A800 None                                   type=10 flags=CE cnt=77 minc=CE min=65546        max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 417 @06A858 None                                   type=B8 flags=C5 cnt=77 minc=CE min=65537        max=140698002634628 off=0000 sz=0000 aux=-7FF6CE700000
+    col 418 @06A8B0 None                                   type=F8 flags=CD cnt=77 minc=CE min=65544        max=140698002474376 off=C350 sz=CE7A aux=-7FF6CE700000
+    col 419 @06A908 None                                   type=70 flags=C3 cnt=77 minc=CE min=65544        max=140698002474376 off=E5D8 sz=CE7A aux=-7FF6CE700000
+    col 420 @06A960 None                                   type=18 flags=B6 cnt=77 minc=CE min=65546        max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 421 @06A9B8 None                                   type=70 flags=C3 cnt=77 minc=CE min=65544        max=140698002474376 off=E5D8 sz=CE7A aux=-7FF6CE700000
+    col 422 @06AA10 None                                   type=10 flags=CE cnt=77 minc=CE min=65546        max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 423 @06AA68 None                                   type=B8 flags=C5 cnt=77 minc=CE min=65537        max=140698002634628 off=0000 sz=0000 aux=-7FF6CE700000
+    col 424 @06AAC0 None                                   type=10 flags=CE cnt=77 minc=CE min=65546        max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 425 @06AB18 None                                   type=B8 flags=C5 cnt=77 minc=CE min=65537        max=140698002634628 off=0000 sz=0000 aux=-7FF6CE700000
+    col 426 @06AB70 None                                   type=38 flags=C2 cnt=77 minc=CE min=65544        max=140698002474376 off=E600 sz=CE7A aux=-7FF6CE700000
+    col 427 @06ABC8 None                                   type=E8 flags=C0 cnt=77 minc=CE min=65539        max=140698002634628 off=0000 sz=0000 aux=-7FF6CE700000
+    col 428 @06AC20 None                                   type=38 flags=C2 cnt=77 minc=CE min=65544        max=140698002474376 off=E600 sz=CE7A aux=-7FF6CE700000
+    col 429 @06AC78 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002849760 max=16842762     off=0000 sz=0000 aux=-7FF6CE700000
+    col 430 @06ACD0 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002849776 max=65544        off=0000 sz=0000 aux=-7FF6CE67FF98
+    col 431 @06AD28 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002849792 max=524298       off=0000 sz=0000 aux=-7FF6CE6EFF90
+    col 432 @06AD80 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002849920 max=65544        off=0000 sz=0000 aux=-7FF6CE67FF98
+    col 433 @06ADD8 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002849936 max=65544        off=0000 sz=0000 aux=-7FF6CE6EFF58
+    col 434 @06AE30 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002636648 max=140698002849952 off=0000 sz=0000 aux=-7FF6CE6EFF98
+    col 435 @06AE88 'Σûê∞╣╡τ┐╢'                                  type=68 flags=00 cnt=01 minc=00 min=0            max=140698002636384 off=0000 sz=0000 aux=-7FF6CE6FFFFD
+    col 436 @06AEE0 None                                   type=00 flags=00 cnt=10 minc=00 min=0            max=0            off=0000 sz=0068 aux=-7FF6CE700000
+    col 437 @06AF38 '∞┐░∞╣╖τ┐╢'                                  type=0A flags=00 cnt=80 minc=00 min=140698002557568 max=140698002883728 off=8FA0 sz=CE7B aux=0B8BD0
+    col 438 @06AF90 'equip-item-brand-n'                   type=E0 flags=8E cnt=7B minc=CE min=140698002640312 max=140698002558544 off=8EB0 sz=CE76 aux=068D40
+    col 439 @06AFE8 None                                   type=10 flags=8F cnt=76 minc=CE min=11010049     max=140698002640216 off=CD48 sz=CE77 aux=07CD80
+    col 440 @06B040 None                                   type=20 flags=CD cnt=77 minc=CE min=140698002883024 max=12582919     off=0006 sz=00A0 aux=-7FF6CE080000
+    col 441 @06B098 None                                   type=00 flags=00 cnt=68 minc=00 min=140698002560080 max=140698002882912 off=8CD0 sz=CE7B aux=0B7C50
+    col 442 @06B0F0 'quest-complete'                       type=20 flags=84 cnt=7B minc=CE min=140698002639600 max=140698002560528 off=96C0 sz=CE76 aux=0695B0
+    col 443 @06B148 None                                   type=70 flags=97 cnt=76 minc=CE min=7340033      max=140698002483992 off=C9D0 sz=CE77 aux=07CA08
+    col 444 @06B1A0 None                                   type=68 flags=C9 cnt=77 minc=CE min=140698002884912 max=7864322      off=0001 sz=0070 aux=-7FF6CDBFFFFE
+    col 445 @06B1F8 '∞╣É∞╣╖τ┐╢'                                  type=01 flags=00 cnt=78 minc=00 min=140698002561616 max=140698002882784 off=8880 sz=CE7B aux=0B9030
+    col 446 @06B250 'get-contribution-score'               type=30 flags=8E cnt=7B minc=CE min=140698002638920 max=140698002561904 off=0000 sz=0000 aux=069B10
+    col 447 @06B2A8 None                                   type=00 flags=00 cnt=00 minc=00 min=6815744      max=140698002638768 off=C6C0 sz=CE77 aux=07C7C8
+    col 448 @06B300 None                                   type=D0 flags=C5 cnt=77 minc=CE min=140698002888880 max=7864326      off=0001 sz=00A8 aux=-7FF6CDEFFFFB
+    col 449 @06B358 '∞╕É∞╣╖τ┐╢'                                  type=04 flags=00 cnt=80 minc=00 min=140698002563872 max=140698002885040 off=7BC0 sz=CE7B aux=0B9130
+    col 450 @06B3B0 'attach-gem-to-weapon-n'               type=F0 flags=97 cnt=7B minc=CE min=140698002637696 max=140698002564864 off=A810 sz=CE76 aux=06A5F0
+    col 451 @06B408 None                                   type=70 flags=A9 cnt=76 minc=CE min=7864322      max=140698002637472 off=C288 sz=CE77 aux=07C2C0
+    col 452 @06B460 None                                   type=48 flags=C2 cnt=77 minc=CE min=140698002887424 max=7340034      off=0001 sz=0070 aux=-7FF6CDF7FFFE
+    col 453 @06B4B8 'δÿÿ∞╣╖τ┐╢'                                  type=02 flags=00 cnt=78 minc=00 min=140698002566464 max=140698002888336 off=8D50 sz=CE7B aux=0B90B0
+    col 454 @06B510 'wardrobe-size'                        type=30 flags=7D cnt=7B minc=CE min=140698002636824 max=0            off=0000 sz=0000 aux=-7FF6CE700000
+    col 455 @06B568 None                                   type=00 flags=00 cnt=00 minc=00 min=6815744      max=140698002636736 off=BF90 sz=CE77 aux=07BFD8
+    col 456 @06B5C0 None                                   type=E0 flags=BE cnt=77 minc=CE min=140698002882176 max=7340033      off=0001 sz=0070 aux=-7FF6CDFFFFFF
+    col 457 @06B618 'φÇ¿∞╣╖τ┐╢'                                  type=0A flags=00 cnt=38 minc=00 min=0            max=140698002555776 off=0000 sz=0000 aux=0B8720
+    col 458 @06B670 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=0            off=0002 sz=0000 aux=06B610
+    col 459 @06B6C8 None                                   type=00 flags=00 cnt=00 minc=00 min=206158430208 max=140698002634872 off=0000 sz=0000 aux=-7FF6CE700000
+    col 460 @06B720 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002634860 off=0001 sz=0000 aux=-7FF6CE700000
+    col 461 @06B778 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002634848 off=0001 sz=0000 aux=-7FF6CE700000
+    col 462 @06B7D0 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002488904 off=0000 sz=0000 aux=-7FF6CE700000
+    col 463 @06B828 None                                   type=10 flags=00 cnt=00 minc=00 min=0            max=140698002634824 off=0000 sz=0000 aux=0AA410
+    col 464 @06B880 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002634776 off=0000 sz=0000 aux=-7FF6CE700000
+    col 465 @06B8D8 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002634744 off=0000 sz=0000 aux=-7FF6CE700000
+    col 466 @06B930 None                                   type=00 flags=00 cnt=02 minc=00 min=0            max=140698002634712 off=0000 sz=0000 aux=-7FF6CE700000
+    col 467 @06B988 None                                   type=04 flags=00 cnt=00 minc=00 min=0            max=140698002634632 off=0001 sz=8000 aux=0AE670
+    col 468 @06B9E0 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002634600 off=0000 sz=0000 aux=-7FF6CE700000
+    col 469 @06BA38 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002634536 off=0000 sz=0000 aux=-7FF6CE700000
+    col 470 @06BA90 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002634480 off=0000 sz=0000 aux=-7FF6CE700000
+    col 471 @06BAE8 None                                   type=00 flags=00 cnt=0A minc=00 min=0            max=140698002634416 off=8000 sz=FFFF aux=-7FF6CE700000
+    col 472 @06BB40 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002634352 off=0001 sz=0000 aux=-7FF6CE700000
+    col 473 @06BB98 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002634296 off=0000 sz=0000 aux=-7FF6CE700000
+    col 474 @06BBF0 None                                   type=03 flags=00 cnt=00 minc=00 min=0            max=140698002634176 off=0000 sz=0000 aux=0AE690
+    col 475 @06BC48 None                                   type=00 flags=00 cnt=0A minc=00 min=0            max=140698002634096 off=8000 sz=FFFF aux=-7FF6CE700000
+    col 476 @06BCA0 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002634056 off=8000 sz=FFFF aux=-7FF6CE700000
+    col 477 @06BCF8 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002634032 off=8000 sz=FFFF aux=-7FF6CE700000
+    col 478 @06BD50 None                                   type=00 flags=00 cnt=00 minc=00 min=0            max=140698002568944 off=0000 sz=0000 aux=-7FF6CE700000
+    col 479 @06BDA8 None                                   type=01 flags=00 cnt=00 minc=00 min=0            max=0            off=0000 sz=0000 aux=06B6D0
+    col 480 @06BE00 None                                   type=A8 flags=B8 cnt=77 minc=CE min=140698002570656 max=2            off=0102 sz=0100 aux=-7FF6CE700000
+    col 481 @06BE58 'world-id'                             type=00 flags=80 cnt=FF minc=FF min=16842800     max=4295098369   off=007F sz=0000 aux=-7FF6CE6F0000
+    col 482 @06BEB0 None                                   type=00 flags=00 cnt=01 minc=00 min=127          max=1099528470579 off=FF80 sz=FFFF aux=057E50
+    col 483 @06BF08 None                                   type=30 flags=7E cnt=75 minc=CE min=-128         max=127          off=0000 sz=0001 aux=-7FF5CE6AFFFF
+    col 484 @06BF60 None                                   type=01 flags=00 cnt=07 minc=00 min=65536        max=-128         off=7DE8 sz=CE75 aux=-7FF6CD6EFFCA
+    col 485 @06BFB8 None                                   type=38 flags=00 cnt=01 minc=01 min=140698002488784 max=65536        off=0001 sz=000A aux=-7FF6CE6FFF81
+    col 486 @06C010 None                                   type=7F flags=00 cnt=00 minc=00 min=4295688193   max=140698002488736 off=003B sz=0101 aux=FFFF8009318FFF80
+    col 487 @06C068 'appearance8'                          type=80 flags=FF cnt=FF minc=FF min=16842812     max=4295819265   off=007F sz=0000 aux=-7FF6CE6F0000
+    col 488 @06C0C0 None                                   type=00 flags=00 cnt=01 minc=00 min=127          max=16842814     off=FF80 sz=FFFF aux=057D50
+    col 489 @06C118 None                                   type=10 flags=7D cnt=75 minc=CE min=-128         max=127          off=0000 sz=0001 aux=-7FF5CE5FFFFF
+    col 490 @06C170 None                                   type=01 flags=00 cnt=12 minc=00 min=65536        max=-128         off=7CB0 sz=CE75 aux=-7FF6CD6EFFBF
+    col 491 @06C1C8 None                                   type=43 flags=00 cnt=01 minc=01 min=140698002488464 max=65536        off=0001 sz=0015 aux=-7FF6CE6FFF81
+    col 492 @06C220 None                                   type=7F flags=00 cnt=00 minc=00 min=4296409089   max=140698002488400 off=0046 sz=0101 aux=FFFF8009318FFF80
+    col 493 @06C278 'appearance19'                         type=80 flags=FF cnt=FF minc=FF min=16842823     max=4296540161   off=007F sz=0000 aux=-7FF6CE6F0000
+    col 494 @06C2D0 None                                   type=00 flags=00 cnt=01 minc=00 min=127          max=16842825     off=FF80 sz=FFFF aux=057BF0
+    col 495 @06C328 None                                   type=B0 flags=7B cnt=75 minc=CE min=-128         max=127          off=0000 sz=0001 aux=-7FF5CE54FFFF
+    col 496 @06C380 None                                   type=01 flags=00 cnt=1D minc=00 min=65536        max=-128         off=7B50 sz=CE75 aux=-7FF6CD6EFFB4
+    col 497 @06C3D8 None                                   type=4E flags=00 cnt=01 minc=01 min=140698002488112 max=65536        off=0001 sz=0020 aux=-7FF6CE6FFF81
+    col 498 @06C430 None                                   type=7F flags=00 cnt=00 minc=00 min=4297129985   max=140698002488048 off=0051 sz=0101 aux=FFFF8009318FFF80
+    col 499 @06C488 'appearance30'                         type=80 flags=FF cnt=FF minc=FF min=16842834     max=4297261057   off=007F sz=0000 aux=-7FF6CE6F0000
+    col 500 @06C4E0 None                                   type=00 flags=00 cnt=01 minc=00 min=127          max=16842836     off=FF80 sz=FFFF aux=057A90
+    col 501 @06C538 None                                   type=50 flags=7A cnt=75 minc=CE min=-128         max=127          off=0000 sz=0001 aux=-7FF5CE49FFFF
+    col 502 @06C590 None                                   type=01 flags=00 cnt=28 minc=00 min=65536        max=-128         off=79F0 sz=CE75 aux=-7FF6CD6EFFA9
+    col 503 @06C5E8 None                                   type=59 flags=00 cnt=01 minc=01 min=140698002487760 max=65536        off=0001 sz=002B aux=-7FF6CE6FFF81
+    col 504 @06C640 None                                   type=7F flags=00 cnt=00 minc=00 min=4297850881   max=140698002487696 off=005C sz=0101 aux=FFFF8009318FFF80
+    col 505 @06C698 'appearance41'                         type=80 flags=FF cnt=FF minc=FF min=16842845     max=4297981953   off=007F sz=0000 aux=-7FF6CE6F0000
+    col 506 @06C6F0 None                                   type=00 flags=00 cnt=01 minc=00 min=127          max=16842847     off=FF80 sz=FFFF aux=057930
+    col 507 @06C748 None                                   type=F0 flags=78 cnt=75 minc=CE min=-128         max=127          off=0000 sz=0001 aux=-7FF5CE3EFFFF
+    col 508 @06C7A0 None                                   type=01 flags=00 cnt=33 minc=00 min=65536        max=-128         off=7890 sz=CE75 aux=-7FF6CD6EFF9E
+    col 509 @06C7F8 None                                   type=64 flags=00 cnt=01 minc=01 min=140698002487408 max=65536        off=0001 sz=0036 aux=-7FF6CE6FFF81
+    col 510 @06C850 None                                   type=7F flags=00 cnt=00 minc=00 min=4298571777   max=140698002487344 off=0067 sz=0101 aux=FFFF8009318FFF80
+    col 511 @06C8A8 'appearance52'                         type=80 flags=FF cnt=FF minc=FF min=16842856     max=4298702849   off=007F sz=0000 aux=-7FF6CE6F0000
+    col 512 @06C900 None                                   type=00 flags=00 cnt=01 minc=00 min=127          max=16842858     off=FF80 sz=FFFF aux=0577D0
+  elem 1 @062788 name='quest' flags=1 childptr=061AD8 ncol=0 recsize=0
+  elem 2 @0627C0 name='filter' flags=2 childptr=063EA0 ncol=0 recsize=0
+  elem 3 @0627F8 name='filter-set' flags=3 childptr=061AF8 ncol=0 recsize=0
+  elem 4 @062830 name='reaction-set' flags=4 childptr=061B18 ncol=0 recsize=0
+  elem 5 @062868 name='acquisition-loss' flags=5 childptr=061B38 ncol=0 recsize=0
+  elem 6 @0628A0 name='acquisition' flags=6 childptr=061B58 ncol=0 recsize=0
+  elem 7 @0628D8 name='mission-step' flags=7 childptr=061BD8 ncol=0 recsize=0
+  elem 8 @062910 name='case' flags=8 childptr=061F40 ncol=0 recsize=0
+  elem 9 @062948 name='tutorial-case' flags=9 childptr=0623A0 ncol=0 recsize=0
+  elem 10 @062980 name='completion-loss' flags=A childptr=0623C0 ncol=0 recsize=0
+  elem 11 @0629B8 name='giveup-loss' flags=B childptr=0623E0 ncol=0 recsize=0
+  elem 12 @0629F0 name='basic-reward' flags=C childptr=062400 ncol=0 recsize=0
+  elem 13 @062A28 name='fixed-reward' flags=D childptr=062420 ncol=0 recsize=0
+  elem 14 @062A60 name='optional-reward' flags=E childptr=062440 ncol=0 recsize=0
+  elem 15 @062A98 name='mission' flags=F childptr=062568 ncol=0 recsize=0
+  elem 16 @062AD0 name='mission-step-success' flags=10 childptr=062588 ncol=0 recsize=0
+  elem 17 @062B08 name='mission-step-fail' flags=11 childptr=0625A8 ncol=0 recsize=0
+  elem 18 @062B40 name='completion' flags=12 childptr=0625C8 ncol=0 recsize=0
+  elem 19 @062B78 name='next-quest' flags=13 childptr=0625E8 ncol=0 recsize=0
+  elem 20 @062BB0 name='transit' flags=14 childptr=062668 ncol=0 recsize=0
+  elem 21 @062BE8 name='destination' flags=15 childptr=0626E8 ncol=0 recsize=0
+  elem 22 @062C20 name='complete' flags=16 childptr=062708 ncol=0 recsize=0
+  elem 23 @062C58 name='not-acquire' flags=17 childptr=062728 ncol=0 recsize=0
+SLOT 0618D0 -> 00007FF6CE784B70  'skill3'
+DESC @0618D0 name='skill3' ids=3000E/E1 elems=61860 n=2 recsize=C200 flags=0
+  elem 0 @061860 name='table' flags=0 childptr=0616B0 ncol=1 recsize=0
+    col  0 @0616B0 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634860 max=140698002850880 off=C200 sz=0BEB aux=-7FF6CE700000
+  elem 1 @061898 name='record' flags=1 childptr=061840 ncol=0 recsize=0
+SLOT 061680 -> 00007FF6CE788D60  'skill-inheritance'
+DESC @061680 name='skill-inheritance' ids=F/3 elems=61610 n=2 recsize=0 flags=0
+  elem 0 @061610 name='table' flags=0 childptr=061520 ncol=1 recsize=0
+    col  0 @061520 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002640136 max=140698002850928 off=FFFF sz=7FFF aux=-7FF6CE700000
+  elem 1 @061648 name='record' flags=1 childptr=0615F0 ncol=0 recsize=0
+SLOT 0614F0 -> 00007FF6CE77BE60  'skill-training-room-group'
+DESC @0614F0 name='skill-training-room-group' ids=10/6 elems=61480 n=2 recsize=0 flags=0
+  elem 0 @061480 name='table' flags=0 childptr=061330 ncol=1 recsize=0
+    col  0 @061330 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634860 max=140698002850960 off=FFFF sz=7FFF aux=-7FF6CE700000
+  elem 1 @0614B8 name='record' flags=1 childptr=061458 ncol=0 recsize=0
+SLOT 061300 -> 00007FF6CE788EF0  'skill-training-room-subject'
+DESC @061300 name='skill-training-room-subject' ids=11/5 elems=61290 n=2 recsize=0 flags=0
+  elem 0 @061290 name='table' flags=0 childptr=0611B0 ncol=1 recsize=0
+    col  0 @0611B0 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634860 max=140698002851120 off=FFFF sz=7FFF aux=-7FF6CE700000
+  elem 1 @0612C8 name='record' flags=1 childptr=061270 ncol=0 recsize=0
+SLOT 061180 -> 00007FF6CE788F48  'skillvariation3'
+DESC @061180 name='skillvariation3' ids=10012/4 elems=61110 n=2 recsize=0 flags=0
+  elem 0 @061110 name='table' flags=0 childptr=060FC0 ncol=1 recsize=0
+    col  0 @060FC0 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002640136 max=140698002851136 off=C200 sz=0BEB aux=-7FF6CE700000
+  elem 1 @061148 name='record' flags=1 childptr=0610E8 ncol=0 recsize=0
+SLOT 060F90 -> 00007FF6CE77C908  'teleport'
+DESC @060F90 name='teleport' ids=13/14 elems=60F20 n=2 recsize=2710 flags=0
+  elem 0 @060F20 name='table' flags=0 childptr=060D80 ncol=1 recsize=0
+    col  0 @060D80 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634860 max=140698002851424 off=2710 sz=0000 aux=-7FF6CE700000
+  elem 1 @060F58 name='record' flags=1 childptr=060F00 ncol=0 recsize=0
+SLOT 060D50 -> 00007FF6CE789428  'tendency-field'
+DESC @060D50 name='tendency-field' ids=14/7 elems=60CE0 n=2 recsize=0 flags=0
+  elem 0 @060CE0 name='table' flags=0 childptr=060BF0 ncol=1 recsize=0
+    col  0 @060BF0 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634860 max=140698002851488 off=FFFF sz=7FFF aux=-7FF6CE700000
+  elem 1 @060D18 name='record' flags=1 childptr=060CC0 ncol=0 recsize=0
+SLOT 060BC0 -> 00007FF6CE7895D0  'zoneenv2'
+DESC @060BC0 name='zoneenv2' ids=15/22 elems=60B50 n=2 recsize=0 flags=0
+  elem 0 @060B50 name='table' flags=0 childptr=0608F0 ncol=1 recsize=0
+    col  0 @0608F0 None                                   type=00 flags=00 cnt=00 minc=00 min=140698002634872 max=140698002851520 off=0046 sz=0000 aux=-7FF6CE700000
+  elem 1 @060B88 name='record' flags=1 childptr=060B30 ncol=0 recsize=0

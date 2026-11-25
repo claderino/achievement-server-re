@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_309" category="epic" completed-list="y" district-1="jeryoungrim" id="309" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:zone_chunggakjuncho" party-broadcast="n" progress-mission="y" quest-decision="qd_309_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="2">
+      <mission id="2" required-register-value="4">
+        <case object2="npc:MH_ChungGak_0278" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_ChungGak_0277" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:CH_Dweller_032" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:CH_JaKyoungDan_0033" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="zone:zone_chunggakjuncho" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_309_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="3" quest-decision="qd_309_1" zone-1="zone_chunggakjuncho">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_JaKyoungDan_0033" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object="npc:CH_Dweller_032" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="zone:zone_chunggakjuncho" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_309_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="4">
+      <mission id="4" required-register-value="1">
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_foodtable_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object="npc:CH_Dweller_032" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="zone:zone_chunggakjuncho" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_309_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_310"/>
+    </completion>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CH_EunGwangSam_0001" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:ch_jakyoungdan_0007" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_Dweller_032" party-broadcast="n" type="approach"/>
+        <case object="zone:zone_chunggakjuncho" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_309_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_EunGwangSam_0001" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:ch_jakyoungdan_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_Dweller_032" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="zone:zone_chunggakjuncho" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_309_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object2="zoneenv2:2100_footswitch_102" party-broadcast="n" progress-mission="y" quest-decision="qd_309_2" type="env-entered"/>
+        <case object="npc:CH_Dweller_032" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="zone:zone_chunggakjuncho" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_309_6" type="enter-zone"/>
+        <case object="npc:CE_WC_Dummy_0100" party-broadcast="n" progress-mission="y" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" zone-1="zone_chunggakjuncho">
+      <mission id="8" required-register-value="1">
+        <case convoy="epic_309_con_1" object="npc:CH_Dweller_032" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object2="zoneenv2:e_Gate_chunggakcase_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object="npc:CH_EunGwangSam_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_jakyoungdan_0007" party-broadcast="n" type="approach"/>
+        <case object="zone:zone_chunggakjuncho" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_309_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13" quest-decision="qd_309_13" rollback="leave-zone" zone-1="zone_chunggakjuncho">
+      <mission id="13" required-register-value="1">
+        <case idx="2" object="npc:MH_ChungGak_0276" party-broadcast="y" progress-mission="y" type="npc-bleeding-occured"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8" zone-1="zone_chunggakjuncho"/>
+    </mission-step>
+    <mission-step id="14">
+      <mission id="14" required-register-value="1" reward-1="309_final_set1">
+        <case object="npc:ctzn_jinm_jakyungdan_yeokgisan_kff_001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_citizen_0026" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12" rollback="leave-zone">
+      <mission id="12" required-register-value="1">
+        <case convoy="epic_309_con_1" object="zone:zone_chunggakjuncho" party-broadcast="y" progress-mission="y" type="convoy-arrived"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8" zone-1="zone_chunggakjuncho">
+        <case convoy="epic_309_con_1" object="zone:zone_chunggakjuncho" party-broadcast="n" progress-mission="reaction-only" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="11" quest-decision="qd_309_12" rollback="leave-zone" zone-1="zone_chunggakjuncho">
+      <mission id="11" required-register-value="1">
+        <case object2="zoneenv2:e_chest_jewelbox_02" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8" zone-1="zone_chunggakjuncho">
+        <case convoy="epic_309_con_1" object="zone:zone_chunggakjuncho" party-broadcast="n" progress-mission="reaction-only" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="10" quest-decision="qd_309_11" rollback="leave-zone" zone-1="zone_chunggakjuncho">
+      <mission id="10" required-register-value="1">
+        <case object2="zoneenv2:e_chest_jewelbox_01" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8" zone-1="zone_chunggakjuncho">
+        <case convoy="epic_309_con_1" object="zone:zone_chunggakjuncho" party-broadcast="n" progress-mission="reaction-only" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_309_10" rollback="leave-zone" zone-1="zone_chunggakjuncho">
+      <mission id="9" required-register-value="1">
+        <case object2="zoneenv2:e_chest_jewelbox_03" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8" zone-1="zone_chunggakjuncho">
+        <case convoy="epic_309_con_1" object="zone:zone_chunggakjuncho" party-broadcast="n" progress-mission="reaction-only" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1144" broadcast-category="field" category="normal" district-1="suwal" id="1144" max-repeat="1" save-type="all">
+    <acquisition level="38" preceding-quest-1="q_epic_913" preceding-quest-2="q_sub_1142" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ce_suwajok_0012" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case gadget-required="dont-care" object="npc:CE_SuWaJok_0020" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <fixed-reward race-3="race-none" slot-1="item:Quest_Scroll_SoowolPyungwon_0046"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1" reward-1="1144_final_set1">
+        <case grocery="Quest_Scroll_SoowolPyungwon_0046" object="npc:CE_SuWaJok_0015" party-broadcast="n" progress-mission="y" required-item-1="Quest_Scroll_SoowolPyungwon_0046" required-item-depot="bag" required-item-loss="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case item="Quest_Scroll_SoowolPyungwon_0046" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+      </mission>
+    </mission-step>
+    <giveup-loss item-1="Quest_Scroll_SoowolPyungwon_0046"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="10">
+        <case object2="npc:me_monster_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

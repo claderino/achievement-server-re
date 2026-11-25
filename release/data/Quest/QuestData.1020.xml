@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1020" broadcast-category="field" category="normal" district-1="suwal" id="1020" max-repeat="1" save-type="all">
+    <acquisition level="36" preceding-quest-1="q_epic_906" preceding-quest-2="q_sub_1016" preceding-quest-check="and" preceding-quest-mission-step-1="2">
+      <case acquire-quest="y" object="npc:CH_PungJeoHoe_0016" party-broadcast="n" type="talk"/>
+      <case object="npc:CH_PungJeoHoe_0018" party-broadcast="n" type="approach" visible-object="n"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case acquire-quest="n" object="npc:CH_PungJeoHoe_0019" party-broadcast="n" progress-mission="y" type="npc-manipulate" visible-object="n"/>
+        <case object="npc:CH_PungJeoHoe_0020" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_PungJeoHoe_0020" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_PungJeoHoe_0019" party-broadcast="n" type="approach" visible-object="n"/>
+        <case object="npc:CH_PungJeoHoe_0021" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_AngSi_0006" party-broadcast="n" progress-mission="y" type="approach" visible-object="n"/>
+        <case object="npc:CH_PungJeoHoe_0021" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_PungJeoHoe_0019" party-broadcast="n" type="approach" visible-object="n"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CE_PungJeoHoe_0023" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CH_PungJeoHoe_0020" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_PungJeoHoe_0021" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1" reward-1="1020_final_set1">
+        <case object="npc:CH_PungJeoHoe_0016" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_PungJeoHoe_0020" party-broadcast="n" progress-mission="n" type="approach"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

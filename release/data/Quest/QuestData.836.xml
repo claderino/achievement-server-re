@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_836" broadcast-category="field" category="normal" id="836" max-repeat="1" save-type="all">
+    <acquisition level="45" preceding-quest-1="q_epic_1443" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:CH_CT_CuteVoice_0004" party-broadcast="n" type="talk"/>
+      <fixed-reward slot-1="item:Quest_Scroll_BackChung_0036"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case item="Quest_Scroll_BackChung_0036" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+        <case object="npc:CH_CT_CuteVoice_0004" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="836_final_set1">
+        <case grocery="Quest_Scroll_BackChung_0036" object="npc:CH_CT_CuteVoice_0004" party-broadcast="n" progress-mission="y" required-item-1="Quest_Scroll_BackChung_0036" required-item-depot="bag" required-item-loss="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <giveup-loss item-1="Quest_Scroll_BackChung_0036"/>
+  </quest>
+</table>

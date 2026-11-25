@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_223" broadcast-category="field" category="epic" completed-list="y" district-1="startzone" id="223" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition level="1"/>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="zoneenv2:1101_foot_2" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="zone:startzone_renew_all" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_223_m1_exc" type="enter-zone"/>
+        <case object="npc:ch_jinyoung_0001" party-broadcast="n" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="2">
+      <mission id="2" required-register-value="1" reward-1="223_middle_set1">
+        <case object="npc:ch_yungmook_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_223_m2_1" type="talk"/>
+        <case object="zone:startzone_renew_all" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_223_m1_exc" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="3" quest-decision="qd_223_ms3_1" zone-1="startzone_renew_all">
+      <mission id="3" required-register-value="1">
+        <case object2="zoneenv2:1101_foot_3" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="zone:startzone_renew_all" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_223_m3_exc" type="enter-zone"/>
+        <case object="npc:ch_yungmook_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:ch_gilhong_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="4">
+      <mission id="4" required-register-value="1" reward-1="223_final_set1">
+        <case object="npc:ch_musung_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_223_m4_1" type="talk"/>
+        <case object="zone:startzone_renew_all" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_223_m3_exc" type="enter-zone"/>
+        <case object="npc:ch_gilhong_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_yungmook_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_jinyoung_0001" party-broadcast="n" type="talk"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest job-1="소환사" quest="q_epic_244"/>
+      <next-quest job-1="암살자" quest="q_epic_224"/>
+      <next-quest job-1="역사" quest="q_epic_224"/>
+      <next-quest job-1="기공사" quest="q_epic_224"/>
+      <next-quest job-1="권사" quest="q_epic_224"/>
+      <next-quest job-1="검사" quest="q_epic_224"/>
+      <next-quest job-1="귀검사" quest="q_epic_224"/>
+      <next-quest job-1="주술사" quest="q_epic_224"/>
+      <next-quest job-1="기권사" quest="q_epic_224"/>
+    </completion>
+  </quest>
+</table>

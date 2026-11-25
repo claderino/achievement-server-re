@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_522" category="epic" completed-list="y" district-1="deasamak" id="522" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_dogibang_0001" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set>
+            <filter field="level" op="ge" subject2="case:talked:pc" type="prop" value="30"/>
+          </filter-set>
+        </case>
+        <case object="npc:ch_dogibang_0001" party-broadcast="n" type="talk">
+          <filter-set>
+            <filter field="level" op="le" subject2="case:talked:pc" type="prop" value="29"/>
+          </filter-set>
+        </case>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_522_2" zone-1="zone_waroungtogul">
+      <mission id="2" required-register-value="1">
+        <case object2="zoneenv2:e_onoff_bunwagod_01" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zone:zone_WaRoungToGul" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_522_1" type="enter-zone"/>
+        <case object2="zoneenv2:e_door_junwajail_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_door_junwajail_02" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_door_junwajail_03" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="522_final_set1">
+        <case object="npc:ch_dogibang_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_522_3" type="talk"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_523"/>
+    </completion>
+  </quest>
+</table>

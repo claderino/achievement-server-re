@@ -1,0 +1,454 @@
+=== 065F0 sub_065F0 size=205 module=AchievementEvent.cpp
+   STR 077AF8 'AchievementEvent.cpp'
+   DATA ['0xb7428']
+=== 067A0 sub_067A0 size=253 module=AchievementEventList.cpp
+   STR 077C50 '== CRASH == [achievement-event-list], cannot pushback item node; item is NULL'
+   STR 077CF0 'AchievementEventList.cpp'
+   STR 077D30 '== CRASH == [achievement-event-list], cannot pushback item node; invalid item node'
+   CALL LogWrite
+   CALL RefCnt_AddRef
+=== 068A0 sub_068A0 size=368 module=AchievementEventList.cpp
+   STR 077CF0 'AchievementEventList.cpp'
+   STR 074080 '== CRASH == [ref obj], cannot remove reference count, this:0x%p, ref:%d, tag:0x%08x, file:%s, line:%d'
+   STR 073EF0 'e:\\dailybuild01\\achievementdaemon-garena-0.0.210\\depot\\branch\\210grn\\program\\server\\bloodlib\\include\\RefCntObject.h'
+   CALL LogWrite
+   CALL Assert_FailW
+   IMP ['KERNEL32.dll!GetCurrentThreadId']
+   DATA ['0xb79c8']
+=== 06A10 sub_06A10 size=11 module=AchievementEventList.cpp
+   IMP ['KERNEL32.dll!SwitchToThread']
+   DATA ['0x78ea0']
+=== 06A30 sub_06A30 size=5 module=AchievementEventList.cpp
+=== 06A40 sub_06A40 size=14 module=AchievementEventList.cpp
+   DATA ['0x78ea0']
+=== 06A50 sub_06A50 size=36 module=AchievementEventList.cpp
+   IMP ['KERNEL32.dll!CloseHandle']
+=== 06A90 sub_06A90 size=8 module=AchievementEventList.cpp
+   STR 077DD8 'achievement-event'
+=== 06AA0 sub_06AA0 size=706 module=AchievementEventList.cpp
+   STR 077100 'E:\\DailyBuild01\\AchievementDaemon-GARENA-0.0.210\\depot\\Branch\\210GRN\\Program\\Server\\BloodLib\\include\\StlMemory.h'
+   CALL sub_090C0
+   CALL sub_063B0
+   CALL sub_27D70
+   IMP ['KERNEL32.dll!InitializeCriticalSection', 'KERNEL32.dll!InitializeCriticalSectionAndSpinCount', 'KERNEL32.dll!CreateEventW']
+   DATA ['0x78ed0', '0xb7428', '0x91b50', '0x78f00']
+=== 06D70 sub_06D70 size=23 module=AchievementEventList.cpp
+   CALL sub_06DF0
+=== 06D90 sub_06D90 size=79 module=AchievementEventList.cpp
+   STR 077100 'E:\\DailyBuild01\\AchievementDaemon-GARENA-0.0.210\\depot\\Branch\\210GRN\\Program\\Server\\BloodLib\\include\\StlMemory.h'
+   CALL sub_091B0
+   DATA ['0xb7428']
+=== 06DF0 sub_06DF0 size=581 module=AchievementEventList.cpp
+   STR 077100 'E:\\DailyBuild01\\AchievementDaemon-GARENA-0.0.210\\depot\\Branch\\210GRN\\Program\\Server\\BloodLib\\include\\StlMemory.h'
+   CALL sub_27C40
+   CALL sub_091B0
+   IMP ['KERNEL32.dll!CloseHandle', 'KERNEL32.dll!DeleteCriticalSection']
+   DATA ['0x78ed0', '0xb7428', '0x78ea0']
+=== 07040 sub_07040 size=476 module=AchievementEventManager.cpp
+   STR 077E00 '== CRASH == [event-thread], invalid pc count, pcmap:%d, density:%d'
+   STR 077E88 'AchievementEventManager.cpp'
+   CALL sub_26700
+   CALL sub_07A90
+   CALL LogWrite
+   CALL Assert_FailW
+   CALL sub_07C60
+   CALL sub_28110
+   CALL RefCnt_Release
+   CALL sub_09030
+   IMP ['MSVCR100.dll!_time64', 'MSVCR100.dll!memmove']
+   DATA ['0xb7990']
+=== 07220 sub_07220 size=366 module=AchievementEventManager.cpp
+   STR 077E88 'AchievementEventManager.cpp'
+   CALL sub_28990
+   CALL sub_274A0
+   CALL sub_07A90
+   CALL sub_27E50
+   CALL sub_07C60
+   CALL sub_27FF0
+   CALL RefCnt_Release
+   IMP ['MSVCR100.dll!_time64', 'KERNEL32.dll!WaitForSingleObject', 'WINMM.dll!timeGetTime']
+   DATA ['0xb77a8']
+=== 07390 sub_07390 size=940 module=AchievementEventManager.cpp
+   STR 077EC0 '[event-thread], invalid pc found; remove old pc, old-pcdbid:0x%I64x, old-pcname:%s, pcdbid:0x%I64x, pcname:%s'
+   STR 077E88 'AchievementEventManager.cpp'
+   STR 077FA0 '[event-thread], cannot make pc id; sparse index full, pcdbid:0x%I64x, pcname:%s, pc-map:%d, density:%d'
+   STR 078070 '[pc], pc load success, tid:%I64d, pcdbid:0x%I64x, pcname:%s, cluster-id:%d, hint:0x%I64x'
+   CALL LogWrite
+   CALL sub_07740
+   CALL sub_099A0
+   CALL sub_095D0
+   CALL sub_06120
+   CALL sub_27FF0
+   DATA ['0xb77a8']
+=== 07740 sub_07740 size=660 module=AchievementEventManager.cpp
+   STR 078130 '[event-thread], cannot remove pc; cannot find pc from pcmap, pcdbid:0x%I64x, pcname:%s'
+   STR 077E88 'AchievementEventManager.cpp'
+   STR 0781E0 '[event-thread], cannot remove pc; cannot find pc from sparse map (other pc), pcdbid:0x%I64x, pcname:%s, sparse-pcdbid:0x%I64x, sparse-pcname:%s'
+   STR 078300 '[event-thread], cannot remove pc; cannot find pc from sparse map (already NULL), pcdbid:0x%I64x, pcname:%s'
+   STR 0783E0 '[event-thread], cannot remove pc; cannot find pc from density map (other pc), pcdbid:0x%I64x, pcname:%s, density-pcdbid:0x%I64x, density-pcname:%s'
+   STR 078510 '[event-thread], cannot remove pc; cannot find pc from density map (already NULL), pcdbid:0x%I64x, pcname:%s'
+   STR 0785F0 '[pc], pc unload success, tid:%I64d, pcdbid:0x%I64x, pcname:%s, cluster-id:%d, hint:0x%I64x'
+   CALL sub_08EA0
+   CALL LogWrite
+   CALL sub_09150
+   CALL sub_08D20
+   CALL sub_28110
+=== 079E0 sub_079E0 size=176 module=AchievementEventManager.cpp
+=== 07A90 sub_07A90 size=454 module=AchievementEventManager.cpp
+   STR 077E88 'AchievementEventManager.cpp'
+   STR 0786B0 '[event-thread], cannot process event; invalid tid, pcdbid:0x%I64x, event-id:%d, hint:0x%I64x, event-tid:%I64d, pc-tid:%I64d'
+   STR 0787B0 '[event-thread], cannot process event; invalid pc or event id, pcdbid:0x%I64x, event-id:%d, hint:0x%I64x'
+   CALL sub_079E0
+   CALL LogWrite
+   CALL RefCnt_Release
+   IMP ['KERNEL32.dll!EnterCriticalSection', 'KERNEL32.dll!LeaveCriticalSection']
+=== 07C60 sub_07C60 size=535 module=AchievementEventManager.cpp
+   CALL sub_163C0
+   CALL sub_16540
+   CALL sub_03CD0
+   CALL sub_041F0
+   CALL sub_046F0
+   CALL sub_04C60
+   CALL sub_054E0
+   CALL sub_176A0
+   IMP ['MSVCR100.dll!memmove']
+=== 07E80 sub_07E80 size=566 module=AchievementEventManager.cpp
+   STR 0770E0 'vector<T> too long'
+   STR 077100 'E:\\DailyBuild01\\AchievementDaemon-GARENA-0.0.210\\depot\\Branch\\210GRN\\Program\\Server\\BloodLib\\include\\StlMemory.h'
+   CALL sub_063B0
+   CALL sub_07C60
+   CALL sub_07740
+   IMP ['MSVCP100.dll!?_Xlength_error@std@@YAXPEBD@Z', 'MSVCR100.dll!_time64']
+   DATA ['0xb7428']
+=== 080C0 sub_080C0 size=672 module=AchievementEventManager.cpp
+   STR 0770E0 'vector<T> too long'
+   STR 077100 'E:\\DailyBuild01\\AchievementDaemon-GARENA-0.0.210\\depot\\Branch\\210GRN\\Program\\Server\\BloodLib\\include\\StlMemory.h'
+   CALL sub_063B0
+   CALL sub_07C60
+   CALL sub_07740
+   IMP ['MSVCP100.dll!?_Xlength_error@std@@YAXPEBD@Z', 'MSVCR100.dll!_time64']
+   DATA ['0xb7428']
+=== 08360 sub_08360 size=131 module=AchievementEventManager.cpp
+   STR 077100 'E:\\DailyBuild01\\AchievementDaemon-GARENA-0.0.210\\depot\\Branch\\210GRN\\Program\\Server\\BloodLib\\include\\StlMemory.h'
+   IMP ['KERNEL32.dll!InitializeCriticalSection']
+   DATA ['0xb7428']
+=== 083F0 sub_083F0 size=505 module=AchievementEventManager.cpp
+   STR 077E88 'AchievementEventManager.cpp'
+   STR 078880 '[event-manager], cannot create event thread array; memory allocation failed'
+   STR 078920 '[event-manager], cannot create pc count per thread; memory allocation failed'
+   STR 078A50 '[event-manager], event thread start failed, error:%d'
+   STR 0789C0 '[event-manager], cannot create event thread; memory allocation failed'
+   CALL LogWrite
+   CALL sub_06AA0
+   CALL sub_265F0
+   IMP ['KERNEL32.dll!GetLastError']
+   DATA ['0xb763c', '0xb7428', '0xb7990']
+=== 085F0 sub_085F0 size=242 module=AchievementEventManager.cpp
+   STR 077E88 'AchievementEventManager.cpp'
+   CALL sub_07040
+   DATA ['0xb7428']
+=== 086F0 sub_086F0 size=473 module=AchievementEventManager.cpp
+   STR 077E88 'AchievementEventManager.cpp'
+   STR 078AC0 '[event-manager], cannot create pc unload all event, cluster-id:%d'
+   CALL sub_067A0
+   CALL RefCnt_Release
+   CALL LogWrite
+   IMP ['MSVCR100.dll!_time64', 'KERNEL32.dll!EnterCriticalSection', 'KERNEL32.dll!LeaveCriticalSection', 'KERNEL32.dll!SetEvent']
+   DATA ['0x77b58', '0xb7428', '0x8bd18', '0xb77c0', '0xb7800', '0xce740', '0xb77a8']
+=== 088D0 sub_088D0 size=455 module=AchievementEventManager.cpp
+   STR 077E88 'AchievementEventManager.cpp'
+   STR 078B50 '[event-manager], cannot create pc unload all event'
+   CALL sub_067A0
+   CALL RefCnt_Release
+   CALL LogWrite
+   IMP ['MSVCR100.dll!_time64', 'KERNEL32.dll!EnterCriticalSection', 'KERNEL32.dll!LeaveCriticalSection', 'KERNEL32.dll!SetEvent']
+   DATA ['0x77b58', '0xb7428', '0x8bd18', '0xb77c0', '0xb7800', '0xce740', '0xb77a8']
+=== 08AA0 sub_08AA0 size=489 module=AchievementEventManager.cpp
+   STR 078BB8 'true'
+   STR 078BC8 'false'
+   STR 078BE0 '[event-manager], cannot post event; pc not found, pcdbid:0x%I64x, cluster-id:%d, event-id:%d, event-name:%s, found:%s'
+   STR 077E88 'AchievementEventManager.cpp'
+   CALL sub_09910
+   CALL sub_095D0
+   CALL LogWrite
+   CALL sub_067A0
+   IMP ['KERNEL32.dll!EnterCriticalSection', 'KERNEL32.dll!LeaveCriticalSection', 'KERNEL32.dll!SetEvent']
+=== 08C90 sub_08C90 size=143 module=AchievementEventManager.cpp
+   IMP ['KERNEL32.dll!EnterCriticalSection', 'KERNEL32.dll!LeaveCriticalSection']
+=== 08D20 sub_08D20 size=373 module=AchievementEventManager.cpp
+   STR 078CD0 '== CRASH == [event-manager], unload failed; cannot erase pc in pcdbid map, pcdbid:0x%I64x, ref-count:%d'
+   STR 077E88 'AchievementEventManager.cpp'
+   STR 078DA0 '== CRASH == [event-manager], invalid thread pc count; pcdbid:0x%I64x, tid:%d, pc-count:%I64d'
+   CALL sub_11880
+   CALL LogWrite
+   CALL Assert_FailW
+   IMP ['KERNEL32.dll!EnterCriticalSection', 'KERNEL32.dll!LeaveCriticalSection']
+=== 08EA0 sub_08EA0 size=392 module=AchievementEventManager.cpp
+   CALL sub_09030
+   CALL sub_11880
+=== 09030 sub_09030 size=135 module=AchievementEventManager.cpp
+   STR 077100 'E:\\DailyBuild01\\AchievementDaemon-GARENA-0.0.210\\depot\\Branch\\210GRN\\Program\\Server\\BloodLib\\include\\StlMemory.h'
+   CALL sub_09290
+   DATA ['0xb7428']
+=== 0A440 sub_0A440 size=1892 module=AchievementLog.cpp
+   STR 078F60 '%04d/%02d/%02d-%02d:%02d:%02d.%03d%s%s'
+   STR 078F10 '%04d/%02d/%02d-%02d:%02d:%02d%s%s'
+   STR 0790A8 '%I64d,%s,%d,%I64d,%I64d,%d,%s'
+   STR 0790E8 ',%d'
+   STR 079100 ',%s[%I64d]'
+   STR 0790F0 ',%I64d'
+   STR 079120 ',%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X'
+   STR 079184 '\r\n'
+   STR 079190 '[achievement-log], write to line failed; invalid length, event-id:%d'
+   STR 079220 '[achievement-log], write to buffer failed; invalid length, event-id:%d'
+   STR 078FD0 'AchievementLog.cpp'
+   CALL sub_2A9B0
+   CALL sub_28C90
+   CALL sub_28D10
+   CALL sub_0A2A0
+   CALL LogWrite
+   CALL sub_068A0
+   CALL __security_check_cookie
+   IMP ['MSVCR100.dll!_localtime64_s']
+   DATA ['0xa41c0', '0x53aac', '0xb77c8', '0x79188']
+=== 0ABB0 sub_0ABB0 size=43 module=AchievementLog.cpp
+   IMP ['MSVCR100.dll!vswprintf_s']
+=== 0ABE0 sub_0ABE0 size=14 module=AchievementLog.cpp
+=== 0ABF0 sub_0ABF0 size=6 module=AchievementLog.cpp
+=== 0AC00 sub_0AC00 size=5 module=AchievementLog.cpp
+=== 0AC10 sub_0AC10 size=23 module=AchievementLog.cpp
+   CALL sub_25A20
+=== 0AC30 sub_0AC30 size=6 module=AchievementLog.cpp
+=== 0AC40 sub_0AC40 size=6 module=AchievementLog.cpp
+=== 127F0 sub_127F0 size=7176 module=ParseAchievementEvent.cpp
+   STR 08A800 '[achievement-parse], packet decompose failed'
+   STR 08A860 'ParseAchievementEvent.cpp'
+   STR 08A8A0 '[achievement-parse], create event failed; invalid event id, event-id:%d, pcdbid:%I64x, time:%I64d'
+   STR 08AB20 '[achievement-parse], create event failed; string allocation failed, event-id:%d, pcdbid:%I64x, time:%I64d'
+   STR 08AA40 '[achievement-parse], create event failed; decompose string failed, event-id:%d, pcdbid:%I64x, time:%I64d'
+   STR 08A970 '[achievement-parse], create event failed; decompose failed, event-id:%d, pcdbid:%I64x, time:%I64d'
+   CALL LogWrite
+   CALL sub_065F0
+   CALL RefCnt_Release
+   DATA ['0xb7428', '0x77b58', '0xb77c0', '0xb7800', '0x8b538', '0x8b568', '0x8b598', '0x8b5c8', '0x8b5f8', '0x8b628', '0x8b658', '0x8b688', '0x8b6b8', '0x8b6e8', '0x8b718', '0x8b748', '0x8b7d8', '0x8b808', '0x8b838', '0x8b868', '0x8b898', '0x8b8c8', '0x8b8f8', '0x8b928', '0x8b958', '0x8b988', '0x8b9b8', '0x8b9e8', '0x8ba18', '0x8ba48', '0x8ba78', '0x8baa8', '0x8bad8', '0x8bb08', '0x8bb38', '0x8bb68', '0x8bb98', '0x8bbc8', '0x8bbf8', '0x8bc28', '0x8bc58', '0x8bc88', '0x8be68', '0x8be38', '0x8be08', '0x8bdd8', '0x8bcb8']
+=== 14400 sub_14400 size=4311 module=ParseAchievementEvent.cpp
+   STR 08AC20 'EVENT_KILLNPC'
+   STR 08ABF8 'EVENT_KILLBOSSNPC'
+   STR 08AC60 'EVENT_EQUIPITEM'
+   STR 08AC40 'EVENT_KILLPC'
+   STR 08AC80 'EVENT_USEGROCERY'
+   STR 08ACA8 'EVENT_EXPANDINVENTORY'
+   STR 08ACD8 'EVENT_QUESTACQUIRE'
+   STR 08AD00 'EVENT_QUESTPROGRESS'
+   STR 08AD50 'EVENT_QUESTDISPOSE'
+   STR 08AD28 'EVENT_QUESTCOMPLETE'
+   STR 08AD78 'EVENT_USESKILLTONPC'
+   STR 08ADA0 'EVENT_DEFENDNPCSKILL'
+   STR 08ADD0 'EVENT_INCREMENTREGISTERFROMCLIENT'
+   STR 08AE20 'EVENT_COMPLETEREQUESTFROMCLIENT'
+   STR 08AE80 'EVENT_PCEXHAUSTION'
+   STR 08AE60 'EVENT_PCLEVELUP'
+   STR 08AEA8 'EVENT_PCDEAD'
+   STR 08AF00 'EVENT_DETACHPOSTATTACHMENT'
+   STR 08AEC8 'EVENT_EXCHANGEFACTIONSCORE'
+   STR 08AF58 'EVENT_MANIPULATEENV2'
+   STR 08AF38 'EVENT_TELEPORT'
+   STR 08AF88 'EVENT_DUELRESULT'
+   STR 08AFB0 'EVENT_HELPRESTORATION'
+   STR 08AFE0 'EVENT_HELPRESURRECT'
+   STR 08B008 'EVENT_GETCONTRIBUTIONSCORE'
+   STR 08B080 'EVENT_PARTYBATTLERESULT'
+   STR 08B040 'EVENT_GIVEFACTIONSCORETOREFINER'
+   STR 08B0B0 'EVENT_DUELBOTCHALLENGEATTRACTIONRESULT'
+   STR 08B100 'EVENT_GETFIELDPLAYPOINT'
+   STR 08B178 'EVENT_GROWTHITEM'
+   STR 08B130 'EVENT_SKILLTRANINGSUBJECTCOMPLETE'
+   STR 08B1C8 'EVENT_ATTACHEQUIPGEMPIECE'
+   STR 08B1A0 'EVENT_AWAKENINGITEM'
+   STR 08B200 'EVENT_DECOMPOSEITEM'
+   STR 08B228 'EVENT_ATTACHGEMTOWEAPON'
+   STR 08B280 'EVENT_ZERODURABILITY'
+   STR 08B258 'EVENT_TRANSFORMITEM'
+   STR 08B2B0 'EVENT_REPAIRITEM'
+   STR 08B310 'EVENT_PCLOGIN'
+   STR 08B2D8 'EVENT_COMPLETETAKEREWARD'
+   STR 08B330 'EVENT_PCLOGOUT'
+   STR 08B350 'EVENT_CLUSTERCONNECTED'
+   STR 08B380 'EVENT_CLUSTERDISCONNECTED'
+   STR 08B3B8 'EVENT_DAEMONSTART'
+   STR 08B3E0 'EVENT_DAEMONSTOP'
+   STR 08B408 'EVENT_PCISLOGINED'
+   STR 08B470 'EVENT_DEBUGCOMMANDSETREGISTER'
+   STR 08B430 'EVENT_DEBUGCOMMANDADDREGISTER'
+   STR 08B4B0 'EVENT_DEBUGCOMMANDDELETEACHIEVEMENT'
+   STR 08B4F8 'EVENT_DEBUGCOMMANDDELETEALL'
+   DATA ['0xc69d8', '0xc69e8', '0x5eb90', '0x5e870', '0xa4700', '0xa4520', '0xc69c8', '0xc69f0', '0xc6a00', '0xc6a10', '0xc6a28', '0xc6a38', '0x5ecf0', '0xa4ac0', '0xc69d0', '0xc69e0', '0x5ebb0', '0xc6a40', '0xc6a50', '0xa48e0', '0xc6a60', '0xc6a78', '0xc6a18', '0xc6a20', '0xc6a88', '0x5f190', '0xc6a30', '0xa4e80', '0x5f170', '0xa4ca0', '0xc6a68', '0xc6a70', '0xc6a80', '0x5f1f0', '0xa5060', '0xc6a90', '0xc6aa0', '0xc6ab0', '0xc6ac8', '0xc6ad8', '0x5f210', '0xa5240', '0xc6ab8', '0xc6ac0', '0xc6ae0', '0xc6af0', '0xc6b00', '0xc6b18', '0xc6b28', '0x5f270', '0xc6ad0', '0xa5600', '0x5f250', '0xa5420', '0xc6b30', '0xc6b40', '0xc6b50', '0xc6b08', '0xc6b10', '0xc6b20', '0x5f290', '0xa57e0', '0xc6b68', '0xc6b58', '0xc6b60', '0xc6b70', '0xc6b78', '0x5f350', '0x5f4f0', '0xa59c0', '0xa5ba0', '0xc6ba8', '0xc6b80', '0xc6b90', '0xc6ba0', '0xc6bb8', '0xc6bc8', '0x5f530', '0xa5d80', '0xc6bb0', '0x5f570', '0xa5f60', '0xc6bd0', '0xc6be0', '0xc6bf0', '0xc6c08', '0xc6c18', '0x5f5f0', '0xc6bc0', '0xa6140', '0xc6bf8', '0xc6c20', '0xc6c00', '0xc6c10', '0xc6c30', '0xc6c40', '0x5f610', '0xa6320', '0xc6c48', '0xc6c58', '0xc6c68', '0xc6c50', '0xc6ca8', '0xc6cb8', '0x5f710', '0xa66e0', '0xc6c60', '0x5f650', '0xa6500', '0xc6cc0', '0xc6cd0', '0xc6ce0', '0xc6cf8', '0xc6d08', '0x5fa10', '0xa6aa0', '0xc6c98', '0xc6ca0', '0x5f9f0', '0xc6d10', '0xa68c0', '0xc6cb0', '0xc6d20', '0xc6ce8', '0xc6cf0', '0x5fa50', '0xc6d30', '0xa6c80', '0xc6d00', '0xc6d38', '0xc6d40', '0xc6d48', '0xc6d58', '0x5fad0', '0xa6e60', '0xc6d50', '0x5fb10', '0xa7040', '0xc6d60', '0xc6d70', '0xc6d80', '0xc6d98', '0xc6da8', '0x5fb50', '0xa7220', '0xc6d88', '0x5fb90', '0xc6db0', '0xc6dc0', '0xc6dd0', '0xc6de8', '0xc6df8', '0x5fbd0', '0xc6d90', '0xa75e0', '0xc6da0', '0xa7400', '0xc6e00', '0xc6dd8', '0xc6e10', '0xc6e20', '0xc6de0', '0x5fc10', '0xc6df0', '0xc6e38', '0xc6e48', '0x5fc30', '0xa77c0', '0xa79a0', '0xc6e28', '0xc6e30', '0xc6e50', '0xc6e60', '0xc6e70', '0xc6e88', '0xc6e98', '0x5fc70', '0xa7d60', '0xc6e40', '0x5fc50', '0xa7b80', '0xc7940', '0xc7950', '0xc7960', '0xc7978', '0xc7988', '0x5fdf0', '0xc6e78', '0xa8120', '0xc6e80', '0xc6e90', '0x5fd30', '0xa7f40', '0xc7968', '0xc7970', '0xc7980', '0x5fe90', '0xa8300', '0xc7990', '0xc79a0', '0xc79b0', '0xc79c8', '0xc79d8', '0x60130', '0xa84e0', '0xc79b8', '0xc79c0', '0xc79d0', '0xc79e0', '0xc79f0', '0xc7a00', '0xc7a18', '0xc7a28', '0x60430', '0xa88a0', '0x60170', '0xa86c0', '0xc7a30', '0xc7a40', '0xc7a08', '0xc7a50', '0xc7a10', '0xc7a20', '0x60450', '0xa8a80', '0xc7a68', '0xc7a58', '0xc7a60', '0xc7a70', '0xc7a78', '0x604b0', '0x60550', '0xa8e40', '0xa8c60', '0xce6c8', '0xce6d0', '0xc7a80', '0xc7a90', '0xc7aa0', '0xce6d8', '0xce6e8', '0x60730', '0xa9020', '0xce6e0', '0x60770', '0xa9200', '0xce6f0', '0xce700', '0xce710', '0xce728', '0xce738', '0x60790', '0xa93e0', '0xce718', '0xce720', '0xce740', '0xce730', '0x607d0', '0xce750', '0xce760', '0xa95c0', '0xce768', '0xce778', '0xce788', '0x607f0', '0xce770', '0xa97a0', '0xce780', '0x60810', '0xa9980', '0xce790', '0xce7a0', '0xce7b0', '0xce7c8', '0xce7d8', '0xcf678', '0xcf688', '0x60870', '0xce7b8', '0xa9d40', '0xce7c0', '0x60830', '0xa9b60', '0xcf690', '0xcf6a0', '0xce7d0', '0xcf6b0', '0xcf668', '0xcf670', '0x608b0', '0xa9f20', '0xcf680', '0xcf6c8', '0xcf6b8', '0xcf6c0', '0xcf6d8', '0x608d0', '0xcf6d0', '0xaa100', '0xcf6e0', '0xcf6f0', '0xcf700']
+=== 154E0 sub_154E0 size=23 module=ParseAchievementEvent.cpp
+   CALL sub_15500
+=== 15500 sub_15500 size=127 module=AchievementEvent.cpp
+   STR 077AF8 'AchievementEvent.cpp'
+   DATA ['0x8bc88', '0xb7428', '0x77b58', '0xb77c0', '0x77b30']
+=== 15580 sub_15580 size=23 module=AchievementEvent.cpp
+   CALL sub_155A0
+=== 155A0 sub_155A0 size=118 module=AchievementEvent.cpp
+   STR 077AF8 'AchievementEvent.cpp'
+   DATA ['0x8bcb8', '0xb7428', '0x77b58', '0xb77c0', '0x77b30']
+=== 15620 sub_15620 size=5 module=AchievementEvent.cpp
+=== 15630 sub_15630 size=44 module=AchievementEvent.cpp
+   CALL sub_1D4C0
+=== 15660 sub_15660 size=202 module=AchievementEvent.cpp
+   DATA ['0x8ca38', '0xb7980', '0xb79c0']
+=== 15730 sub_15730 size=23 module=AchievementEvent.cpp
+   CALL sub_15750
+=== 15750 sub_15750 size=253 module=AchievementEvent.cpp
+   STR 077100 'E:\\DailyBuild01\\AchievementDaemon-GARENA-0.0.210\\depot\\Branch\\210GRN\\Program\\Server\\BloodLib\\include\\StlMemory.h'
+   DATA ['0x8ca38', '0xb7980', '0xb7428', '0x74d88']
+=== 15850 sub_15850 size=352 module=AchievementEvent.cpp
+   STR 07DF94 '%s'
+   CALL sub_18030
+   CALL sub_02D70
+   CALL sub_034F0
+=== 159B0 sub_159B0 size=365 module=Pc.cpp
+   STR 08BE90 '[pc], relogin, old-pcname:%s, old-pcdbid:0x%I64x, old-pcid:0x%I64x, old-cluster-id:%d, old-tid:0x%I64x, new-pcname:%s, new-pcdbid:0x%I64x, new-pcid:0x%I64x, new-cluster-id:%d, new-tid:0x%I64x'
+   STR 08C010 'Pc.cpp'
+   STR 07DF94 '%s'
+   CALL LogWrite
+   CALL sub_18030
+=== 15B20 sub_15B20 size=798 module=Pc.cpp
+   STR 08C0F0 '[pc], register add(add), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, new:%I64d'
+   STR 08C010 'Pc.cpp'
+   STR 08C020 '[pc], register update(add), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, old:%I64d, new:%I64d'
+   CALL LogWrite
+   CALL sub_05E50
+   CALL sub_169D0
+   IMP ['MSVCR100.dll!_time64']
+   DATA ['0xb77a8', '0xb77c8']
+=== 15E40 sub_15E40 size=668 module=Pc.cpp
+   STR 08C270 '[pc], register add(set), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, new:%I64d'
+   STR 08C010 'Pc.cpp'
+   STR 08C1A0 '[pc], register update(set), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, old:%I64d, new:%I64d'
+   CALL LogWrite
+   CALL sub_05E50
+   IMP ['MSVCR100.dll!_time64']
+   DATA ['0xb77a8']
+=== 160E0 sub_160E0 size=722 module=Pc.cpp
+   STR 08C410 '[pc], register add(bitwise or), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, new:0x%I64x'
+   STR 08C010 'Pc.cpp'
+   STR 08C320 '[pc], register update(bitwise or), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, old:0x%I64x, new:0x%I64x'
+   CALL LogWrite
+   CALL sub_05E50
+   CALL sub_169D0
+   IMP ['MSVCR100.dll!_time64']
+   DATA ['0xb77a8', '0xb77c8']
+=== 163C0 sub_163C0 size=381 module=Pc.cpp
+   CALL sub_06120
+=== 16540 sub_16540 size=566 module=Pc.cpp
+   CALL sub_06120
+=== 16780 sub_16780 size=468 module=Pc.cpp
+   STR 08C4E0 '[pc], 0 == nowCompleteStep && -1 == nowRewardStep'
+   STR 08C5F0 '[pc], false == prevRecord.IsValid(), id:%d, step:%d, job:%d(%d)'
+   STR 08C010 'Pc.cpp'
+   STR 08C550 '[pc], true == record->complete_from_client || 0 == record->register_ref[0]'
+   CALL LogWrite
+   DATA ['0xb77c8']
+=== 16960 sub_16960 size=106 module=Pc.cpp
+   CALL sub_169D0
+   DATA ['0xb77c8']
+=== 169D0 sub_169D0 size=1210 module=Pc.cpp
+   STR 08C670 '[pc], completed add, pcdbid:0x%I64x, pcname:%s, achievement-id:%d, achievement-step:%d, alias:%s, score-old:%d, score-new:%d'
+   STR 08C010 'Pc.cpp'
+   STR 08C770 '[pc], completed step update, pcdbid:0x%I64x, pcname:%s, achievement-id:%d, achievement-step-old:%d, achievement-step-new:%d, old-alias:%s, new-alias:%s, score-old:%d, score-new:%d'
+   STR 08C8D8 'hsqqqhhhc'
+   STR 079480 'AchievementSessionHandler.cpp'
+   CALL sub_0C0B0
+   CALL sub_05E50
+   CALL LogWrite
+   CALL sub_15E40
+   CALL sub_25D60
+   CALL RefCnt_Release
+   DATA ['0xb77a8', '0xb77c8']
+=== 16E90 sub_16E90 size=407 module=Pc.cpp
+   CALL sub_16780
+   CALL sub_06090
+=== 17030 sub_17030 size=226 module=Pc.cpp
+   STR 08C8E8 'hEqqhhh'
+   STR 08C8F0 '[pc], SendCompleteTakeRewardFail, pcName:%s, pcId:0x%I64x, pcDbId:0x%I64x, achievementId:%d, rewardStep:%d, job:%d, escrowId:0x%I64x, reason:%d, '
+   STR 08C010 'Pc.cpp'
+   CALL sub_0BFF0
+   CALL LogWrite
+   DATA ['0xb77a8']
+=== 1AE50 sub_1AE50 size=480 module=ProcessAchievementItemEvent.cpp
+   STR 08D050 '[achievement-event], AchievementGrowthItemEvent; invalid seed item before key, pcdbid:0x%I64x, cluster-id:%d, seed-item-before-key:0x%I64x'
+   STR 08D170 'ProcessAchievementItemEvent.cpp'
+   STR 08D1B0 '[achievement-event], AchievementGrowthItemEvent; invalid seed item after key, pcdbid:0x%I64x, cluster-id:%d, seed-item-after-key:0x%I64x'
+   STR 08D2D0 '[achievement-event], AchievementGrowthItemEvent; invalid feed item key, pcdbid:0x%I64x, cluster-id:%d, feed-item-key:0x%I64x'
+   CALL LogWrite
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1B030 sub_1B030 size=383 module=ProcessAchievementItemEvent.cpp
+   STR 08D3D0 '[achievement-event], AchievementAwakeningItemEvent; invalid seed item before key, pcdbid:0x%I64x, cluster-id:%d, seed-item-before-key:0x%I64x'
+   STR 08D170 'ProcessAchievementItemEvent.cpp'
+   STR 08D4F0 '[achievement-event], AchievementAwakeningItemEvent; invalid seed item after key, pcdbid:0x%I64x, cluster-id:%d, seed-item-after-key:0x%I64x'
+   CALL LogWrite
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1B1B0 sub_1B1B0 size=394 module=ProcessAchievementItemEvent.cpp
+   STR 08D610 '[achievement-event], AchievementAttachEquipGemPieceEvent; invalid primary item key, pcdbid:0x%I64x, cluster-id:%d, primary-item-key:0x%I64x'
+   STR 08D170 'ProcessAchievementItemEvent.cpp'
+   STR 08D730 '[achievement-event], AchievementAttachEquipGemPieceEvent; invalid secondary item key, pcdbid:0x%I64x, cluster-id:%d, secondary-item-key:0x%I64x'
+   CALL LogWrite
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1B340 sub_1B340 size=904 module=ProcessAchievementItemEvent.cpp
+   STR 08D850 '[achievement-event], AchievementDecomposeItemEvent; invalid decompose item key, pcdbid:0x%I64x, cluster-id:%d, decompose-item-key:0x%I64x'
+   STR 08D170 'ProcessAchievementItemEvent.cpp'
+   CALL LogWrite
+   CALL sub_15B20
+   CALL sub_160E0
+   DATA ['0xb77c8']
+=== 1B6D0 sub_1B6D0 size=615 module=ProcessAchievementItemEvent.cpp
+   STR 08D970 '[achievement-event], AchievementAttachGemToWeaponEvent; invalid weapon item key, pcdbid:0x%I64x, cluster-id:%d, weapon-item-key:0x%I64x'
+   STR 08D170 'ProcessAchievementItemEvent.cpp'
+   STR 08DA80 '[achievement-event], AchievementAttachGemToWeaponEvent; invalid gem item key (invalid key), pcdbid:0x%I64x, cluster-id:%d, gem-item-key:0x%I64x'
+   STR 08DBA0 '[achievement-event], AchievementAttachGemToWeaponEvent; invalid gem item key (not weapon gem), pcdbid:0x%I64x, cluster-id:%d, gem-item-key:0x%I64x'
+   CALL LogWrite
+   CALL sub_15B20
+   CALL sub_160E0
+   DATA ['0xb77c8']
+=== 1B940 sub_1B940 size=954 module=ProcessAchievementItemEvent.cpp
+   STR 08DCD0 '[achievement-event], AchievementTransformItemEvent; invalid transformed item key, pcdbid:0x%I64x, cluster-id:%d, result-01:0x%I64x'
+   STR 08D170 'ProcessAchievementItemEvent.cpp'
+   STR 08DDE0 '[achievement-event], AchievementTransformItemEvent; invalid transform result, pcdbid:0x%I64x, cluster-id:%d, result:%d'
+   CALL LogWrite
+   CALL sub_15B20
+   CALL __security_check_cookie
+   DATA ['0xa41c0', '0xb77c8']
+=== 1BD00 sub_1BD00 size=235 module=ProcessAchievementItemEvent.cpp
+   STR 08DED0 '[achievement-event], AchievementZeroDurabilityEvent; invalid item key, pcdbid:0x%I64x, cluster-id:%d, item-key:0x%I64x'
+   STR 08D170 'ProcessAchievementItemEvent.cpp'
+   CALL LogWrite
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1BDF0 sub_1BDF0 size=235 module=ProcessAchievementItemEvent.cpp
+   STR 08DFC0 '[achievement-event], AchievementRepairItemEvent; invalid item key, pcdbid:0x%I64x, cluster-id:%d, item-key:0x%I64x'
+   STR 08D170 'ProcessAchievementItemEvent.cpp'
+   CALL LogWrite
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1BEF0 sub_1BEF0 size=188 module=ProcessAchievementItemEvent.cpp
+   STR 0CF880 '\uffff\uffff\uffff\uffff\uffff\uffff'
+   IMP ['KERNEL32.dll!InitializeCriticalSection']
+   DATA ['0x8e110', '0xcf710', '0xcf718', '0xcf738', '0xcf728', '0xcf720', '0xcf730', '0xcf8a8', '0xcf8b0', '0xcf8b8', '0xcf740', '0xcf766', '0xcf76e', '0xcf748', '0xcf750', '0xcf758', '0xcf764', '0xcf760', '0xcf776', '0xcf7f8', '0xcf87c']
+=== 1BFB0 sub_1BFB0 size=70 module=ProcessAchievementItemEvent.cpp
+   CALL sub_1C180
+   IMP ['KERNEL32.dll!DeleteCriticalSection']
+   DATA ['0x8e110', '0x78ea0']
+=== 1C000 sub_1C000 size=382 module=ProcessAchievementItemEvent.cpp
+   STR 074918 'ACHIEVEMENTD'
+   STR 0CF778 'ACHIEVEMENTD'
+   STR 0CF7FA '0.0.210.567'
+   CALL sub_21DA0
+   CALL sub_1C2A0
+   CALL sub_265F0
+   IMP ['MSVCR100.dll!wcsncpy', 'WS2_32.dll!WSAStringToAddressW', 'KERNEL32.dll!CreateEventW', 'WS2_32.dll!connect', 'WS2_32.dll!WSAGetLastError']
+   DATA ['0xcf776', '0xcf790', '0xcf766', '0xcf710', '0xcf76e', '0xcf7f8', '0xcf87c', '0xcf760', '0xcf750', '0xcf740', '0xb7990', '0xcf758', '0xcf764']

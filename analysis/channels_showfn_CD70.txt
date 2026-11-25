@@ -1,0 +1,39 @@
+﻿; (unnamed)  sub_0CD70  module=PacketUtil.cpp  (ends before sub_0CE20)
+  0CD70   push     rdi                                           
+  0CD72   sub      rsp, 0x20                                     
+  0CD76   mov      rcx, rdx                                      
+  0CD79   call     0x127f0                                          ; sub_127F0
+  0CD7E   mov      rdi, rax                                      
+  0CD81   test     rax, rax                                      
+  0CD84   je       0xce0c                                        
+  0CD8A   mov      rcx, qword ptr [rip + 0xaaa17]                   ; data_000B77A8 = 14087056
+  0CD91   mov      rdx, rax                                      
+  0CD94   mov      qword ptr [rsp + 0x38], rsi                   
+  0CD99   mov      rcx, qword ptr [rcx + 0x740]                  
+  0CDA0   call     0x8aa0                                           ; sub_08AA0
+  0CDA5   mov      r11, qword ptr [rip + 0xaa9fc]                   ; data_000B77A8 = 14087056
+  0CDAC   mov      rsi, qword ptr [r11 + 0x738]                  
+  0CDB3   cmp      byte ptr [rsi + 0x28], 0                      
+  0CDB7   je       0xcdf2                                        
+  0CDB9   lea      rcx, [rsi + 0x30]                             
+  0CDBD   mov      qword ptr [rsp + 0x30], rbx                   
+  0CDC2   call     qword ptr [rip + 0x454b8]                        ; __imp_KERNEL32.dll!EnterCriticalSection
+  0CDC8   lea      rcx, [rsi + 0x58]                             
+  0CDCC   mov      rdx, rdi                                      
+  0CDCF   call     0x67a0                                           ; sub_067A0
+  0CDD4   lea      rcx, [rsi + 0x30]                             
+  0CDD8   call     qword ptr [rip + 0x454b2]                        ; __imp_KERNEL32.dll!LeaveCriticalSection
+  0CDDE   mov      rcx, qword ptr [rsi + 0x78]                   
+  0CDE2   mov      rbx, qword ptr [rsp + 0x30]                   
+  0CDE7   test     rcx, rcx                                      
+  0CDEA   je       0xcdf2                                        
+  0CDEC   call     qword ptr [rip + 0x454ae]                        ; __imp_KERNEL32.dll!SetEvent
+  0CDF2   lea      rdx, [rip + 0x6c687]                             ; L"AchievementSessionHandler.cpp"
+  0CDF9   mov      r8d, 0x2ca                                    
+  0CDFF   mov      rcx, rdi                                      
+  0CE02   call     0x14c0                                           ; RefCnt_Release
+  0CE07   mov      rsi, qword ptr [rsp + 0x38]                   
+  0CE0C   mov      al, 1                                         
+  0CE0E   add      rsp, 0x20                                     
+  0CE12   pop      rdi                                           
+  0CE13   ret                                                    

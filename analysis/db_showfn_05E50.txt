@@ -1,0 +1,53 @@
+﻿; (unnamed)  sub_05E50  module=AchievementDB.cpp  (ends before sub_05F10)
+  05E50   mov      qword ptr [rsp + 8], rbx                      
+  05E55   push     rdi                                           
+  05E56   sub      rsp, 0x20                                     
+  05E5A   mov      rbx, rcx                                      
+  05E5D   mov      rcx, qword ptr [rcx + 8]                      
+  05E61   mov      rdi, rdx                                      
+  05E64   cmp      rdx, rcx                                      
+  05E67   jae      0x5ec7                                        
+  05E69   mov      rax, qword ptr [rbx]                          
+  05E6C   cmp      rax, rdx                                      
+  05E6F   ja       0x5ec7                                        
+  05E71   sub      rdi, rax                                      
+  05E74   movabs   rax, 0x2aaaaaaaaaaaaaab                       
+  05E7E   imul     rdi                                           
+  05E81   mov      rdi, rdx                                      
+  05E84   sar      rdi, 2                                        
+  05E88   mov      rax, rdi                                      
+  05E8B   shr      rax, 0x3f                                     
+  05E8F   add      rdi, rax                                      
+  05E92   cmp      rcx, qword ptr [rbx + 0x10]                   
+  05E96   jne      0x5ea0                                        
+  05E98   mov      rcx, rbx                                      
+  05E9B   call     0x5fd0                                           ; sub_05FD0
+  05EA0   mov      rcx, qword ptr [rbx + 8]                      
+  05EA4   mov      r8, qword ptr [rbx]                           
+  05EA7   lea      rdx, [rdi + rdi*2]                            
+  05EAB   test     rcx, rcx                                      
+  05EAE   je       0x5ef4                                        
+  05EB0   mov      rax, qword ptr [r8 + rdx*8]                   
+  05EB4   mov      qword ptr [rcx], rax                          
+  05EB7   mov      rax, qword ptr [r8 + rdx*8 + 8]               
+  05EBC   mov      qword ptr [rcx + 8], rax                      
+  05EC0   mov      rax, qword ptr [r8 + rdx*8 + 0x10]            
+  05EC5   jmp      0x5ef0                                        
+  05EC7   cmp      rcx, qword ptr [rbx + 0x10]                   
+  05ECB   jne      0x5ed5                                        
+  05ECD   mov      rcx, rbx                                      
+  05ED0   call     0x5fd0                                           ; sub_05FD0
+  05ED5   mov      rcx, qword ptr [rbx + 8]                      
+  05ED9   test     rcx, rcx                                      
+  05EDC   je       0x5ef4                                        
+  05EDE   mov      rax, qword ptr [rdi]                          
+  05EE1   mov      qword ptr [rcx], rax                          
+  05EE4   mov      rax, qword ptr [rdi + 8]                      
+  05EE8   mov      qword ptr [rcx + 8], rax                      
+  05EEC   mov      rax, qword ptr [rdi + 0x10]                   
+  05EF0   mov      qword ptr [rcx + 0x10], rax                   
+  05EF4   add      qword ptr [rbx + 8], 0x18                     
+  05EF9   mov      rbx, qword ptr [rsp + 0x30]                   
+  05EFE   add      rsp, 0x20                                     
+  05F02   pop      rdi                                           
+  05F03   ret                                                    

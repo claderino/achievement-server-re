@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1454" broadcast-category="field" category="epic" completed-list="y" id="1454" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_WC_BackDoHa_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1454_1" type="talk"/>
+        <case object="zone:Zone_ChunMyungJiWii_p2" party-broadcast="n" progress-mission="y" quest-decision="qd_1454_2" type="enter-zone"/>
+        <case object="npc:CE_WC_CrocodileSharkTribeAElder_0006" party-broadcast="n" type="approach"/>
+        <case object="zone:zone_chunmyungjiwii_lobby" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1454_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1454_9" zone-1="Zone_ChunMyungJiWii_p2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:MH_WC_DoDanHa_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_WC_BackDoHa_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1454_1" type="talk"/>
+        <case object="zone:zone_chunmyungjiwii_lobby" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1454_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_1454_3" zone-1="Zone_ChunMyungJiWii_p2">
+      <mission id="3" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:MH_WC_DoCheonPung_0002" party-broadcast="n" progress-mission="y" type="approach"/>
+        <case object="npc:CH_WC_BackDoHa_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1454_1" type="talk"/>
+        <case object="zone:zone_chunmyungjiwii_lobby" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1454_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_WC_DoCheonPung_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1454_11" type="talk"/>
+        <case object="npc:CH_WC_GunMaYeom_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_GunMaHye_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeongHaDo_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YeHaRang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JinSoA_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_DangYeoWeol_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_SoYangSang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_DoDanHa_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_GoBong_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuCheon_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_Jwajanggun_0001" party-broadcast="n" type="approach"/>
+        <case object="zone:Zone_Dun_ChunMyungJiWii_S" party-broadcast="n" progress-mission="y" quest-decision="qd_1454_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" retired="y">
+      <mission id="5" required-register-value="1">
+        <case object="zone:Zone_Dun_ChunMyungJiWii_S" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+        <case object="npc:CH_WC_GunMaYeom_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_GunMaHye_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeongHaDo_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YeHaRang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JinSoA_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_DangYeoWeol_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_SoYangSang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_DoDanHa_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_GoBong_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuCheon_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_Jwajanggun_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_DoCheonPung_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1454_5" zone-1="Zone_Dun_ChunMyungJiWii_S">
+      <mission id="6" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object2="npc:ME_CT_JinSeoYeonM_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:CH_WC_GunMaYeom_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_GunMaHye_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeongHaDo_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YeHaRang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JinSoA_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_DangYeoWeol_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_SoYangSang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_DoDanHa_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_GoBong_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuCheon_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_Jwajanggun_0001" party-broadcast="n" type="approach"/>
+        <case object2="npc:ME_WC_JinSeoYeonM_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1454_12" type="killed"/>
+        <case object="npc:CH_WC_DoCheonPung_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1454_11" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" retired="y">
+      <mission id="7" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="zone:Zone_ChunMyungJiWii_lobby" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1" reset-teleport-recycle-time="n">
+        <case party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1454_6" zone-1="StartZone_Ending">
+      <mission id="9" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="zone:StartZone_Ending" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10" quest-decision="qd_1454_8" zone-1="StartZone_Ending">
+      <mission id="10" required-register-value="1" reward-1="1454_final_set1">
+        <case object="npc:CH_CT_JinYoung_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:StartZone_Ending" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1454_7" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1455"/>
+    </completion>
+    <transit id="1" zone="Zone_Teasang_Room_D">
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_YoungRinCHN">
+      <destination mission-step-id="1" zone-index="4"/>
+      <destination mission-step-id="2" zone-index="4"/>
+      <destination mission-step-id="3" zone-index="4"/>
+    </transit>
+    <transit id="3" zone="Zone_Gunre2_Dark">
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+    </transit>
+    <transit id="4" zone="Zone_ChunMyungJiWii">
+      <destination mission-step-id="1" zone-index="2"/>
+      <destination mission-step-id="2" zone-index="2"/>
+      <destination mission-step-id="3" zone-index="2"/>
+    </transit>
+    <transit id="5" zone="StartZone_Default">
+      <destination mission-step-id="1" zone-index="9"/>
+      <destination mission-step-id="2" zone-index="9"/>
+      <destination mission-step-id="3" zone-index="9"/>
+      <destination mission-step-id="4" zone-index="9"/>
+      <destination mission-step-id="5" zone-index="9"/>
+      <destination mission-step-id="6" zone-index="9"/>
+      <destination mission-step-id="7" zone-index="9"/>
+      <destination mission-step-id="8" zone-index="9"/>
+      <destination mission-step-id="9" zone-index="2"/>
+      <destination mission-step-id="10" zone-index="2"/>
+    </transit>
+    <transit id="6" zone="Zone_ChunMyungJiWii">
+      <destination mission-step-id="4" zone-index="3"/>
+      <destination mission-step-id="5" zone-index="3"/>
+      <destination mission-step-id="6" zone-index="3"/>
+      <destination mission-step-id="7" zone-index="3"/>
+      <destination mission-step-id="8" zone-index="3"/>
+      <destination mission-step-id="9" zone-index="3"/>
+      <destination mission-step-id="10" zone-index="3"/>
+    </transit>
+    <transit id="7" zone="Zone_ChunMyungJiWii">
+      <complete zone-index="3"/>
+    </transit>
+  </quest>
+</table>

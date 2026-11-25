@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_222" broadcast-category="field" category="epic" completed-list="y" district-1="startzone" id="222" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition level="1"/>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:startzone_renew_all" progress-mission="reaction-only" quest-decision="qd_222_m1_exc" type="enter-zone"/>
+        <case object="npc:CH_JinYoung_0001" party-broadcast="n" progress-mission="y" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="2" retired="y">
+      <mission id="2" required-register-value="1">
+        <case drop-gadget="y" gadget-required="empty" object2="zoneenv2:e_onoff_stfirewood_re_01" progress-mission="y" type="manipulate"/>
+        <case object="zone:startzone_renew_all" progress-mission="reaction-only" quest-decision="qd_222_m1_exc" type="enter-zone"/>
+        <case object="npc:ch_gilhong_0003" type="talk"/>
+        <case object="npc:ch_jinyoung_0001" type="talk"/>
+        <case object="npc:ch_hwajoong_0002" type="talk"/>
+        <case object="npc:ch_yungmook_0001" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="3" retired="y">
+      <mission id="3" required-register-value="1">
+        <case drop-gadget="y" gadget-required="empty" object2="zoneenv2:e_onoff_stfirewood_re_01" progress-mission="reaction-only" type="manipulate"/>
+        <case object="zone:startzone_renew_all" progress-mission="reaction-only" quest-decision="qd_222_m1_exc" type="enter-zone"/>
+        <case object="npc:ch_hwajoong_0002" type="talk"/>
+        <case object="npc:ch_jinyoung_0001" type="talk"/>
+        <case object="npc:ch_gilhong_0003" type="talk"/>
+        <case object="npc:ch_yungmook_0001" type="approach"/>
+        <case gadget="q_firewoodc" gadget-required="carry-and-remove" object2="zoneenv2:e_onoff_stfire_re_01" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_jinyoung_0001" progress-mission="y" quest-decision="qd_222_m4_1" type="talk"/>
+        <case object="zone:startzone_renew_all" progress-mission="reaction-only" quest-decision="qd_222_m1_exc" type="enter-zone"/>
+        <case object="npc:ch_yungmook_0001" type="approach"/>
+        <case object="npc:ch_gilhong_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_223"/>
+    </completion>
+  </quest>
+</table>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_791" broadcast-category="field" category="normal" id="791" max-repeat="1" retired="y" save-type="all">
+  </quest>
+  <!--<acquisition level="44" preceding-quest-check="and" preceding-quest-1="q_sub_703"><case party-broadcast="n" type="talk" object="npc:CH_CT_JeGukGun_0189" acquire-quest="y" /></acquisition><mission-step id="1"><mission id="1" required-register-value="10"><case party-broadcast="y" type="killed" progress-mission="y" object2="npc:ME_CT_Uryong_0003" /></mission></mission-step><mission-step id="2"><mission required-register-value="1" id="2" reward-1="791_final_set1"><case party-broadcast="n" type="talk" object="npc:CH_CT_JeGukGun_0189" progress-mission="y" /></mission></mission-step>-->
+</table>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_821" broadcast-category="field" category="normal" id="821" max-repeat="1" save-type="all">
+    <acquisition level="45" preceding-quest-1="q_sub_825" preceding-quest-2="q_sub_825" preceding-quest-check="and" preceding-quest-mission-step-1="1">
+      <case acquire-quest="y" object="npc:CE_CT_SaOhJang_0006" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1" rollback="none" time-limit-type="none">
+      <mission id="1" required-register-value="1">
+        <case object="zone:zone_borderbar" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_821_1" type="enter-zone"/>
+        <case object="npc:CH_CT_Monk_0026" party-broadcast="n" progress-mission="y" quest-decision="qd_821_6" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_821_2" rollback="leave-zone" time-limit="60" time-limit-type="until" zone-1="zone_BorderBar">
+      <mission id="2" required-register-value="50">
+        <case drop-gadget="y" gadget-required="empty" object="npc:CE_CT_PigKing_0005" party-broadcast="n" progress-mission="reaction-only" type="npc-manipulate"/>
+        <case object2="npc:ME_CT_PestSmall_0021" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_821_3" zone-1="zone_BorderBar"/>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="821_final_set1">
+        <case object="npc:CH_CT_Monk_0026" party-broadcast="n" progress-mission="y" quest-decision="qd_821_4" type="talk"/>
+        <case object="zone:zone_borderbar" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_821_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

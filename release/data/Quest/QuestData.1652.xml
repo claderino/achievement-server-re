@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1652" category="epic" completed-list="y" id="1652" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:zone_SuchunVillage_Epic8_2" party-broadcast="n" progress-mission="y" quest-decision="qd_1652_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" rollback="none">
+      <mission id="2" required-register-value="1">
+        <case object2="zoneenv2:6538_foot_4" party-broadcast="n" progress-mission="y" quest-decision="qd_1652_1" type="env-entered"/>
+        <case object="zone:zone_suchunvillage_epic8_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1652_50" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" rollback="none">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_sb_jisoo_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1652_2" type="talk"/>
+        <case object="zone:zone_suchunvillage_epic8_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1652_51" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" rollback="leave-zone">
+      <mission id="4" required-register-value="10">
+        <case object2="npc:me_sb_demonshadow_0035" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_demonshadow_0034" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_demonshadow_0033" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_demonshadow_0032" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_demonshadow_0027" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_demonshadow_0025" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_demonshadow_0013" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="zone_SuchunVillage_Epic8_2"/>
+    </mission-step>
+    <mission-step id="5" rollback="none">
+      <mission id="5" required-register-value="1">
+        <case convoy="epic_1652_con_1" object="npc:ch_sb_jeyeon_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_suchunvillage_epic8_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1652_52" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" rollback="leave-zone">
+      <mission id="6" required-register-value="1">
+        <case convoy="epic_1652_con_1" object="zone:zone_SuchunVillage_Epic8_2" party-broadcast="n" progress-mission="y" type="convoy-arrived"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_1652_3" rollback-step-id="5" zone-1="zone_SuchunVillage_Epic8_2">
+        <case convoy="epic_1652_con_1" object="npc:ch_sb_jeyeon_0001" party-broadcast="n" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="7" rollback="none">
+      <mission id="7" required-register-value="1">
+        <case object="npc:ch_sb_yeojin_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1652_4" type="talk"/>
+        <case object="zone:zone_suchunvillage_epic8_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1652_53" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" rollback="none">
+      <mission id="8" required-register-value="1">
+        <case object="npc:ch_sb_jisoo_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1652_6" type="talk"/>
+        <case object="zone:zone_suchunvillage_epic8_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1652_54" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" rollback="none">
+      <mission id="9" required-register-value="1">
+        <case object="zone:zone_SuchunDoctor_Epic8_1" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10" rollback="none">
+      <mission id="10" required-register-value="1">
+        <case object="npc:ch_sb_buna_0020" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11" rollback="none">
+      <mission id="11" required-register-value="1">
+        <case object="zone:zone_suchuntemple_epic8_2" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12" rollback="none">
+      <mission id="12" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1652_final_set1">
+        <case object="npc:ch_sb_jisoo_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1653"/>
+    </completion>
+    <transit id="1" zone="zone_SuchunVillage">
+      <destination mission-step-id="12" zone-index="3"/>
+      <destination mission-step-id="11" zone-index="3"/>
+      <destination mission-step-id="10" zone-index="3"/>
+      <destination mission-step-id="9" zone-index="3"/>
+      <destination mission-step-id="8" zone-index="2"/>
+      <destination mission-step-id="7" zone-index="2"/>
+      <destination mission-step-id="6" zone-index="2"/>
+      <destination mission-step-id="5" zone-index="2"/>
+      <destination mission-step-id="4" zone-index="2"/>
+      <destination mission-step-id="3" zone-index="2"/>
+      <destination mission-step-id="2" zone-index="2"/>
+      <destination mission-step-id="1" zone-index="2"/>
+    </transit>
+    <transit id="2" zone="zone_SuchunTemple_D">
+      <destination mission-step-id="12" zone-index="2"/>
+      <destination mission-step-id="11" zone-index="2"/>
+    </transit>
+    <transit id="3" zone="zone_SuchunDoctor_D">
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+    </transit>
+    <transit id="4" zone="zone_chunguntree_d">
+      <destination mission-step-id="12" zone-index="6"/>
+      <destination mission-step-id="11" zone-index="6"/>
+      <destination mission-step-id="10" zone-index="6"/>
+      <destination mission-step-id="9" zone-index="6"/>
+      <destination mission-step-id="8" zone-index="6"/>
+      <destination mission-step-id="7" zone-index="6"/>
+      <destination mission-step-id="6" zone-index="6"/>
+      <destination mission-step-id="5" zone-index="6"/>
+      <destination mission-step-id="4" zone-index="6"/>
+      <destination mission-step-id="3" zone-index="6"/>
+      <destination mission-step-id="2" zone-index="6"/>
+      <destination mission-step-id="1" zone-index="6"/>
+    </transit>
+  </quest>
+</table>

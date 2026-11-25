@@ -1,0 +1,78 @@
+﻿; (unnamed)  sub_17EF0  module=AchievementSessionHandler.cpp  (ends before sub_18030)
+  17EF0   push     rbx                                           
+  17EF2   sub      rsp, 0x20                                     
+  17EF6   mov      rbx, rcx                                      
+  17EF9   mov      rcx, qword ptr [rcx + 0x40]                   
+  17EFD   call     0x5bc0                                           ; sub_05BC0
+  17F02   test     al, al                                        
+  17F04   je       0x17fc4                                       
+  17F0A   mov      rcx, qword ptr [rbx + 0x88]                   
+  17F11   mov      r8, qword ptr [rbx + 0x90]                    
+  17F18   cmp      rcx, r8                                       
+  17F1B   je       0x17f5b                                       
+  17F1D   mov      rdx, r8                                       
+  17F20   cmp      r8, r8                                        
+  17F23   je       0x17f54                                       
+  17F25   nop      word ptr [rax + rax]                          
+  17F30   mov      rax, qword ptr [rdx]                          
+  17F33   add      rdx, 0x18                                     
+  17F37   add      rcx, 0x18                                     
+  17F3B   mov      qword ptr [rcx - 0x18], rax                   
+  17F3F   mov      rax, qword ptr [rdx - 0x10]                   
+  17F43   mov      qword ptr [rcx - 0x10], rax                   
+  17F47   mov      rax, qword ptr [rdx - 8]                      
+  17F4B   mov      qword ptr [rcx - 8], rax                      
+  17F4F   cmp      rdx, r8                                       
+  17F52   jne      0x17f30                                       
+  17F54   mov      qword ptr [rbx + 0x90], rcx                   
+  17F5B   mov      rcx, qword ptr [rbx + 0xa8]                   
+  17F62   mov      r8, qword ptr [rbx + 0xb0]                    
+  17F69   cmp      rcx, r8                                       
+  17F6C   je       0x17fb3                                       
+  17F6E   mov      rdx, r8                                       
+  17F71   cmp      r8, r8                                        
+  17F74   je       0x17fac                                       
+  17F76   nop      word ptr [rax + rax]                          
+  17F80   mov      rax, qword ptr [rdx]                          
+  17F83   add      rdx, 0x20                                     
+  17F87   add      rcx, 0x20                                     
+  17F8B   mov      qword ptr [rcx - 0x20], rax                   
+  17F8F   mov      rax, qword ptr [rdx - 0x18]                   
+  17F93   mov      qword ptr [rcx - 0x18], rax                   
+  17F97   mov      rax, qword ptr [rdx - 0x10]                   
+  17F9B   mov      qword ptr [rcx - 0x10], rax                   
+  17F9F   mov      rax, qword ptr [rdx - 8]                      
+  17FA3   mov      qword ptr [rcx - 8], rax                      
+  17FA7   cmp      rdx, r8                                       
+  17FAA   jne      0x17f80                                       
+  17FAC   mov      qword ptr [rbx + 0xb0], rcx                   
+  17FB3   mov      byte ptr [rbx + 0xcf], 0                      
+  17FBA   mov      dword ptr [rbx + 0xc8], 0                     
+  17FC4   mov      rcx, qword ptr [rbx + 0x40]                   
+  17FC8   call     0x5930                                           ; sub_05930
+  17FCD   test     al, al                                        
+  17FCF   je       0x1801f                                       
+  17FD1   mov      rcx, qword ptr [rbx + 0x68]                   
+  17FD5   mov      r8, qword ptr [rbx + 0x70]                    
+  17FD9   cmp      rcx, r8                                       
+  17FDC   je       0x18018                                       
+  17FDE   mov      rdx, r8                                       
+  17FE1   cmp      r8, r8                                        
+  17FE4   je       0x18014                                       
+  17FE6   nop      word ptr [rax + rax]                          
+  17FF0   mov      rax, qword ptr [rdx]                          
+  17FF3   add      rdx, 0x18                                     
+  17FF7   add      rcx, 0x18                                     
+  17FFB   mov      qword ptr [rcx - 0x18], rax                   
+  17FFF   mov      rax, qword ptr [rdx - 0x10]                   
+  18003   mov      qword ptr [rcx - 0x10], rax                   
+  18007   mov      rax, qword ptr [rdx - 8]                      
+  1800B   mov      qword ptr [rcx - 8], rax                      
+  1800F   cmp      rdx, r8                                       
+  18012   jne      0x17ff0                                       
+  18014   mov      qword ptr [rbx + 0x70], rcx                   
+  18018   mov      byte ptr [rbx + 0xce], 0                      
+  1801F   mov      rcx, rbx                                      
+  18022   add      rsp, 0x20                                     
+  18026   pop      rbx                                           
+  18027   jmp      0x17120                                          ; sub_17120

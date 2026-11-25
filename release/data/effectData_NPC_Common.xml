@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="achievement" type="effect" version="0.237">
+	<record alias="Effect_NPC_Common_Inhalation_Link" id="58001000" type="link"/>
+	<record alias="Effect_NPC_Common_DispelAttribute_ActionBlock" id="58001001" type="dispel-attribute"/>
+	<record alias="Effect_NPC_Common_Knockback_Boss" id="58001002" type="knockback"/>
+	<record alias="Effect_NPC_Common_Knockback_Boss_End_Show" id="58001003" type="down"/>
+	<record alias="Effect_NPC_Common_Extend_Down" id="58001004" type="extend-effect"/>
+	<record alias="Effect_NPC_Common_Dispel_Frostbite" id="58001005" type="dispel-type"/>
+</table>

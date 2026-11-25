@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_916" category="epic" completed-list="y" district-1="suwal" id="916" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ce_crocodilesharktribebleader_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ce_crocodilesharktribeaelder_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:ce_crocodilesharktribeaelder_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:ce_crocodilesharktribeaelder_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:ce_crocodilesharktribeaelder_0008" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="8">
+        <case object2="npc:me_spider_0007" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_Spider_0021" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:ce_crocodilesharktribeaelder_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:ce_crocodilesharktribeaelder_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:ce_crocodilesharktribebleader_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ce_crocodilesharktribebleader_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ce_crocodilesharktribeaelder_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:ce_crocodilesharktribeaelder_0006" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case convoy="epic_916_con" object="npc:ce_crocodilesharktribebleader_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_mangjagul" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_916_1" type="enter-zone"/>
+        <case object="npc:ce_crocodilesharktribeaelder_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:ce_crocodilesharktribeaelder_0006" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" rollback="leave-zone">
+      <mission id="5" required-register-value="1">
+        <case convoy="epic_916_con" object="zone:zone_mangjagul" party-broadcast="n" progress-mission="y" type="convoy-arrived"/>
+        <case object2="zoneenv2:4590_foot_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_916_3" type="env-entered"/>
+        <case object2="zoneenv2:4590_foot_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_916_4" type="env-entered"/>
+        <case object2="zoneenv2:4590_foot_3" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_916_5" type="env-entered"/>
+      </mission>
+      <mission-step-fail rollback-step-id="4" zone-1="zone_mangjagul">
+        <case convoy="epic_916_con" object="zone:zone_mangjagul" party-broadcast="n" progress-mission="reaction-only" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:ch_leeseunghui_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_916_7" type="talk"/>
+        <case object="zone:zone_mangjagul" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_916_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" rollback="leave-zone">
+      <mission id="7" required-register-value="1">
+        <case idx="3" object="npc:ce_skullcaptain_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_916_9" type="npc-bleeding-occured"/>
+        <case object2="zoneenv2:4590_foot_5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_916_8" type="env-entered"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="zone_mangjagul"/>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case object="npc:ch_skullcaptain_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_916_11" type="talk"/>
+        <case object="zone:zone_mangjagul" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_916_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" rollback="leave-zone">
+      <mission id="9" required-register-value="1">
+        <case idx="2" object="npc:me_zombiebunguk_0009" party-broadcast="n" progress-mission="y" quest-decision="qd_916_12" type="npc-bleeding-occured"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8" zone-1="zone_mangjagul"/>
+    </mission-step>
+    <mission-step id="10" rollback="leave-zone">
+      <mission id="10" required-register-value="1">
+        <case object="npc:ch_skullcaptain_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_916_13" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8" zone-1="zone_mangjagul"/>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case object="npc:ce_crocodilesharktribeaelder_0007" party-broadcast="n" progress-mission="y" quest-decision="qd_916_15" type="talk"/>
+        <case object="zone:zone_mangjagul" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_916_14" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1" reward-1="916_final_set1">
+        <case object="npc:ch_doyunggun_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:mh_doyunggoon_0008" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:mh_doyunggoon_0007" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_917"/>
+    </completion>
+    <transit id="1" zone="zone_guidosi">
+      <destination mission-step-id="12" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

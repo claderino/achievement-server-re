@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_25146" broadcast-category="sextet" category="dungeon" dungeon="Dungeon_Bongin_NaRyuSeongJi" id="25146" max-repeat="1" progress-difficulty-type-2="n" progress-difficulty-type-3="n" reset-type="none" save-type="nothing">
+    <acquisition level="50" preceding-quest-1="q_epic_1519" preceding-quest-check="and">
+      <case acquire-quest="y" object2="zoneenv2:6400_portal_6200 " party-broadcast="n" type="enter-portal"/>
+      <case acquire-quest="y" object2="zoneenv2:937_Portal_6200" party-broadcast="n" type="enter-portal"/>
+      <case acquire-quest="y" object2="zoneenv2:6110_portal_chaeunhang_6200" party-broadcast="n" type="enter-portal"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:ME_WB_AncientAdamantineMan_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="npc:ME_WB_AncientMechDragon_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:ME_WB_RuneMechaKingAsura_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_Bongin_NaRyuSeongJi_D1">
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_Bongin_NaRyuSeongJi_D2">
+      <destination mission-step-id="2" zone-index="1"/>
+    </transit>
+    <transit id="3" zone="zone_Bongin_NaRyuSeongJi_D3">
+      <destination mission-step-id="3" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

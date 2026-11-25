@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_274" broadcast-category="field" category="epic" completed-list="n" id="274" max-repeat="1" retired="y" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:zone_SecretGarden_Epic" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_274_1" zone-1="zone_SecretGarden_Epic">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_CT_GunMaHye_0001" party-broadcast="n" progress-mission="reaction-only" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" rollback="none">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_CT_JeongHaDo_0006" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object2="npc:CH_CT_JeongHaDo_0015" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:zone_BaekRimSa_Byul1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_274_9" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_275"/>
+    </completion>
+    <transit id="1" zone="zone_SecretGarden_Party">
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+    </transit>
+    <mission-step id="8" rollback="none">
+      <mission id="8" required-register-value="1" reward-1="274_final_set1">
+        <case object="npc:CH_CT_HyunDam_0007" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_BaekRimSa_Byul1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_274_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" rollback="leave-zone" zone-1="zone_SecretGarden_Epic">
+      <mission id="3" required-register-value="1"/>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="zone:zone_BaekRimSa_Byul1" party-broadcast="n" progress-mission="y" quest-decision="qd_274_6" type="enter-zone"/>
+        <case object2="zoneenv2:e_chest_5256_stonelantern_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_Button_5256_Yongmak_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CH_CT_JeongHaDo_0005" party-broadcast="n" progress-mission="y" quest-decision="qd_274_5" type="talk"/>
+        <case object="npc:CH_CT_JeongHaDo_0015" party-broadcast="n" progress-mission="y" quest-decision="qd_274_5" type="talk"/>
+        <case object="zone:zone_BaekRimSa_Byul1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_274_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CH_CT_PungEmpire_0038" party-broadcast="n" progress-mission="y" quest-decision="qd_274_7" type="talk"/>
+        <case object="zone:zone_BaekRimSa_Byul1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_274_8" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

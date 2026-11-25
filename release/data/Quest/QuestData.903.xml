@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_903" category="epic" completed-list="y" district-1="suwal" id="903" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case convoy="epic_903_con" object="npc:ch_yeonglin_0085" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_ysmine" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_903_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_903_41" rollback="leave-zone" zone-1="zone_ysmine">
+      <mission id="2" required-register-value="1">
+        <case convoy="epic_903_con" object="zone:zone_ysmine" party-broadcast="n" progress-mission="y" type="convoy-arrived"/>
+        <case object2="zoneenv2:4420_foot_5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_903_3" type="env-entered"/>
+        <case object2="zoneenv2:4420_foot_6" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_903_4" type="env-entered"/>
+        <case object2="zoneenv2:4420_foot_7" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_903_5" type="env-entered"/>
+        <case object2="zoneenv2:4420_foot_8" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_903_6" type="env-entered"/>
+      </mission>
+      <mission-step-fail zone-1="zone_ysmine">
+        <case convoy="epic_903_con" object="zone:zone_ysmine" party-broadcast="n" progress-mission="reaction-only" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="3" rollback="leave-zone">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_yeonglin_0085" party-broadcast="n" progress-mission="y" quest-decision="qd_903_9" type="talk"/>
+        <case object2="zoneenv2:4420_foot_9" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_903_7" type="env-entered"/>
+        <case object2="zoneenv2:4420_foot_10" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_903_8" type="env-entered"/>
+      </mission>
+      <mission-step-fail zone-1="zone_ysmine"/>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="5">
+        <case object2="npc:mh_jegukgun_0262" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="npc:MH_JeGukGun_0039" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object="zone:zone_ysmine" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_903_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="5" quest-decision="qd_903_22" rollback="leave-zone" zone-1="zone_ysmine">
+      <mission id="5" required-register-value="5">
+        <case object="npc:ch_wolgwanghoe_0004" party-broadcast="n" progress-mission="y" quest-decision="qd_903_11" type="npc-manipulate"/>
+        <case object="npc:ch_wolgwanghoe_0005" party-broadcast="n" progress-mission="y" quest-decision="qd_903_12" type="npc-manipulate"/>
+        <case object="npc:ch_wolgwanghoe_0011" party-broadcast="n" progress-mission="y" quest-decision="qd_903_13" type="npc-manipulate"/>
+        <case object="npc:ch_wolgwanghoe_0012" party-broadcast="n" progress-mission="y" quest-decision="qd_903_14" type="npc-manipulate"/>
+        <case object="npc:ch_wolgwanghoe_0013" party-broadcast="n" progress-mission="y" quest-decision="qd_903_15" type="npc-manipulate"/>
+        <case object="npc:ch_wolgwanghoe_0014" party-broadcast="n" progress-mission="y" quest-decision="qd_903_16" type="npc-manipulate"/>
+        <case object="npc:ch_wolgwanghoe_0015" party-broadcast="n" progress-mission="y" quest-decision="qd_903_17" type="npc-manipulate"/>
+        <case object="npc:ch_wolgwanghoe_0016" party-broadcast="n" progress-mission="y" quest-decision="qd_903_18" type="npc-manipulate"/>
+        <case object="npc:ch_wolgwanghoe_0017" party-broadcast="n" progress-mission="y" quest-decision="qd_903_19" type="npc-manipulate"/>
+        <case object="npc:ch_wolgwanghoe_0018" party-broadcast="n" progress-mission="y" quest-decision="qd_903_20" type="npc-manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="4" zone-1="zone_ysmine"/>
+    </mission-step>
+    <mission-step id="6" rollback="leave-zone">
+      <mission id="6" required-register-value="1">
+        <case object="npc:ch_yeonglin_0011" party-broadcast="n" progress-mission="y" quest-decision="qd_903_24" type="talk"/>
+        <case object2="zoneenv2:4420_foot_11" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_903_21" type="env-entered"/>
+        <case object2="zoneenv2:4420_foot_13" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_903_23" type="env-entered"/>
+        <case object="npc:ch_wolgwanghoe_0023" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_wolgwanghoe_0024" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_wolgwanghoe_0027" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="4" zone-1="zone_ysmine"/>
+    </mission-step>
+    <mission-step id="7" rollback="leave-zone">
+      <mission id="7" required-register-value="1" reset-teleport-recycle-time="y">
+        <case idx="1" object="npc:ch_wolgwanghoe_0034" party-broadcast="n" progress-mission="y" quest-decision="qd_903_25" type="npc-bleeding-occured"/>
+      </mission>
+      <mission-step-fail rollback-step-id="4" zone-1="zone_ysmine"/>
+    </mission-step>
+    <mission-step id="8" rollback="leave-zone">
+      <mission id="8" required-register-value="1" reset-teleport-recycle-time="n" reward-1="903_middle_set1">
+        <case object="npc:ch_yeonglin_0011" party-broadcast="n" progress-mission="y" quest-decision="qd_903_26" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="4" zone-1="zone_ysmine"/>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="9" required-register-value="1">
+        <case object="npc:ch_yeonglin_0010" party-broadcast="n" progress-mission="y" quest-decision="qd_903_27" type="talk"/>
+        <case object="zone:zone_youtaewal_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_903_33" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case object="npc:ch_yeonglin_0004" party-broadcast="n" progress-mission="y" quest-decision="qd_903_28" type="talk"/>
+        <case object="zone:zone_youngrinbong_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_903_29" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11" quest-decision="qd_903_30" rollback="leave-zone" zone-1="zone_youngrinbong_1">
+      <mission id="11" required-register-value="2">
+        <case object2="zoneenv2:e_chest_bignail_02" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_bignail_04" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="10" zone-1="zone_youngrinbong_1"/>
+    </mission-step>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1" reward-1="903_final_set1">
+        <case object="npc:ch_yeonglin_0005" party-broadcast="n" progress-mission="y" quest-decision="qd_903_32" type="talk"/>
+        <case object="zone:zone_iksanwoon_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_903_31" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_904"/>
+    </completion>
+    <transit id="1" zone="zone_youtaewal_0">
+      <destination mission-step-id="9" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_youngrinbong_6">
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+    </transit>
+    <transit id="3" zone="zone_iksanwoon_default">
+      <destination mission-step-id="12" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

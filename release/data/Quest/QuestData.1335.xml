@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1335" broadcast-category="field" category="normal" id="1335" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition level="16">
+      <case acquire-quest="y" object="npc:CH_WA_Citizen_0015" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="10">
+        <case object2="npc:ME_WA_SnowWoman_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_SnowWoman_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission id="2" required-register-value="1">
+        <case object2="npc:ME_WA_YettyCaveBoss_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="3" required-register-value="1" reward-1="1335_final_set1" reward-2="1335_final_set2">
+        <case object="npc:CH_WA_Citizen_0015" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1640" broadcast-category="field" category="epic" completed-list="y" id="1640" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1" quest-decision="qd_1640_1" zone-1="Zone_6503_KeukRangBuRak">
+      <mission id="1" required-register-value="1">
+        <case object="zone:Zone_6503_KeukRangBuRak" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1640_01" type="enter-zone"/>
+        <case object="npc:MH_WA_Epic8_EunGwangIl_0008" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1640_4" rollback="leave-zone" zone-1="Zone_6503_KeukRangBuRak">
+      <mission id="2" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_0062" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object2="zoneenv2:e_Gate_6503_WoodWall_02" party-broadcast="y" progress-mission="reaction-only" quest-decision="qd_1640_3" type="manipulate"/>
+        <case object2="zoneenv2:e_Gate_6503_WoodWall_01" party-broadcast="y" progress-mission="reaction-only" quest-decision="qd_1640_2" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6503_KeukRangBuRak"/>
+    </mission-step>
+    <mission-step id="4" rollback="leave-zone">
+      <mission id="4" required-register-value="1">
+        <case object2="zoneenv2:6503_foot_1" party-broadcast="n" progress-mission="y" type="env-entered"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6503_KeukRangBuRak"/>
+    </mission-step>
+    <mission-step id="5" rollback="leave-zone">
+      <mission id="5" required-register-value="2">
+        <case gadget="Q_Torchlight_0016" gadget-required="carry-and-remove" object2="zoneenv2:e_firewood_6503_02" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case drop-gadget="y" gadget="Q_Torchlight_0016" gadget-required="not-a" object2="zoneenv2:e_Chest_6503_bonfire_02" party-broadcast="y" progress-mission="reaction-only" quest-decision="qd_1640_15" type="manipulate"/>
+        <case gadget="Q_Torchlight_0015" gadget-required="carry-and-remove" object2="zoneenv2:e_firewood_6503_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case drop-gadget="y" gadget="Q_Torchlight_0015" gadget-required="not-a" object2="zoneenv2:e_Chest_6503_bonfire_01" party-broadcast="y" progress-mission="reaction-only" quest-decision="qd_1640_14" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6503_KeukRangBuRak"/>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1640_13" rollback="leave-zone" zone-1="Zone_6503_KeukRangBuRak">
+      <mission id="6" required-register-value="1">
+        <case object2="zoneenv2:6503_foot_3" party-broadcast="n" progress-mission="y" type="env-entered"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6503_KeukRangBuRak"/>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_1640_6" rollback="leave-zone" zone-1="Zone_6503_KeukRangBuRak">
+      <mission id="7" required-register-value="1">
+        <case object2="zoneenv2:e_lever_6503_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6503_KeukRangBuRak"/>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_1640_7" rollback="leave-zone" zone-1="Zone_6503_KeukRangBuRak">
+      <mission id="8" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_0065" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6503_KeukRangBuRak"/>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1640_8" rollback="leave-zone" zone-1="Zone_6503_KeukRangBuRak">
+      <mission id="9" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_EunGwangIl_0008" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:MH_WA_Epic8_0065" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6503_KeukRangBuRak"/>
+    </mission-step>
+    <mission-step id="10" quest-decision="qd_1640_9" rollback="leave-zone" zone-1="Zone_6503_KeukRangBuRak">
+      <mission id="10" required-register-value="1">
+        <case object2="npc:ME_WA_Epic8_0079" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6503_KeukRangBuRak"/>
+    </mission-step>
+    <mission-step id="11" quest-decision="qd_1640_10" rollback="leave-zone" zone-1="Zone_6503_KeukRangBuRak">
+      <mission id="11" required-register-value="2">
+        <case object2="zoneenv2:e_Gate_6503_WoodWall_04" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Gate_6503_WoodWall_06" party-broadcast="y" progress-mission="y" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6503_KeukRangBuRak"/>
+    </mission-step>
+    <mission-step id="12" rollback="leave-zone">
+      <mission id="12" required-register-value="1">
+        <case object="npc:ME_WA_Epic8_BeonYang_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6503_KeukRangBuRak"/>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1641"/>
+    </completion>
+    <mission-step id="13" quest-decision="qd_1640_11" rollback="leave-zone" zone-1="Zone_6503_KeukRangBuRak">
+      <mission id="13" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_ChungGak_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6503_KeukRangBuRak"/>
+    </mission-step>
+    <mission-step id="15" quest-decision="qd_1640_12" rollback="leave-zone" zone-1="Zone_6503_KeukRangBuRak">
+      <mission id="15" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1640_final_set1">
+        <case object="npc:MH_WA_Epic8_EunGwangIl_0008" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6503_KeukRangBuRak"/>
+    </mission-step>
+    <mission-step hide="y" id="3" rollback="leave-zone">
+      <mission id="3" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_EunGwangIl_0008" party-broadcast="n" progress-mission="y" quest-decision="qd_1640_5" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6503_KeukRangBuRak"/>
+    </mission-step>
+    <mission-step id="14" quest-decision="qd_1640_16" rollback="leave-zone" zone-1="Zone_6503_KeukRangBuRak">
+      <mission id="14" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_EunGwangIl_0009" party-broadcast="n" progress-mission="y" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6503_KeukRangBuRak"/>
+    </mission-step>
+  </quest>
+</table>

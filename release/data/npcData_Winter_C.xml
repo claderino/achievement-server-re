@@ -1,0 +1,2181 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="AIData" release-side="achievement" type="npc" version="0.232">
+	<record alias="Z_CE_WC_Basic" level="1" mastery-level="0"/>
+	<record alias="Z_CH_WC_Basic" level="1" mastery-level="0"/>
+	<record alias="Z_ME_WC_Basic" level="1" mastery-level="0"/>
+	<record alias="Z_MH_WC_Basic" level="1" mastery-level="0"/>
+	<record alias="MH_WC_WinterC_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_WinterC_0001" level="50" mastery-level="0"/>
+	<record alias="CE_WC_GeoGeoBung_0001" level="50" mastery-level="0"/>
+	<record alias="CE_WC_GeoGeoBung_0002" level="50" mastery-level="0"/>
+	<record alias="CE_WC_GeoGeoBung_0003" level="50" mastery-level="0"/>
+	<record alias="MH_WC_MuSeong_0001" level="56" mastery-level="0"/>
+	<record alias="ME_WC_RaidBossTest_0001" boss-npc="ME_WC_RaidBossTest_0001_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_RaidBossTest_0002" boss-npc="ME_WC_RaidBossTest_0002_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_RaidBossTest_0003" level="56" mastery-level="0"/>
+	<record alias="ME_WC_RaidBossTest_0004" boss-npc="ME_WC_RaidBossTest_0004_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_RaidBossTest_0005" boss-npc="ME_WC_RaidBossTest_0005_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_RaidBossTest_0006" level="56" mastery-level="0"/>
+	<record alias="ME_WC_RaidBossTest_0007" boss-npc="ME_WC_RaidBossTest_0007_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_RaidBossTest_0008" boss-npc="ME_WC_RaidBossTest_0008_BossNPC" level="56" mastery-level="0"/>
+	<record alias="MH_WC_RaidBossTest_0009" level="56" mastery-level="0"/>
+	<record alias="ME_WC_RaidBossTest_0010" level="56" mastery-level="0"/>
+	<record alias="ME_WC_PaCheonBoss_0001" boss-npc="ME_WC_PaCheonBoss_0001_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_PaCheonBoss_0002" boss-npc="ME_WC_PaCheonBoss_0002_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_PaCheonBoss_0003" boss-npc="ME_WC_PaCheonBoss_0003_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_PaCheonBoss_0004" boss-npc="ME_WC_PaCheonBoss_0004_BossNPC" level="56" mastery-level="0"/>
+	<record alias="MH_WC_PaCheonBoss_0005" level="56" mastery-level="0"/>
+	<record alias="MH_WC_PaCheonBoss_0006" level="56" mastery-level="0"/>
+	<record alias="ME_WC_PaCheonBoss_0007" boss-npc="ME_WC_PaCheonBoss_0007_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_PaCheonBoss_0008" level="55" mastery-level="0"/>
+	<record alias="ME_WC_PaCheonBoss_0009" boss-npc="ME_WC_PaCheonBoss_0009_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_WC_PaCheonBoss_0010" level="56" mastery-level="0"/>
+	<record alias="ME_WC_PaCheonBoss_0011" level="56" mastery-level="0"/>
+	<record alias="ME_WC_RaidBossTest_0011" boss-npc="ME_WC_RaidBossTest_0011_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_PaCheonBoss_0012" boss-npc="ME_WC_PaCheonBoss_0012_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0001" boss-npc="ME_WC_RaidArea3_0001_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0002" boss-npc="ME_WC_RaidArea3_0002_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0001" boss-npc="ME_WC_RaidArea1_0001_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0002" boss-npc="ME_WC_RaidArea1_0002_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0001" boss-npc="ME_WC_RaidArea2_0001_BossNPC" level="54" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0002" boss-npc="ME_WC_RaidArea2_0002_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0003" boss-npc="ME_WC_RaidArea2_0003_BossNPC" level="54" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0003" boss-npc="ME_WC_RaidArea3_0003_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0004" boss-npc="ME_WC_RaidArea3_0004_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0005" boss-npc="ME_WC_RaidArea3_0005_BossNPC" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0003" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0004" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0005" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0006" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0007" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0008" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0009" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0010" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2_0004" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2_0005" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2_0006" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2_0007" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2_0008" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2_0009" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0010" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0011" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0012" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0013" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0014" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0015" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0016" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0017" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0018" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0006" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0007" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0008" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0009" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0010" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0011" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea3_0012" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea3_0013" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0014" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0011" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0019" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0020" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0021" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0022" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0023" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0024" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0015" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0016" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0012" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0013" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0014" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0025" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0026" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0015" boss-npc="ME_WC_RaidArea1_0015_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0027" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0028" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0029" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0030" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0031" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0032" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0033" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0034" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0035" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0036" boss-npc="ME_WC_RaidArea2_0036_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0037" boss-npc="ME_WC_RaidArea2_0037_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0038" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0039" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0040" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0041" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0042" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea3_0017" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0018" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0019" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0020" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea3_0021" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0022" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0023" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0024" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0025" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0026" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0027" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0028" boss-npc="ME_WC_RaidArea3_0028_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0029" boss-npc="ME_WC_RaidArea3_0029_BossNPC" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea3_0030" level="55" mastery-level="0"/>
+	<record alias="CE_WC_GeoGeoBung_0004" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Merchant_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Merchant_0002" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Hunter_0001" level="50" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0016" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0017" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0018" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0043" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0044" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0045" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0046" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0019" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0020" boss-npc="ME_WC_RaidArea1_0020_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0021" boss-npc="ME_WC_RaidArea1_0021_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea2_0047" boss-npc="ME_WC_RaidArea2_0047_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0031" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0032" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0033" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0034" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0035" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0036" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0037" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0038" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0039" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0040" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0041" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0042" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea3_0043" level="55" mastery-level="0"/>
+	<record alias="CH_WC_MuYeongDan_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_MuYeongDan_0002" level="50" mastery-level="0"/>
+	<record alias="CH_WC_MuYeongDan_0003" level="50" mastery-level="0"/>
+	<record alias="CH_WC_ChungGak_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_seungwon_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_FireGorilla_0001" boss-npc="ME_WC_FireGorilla_0001_BossNpc" level="37" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0022" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0023" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0024" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0025" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0026" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0027" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0028" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0029" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0030" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0031" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0032" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0033" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0034" level="55" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0035" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0036" level="55" mastery-level="0"/>
+	<record alias="CH_WC_Slave_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Slave_0002" level="50" mastery-level="0"/>
+	<record alias="CH_WC_PungGuk_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_PungGuk_0002" level="50" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_HockRyuGo_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_HockRyuGo_0002" level="50" mastery-level="0"/>
+	<record alias="CH_WC_CheongSil_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_HongSil_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_mother_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Raid1_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Raid1_0002" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Raid1_0003" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Raid1_0004" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Raid1_0005" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Raid1_0006" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Raid1_0007" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Raid1_0008" level="50" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0037" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0038" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0039" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0040" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0041" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0042" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0043" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0044" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0045" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0046" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0047" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0048" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0049" boss-npc="ME_WC_RaidArea1_0049_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RaidArea1_0050" boss-npc="ME_WC_RaidArea1_0050_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombie_0001" boss-npc="ME_WC_UnbalanceZombie_0001_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombie_0002" boss-npc="ME_WC_UnbalanceZombie_0002_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombie_0003" boss-npc="ME_WC_UnbalanceZombie_0003_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_WC_SnakeSoldier_0001" boss-npc="ME_WC_SnakeSoldier_0001_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_WC_SnakeSoldier_0002" boss-npc="ME_WC_SnakeSoldier_0002_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_WC_SnakeSoldier_0003" boss-npc="ME_WC_SnakeSoldier_0003_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Toad_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Uryong_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_SeolOkGungBoss_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_SinSi_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_ChungGakBBoss_0001" boss-npc="ME_WC_ChungGakBBoss_0001_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Heajuk_A2_Boss_0001" boss-npc="ME_WC_Heajuk_A2_Boss_0001_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_SeolOkGungBoss_0002" boss-npc="ME_WC_SeolOkGungBoss_0002_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_CrocodileSharkTribeC2ScaleUp1_0001" boss-npc="ME_WC_CrocodileSharkTribeC2ScaleUp1_0001_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AdamantineMan_0001" boss-npc="ME_WC_AdamantineMan_0001_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_FrogTribeCLeader_0001" boss-npc="ME_WC_FrogTribeCLeader_0001_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0002" level="50" mastery-level="0"/>
+	<record alias="CH_WC_PungEmpire_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0004" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0005" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0006" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0004" level="48" mastery-level="0"/>
+	<record alias="CE_WC_AkGyoJokLeader_0001" level="48" mastery-level="0"/>
+	<record alias="CE_WC_AkGyoJok_0001" level="48" mastery-level="0"/>
+	<record alias="CE_WC_AkGyoJok_0002" level="48" mastery-level="0"/>
+	<record alias="CE_WC_AkGyoJok_0003" level="48" mastery-level="0"/>
+	<record alias="CE_WC_AkGyoJok_0004" level="48" mastery-level="0"/>
+	<record alias="CE_WC_AkGyoJok_0005" level="48" mastery-level="0"/>
+	<record alias="CE_WC_AkGyoJok_0006" level="48" mastery-level="0"/>
+	<record alias="CE_WC_AkGyoJok_0007" level="48" mastery-level="0"/>
+	<record alias="CE_WC_NakWonDaeSung_0001" level="48" mastery-level="0"/>
+	<record alias="CE_WC_NakWon_0001" level="48" mastery-level="0"/>
+	<record alias="CE_WC_NakWon_0002" level="48" mastery-level="0"/>
+	<record alias="CE_WC_NakWon_0003" level="48" mastery-level="0"/>
+	<record alias="CE_WC_NakWon_0004" level="48" mastery-level="0"/>
+	<record alias="CE_WC_NakWon_0005" level="48" mastery-level="0"/>
+	<record alias="CE_WC_NakWon_0006" level="48" mastery-level="0"/>
+	<record alias="CE_WC_SuWaJokLeader_0001" level="48" mastery-level="0"/>
+	<record alias="CE_WC_SuWaJok_0001" level="48" mastery-level="0"/>
+	<record alias="CE_WC_SuWaJok_0002" level="48" mastery-level="0"/>
+	<record alias="CE_WC_SuWaJok_0003" level="48" mastery-level="0"/>
+	<record alias="CE_WC_SuWaJok_0004" level="48" mastery-level="0"/>
+	<record alias="CE_WC_SuWaJok_0005" level="48" mastery-level="0"/>
+	<record alias="CE_WC_SuWaJok_0006" level="48" mastery-level="0"/>
+	<record alias="CE_WC_SuWaJok_0007" level="48" mastery-level="0"/>
+	<record alias="CE_WC_SuWaJok_0008" level="48" mastery-level="0"/>
+	<record alias="CE_WC_SuWaJok_0009" level="48" mastery-level="0"/>
+	<record alias="CE_WC_SuWaJok_0010" level="48" mastery-level="0"/>
+	<record alias="CE_WC_SuWaJok_0011" level="48" mastery-level="0"/>
+	<record alias="CE_WC_SuWaJok_0012" level="48" mastery-level="0"/>
+	<record alias="CE_WC_SuWaJok_0013" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSiLeader_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0004" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0005" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0006" level="48" mastery-level="0"/>
+	<record alias="CE_WC_CrocodileSharkTribeAElder_0001" level="48" mastery-level="0"/>
+	<record alias="CE_WC_CrocodileSharkTribeAElder_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_PungEmpire_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeongHaDo_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0007" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0008" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0009" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0010" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0011" level="48" mastery-level="0"/>
+	<record alias="CE_WC_JinSeoYeon_0001" level="51" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0012" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0013" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0014" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0015" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0016" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0017" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0018" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0019" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0020" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0021" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0022" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0023" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0024" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0025" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0026" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0027" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0028" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSiLeader_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0007" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0008" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0009" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0010" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0011" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0012" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YeongLin_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YeongLin_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YeongLin_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YeongLin_0004" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YeongLin_0005" level="48" mastery-level="0"/>
+	<record alias="CH_WC_ChungGak_0002" level="50" mastery-level="0"/>
+	<record alias="ME_WC_ChuAngKa_0001" boss-npc="ME_WC_ChuAngKa_0001_BossNPC" level="51" mastery-level="0"/>
+	<record alias="ME_WC_ChungGakB3Boss_0001" boss-npc="ME_WC_ChungGakB3Boss_0001_BossNPC" level="52" mastery-level="0"/>
+	<record alias="CH_WC_PungEmpire_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_PungEmpire_0004" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeongHaDo_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0005" level="48" mastery-level="0"/>
+	<record alias="CH_WC_BarbarianSpear_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_TaeSanKwan_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_TaeSanKwan_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_TaeSanKwan_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_TaeSanKwan_0004" level="48" mastery-level="0"/>
+	<record alias="CH_WC_TaeSanKwan_0005" level="48" mastery-level="0"/>
+	<record alias="CH_WC_TaeSanKwan_0006" level="48" mastery-level="0"/>
+	<record alias="CH_WC_TaeSanKwan_0007" level="48" mastery-level="0"/>
+	<record alias="CH_WC_TaeSanKwan_0008" level="48" mastery-level="0"/>
+	<record alias="CH_WC_NamSoYou_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0029" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0030" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0031" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0032" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0033" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0034" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JinSeoYeon_0002" level="50" mastery-level="0"/>
+	<record alias="CH_WC_DangYeoWeol_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_SoYangSang_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_DoDanHa_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_GoBong_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YeHaRang_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JinSoA_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YuCheon_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_DoCheonPung_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Jwajanggun_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_GunMaYeom_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_GunMaHye_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeongHaDo_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_NamSoYou_0002" level="48" mastery-level="0"/>
+	<record alias="CE_WC_DemonShadow_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0035" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0036" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0037" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0038" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0039" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0040" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0001" boss-npc="CE_WC_Dummy_0001_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0002" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0003" boss-npc="CE_WC_Dummy_0003_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0004" boss-npc="CE_WC_Dummy_0004_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0005" boss-npc="CE_WC_Dummy_0005_BossNpc" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0001" level="50" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0002" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0003" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0004" level="50" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0005" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0006" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0007" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0008" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0009" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0002" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0003" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0004" level="48" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0005" level="48" mastery-level="0"/>
+	<record alias="MH_WC_Tanposa_0001" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Tanposa_0002" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Tanposa_0003" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Tanposa_0004" level="48" mastery-level="0"/>
+	<record alias="ME_WC_Tanposa_0005" level="48" mastery-level="0"/>
+	<record alias="MH_WC_TanPoSa_0006" level="48" mastery-level="0"/>
+	<record alias="MH_WC_TanPoSa_0007" level="48" mastery-level="0"/>
+	<record alias="MH_WC_TanPoSa_0008" level="48" mastery-level="0"/>
+	<record alias="MH_WC_TanPoSa_0009" level="48" mastery-level="0"/>
+	<record alias="MH_WC_TanPoSa_0010" level="48" mastery-level="0"/>
+	<record alias="ME_WC_SuWaJokLeader_0001" level="48" mastery-level="0"/>
+	<record alias="ME_WC_SuWaJok_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_SuWaJok_0002" level="48" mastery-level="0"/>
+	<record alias="ME_WC_SuWaJok_0003" level="48" mastery-level="0"/>
+	<record alias="ME_WC_SuWaJok_0004" level="50" mastery-level="0"/>
+	<record alias="ME_WC_SuWaJok_0005" level="48" mastery-level="0"/>
+	<record alias="ME_WC_SuWaJok_0006" level="50" mastery-level="0"/>
+	<record alias="ME_WC_SuWaJok_0007" level="48" mastery-level="0"/>
+	<record alias="ME_WC_SuWaJok_0008" level="48" mastery-level="0"/>
+	<record alias="ME_WC_SuWaJok_0009" level="50" mastery-level="0"/>
+	<record alias="ME_WC_SuWaJok_0010" level="48" mastery-level="0"/>
+	<record alias="ME_WC_SuWaJok_0011" level="48" mastery-level="0"/>
+	<record alias="ME_WC_SuWaJok_0012" level="48" mastery-level="0"/>
+	<record alias="ME_WC_SuWaJok_0013" level="48" mastery-level="0"/>
+	<record alias="ME_WC_AkGyoJokLeader_0001" level="48" mastery-level="0"/>
+	<record alias="ME_WC_AkGyoJok_0001" level="48" mastery-level="0"/>
+	<record alias="ME_WC_AkGyoJok_0002" level="48" mastery-level="0"/>
+	<record alias="ME_WC_AkGyoJok_0003" level="48" mastery-level="0"/>
+	<record alias="ME_WC_AkGyoJok_0004" level="48" mastery-level="0"/>
+	<record alias="ME_WC_AkGyoJok_0005" level="48" mastery-level="0"/>
+	<record alias="ME_WC_AkGyoJok_0006" level="48" mastery-level="0"/>
+	<record alias="ME_WC_AkGyoJok_0007" level="48" mastery-level="0"/>
+	<record alias="ME_WC_NakWonDaeSung_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_NakWon_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_NakWon_0002" level="48" mastery-level="0"/>
+	<record alias="ME_WC_NakWon_0003" level="48" mastery-level="0"/>
+	<record alias="ME_WC_NakWon_0004" level="50" mastery-level="0"/>
+	<record alias="ME_WC_NakWon_0005" level="48" mastery-level="0"/>
+	<record alias="ME_WC_NakWon_0006" level="48" mastery-level="0"/>
+	<record alias="MH_WC_AngSiLeader_0001" level="50" mastery-level="0"/>
+	<record alias="MH_WC_AngSi_0001" level="50" mastery-level="0"/>
+	<record alias="MH_WC_AngSi_0002" level="48" mastery-level="0"/>
+	<record alias="MH_WC_AngSi_0003" level="50" mastery-level="0"/>
+	<record alias="MH_WC_AngSi_0004" level="48" mastery-level="0"/>
+	<record alias="MH_WC_AngSi_0005" level="48" mastery-level="0"/>
+	<record alias="MH_WC_AngSi_0006" level="48" mastery-level="0"/>
+	<record alias="MH_WC_AngSi_0007" level="48" mastery-level="0"/>
+	<record alias="MH_WC_GunMaHye_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeongHaDo_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_YuCheon_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JinSoA_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_YeHaRang_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DangYeoWeol_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_SoYangSang_0001" level="48" mastery-level="0"/>
+	<record alias="ME_WC_YuRanM_0001" level="48" mastery-level="0"/>
+	<record alias="ME_WC_YuRanM_0002" level="48" mastery-level="0"/>
+	<record alias="ME_WC_YuRanM_0003" level="48" mastery-level="0"/>
+	<record alias="ME_WC_YuRanM_0004" level="50" mastery-level="0"/>
+	<record alias="ME_WC_YuRanM_0005" level="48" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaTransform_0001" level="48" mastery-level="0"/>
+	<record alias="ME_WC_GolemLeader_0001" level="48" mastery-level="0"/>
+	<record alias="ME_WC_SinSiBoss_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_GunMaYeom_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_GunMaHye_0002" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeongHaDo_0002" level="48" mastery-level="0"/>
+	<record alias="MH_WC_YuCheon_0002" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DoCheonPung_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DoDanHa_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_GoBong_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_Jwajanggun_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_Jwajanggun_0002" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JinSoA_0002" level="48" mastery-level="0"/>
+	<record alias="MH_WC_YeHaRang_0002" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DangYeoWeol_0002" level="48" mastery-level="0"/>
+	<record alias="MH_WC_SoYangSang_0002" level="48" mastery-level="0"/>
+	<record alias="ME_WC_Nucleus_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_TaeSanKwan_0001" level="50" mastery-level="0"/>
+	<record alias="MH_WC_TaeSanKwan_0002" level="50" mastery-level="0"/>
+	<record alias="MH_WC_TaeSanKwan_0003" level="50" mastery-level="0"/>
+	<record alias="MH_WC_TaeSanKwan_0004" level="50" mastery-level="0"/>
+	<record alias="MH_WC_TaeSanKwan_0005" level="50" mastery-level="0"/>
+	<record alias="MH_WC_TaeSanKwan_0006" level="50" mastery-level="0"/>
+	<record alias="MH_WC_TaeSanKwan_0007" level="50" mastery-level="0"/>
+	<record alias="MH_WC_TaeSanKwan_0008" level="50" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombieBScaleUp1_0001" level="48" mastery-level="0"/>
+	<record alias="ME_WC_GeoGeoBung_0001" level="48" mastery-level="0"/>
+	<record alias="ME_WC_MudSoldierBoss_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_GunMaYeom_0002" level="48" mastery-level="0"/>
+	<record alias="MH_WC_GunMaYeom_0003" boss-npc="MH_WC_GunMaYeom_0003_bossnpc" level="48" mastery-level="0"/>
+	<record alias="MH_WC_GunMaHye_0003" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeongHaDo_0003" level="48" mastery-level="0"/>
+	<record alias="MH_WC_YuCheon_0003" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DoCheonPung_0002" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DoDanHa_0002" level="48" mastery-level="0"/>
+	<record alias="MH_WC_GoBong_0002" level="48" mastery-level="0"/>
+	<record alias="MH_WC_Jwajanggun_0003" level="48" mastery-level="0"/>
+	<record alias="MH_WC_Jwajanggun_0004" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JinSoA_0003" level="48" mastery-level="0"/>
+	<record alias="MH_WC_YeHaRang_0003" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DangYeoWeol_0003" level="48" mastery-level="0"/>
+	<record alias="MH_WC_SoYangSang_0003" level="48" mastery-level="0"/>
+	<record alias="CE_WC_CrocodileSharkTribeAElder_0003" level="48" mastery-level="0"/>
+	<record alias="CE_WC_CrocodileSharkTribeAElder_0004" level="48" mastery-level="0"/>
+	<record alias="CH_WC_GunMaHye_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeongHaDo_0004" level="48" mastery-level="0"/>
+	<record alias="CH_WC_GunMaHye_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeongHaDo_0005" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YuCheon_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YuCheon_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JinSoA_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0006" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0007" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0008" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0009" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0010" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0011" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0012" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0013" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0014" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0015" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YeHaRang_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_DangYeoWeol_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_SoYangSang_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_GunMaHye_0004" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeongHaDo_0006" level="48" mastery-level="0"/>
+	<record alias="CH_WC_GunMaHye_0005" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeongHaDo_0007" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YuCheon_0004" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JinSoA_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YeHaRang_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_DangYeoWeol_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_SoYangSang_0003" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Emperor_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_PungEmpire_0005" level="48" mastery-level="0"/>
+	<record alias="CH_WC_PungEmpire_0006" level="48" mastery-level="0"/>
+	<record alias="CH_WC_PungEmpire_0007" level="48" mastery-level="0"/>
+	<record alias="CH_WC_PungEmpire_0008" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0041" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0042" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0043" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0044" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0045" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0046" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0047" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JinSeoYeon_0003" level="50" mastery-level="0"/>
+	<record alias="CH_WC_DoDanHa_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_GunMaYeom_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_GunMaHye_0006" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeongHaDo_0008" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YuCheon_0005" level="48" mastery-level="0"/>
+	<record alias="CH_WC_DoCheonPung_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_DoDanHa_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_GoBong_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Jwajanggun_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Jwajanggun_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JinSoA_0004" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YeHaRang_0004" level="48" mastery-level="0"/>
+	<record alias="CH_WC_DangYeoWeol_0004" level="48" mastery-level="0"/>
+	<record alias="CH_WC_SoYangSang_0004" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YuCheon_0006" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YuCheon_0007" level="48" mastery-level="0"/>
+	<record alias="CH_WC_GunMaHye_0007" level="48" mastery-level="0"/>
+	<record alias="CH_WC_GunMaHye_0008" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeongHaDo_0009" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JinSoA_0005" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YeHaRang_0005" level="48" mastery-level="0"/>
+	<record alias="CH_WC_DangYeoWeol_0005" level="48" mastery-level="0"/>
+	<record alias="CH_WC_SoYangSang_0005" level="48" mastery-level="0"/>
+	<record alias="CH_WC_GunMaYeom_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_GunMaHye_0009" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeongHaDo_0010" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YuCheon_0008" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Jwajanggun_0004" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Jwajanggun_0005" level="48" mastery-level="0"/>
+	<record alias="CH_WC_BuckBangSoldier_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_BuckBangSoldier_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_BuckBangSoldier_0003" level="48" mastery-level="0"/>
+	<record alias="CE_WC_SuWaJokLeader_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_GunMaHye_0010" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeongHaDo_0011" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YuCheon_0009" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Jwajanggun_0006" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Jwajanggun_0007" level="48" mastery-level="0"/>
+	<record alias="CH_WC_HwaJoong_0001" level="43" mastery-level="0"/>
+	<record alias="CH_WC_YoungMook_0001" level="43" mastery-level="0"/>
+	<record alias="CH_WC_GilHong_0001" level="43" mastery-level="0"/>
+	<record alias="CH_WC_JinYoung_0001" level="43" mastery-level="0"/>
+	<record alias="CH_WC_HongSukKeun_0001" level="43" mastery-level="0"/>
+	<record alias="CH_WC_BuckBangSoldier_0004" level="48" mastery-level="0"/>
+	<record alias="CH_WC_BuckBangSoldier_0005" level="48" mastery-level="0"/>
+	<record alias="CH_WC_BuckBangSoldier_0006" level="48" mastery-level="0"/>
+	<record alias="CH_WC_BuckBangSoldier_0007" level="48" mastery-level="0"/>
+	<record alias="CH_WC_BuckBangSoldier_0008" level="48" mastery-level="0"/>
+	<record alias="CH_WC_BuckBangSoldier_0009" level="48" mastery-level="0"/>
+	<record alias="CH_WC_BuckBangSoldier_0010" level="48" mastery-level="0"/>
+	<record alias="CH_WC_BuckBangSoldier_0011" level="48" mastery-level="0"/>
+	<record alias="CH_WC_BuckBangSoldier_0012" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0048" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0049" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0050" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0051" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0052" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0053" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0006" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0007" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0008" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0009" level="48" mastery-level="0"/>
+	<record alias="ME_WC_HolyMushroom_0001" level="48" mastery-level="0"/>
+	<record alias="ME_WC_HolyMushroom_0002" level="50" mastery-level="0"/>
+	<record alias="ME_WC_HolyMushroom_0003" level="15" mastery-level="0"/>
+	<record alias="ME_WC_HolyMushroom_0004" boss-npc="ME_WC_HolyMushroom_0004_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_HolyMushroom_0005" level="1" mastery-level="0"/>
+	<record alias="ME_WC_HolyMushroom_0006" boss-npc="ME_WC_HolyMushroom_0006_BossNpc" level="51" mastery-level="0"/>
+	<record alias="ME_WC_SnowBall_0001" level="50" mastery-level="0"/>
+	<record alias="MH_WC_HanMuGi_0001" level="50" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0010" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0011" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0012" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0013" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0014" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0010" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0011" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0012" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0013" level="50" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowSuicide_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowCBig_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Wolf_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowB_0001" level="50" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0015" level="50" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0016" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Citizen_0001" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Citizen_0002" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Citizen_0003" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Citizen_0004" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Citizen_0005" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Citizen_0006" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0003" level="51" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0017" level="50" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0018" level="50" mastery-level="0"/>
+	<record alias="ME_WC_JeGukGun_0019" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Citizen_0007" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Citizen_0008" level="50" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0020" level="50" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0021" level="50" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0022" level="50" mastery-level="0"/>
+	<record alias="ME_WC_AkGyoJokLeader_0002" level="50" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowB_0002" level="50" mastery-level="0"/>
+	<record alias="ME_WC_PileBunkerEmpire_0001" boss-npc="ME_WC_PileBunkerEmpire_0001_BossNpc" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Citizen_0009" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Citizen_0010" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Citizen_0011" level="50" mastery-level="0"/>
+	<record alias="ME_WC_ItemBox_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_ItemBox_0002" level="50" mastery-level="0"/>
+	<record alias="ME_WC_ItemBox_0003" level="50" mastery-level="0"/>
+	<record alias="ME_WC_ItemBox_0004" level="50" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowE_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0014" level="50" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombie_0004" level="50" mastery-level="0"/>
+	<record alias="ME_WC_YuRanM_0006" boss-npc="ME_WC_YuRanM_0006_BossNpc" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0015" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0016" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0017" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0018" level="50" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowB_0003" level="50" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0023" level="50" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0024" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadowC_0001" boss-npc="MH_WC_DemonShadowC_0001_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_SnowmanC_0001" boss-npc="ME_WC_SnowmanC_0001_BossNpc" level="51" mastery-level="0"/>
+	<record alias="CH_WC_HanMuGi_0001" level="48" mastery-level="0"/>
+	<record alias="CE_WC_ItemBox_0001" level="1" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0006" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0007" boss-npc="CE_WC_Dummy_0007_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0008" boss-npc="CE_WC_Dummy_0008_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0009" boss-npc="CE_WC_Dummy_0009_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0010" boss-npc="CE_WC_Dummy_0010_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0011" boss-npc="CE_WC_Dummy_0011_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0012" boss-npc="CE_WC_Dummy_0012_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0013" boss-npc="CE_WC_Dummy_0013_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0014" boss-npc="CE_WC_Dummy_0014_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0015" boss-npc="CE_WC_Dummy_0015_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0016" boss-npc="CE_WC_Dummy_0016_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0017" boss-npc="CE_WC_Dummy_0017_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0018" boss-npc="CE_WC_Dummy_0018_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0019" boss-npc="CE_WC_Dummy_0019_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0020" boss-npc="CE_WC_Dummy_0020_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0021" boss-npc="CE_WC_Dummy_0021_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0022" boss-npc="CE_WC_Dummy_0022_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0023" boss-npc="CE_WC_Dummy_0023_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0024" boss-npc="CE_WC_Dummy_0024_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0025" boss-npc="CE_WC_Dummy_0025_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0026" boss-npc="CE_WC_Dummy_0026_BossNpc" level="48" mastery-level="0"/>
+	<record alias="ME_WC_AkGyoJok_0008" level="50" mastery-level="0"/>
+	<record alias="ME_WC_AkGyoJok_0009" level="50" mastery-level="0"/>
+	<record alias="CE_WC_DemonShadow_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_YuCheon_0010" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0054" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0055" level="48" mastery-level="0"/>
+	<record alias="MH_WC_TaeSangMun_0001" level="50" mastery-level="0"/>
+	<record alias="MH_WC_TaeSangMun_0002" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0019" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0020" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0021" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0022" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Citizen_0012" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Citizen_0013" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Citizen_0014" level="50" mastery-level="0"/>
+	<record alias="MH_WC_Citizen_0015" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0016" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0017" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0018" level="48" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowBoss_0001" boss-npc="ME_WC_DemonShadowBoss_0001_BossNpc" level="51" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0004" level="51" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowB_0004" level="50" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowCBig_0002" level="50" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0023" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0005" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Mushroom_0001" level="50" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0025" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0026" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0027" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0028" level="48" mastery-level="0"/>
+	<record alias="MH_WC_JeGukGun_0029" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0024" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0025" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0026" level="48" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0027" level="48" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowB_0005" level="48" mastery-level="0"/>
+	<record alias="CE_WC_RuneMechaTransform_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_BackDoHa_0001" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0056" level="48" mastery-level="0"/>
+	<record alias="CH_WC_BackDoHa_0002" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0027" boss-npc="CE_WC_Dummy_0027_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0028" boss-npc="CE_WC_Dummy_0028_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0029" boss-npc="CE_WC_Dummy_0029_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0030" boss-npc="CE_WC_Dummy_0030_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0031" boss-npc="CE_WC_Dummy_0031_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0032" boss-npc="CE_WC_Dummy_0032_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0033" boss-npc="CE_WC_Dummy_0033_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0034" boss-npc="CE_WC_Dummy_0034_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0035" boss-npc="CE_WC_Dummy_0035_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0036" boss-npc="CE_WC_Dummy_0036_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0037" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Mushroom_0002" level="1" mastery-level="0"/>
+	<record alias="ME_WC_ItemBox_0005" level="1" mastery-level="0"/>
+	<record alias="CH_WC_Event_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Event_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Event_0003" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Event_0004" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0038" boss-npc="CE_WC_Dummy_0038_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Golem_0001" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0039" boss-npc="CE_WC_Dummy_0039_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0040" boss-npc="CE_WC_Dummy_0040_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0041" boss-npc="CE_WC_Dummy_0041_BossNpc" level="48" mastery-level="0"/>
+	<record alias="ME_WC_Valak_0001" boss-npc="ME_WC_Valak_0001_BossNPC" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0042" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0043" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0044" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0045" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0046" level="48" mastery-level="0"/>
+	<record alias="ME_WC_SkullCaptain_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_SkullSorcery_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_SpiderQueen_0001" boss-npc="ME_WC_SpiderQueen_0001_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombieBScaleUp1_0002" level="50" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombieBScaleUp1_0003" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Magolka_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Magolka_0002" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Whanmadan_A1_Nmd_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Whanmadan_A1_Nmd_0002" level="50" mastery-level="0"/>
+	<record alias="ME_WC_ItemBox_0006" level="1" mastery-level="0"/>
+	<record alias="ME_WC_Mole_0001" level="16" mastery-level="0"/>
+	<record alias="ME_WC_Mole_0002" level="50" mastery-level="0"/>
+	<record alias="ME_WC_PotAxParty_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Pot_0001" level="1" mastery-level="0"/>
+	<record alias="ME_WC_AkGyoJok_0010" level="50" mastery-level="0"/>
+	<record alias="ME_WC_AkGyoJok_0011" level="50" mastery-level="0"/>
+	<record alias="ME_WC_SkullBEmpire_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_SkullSorcery_0002" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0047" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0048" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0049" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0050" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0051" level="48" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowE_0002" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0052" boss-npc="CE_WC_Dummy_0052_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0053" boss-npc="CE_WC_Dummy_0053_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0054" boss-npc="CE_WC_Dummy_0054_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0055" boss-npc="CE_WC_Dummy_0055_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0056" boss-npc="CE_WC_Dummy_0056_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0057" boss-npc="CE_WC_Dummy_0057_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_CrocodileSharkTribeAElder_0005" level="48" mastery-level="0"/>
+	<record alias="CE_WC_CrocodileSharkTribeAElder_0006" level="48" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowCBig_0003" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0058" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0059" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0060" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0061" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0062" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0063" boss-npc="CE_WC_Dummy_0063_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0064" boss-npc="CE_WC_Dummy_0064_BossNpc" level="48" mastery-level="0"/>
+	<record alias="ME_WC_ItemBox_0007" level="1" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0057" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0058" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0059" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0060" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0061" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0062" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0063" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0064" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0065" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0066" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0067" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0068" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0069" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0070" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0071" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0072" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0073" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0074" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0075" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0076" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0077" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0078" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0079" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0080" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0081" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0082" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0083" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0084" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0085" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0086" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0087" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0088" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0089" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0090" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0091" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0092" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0093" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0094" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0095" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0096" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0097" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0098" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0099" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0100" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0101" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0102" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0103" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0104" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0105" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0106" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0107" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0108" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0109" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0110" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0111" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0112" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0113" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0114" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0115" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0116" level="48" mastery-level="0"/>
+	<record alias="CH_WC_BarbarianSpear_0002" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0013" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0014" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0015" level="48" mastery-level="0"/>
+	<record alias="CH_WC_AngSi_0016" level="48" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0028" level="50" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0117" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0118" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0119" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0120" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0121" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0122" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0123" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0124" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0125" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0126" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0127" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0128" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0129" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0130" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0131" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0132" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0133" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0134" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0135" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0136" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0137" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0138" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0139" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0140" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0141" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0142" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0143" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0144" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0145" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0146" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0147" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0148" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0149" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0150" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0151" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0152" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0153" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0154" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0155" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0156" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0157" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0158" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0159" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0160" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0161" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0162" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0163" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0164" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0165" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0166" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0167" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0168" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0169" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0170" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0171" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0172" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0173" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0174" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0175" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0176" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0177" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0178" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0179" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0180" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0181" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0182" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0183" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0184" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0185" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0186" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0187" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0188" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0189" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0190" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0191" level="48" mastery-level="0"/>
+	<record alias="CH_WC_PungEmpire_0009" level="48" mastery-level="0"/>
+	<record alias="CH_WC_PungEmpire_0010" level="48" mastery-level="0"/>
+	<record alias="CH_WC_PungEmpire_0011" level="48" mastery-level="0"/>
+	<record alias="CH_WC_PungEmpire_0012" level="48" mastery-level="0"/>
+	<record alias="CH_WC_PungEmpire_0013" level="48" mastery-level="0"/>
+	<record alias="MH_WC_BukBangGun_0001" level="48" mastery-level="0"/>
+	<record alias="MH_WC_BukBangGun_0002" level="48" mastery-level="0"/>
+	<record alias="MH_WC_BukBangGun_0003" level="48" mastery-level="0"/>
+	<record alias="MH_WC_BukBangGun_0004" level="48" mastery-level="0"/>
+	<record alias="MH_WC_BukBangGun_0005" level="48" mastery-level="0"/>
+	<record alias="MH_WC_BukBangGun_0006" level="48" mastery-level="0"/>
+	<record alias="CH_WC_PungEmpire_0014" level="48" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0019" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0020" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0021" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0022" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0023" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Shaman_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Shaman_0002" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Inspector_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_KyeongChunMaeng_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_DaeEoBang_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_AngSiLeader_0003" level="50" mastery-level="0"/>
+	<record alias="CE_WC_AkGyoJok_0008" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0024" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0025" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0026" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Jwajanggun_0008" level="50" mastery-level="0"/>
+	<record alias="CH_WC_CuteVoice_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_ManBokI_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0027" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0028" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0029" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0030" level="50" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0192" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0193" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0194" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0195" level="48" mastery-level="0"/>
+	<record alias="CH_WC_JeGukGun_0196" level="48" mastery-level="0"/>
+	<record alias="CH_WC_UnGuk_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Smuggler_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_UnGuk_0002" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Smuggler_0002" level="50" mastery-level="0"/>
+	<record alias="CH_WC_TaeSangMun_0001" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0065" boss-npc="CE_WC_Dummy_0065_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0066" boss-npc="CE_WC_Dummy_0066_BossNpc" level="48" mastery-level="0"/>
+	<record alias="CH_WC_LegendShop_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_JinSeoYeon_0001" boss-npc="ME_WC_JinSeoYeon_0001_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_JinSeoYeonM_0001" boss-npc="ME_WC_JinSeoYeonM_0001_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_TaiKan_0001" boss-npc="ME_WC_TaiKan_0001_BossNpc" level="51" mastery-level="0"/>
+	<record alias="ME_WC_TaiKan_0002" boss-npc="ME_WC_TaiKan_0002_BossNpc" level="51" mastery-level="0"/>
+	<record alias="ME_WC_PoWaRan_0001" level="51" mastery-level="0"/>
+	<record alias="ME_WC_HaeMuJin_0001" level="51" mastery-level="0"/>
+	<record alias="ME_WC_HaeMuJin_0002" level="51" mastery-level="0"/>
+	<record alias="CH_WC_ChungGak_0003" level="50" mastery-level="0"/>
+	<record alias="CH_WC_ChungGak_0004" level="50" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0001" boss-npc="MH_WC_HockRyuGo_0001_BossNPC" level="55" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0002" boss-npc="MH_WC_HockRyuGo_0002_BossNpc" level="55" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0003" level="55" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0004" boss-npc="MH_WC_HockRyuGo_0004_BossNpc" level="55" mastery-level="0"/>
+	<record alias="MH_WC_GateKeeper_0001" boss-npc="MH_WC_GateKeeper_0001_BossNpc" level="52" mastery-level="0"/>
+	<record alias="MH_WC_BulDoJang_0001" boss-npc="MH_WC_BulDoJang_0001_BossNPC" level="55" mastery-level="0"/>
+	<record alias="MH_WC_GiganToad_0001" boss-npc="MH_WC_GiganToad_0001_BossNpc" level="55" mastery-level="0"/>
+	<record alias="MH_WC_SnakeSoldierBoss_0001" boss-npc="MH_WC_SnakeSoldierBoss_0001_BossNPC" level="54" mastery-level="0"/>
+	<record alias="MH_WC_KuJiKan_0001" boss-npc="MH_WC_KuJiKan_0001_BossNPC" level="54" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2_0048" level="52" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2_0049" level="52" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2_0050" level="50" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2_0051" level="50" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2_0052" level="50" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2Field_0001" level="50" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2Field_0002" level="50" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2Field_0003" boss-npc="MH_WC_RaidArea2Field_0003_BossNPC" level="54" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2Field_0004" level="50" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea2Field_0005" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonTwins_0001" boss-npc="MH_WC_DemonTwins_0001_BossNpc" level="56" mastery-level="0"/>
+	<record alias="MH_WC_DemonTwins_0002" boss-npc="MH_WC_DemonTwins_0002_BossNpc" level="56" mastery-level="0"/>
+	<record alias="MH_WC_DemonTwins_0003" boss-npc="MH_WC_DemonTwins_0003_BossNpc" level="56" mastery-level="0"/>
+	<record alias="MH_WC_DemonTwins_0004" boss-npc="MH_WC_DemonTwins_0004_BossNpc" level="56" mastery-level="0"/>
+	<record alias="MH_WC_DemonEmpire_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_RaidArea1_0001" level="52" mastery-level="0"/>
+	<record alias="CH_WC_RaidArea1_0002" level="52" mastery-level="0"/>
+	<record alias="CH_WC_RaidArea1_0003" level="52" mastery-level="0"/>
+	<record alias="CH_WC_RaidArea1_0004" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0001" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0002" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0003" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0004" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0005" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0006" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0007" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0008" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0009" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0010" level="52" mastery-level="0"/>
+	<record alias="CH_WC_MiRyeong_0001" level="52" mastery-level="0"/>
+	<record alias="CH_WC_MiRyeong_0002" level="52" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0031" boss-npc="CH_WC_Citizen_0031_BossNPC" level="55" mastery-level="0"/>
+	<record alias="CH_WC_MooSung_0001" level="55" mastery-level="0"/>
+	<record alias="CH_WC_BaekWoon_0001" level="52" mastery-level="0"/>
+	<record alias="CH_WC_BaekWoon_0002" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YooJung_0001" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0001" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0002" level="52" mastery-level="0"/>
+	<record alias="CH_WC_MooSung_0002" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0003" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0004" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0005" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0006" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0007" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0008" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0009" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0010" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0011" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0012" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0013" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0014" level="52" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0032" level="52" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0033" level="52" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0034" level="52" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0035" level="52" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0036" level="52" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0037" level="52" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0038" level="52" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0039" level="52" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0040" level="52" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0041" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0015" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0016" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0017" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0018" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0019" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0020" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0021" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0022" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0023" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0024" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0025" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0026" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0027" level="52" mastery-level="0"/>
+	<record alias="CH_WC_MooSung_0003" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YooJung_0002" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0028" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0029" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0030" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0031" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0032" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YooJung_0003" level="52" mastery-level="0"/>
+	<record alias="CH_WC_MooSung_0004" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0033" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0034" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0035" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0036" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0037" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0038" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0039" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0040" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0041" level="52" mastery-level="0"/>
+	<record alias="MH_WC_RaidArea1_0051" level="55" mastery-level="0"/>
+	<record alias="CH_WC_RaidArea1_0005" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuSeong_0001" level="52" mastery-level="0"/>
+	<record alias="ME_WC_PileBunkerEmpire_0002" boss-npc="ME_WC_PileBunkerEmpire_0002_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_WC_SnowmanCBig_0001" boss-npc="ME_WC_SnowmanCBig_0001_BossNpc" level="51" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowBoss_0002" boss-npc="ME_WC_DemonShadowBoss_0002_BossNpc" level="51" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0029" level="50" mastery-level="0"/>
+	<record alias="ME_WC_NightWindPlain_Boss_Mid_0001" boss-npc="ME_WC_NightWindPlain_Boss_Mid_0001_BossNpc" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0005" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Juno_0001" level="52" mastery-level="0"/>
+	<record alias="ME_WC_JunoBig_0001" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Juno_0002" level="52" mastery-level="0"/>
+	<record alias="ME_WC_JunoBig_0002" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0030" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0031" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0032" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0033" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0034" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0035" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0036" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0037" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DarkAura_0001" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DarkAura_0002" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DarkAura_0003" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DarkAura_0004" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0006" boss-npc="MH_WC_HockRyuGo_0006_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DokkebiGonB_0001" level="52" mastery-level="0"/>
+	<record alias="ME_WC_AdamantineManA_0001" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0007" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0008" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0009" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0010" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0011" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0012" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0013" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0014" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0038" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0039" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0040" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0041" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0042" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0043" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0044" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0015" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0016" level="52" mastery-level="0"/>
+	<record alias="ME_WC_AncientMechTwinsA_0001" level="52" mastery-level="0"/>
+	<record alias="ME_WC_AncientMechTwinsB_0001" level="52" mastery-level="0"/>
+	<record alias="ME_WC_AdamantineManA_0002" level="52" mastery-level="0"/>
+	<record alias="MH_WC_MudSoldier_0001" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0017" boss-npc="MH_WC_HockRyuGo_0017_BossNpc" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DarkCrazyTribeC_0001" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DarkCrazyTribeC_0002" level="52" mastery-level="0"/>
+	<record alias="MH_WC_PigTribeC_0001" level="52" mastery-level="0"/>
+	<record alias="ME_WC_SnakeSoldier_0004" level="52" mastery-level="0"/>
+	<record alias="MH_WC_WoodenGigant_0001" level="52" mastery-level="0"/>
+	<record alias="MH_WC_MooSung_0001" level="52" mastery-level="0"/>
+	<record alias="MH_WC_PilebunkerNight_0001" level="55" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0018" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0019" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0020" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0021" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0022" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0023" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0045" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0046" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0047" level="52" mastery-level="0"/>
+	<record alias="MH_WC_Slave_0001" level="52" mastery-level="0"/>
+	<record alias="MH_WC_Slave_0002" level="52" mastery-level="0"/>
+	<record alias="MH_WC_Slave_0003" level="52" mastery-level="0"/>
+	<record alias="MH_WC_Slave_0004" level="52" mastery-level="0"/>
+	<record alias="ME_WC_SnakeMan_0001" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0024" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DokkebiGonB_0002" level="52" mastery-level="0"/>
+	<record alias="ME_WC_AdamantineManA_0003" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0025" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0026" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Toad_0002" level="52" mastery-level="0"/>
+	<record alias="MH_WC_GateKeeper_0002" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0006" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0007" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0008" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0009" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0010" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0011" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0012" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0013" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0014" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0015" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0016" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0017" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0018" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0019" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0020" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0021" boss-npc="ME_WC_Dummy_0021_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0022" boss-npc="ME_WC_Dummy_0022_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0023" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0024" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0025" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonEmpire_0002" boss-npc="MH_WC_DemonEmpire_0002_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0011" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0012" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0013" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0014" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0015" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0016" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0017" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0018" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0019" level="52" mastery-level="0"/>
+	<record alias="CH_WC_MiRyeong_0003" level="52" mastery-level="0"/>
+	<record alias="CH_WC_BaekWoon_0003" level="52" mastery-level="0"/>
+	<record alias="CH_WC_BaekWoon_0004" level="52" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0067" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0042" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0043" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0044" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0045" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0046" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0047" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0048" level="52" mastery-level="0"/>
+	<record alias="CH_WC_RaidArea2_0001" level="52" mastery-level="0"/>
+	<record alias="CH_WC_MooSung_0005" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0049" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0050" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0051" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0052" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0053" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0054" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0055" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0056" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0057" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0058" level="52" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0068" boss-npc="CE_WC_Dummy_0068_BossNPC" level="52" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0069" boss-npc="CE_WC_Dummy_0069_BossNPC" level="52" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0070" boss-npc="CE_WC_Dummy_0070_BossNPC" level="52" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0071" level="52" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0072" level="52" mastery-level="0"/>
+	<record alias="CH_WC_MooSung_0006" level="52" mastery-level="0"/>
+	<record alias="CH_WC_MooSung_0007" level="52" mastery-level="0"/>
+	<record alias="ME_WC_PileBunkerEmpire_0003" level="55" mastery-level="0"/>
+	<record alias="CH_WC_MooSung_0008" level="52" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0073" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0059" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0060" level="52" mastery-level="0"/>
+	<record alias="ME_WC_SkullB_0001" boss-npc="ME_WC_SkullB_0001_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0026" boss-npc="ME_WC_Dummy_0026_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0027" boss-npc="ME_WC_Dummy_0027_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0028" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0029" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0030" level="55" mastery-level="0"/>
+	<record alias="ME_WC_LifeFlower_0001" level="55" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0048" level="55" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0049" level="55" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0050" level="55" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0051" level="55" mastery-level="0"/>
+	<record alias="CH_WC_DemonShadow_0003" level="52" mastery-level="0"/>
+	<record alias="CH_WC_DemonShadow_0004" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0020" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0021" level="52" mastery-level="0"/>
+	<record alias="CE_WC_Library_0001" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0052" level="55" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0031" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0032" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0033" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0034" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0035" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0036" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0037" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0038" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0039" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0040" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BulDoJang_0002" level="52" mastery-level="0"/>
+	<record alias="MH_WC_BulDoJang_0003" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0061" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0062" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0063" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0064" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0002" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Worm_0001" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Rick_0001" level="52" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0042" level="52" mastery-level="0"/>
+	<record alias="CH_WC_Citizen_0043" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonTwins_0005" boss-npc="MH_WC_DemonTwins_0005_BossNpc" level="56" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0027" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0028" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0053" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonShadow_0054" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0022" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0023" level="52" mastery-level="0"/>
+	<record alias="CH_WC_BaekWoon_0005" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0024" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0025" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0026" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0027" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonGorilla_0001" boss-npc="ME_WC_DemonGorilla_0001_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_DarkAura_0005" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DarkAura_0006" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DarkAura_0007" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0041" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0042" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0043" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0044" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0045" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0055" level="52" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0074" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0028" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0029" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0030" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0031" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0032" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0033" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0034" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0035" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0036" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0037" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0038" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0039" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YuGaChon_0040" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0046" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0047" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0048" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0049" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0050" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0051" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0052" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0053" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0054" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0055" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonEmpire_0003" boss-npc="ME_WC_DemonEmpire_0003_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_WC_EnergyOrb_0001" boss-npc="ME_WC_EnergyOrb_0001_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0056" level="1" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0057" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0058" level="1" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0059" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0060" level="56" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0003" level="55" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0004" level="55" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0005" level="55" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0001" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0002" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0003" level="50" mastery-level="0"/>
+	<record alias="ME_WC_DemonBoneMaskBig_0001" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0056" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0057" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0058" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0059" level="52" mastery-level="0"/>
+	<record alias="ME_WC_BlackDragon_0001" level="52" mastery-level="0"/>
+	<record alias="ME_WC_BlackDragon_0002" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0004" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0005" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0060" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0006" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0007" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0008" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0009" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0010" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0011" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0012" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0013" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0061" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0062" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0063" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0064" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0065" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0006" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0007" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0008" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0009" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0014" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0015" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0016" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0017" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0018" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HoBeopoe_0019" level="52" mastery-level="0"/>
+	<record alias="ME_WC_PileBunkerEmpire_0004" boss-npc="ME_WC_PileBunkerEmpire_0004_BossNpc" level="52" mastery-level="0"/>
+	<record alias="CH_WC_LegendShop_0002" level="50" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0065" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0066" level="52" mastery-level="0"/>
+	<record alias="CH_WC_West_0001" level="52" mastery-level="0"/>
+	<record alias="CH_WC_West_0002" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DarkAura_0008" level="52" mastery-level="0"/>
+	<record alias="CH_WC_JiunLyeong_0001" level="52" mastery-level="0"/>
+	<record alias="CH_WC_ChounLyeong_0001" level="52" mastery-level="0"/>
+	<record alias="CH_WC_YooJung_0004" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0029" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0030" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0031" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0032" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowBoss_0003" boss-npc="ME_WC_DemonShadowBoss_0003_BossNpc" level="52" mastery-level="0"/>
+	<record alias="CE_WC_MaYungMaek_0001" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0061" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0062" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0063" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0064" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0067" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0068" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0069" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0070" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonTwins_0006" boss-npc="MH_WC_DemonTwins_0006_BossNpc" level="56" mastery-level="0"/>
+	<record alias="MH_WC_DemonTwins_0007" boss-npc="MH_WC_DemonTwins_0007_BossNpc" level="56" mastery-level="0"/>
+	<record alias="MH_WC_DemonTwins_0008" boss-npc="MH_WC_DemonTwins_0008_BossNpc" level="56" mastery-level="0"/>
+	<record alias="MH_WC_DemonTwins_0009" boss-npc="MH_WC_DemonTwins_0009_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_WC_GateKeeper_0003" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0065" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0066" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0067" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonBoneMaskBig_0002" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowE_0003" boss-npc="ME_WC_DemonShadowE_0003_BossNpc" level="52" mastery-level="0"/>
+	<record alias="CH_WC_Adventurer_0001" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0010" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0011" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0012" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0013" level="52" mastery-level="0"/>
+	<record alias="ME_WC_UnbalancedZombieB_0001" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0068" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0069" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0070" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0071" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0033" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0034" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0035" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0036" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0037" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0038" boss-npc="MH_WC_HockRyuGo_0038_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonBoneMaskBig_0003" level="52" mastery-level="0"/>
+	<record alias="ME_WC_SnowmanCBig_0002" boss-npc="ME_WC_SnowmanCBig_0002_BossNpc" level="52" mastery-level="0"/>
+	<record alias="MH_WC_MudSoldier_0002" level="52" mastery-level="0"/>
+	<record alias="MH_WC_MudSoldier_0003" level="52" mastery-level="0"/>
+	<record alias="CH_WC_HoBeopoe_0071" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0066" level="1" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0067" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0068" level="1" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0039" level="50" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0040" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0072" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0041" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0042" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0043" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0044" level="52" mastery-level="0"/>
+	<record alias="MH_WC_HockRyuGo_0045" level="52" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0075" boss-npc="CE_WC_Dummy_0075_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0076" boss-npc="CE_WC_Dummy_0076_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0077" boss-npc="CE_WC_Dummy_0077_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0078" boss-npc="CE_WC_Dummy_0078_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0079" boss-npc="CE_WC_Dummy_0079_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0080" boss-npc="CE_WC_Dummy_0080_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0081" boss-npc="CE_WC_Dummy_0081_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0082" boss-npc="CE_WC_Dummy_0082_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0083" boss-npc="CE_WC_Dummy_0083_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0084" boss-npc="CE_WC_Dummy_0084_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0085" boss-npc="CE_WC_Dummy_0085_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0086" boss-npc="CE_WC_Dummy_0086_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0087" boss-npc="CE_WC_Dummy_0087_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0088" boss-npc="CE_WC_Dummy_0088_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0089" boss-npc="CE_WC_Dummy_0089_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0090" boss-npc="CE_WC_Dummy_0090_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0091" boss-npc="CE_WC_Dummy_0091_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0092" boss-npc="CE_WC_Dummy_0092_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0093" boss-npc="CE_WC_Dummy_0093_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0094" boss-npc="CE_WC_Dummy_0094_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0095" boss-npc="CE_WC_Dummy_0095_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0096" boss-npc="CE_WC_Dummy_0096_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_GhostModeTest_0001" boss-npc="ME_WC_GhostModeTest_0001_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_WC_GhostModeTest_0002" boss-npc="ME_WC_GhostModeTest_0002_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_WC_GhostModeTest_0003" boss-npc="ME_WC_GhostModeTest_0003_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_WC_DemonBoneMaskBig_0004" level="55" mastery-level="0"/>
+	<record alias="ME_WC_EnergyOrb_0002" boss-npc="ME_WC_EnergyOrb_0002_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Rick_0002" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0069" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0070" level="55" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0073" level="54" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0074" level="54" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0075" level="54" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0076" level="54" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0071" level="56" mastery-level="0"/>
+	<record alias="CH_WC_LegendShop_0003" level="52" mastery-level="0"/>
+	<record alias="CH_WC_ChulMooBang_0001" level="52" mastery-level="0"/>
+	<record alias="CH_WC_SinRyoung_0001" level="52" mastery-level="0"/>
+	<record alias="CH_WC_SinRyoung_0002" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0077" level="50" mastery-level="0"/>
+	<record alias="CH_WC_YooJung_0005" level="52" mastery-level="0"/>
+	<record alias="ME_WC_PaCheonBoss_0013" boss-npc="ME_WC_PaCheonBoss_0013_BossNpc" level="56" mastery-level="0"/>
+	<record alias="CH_WC_YuRan_0001" level="52" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0072" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0073" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0074" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0075" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0076" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0077" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0078" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0079" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0080" boss-npc="ME_WC_Dummy_0080_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0081" boss-npc="ME_WC_Dummy_0081_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0082" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0083" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0084" boss-npc="ME_WC_Dummy_0084_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0085" boss-npc="ME_WC_Dummy_0085_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0086" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0087" boss-npc="ME_WC_Dummy_0087_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0088" boss-npc="ME_WC_Dummy_0088_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0089" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0090" boss-npc="ME_WC_Dummy_0090_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0091" boss-npc="ME_WC_Dummy_0091_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0092" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0093" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0094" boss-npc="ME_WC_Dummy_0094_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0095" boss-npc="ME_WC_Dummy_0095_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0096" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0097" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0098" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0099" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0100" boss-npc="ME_WC_Dummy_0100_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0101" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0102" boss-npc="ME_WC_Dummy_0102_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0103" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0104" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0105" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0106" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0107" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0108" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0109" level="55" mastery-level="0"/>
+	<record alias="ME_WC_LifeFlower_0002" level="55" mastery-level="0"/>
+	<record alias="ME_WC_LifeFlower_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_ValakMini1_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_ValakMini1_0002" level="55" mastery-level="0"/>
+	<record alias="ME_WC_ValakMini1_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_ValakMini2_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_ValakMini2_0002" level="55" mastery-level="0"/>
+	<record alias="ME_WC_ValakMini2_0003" level="55" mastery-level="0"/>
+	<record alias="MH_WC_MooSung_0002" boss-npc="MH_WC_MooSung_0002_BossNPC" level="55" mastery-level="0"/>
+	<record alias="MH_WC_MooSung_0003" boss-npc="MH_WC_MooSung_0003_BossNpc" level="55" mastery-level="0"/>
+	<record alias="MH_WC_MooSung_0004" boss-npc="MH_WC_MooSung_0004_BossNpc" level="55" mastery-level="0"/>
+	<record alias="MH_WC_WoodenGigant_0002" level="55" mastery-level="0"/>
+	<record alias="MH_WC_PilebunkerNight_0002" level="55" mastery-level="0"/>
+	<record alias="MH_WC_PigTribeC_0002" level="55" mastery-level="0"/>
+	<record alias="ME_WC_PileBunkerEmpire_0005" level="55" mastery-level="0"/>
+	<record alias="MH_WC_WoodenGigant_0003" level="55" mastery-level="0"/>
+	<record alias="MH_WC_PilebunkerNight_0003" level="55" mastery-level="0"/>
+	<record alias="MH_WC_PigTribeC_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_PileBunkerEmpire_0006" level="55" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombieB_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombieB_0002" level="55" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombieB_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombieB_0004" level="55" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombieB_0005" level="55" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombieB_0006" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Magolka_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_DemonGorilla_0002" level="55" mastery-level="0"/>
+	<record alias="ME_WC_DemonBoneMaskBig_0005" level="55" mastery-level="0"/>
+	<record alias="ME_WC_SnowmanCBig_0003" boss-npc="ME_WC_SnowmanCBig_0003_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowBoss_0004" boss-npc="ME_WC_DemonShadowBoss_0004_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0078" level="55" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0079" level="55" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0080" level="55" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadow_0081" level="55" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombieB_0007" level="55" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombieB_0008" level="55" mastery-level="0"/>
+	<record alias="ME_WC_DemonShadowBoss_0005" boss-npc="ME_WC_DemonShadowBoss_0005_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0110" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0111" boss-npc="ME_WC_Dummy_0111_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0112" boss-npc="ME_WC_Dummy_0112_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0113" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0114" boss-npc="ME_WC_Dummy_0114_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0115" boss-npc="ME_WC_Dummy_0115_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0116" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0117" boss-npc="ME_WC_Dummy_0117_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0118" boss-npc="ME_WC_Dummy_0118_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0119" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0120" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0121" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0122" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0123" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0124" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0125" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0126" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0127" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0128" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0129" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0130" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0131" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0132" boss-npc="ME_WC_Dummy_0132_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0133" level="51" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0134" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0135" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0136" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0137" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0138" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0139" level="55" mastery-level="0"/>
+	<record alias="ME_WC_UnbalanceZombieB_0009" level="55" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0097" boss-npc="CE_WC_Dummy_0097_BossNpc" level="52" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0098" boss-npc="CE_WC_Dummy_0098_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_WC_DarkAura_0009" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0140" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0141" level="55" mastery-level="0"/>
+	<record alias="MH_WC_MuSeong_0002" boss-npc="MH_WC_MuSeong_0002_BossNpc" level="55" mastery-level="0"/>
+	<record alias="MH_WC_IceFireMarble_0001" boss-npc="MH_WC_IceFireMarble_0001_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0142" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0143" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0144" level="51" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaTransform_0002" boss-npc="ME_WC_RuneMechaTransform_0002_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0145" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0146" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0147" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0148" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0149" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0150" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0151" boss-npc="ME_WC_Dummy_0151_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0152" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0153" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0154" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0155" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0156" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0157" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0158" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0159" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0160" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0161" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0162" boss-npc="ME_WC_Dummy_0162_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0163" boss-npc="ME_WC_Dummy_0163_BossNpc" level="54" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0164" boss-npc="ME_WC_Dummy_0164_BossNpc" level="54" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0165" level="54" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0166" boss-npc="ME_WC_Dummy_0166_BossNpc" level="54" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0167" level="54" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0168" boss-npc="ME_WC_Dummy_0168_BossNpc" level="54" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0169" level="54" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0170" boss-npc="ME_WC_Dummy_0170_BossNpc" level="54" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0171" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0172" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0173" boss-npc="ME_WC_Dummy_0173_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0174" level="55" mastery-level="0"/>
+	<record alias="ME_WC_DarkAura_0010" level="55" mastery-level="0"/>
+	<record alias="ME_WC_SnakeSoldier_0005" boss-npc="ME_WC_SnakeSoldier_0005_BossNpc" level="51" mastery-level="0"/>
+	<record alias="ME_WC_GeoGeoBoong_0001" boss-npc="ME_WC_GeoGeoBoong_0001_BossNpc" level="48" mastery-level="0"/>
+	<record alias="ME_WC_GatlingGunWoman_0001" boss-npc="ME_WC_GatlingGunWoman_0001_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_GatlingGunWoman_0002" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Rick_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_FireGorillaA_0001" boss-npc="ME_WC_FireGorillaA_0001_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_GatlingGunWoman_0003" boss-npc="ME_WC_GatlingGunWoman_0003_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_PileBunkerEmpire_0007" boss-npc="ME_WC_PileBunkerEmpire_0007_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_PileBunkerEmpire_0008" boss-npc="ME_WC_PileBunkerEmpire_0008_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_KangSiFat_0001" boss-npc="ME_WC_KangSiFat_0001_BossNpc" level="51" mastery-level="0"/>
+	<record alias="ME_WC_LifeFlower_0004" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0175" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0176" boss-npc="ME_WC_Dummy_0176_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0177" boss-npc="ME_WC_Dummy_0177_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0178" level="50" mastery-level="0"/>
+	<record alias="ME_WC_KangSi_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_KangSi_0002" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0179" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0180" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0181" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0182" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0183" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0184" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0185" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0186" boss-npc="ME_WC_Dummy_0186_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0187" boss-npc="ME_WC_Dummy_0187_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0188" boss-npc="ME_WC_Dummy_0188_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0189" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0190" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0191" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0192" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0193" boss-npc="ME_WC_Dummy_0193_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0194" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0195" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0196" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0197" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0198" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0199" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0014" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0015" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0016" level="52" mastery-level="0"/>
+	<record alias="MH_WC_DemonHuman_0017" level="52" mastery-level="0"/>
+	<record alias="ME_WC_PileBunkerEmpire_0009" boss-npc="ME_WC_PileBunkerEmpire_0009_BossNpc" level="56" mastery-level="0"/>
+	<record alias="CH_WC_GatlingGunWoman_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_CheonJinGwon_0001" level="45" mastery-level="0"/>
+	<record alias="CH_WC_HwaJoong_0002" level="45" mastery-level="0"/>
+	<record alias="CH_WC_YoungMook_0002" level="45" mastery-level="0"/>
+	<record alias="CH_WC_GilHong_0002" level="45" mastery-level="0"/>
+	<record alias="CH_WC_JinYoung_0002" level="45" mastery-level="0"/>
+	<record alias="CH_WC_HongSukKeun_0002" level="45" mastery-level="0"/>
+	<record alias="CH_WC_CheonJinGwon1F_0001" level="45" mastery-level="0"/>
+	<record alias="CH_WC_YuRan1F_0001" level="45" mastery-level="0"/>
+	<record alias="CH_WC_HongSam1F_0001" faction="1" level="45" mastery-level="0"/>
+	<record alias="CH_WC_SuSam1F_0001" faction="2" level="45" mastery-level="0"/>
+	<record alias="CH_WC_Manager1F_0001" level="45" mastery-level="0"/>
+	<record alias="CE_WC_ZombieA_0001" level="45" mastery-level="0"/>
+	<record alias="CH_WC_Keeper1F_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Keeper1F_0002" level="45" mastery-level="0"/>
+	<record alias="CH_WC_Keeper1F_0003" level="45" mastery-level="0"/>
+	<record alias="CH_WC_YuRan2F_0001" level="45" mastery-level="0"/>
+	<record alias="CH_WC_YuRan3F_0001" level="45" mastery-level="0"/>
+	<record alias="CH_WC_YuRan4F_0001" level="45" mastery-level="0"/>
+	<record alias="CH_WC_YuRan_0002" boss-npc="CH_WC_YuRan_0002_BossNpc" level="45" mastery-level="0"/>
+	<record alias="CH_WC_YuRan_0003" level="45" mastery-level="0"/>
+	<record alias="CE_WC_Mine_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_RangSisters_0001" boss-npc="CH_WC_RangSisters_0001_BossNPC" level="45" mastery-level="0"/>
+	<record alias="CH_WC_RangSisters_0002" boss-npc="CH_WC_RangSisters_0002_BossNPC" level="45" mastery-level="0"/>
+	<record alias="CE_WC_HongDon_0001" boss-npc="CE_WC_HongDon_0001_BossNpc" level="45" mastery-level="0"/>
+	<record alias="CH_WC_CheonJinGwon4F_0001" boss-npc="CH_WC_CheonJinGwon4F_0001_BossNpc" level="45" mastery-level="0"/>
+	<record alias="CH_WC_CheonJinGwon4F_0002" level="45" mastery-level="0"/>
+	<record alias="CH_WC_CheonJinGwon4F_0003" level="45" mastery-level="0"/>
+	<record alias="CH_WC_CheonJinGwon2F_0001" level="45" mastery-level="0"/>
+	<record alias="CH_WC_CheonJinGwon3F_0001" level="45" mastery-level="0"/>
+	<record alias="CE_WC_JobBook_0001" level="14" mastery-level="0"/>
+	<record alias="CH_WC_HwaJung_0001" level="4" mastery-level="0"/>
+	<record alias="CH_WC_HwaJung_0002" level="6" mastery-level="0"/>
+	<record alias="CH_WC_HwaJung_0003" level="8" mastery-level="0"/>
+	<record alias="CH_WC_HwaJung_0004" level="10" mastery-level="0"/>
+	<record alias="CH_WC_HwaJung_0005" level="12" mastery-level="0"/>
+	<record alias="CH_WC_HwaJung_0006" level="14" mastery-level="0"/>
+	<record alias="CH_WC_Ghost_0001" level="4" mastery-level="0"/>
+	<record alias="CE_WC_KangSi_0001" level="6" mastery-level="0"/>
+	<record alias="CH_WC_HwaJungBoonShin_0001" level="8" mastery-level="0"/>
+	<record alias="CH_WC_NokRimDo_0001" level="6" mastery-level="0"/>
+	<record alias="CH_WC_NokRimDo_0002" level="12" mastery-level="0"/>
+	<record alias="CH_WC_GreenMokuJin_0001" level="12" mastery-level="0"/>
+	<record alias="CH_WC_RedMoKuJin_0001" level="12" mastery-level="0"/>
+	<record alias="CH_WC_BlueMokuJin_0001" level="12" mastery-level="0"/>
+	<record alias="CH_WC_RangSisters_0003" boss-npc="CH_WC_RangSisters_0003_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CH_WC_RangSisters_0004" boss-npc="CH_WC_RangSisters_0004_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_HongDon_0002" boss-npc="CE_WC_HongDon_0002_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CE_WC_HongDon_0003" boss-npc="CE_WC_HongDon_0003_BossNpc" level="50" mastery-level="0"/>
+	<record alias="CH_WC_CheonJinGwon_0002" level="45" mastery-level="0"/>
+	<record alias="CH_WC_YuRan_0004" level="45" mastery-level="0"/>
+	<record alias="CH_WC_MokuJin_0001" level="5" mastery-level="0"/>
+	<record alias="CE_WC_CoinShop_0001" level="50" mastery-level="0"/>
+	<record alias="CH_WC_CoinShop_0002" level="50" mastery-level="0"/>
+	<record alias="CH_WC_NokRimDo_0003" level="6" mastery-level="0"/>
+	<record alias="ME_WC_KangSiTall_0001" level="50" mastery-level="0"/>
+	<record alias="ME_WC_KangSiTall_0002" level="50" mastery-level="0"/>
+	<record alias="ME_WC_LifeFlower_0005" level="50" mastery-level="0"/>
+	<record alias="CH_WC_Adventurer_0002" level="55" mastery-level="0"/>
+	<record alias="CH_WC_Adventurer_0003" level="55" mastery-level="0"/>
+	<record alias="CH_WC_Adventurer_0004" level="55" mastery-level="0"/>
+	<record alias="CH_WC_Adventurer_0005" level="55" mastery-level="0"/>
+	<record alias="CH_WC_Adventurer_0006" level="55" mastery-level="0"/>
+	<record alias="CH_WC_Adventurer_0007" level="55" mastery-level="0"/>
+	<record alias="CH_WC_Adventurer_0008" level="55" mastery-level="0"/>
+	<record alias="CH_WC_Adventurer_0009" level="55" mastery-level="0"/>
+	<record alias="CH_WC_Adventurer_0010" level="55" mastery-level="0"/>
+	<record alias="CH_WC_ChulMooBang_0002" level="55" mastery-level="0"/>
+	<record alias="CH_WC_ChunSangBunJi_0001" level="55" mastery-level="0"/>
+	<record alias="CH_WC_CoinShop_0003" level="55" mastery-level="0"/>
+	<record alias="CH_WC_SinRyoung_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AncientAdamantineMan_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AncientGolemLeader_0002" boss-npc="ME_WC_AncientGolemLeader_0002_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AncientMechDragon_0001" boss-npc="ME_WC_AncientMechDragon_0001_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroCrocodileA_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroCrocodileA_0002" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroCrocodileA_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroCrocodileA_0006" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroCrocodileA_0011" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroCrocodileA_0012" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroCrocodileB_0002" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroCrocodileB_0004" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroCrocodileB_0005" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroCrocodileC_0007" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroCrocodileC_0008" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroElephantA_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroElephantB_0002" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroElephantB_0005" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroElephantB_0010" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroElephantB_0011" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroElephantB_0013" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroElephantB_0014" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroElephantC_0004" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroElephantC_0007" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroElephantC_0009" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroElephantC_0011" level="55" mastery-level="0"/>
+	<record alias="ME_WC_BalGulDanNamed_0013" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Bear_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_ChainKnuckleBandit_0001" boss-npc="ME_WC_ChainKnuckleBandit_0001_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_WC_CrocodileSharkTribeC2_0001" boss-npc="ME_WC_CrocodileSharkTribeC2_0001_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0200" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0201" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0202" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0203" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0204" level="55" mastery-level="0"/>
+	<record alias="ME_WC_ElephantTotem_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_GaneSha_0001" boss-npc="ME_WC_GaneSha_0001_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_WC_GrassBeast_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Haetae_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Juno_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_MushRoom_0004" level="55" mastery-level="0"/>
+	<record alias="ME_WC_NaHanThunder_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_PilebunkerEmpire_0010" level="55" mastery-level="0"/>
+	<record alias="ME_WC_PileBunkerEmpire_0011" boss-npc="ME_WC_PileBunkerEmpire_0011_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaB_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha_0002" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha_0004" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha_0005" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha2_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha2_0002" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha2_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha2_0004" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha2_0005" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha3_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha3_0002" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha3_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha3_0004" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha3_0005" level="55" mastery-level="0"/>
+	<record alias="ME_WC_SeaMonster_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_SeaMonster_0006" level="55" mastery-level="0"/>
+	<record alias="ME_WC_TropicalMonkey_0003" level="55" mastery-level="0"/>
+	<record alias="MH_WC_AnthroRat_0001" level="55" mastery-level="0"/>
+	<record alias="MH_WC_AnthroRat_0002" level="55" mastery-level="0"/>
+	<record alias="MH_WC_AnthroRat_0003" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0002" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0003" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0004" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0007" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0012" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0014" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0018" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0021" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0030" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0035" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0039" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0043" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0056" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0065" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0068" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0069" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0070" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDanNamed_0003" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDanNamed_0004" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDanNamed_0005" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDanNamed_0006" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDanNamed_0007" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDanNamed_0008" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0205" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0071" level="55" mastery-level="0"/>
+	<record alias="CH_WC_Spy_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaMine_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_Wolf_0002" level="55" mastery-level="0"/>
+	<record alias="ME_WC_ZombieA_0001" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDanNamed_0014" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroCrocodileA_0013" level="55" mastery-level="0"/>
+	<record alias="MH_WC_BalGulDan_0072" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AdamantineMan_0003" boss-npc="ME_WC_AdamantineMan_0003_BossNPC" level="55" mastery-level="0"/>
+	<record alias="MH_WC_MudSoldier_0004" level="55" mastery-level="0"/>
+	<record alias="ME_WC_AnthroRat_0004" level="55" mastery-level="0"/>
+	<record alias="ME_WC_SkullBEmpire_0002" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha_0006" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha_0007" level="55" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaYacha_0008" level="55" mastery-level="0"/>
+	<record alias="CE_WC_AnthroCrocodileC_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_StormTempleNamed_0001" boss-npc="ME_WC_StormTempleNamed_0001_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_StormTempleNamed_0002" boss-npc="ME_WC_StormTempleNamed_0002_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_StormTempleNamed_0003" boss-npc="ME_WC_StormTempleNamed_0003_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_StormTempleNamed_0004" boss-npc="ME_WC_StormTempleNamed_0004_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_SeolOkGungBoss_0003" boss-npc="ME_WC_SeolOkGungBoss_0003_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_SeolOkGungBoss_0004" boss-npc="ME_WC_SeolOkGungBoss_0004_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0250" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0251" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0252" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0253" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0254" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0255" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0256" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0257" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0258" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0259" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0260" boss-npc="ME_WC_Dummy_0260_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0261" boss-npc="ME_WC_Dummy_0261_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0262" boss-npc="ME_WC_Dummy_0262_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0263" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0264" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0265" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0266" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0267" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0268" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0269" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0270" boss-npc="ME_WC_Dummy_0270_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0271" boss-npc="ME_WC_Dummy_0271_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0272" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0273" boss-npc="ME_WC_Dummy_0273_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0274" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0275" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0276" level="57" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0001" boss-npc="ME_WC_StormTemple_0001_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0002" boss-npc="ME_WC_StormTemple_0002_BossNPC" level="58" mastery-level="0"/>
+	<record alias="MH_WC_StormTemple_0003" level="57" mastery-level="0"/>
+	<record alias="MH_WC_StormTemple_0004" boss-npc="MH_WC_StormTemple_0004_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0005" level="57" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0006" level="57" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0007" level="57" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0010" level="58" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0011" level="58" mastery-level="0"/>
+	<record alias="MH_WC_StormTemple_0012" boss-npc="MH_WC_StormTemple_0012_BossNPC" level="57" mastery-level="0"/>
+	<record alias="MH_WC_StormTemple_0013" level="57" mastery-level="0"/>
+	<record alias="MH_WC_MokuJin_0005" level="57" mastery-level="0"/>
+	<record alias="MH_WC_MokuJin_0006" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0280" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0281" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0282" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0283" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0284" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0285" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0286" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0287" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0288" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0289" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0290" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0291" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0292" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0293" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0294" boss-npc="ME_WC_Dummy_0294_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0295" boss-npc="ME_WC_Dummy_0295_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0296" boss-npc="ME_WC_Dummy_0296_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0297" boss-npc="ME_WC_Dummy_0297_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0298" boss-npc="ME_WC_Dummy_0298_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0299" boss-npc="ME_WC_Dummy_0299_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0300" boss-npc="ME_WC_Dummy_0300_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0301" boss-npc="ME_WC_Dummy_0301_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0302" boss-npc="ME_WC_Dummy_0302_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0303" boss-npc="ME_WC_Dummy_0303_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0304" boss-npc="ME_WC_Dummy_0304_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0305" boss-npc="ME_WC_Dummy_0305_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0306" boss-npc="ME_WC_Dummy_0306_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0307" boss-npc="ME_WC_Dummy_0307_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0308" boss-npc="ME_WC_Dummy_0308_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0309" boss-npc="ME_WC_Dummy_0309_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0310" boss-npc="ME_WC_Dummy_0310_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_AncientAdamantineMan_0002" boss-npc="ME_WC_AncientAdamantineMan_0002_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0311" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0312" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0313" boss-npc="ME_WC_Dummy_0313_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0314" boss-npc="ME_WC_Dummy_0314_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0315" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0316" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0317" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0318" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0319" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0320" boss-npc="ME_WC_Dummy_0320_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0321" boss-npc="ME_WC_Dummy_0321_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0322" boss-npc="ME_WC_Dummy_0322_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0017" boss-npc="ME_WC_StormTemple_0017_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0018" level="57" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0019" level="57" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0020" level="57" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0021" level="58" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0022" boss-npc="ME_WC_StormTemple_0022_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0023" level="57" mastery-level="0"/>
+	<record alias="ME_WC_AncientAdamantineMan_0003" level="57" mastery-level="0"/>
+	<record alias="CH_WC_SonGwon_0001" level="57" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0024" level="57" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0025" level="57" mastery-level="0"/>
+	<record alias="CH_WC_Juria_0001" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0277" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0323" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0324" level="57" mastery-level="0"/>
+	<record alias="ME_WC_DemonEmpire_0004" boss-npc="ME_WC_DemonEmpire_0004_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_DemonEmpire_0005" boss-npc="ME_WC_DemonEmpire_0005_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_DemonEmpire_0006" boss-npc="ME_WC_DemonEmpire_0006_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0278" boss-npc="ME_WC_Dummy_0278_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0279" boss-npc="ME_WC_Dummy_0279_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0325" boss-npc="ME_WC_Dummy_0325_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0326" boss-npc="ME_WC_Dummy_0326_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0327" boss-npc="ME_WC_Dummy_0327_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0328" boss-npc="ME_WC_Dummy_0328_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0329" boss-npc="ME_WC_Dummy_0329_BossNPC" level="58" mastery-level="0"/>
+	<record alias="MH_WC_StormTemple_0026" boss-npc="MH_WC_StormTemple_0026_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_MongJungYoWha_0001" boss-npc="ME_WC_MongJungYoWha_0001_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0336" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0337" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0340" boss-npc="ME_WC_Dummy_0340_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0343" boss-npc="ME_WC_Dummy_0343_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0344" boss-npc="ME_WC_Dummy_0344_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0345" boss-npc="ME_WC_Dummy_0345_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0346" boss-npc="ME_WC_Dummy_0346_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0347" boss-npc="ME_WC_Dummy_0347_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0348" boss-npc="ME_WC_Dummy_0348_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0349" boss-npc="ME_WC_Dummy_0349_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0350" boss-npc="ME_WC_Dummy_0350_BossNPC" level="57" mastery-level="0"/>
+	<record alias="CH_WC_Ryu_0001" level="57" mastery-level="0"/>
+	<record alias="MH_WC_StormTemple_0027" boss-npc="MH_WC_StormTemple_0027_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0028" boss-npc="ME_WC_StormTemple_0028_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_StormTemple_0029" boss-npc="ME_WC_StormTemple_0029_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0354" level="57" mastery-level="0"/>
+	<record alias="ME_WC_InfinityChamberBoss_0001" boss-npc="ME_WC_InfinityChamberBoss_0001_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0361" boss-npc="ME_WC_Dummy_0361_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0362" boss-npc="ME_WC_Dummy_0362_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0363" boss-npc="ME_WC_Dummy_0363_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0364" boss-npc="ME_WC_Dummy_0364_BossNPC" level="56" mastery-level="0"/>
+	<record alias="MH_WC_SeoBangSak_0001" boss-npc="MH_WC_SeoBangSak_0001_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Hades_0001" boss-npc="ME_WC_Hades_0001_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Hades_0002" boss-npc="ME_WC_Hades_0002_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0355" level="56" mastery-level="0"/>
+	<record alias="CH_WC_InfinityChamber_0001" level="56" mastery-level="0"/>
+	<record alias="ME_WC_SecretRoomBoss_0001" boss-npc="ME_WC_SecretRoomBoss_0001_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_SecretRoomYetty_0001" boss-npc="ME_WC_SecretRoomYetty_0001_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_SecretRoom_0001" level="56" mastery-level="0"/>
+	<record alias="ME_WC_SecretRoom_0002" level="56" mastery-level="0"/>
+	<record alias="ME_WC_SecretRoom_0003" boss-npc="ME_WC_SecretRoom_0003_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_SecretRoom_0004" boss-npc="ME_WC_SecretRoom_0004_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_SecretRoom_0005" boss-npc="ME_WC_SecretRoom_0005_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_SecretRoom_0006" boss-npc="ME_WC_SecretRoom_0006_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_SecretRoom_0007" boss-npc="ME_WC_SecretRoom_0007_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_LightRaidSuRaKing_0001" level="57" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIsland_0001" boss-npc="MH_WC_DesperadoIsland_0001_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_DesperadoIsland_0002" boss-npc="ME_WC_DesperadoIsland_0002_BossNPC" level="58" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIsland_0003" boss-npc="MH_WC_DesperadoIsland_0003_BossNPC" level="58" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIsland_0004" boss-npc="MH_WC_DesperadoIsland_0004_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_DesperadoIsland_0005" boss-npc="ME_WC_DesperadoIsland_0005_BossNPC" level="58" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIslandTest_0001" boss-npc="MH_WC_DesperadoIslandTest_0001_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_WC_DesperadoIslandTest_0002" boss-npc="ME_WC_DesperadoIslandTest_0002_BossNPC" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIslandTest_0003" boss-npc="MH_WC_DesperadoIslandTest_0003_BossNPC" level="50" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIslandTest_0004" boss-npc="MH_WC_DesperadoIslandTest_0004_BossNPC" level="51" mastery-level="0"/>
+	<record alias="ME_WC_DesperadoIslandTest_0005" boss-npc="ME_WC_DesperadoIslandTest_0005_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0351" boss-npc="ME_WC_Dummy_0351_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0352" boss-npc="ME_WC_Dummy_0352_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0353" boss-npc="ME_WC_Dummy_0353_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0356" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0357" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0358" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0359" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0360" level="58" mastery-level="0"/>
+	<record alias="ME_WC_RuneMechaTurret_0001" level="58" mastery-level="0"/>
+	<record alias="ME_WC_KittyCats_0001" level="58" mastery-level="0"/>
+	<record alias="ME_WC_KittyCats_0002" level="58" mastery-level="0"/>
+	<record alias="ME_WC_KittyCats_0003" level="58" mastery-level="0"/>
+	<record alias="ME_WC_DesperadoIsland_0006" boss-npc="ME_WC_DesperadoIsland_0006_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_DesperadoIsland_0007" boss-npc="ME_WC_DesperadoIsland_0007_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_KittyCats_0004" level="58" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIsland_0008" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0367" boss-npc="ME_WC_Dummy_0367_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0368" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0370" boss-npc="ME_WC_Dummy_0370_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0371" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0372" boss-npc="ME_WC_Dummy_0372_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0373" boss-npc="ME_WC_Dummy_0373_BossNPC" level="58" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0374" boss-npc="ME_WC_Dummy_0374_BossNPC" level="58" mastery-level="0"/>
+	<record alias="MH_WC_MokuJin_0007" level="58" mastery-level="0"/>
+	<record alias="MH_WC_MokuJin_0008" level="58" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIsland_0009" level="57" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIsland_0010" level="57" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIsland_0011" level="57" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIsland_0012" level="57" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIsland_0013" level="57" mastery-level="0"/>
+	<record alias="ME_WC_CrocodileSharkTribeC_0001" level="57" mastery-level="0"/>
+	<record alias="ME_WC_PigTribeC_0005" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0375" boss-npc="ME_WC_Dummy_0375_BossNPC" level="58" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIsland_0014" level="57" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIsland_0015" level="57" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIsland_0016" level="58" mastery-level="0"/>
+	<record alias="MH_WC_DesperadoIsland_0017" level="58" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0001" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0002" level="57" mastery-level="0"/>
+	<record alias="CE_WC_KittyCats_0001" level="58" mastery-level="0"/>
+	<record alias="CE_WC_KittyCats_0002" level="58" mastery-level="0"/>
+	<record alias="CE_WC_KittyCats_0003" level="58" mastery-level="0"/>
+	<record alias="CH_WC_HaeMuJin_0001" level="58" mastery-level="0"/>
+	<record alias="CH_WC_PoHwaRan_0001" level="58" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0003" level="58" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0004" level="58" mastery-level="0"/>
+	<record alias="CE_WC_DesperadosIsland_0005" level="58" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0006" level="58" mastery-level="0"/>
+	<record alias="CE_WC_DesperadosIsland_0007" level="58" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0008" level="58" mastery-level="0"/>
+	<record alias="CH_WC_SecretRoom_0001" level="58" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0009" level="58" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0099" level="58" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0010" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0011" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0012" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0013" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0014" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0015" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0016" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0017" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0018" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0019" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0020" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0021" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0022" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0023" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0024" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0025" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0026" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0027" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0028" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0029" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0030" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0031" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0032" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0033" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0034" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0035" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0036" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0037" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0038" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0039" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0040" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0041" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0042" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0043" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0044" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0045" level="57" mastery-level="0"/>
+	<record alias="CE_WC_MokuJin_0002" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0046" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0047" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0048" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0049" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0050" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0051" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0052" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0053" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0054" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0055" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0056" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0057" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0058" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0059" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0060" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0061" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0062" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0063" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0064" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0065" level="57" mastery-level="0"/>
+	<record alias="CH_WC_Judge_0001" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0066" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0067" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0068" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0069" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0070" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0071" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0072" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0073" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0074" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0075" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0076" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0077" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0078" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0079" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0080" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0081" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0082" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0083" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0084" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0085" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0086" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0087" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0088" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0089" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0090" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0091" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0092" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0093" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0094" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0095" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0096" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0097" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0098" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0099" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0100" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0101" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0102" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0103" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0104" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0105" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0106" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0107" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0108" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0109" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0110" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0111" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0112" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0113" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0114" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0115" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0116" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0117" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0118" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0119" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0120" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0121" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0122" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0123" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0124" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0125" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0126" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0127" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0128" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0129" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0130" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0131" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0132" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0133" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0134" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0135" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0136" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0137" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0138" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0139" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0140" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0141" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0142" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0143" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0144" level="57" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0145" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0365" boss-npc="ME_WC_Dummy_0365_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0366" boss-npc="ME_WC_Dummy_0366_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_WC_Dummy_0369" level="50" mastery-level="0"/>
+	<record alias="CE_WC_Dummy_0100" level="50" mastery-level="0"/>
+	<record alias="CH_WC_DesperadosIsland_0146" level="57" mastery-level="0"/>
+	<record alias="ME_WC_TRFireZakan_0001" boss-npc="ME_WC_TRFireZakan_0001_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_WC_TRDummy_0001" level="55" mastery-level="0"/>
+	<record alias="ME_WC_TRDummy_0002" boss-npc="ME_WC_TRDummy_0002_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_WC_TRDummy_0003" level="55" mastery-level="0"/>
+	<record alias="ME_WC_TRLifeFlower_0001" level="55" mastery-level="0"/>
+</table>

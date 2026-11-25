@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1291" broadcast-category="field" category="normal" completed-list="n" id="1291" max-repeat="1" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_sub_1290" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:CH_WC_BaekWoon_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      <case acquire-quest="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+    </acquisition>
+    <mission-step id="1" quest-decision="qd_1291_4" zone-1="zone_Yugachon_Pachun_p4">
+      <mission id="1" required-register-value="1">
+        <case object2="zoneenv2:e_chest_3050_wildgrass_01" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object="npc:CH_WC_BaekWoon_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_MiRyeong_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0022" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0023" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0014" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0016" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0018" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0019" party-broadcast="n" type="approach"/>
+        <case object="zone:zone_Yugachon_Pachun_p4" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1291_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1291_1" zone-1="zone_YuGaCHN_Musung_Pachun_p2">
+      <mission id="2" required-register-value="1">
+        <case object2="zoneenv2:e_onoff_scullbox_01_1" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="npc:CH_WC_BaekWoon_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_MiRyeong_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0022" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0023" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0014" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0016" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0018" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuGaChon_0019" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_BaekWoon_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_WC_YooJung_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_WC_BaekWoon_0002" party-broadcast="n" type="approach"/>
+        <case object="zone:zone_YuGaCHN_Musung_Pachun_p2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1291_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_WC_BaekWoon_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_YuGaCHN_Musung_Pachun_p2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1291_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1291_3" zone-1="zone_MuShinBeaCha_Pachun_p3">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CE_WC_Dummy_0067" party-broadcast="n" progress-mission="y" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object2="zoneenv2:e_chest_3125_feather_01" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object="npc:CH_WC_BaekWoon_0003" party-broadcast="n" type="approach"/>
+        <case object="zone:zone_MuShinBeaCha_Pachun_p3" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1291_7" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1" reward-1="1291_final_set1">
+        <case object="npc:CH_WC_BaekWoon_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_MuShinBeaCha_Pachun_p3" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1291_8" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_YuGaCHN_1">
+      <destination mission-step-id="7" zone-index="4"/>
+      <destination mission-step-id="6" zone-index="4"/>
+      <destination mission-step-id="5" zone-index="4"/>
+      <destination mission-step-id="4" zone-index="4"/>
+      <destination mission-step-id="3" zone-index="4"/>
+      <destination mission-step-id="2" zone-index="4"/>
+      <destination mission-step-id="1" zone-index="4"/>
+    </transit>
+    <transit id="2" zone="zone_MuShinBeaCha_1">
+      <destination mission-step-id="7" zone-index="3"/>
+      <destination mission-step-id="6" zone-index="3"/>
+      <destination mission-step-id="5" zone-index="3"/>
+    </transit>
+  </quest>
+</table>

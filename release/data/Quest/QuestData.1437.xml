@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1437" broadcast-category="field" category="epic" completed-list="y" id="1437" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="2" quest-decision="qd_1437_2" rollback="none" zone-1="Zone_Jojangre_p2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_SA_JeGukGun_0169" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Jojangre_p2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_1" type="enter-zone"/>
+        <case object="npc:CH_SA_JeGukGun_0163" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0161" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_18" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_1437_3" rollback="none" zone-1="Zone_Jojangre_p2">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:CE_SA_JeGukGun_0172" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:Zone_Jojangre_p2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_12" type="enter-zone"/>
+        <case object="npc:CH_SA_JeGukGun_0161" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_18" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0163" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1437_4" rollback="none" zone-1="zone_jojangre_p2">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_SA_YuCheon_0023" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Jojangre_p2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_13" type="enter-zone"/>
+        <case object="npc:CH_SA_JeGukGun_0161" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_18" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0163" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1437_5" rollback="none" zone-1="zone_jojangre_p2">
+      <mission id="5" required-register-value="1">
+        <case object2="zoneenv2:5632_foot_2" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="npc:CH_SA_JeGukGun_0162" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_9" type="talk"/>
+        <case object="zone:Zone_Jojangre_p2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_14" type="enter-zone"/>
+        <case object="npc:CH_SA_JeGukGun_0161" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_18" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0163" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1437_6" rollback="leave-zone" zone-1="Zone_Jojangre_p2">
+      <mission id="6" required-register-value="1">
+        <case object2="npc:CH_SA_PungEmpire_0048" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="npc:CH_SA_JeGukGun_0162" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_9" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0161" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_18" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0163" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="Zone_Jojangre_p2"/>
+      <mission id="7" required-register-value="1">
+        <case object2="npc:CH_SA_PungEmpire_0047" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="npc:CH_SA_JeGukGun_0162" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_9" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0161" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_18" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0163" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_1437_7" rollback="none" zone-1="Zone_Jojangre_p2">
+      <mission id="8" required-register-value="1">
+        <case object="npc:CH_SA_JeGukGun_0169" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0162" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_9" type="talk"/>
+        <case object="zone:Zone_Jojangre_p2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_15" type="enter-zone"/>
+        <case object="npc:CH_SA_JeGukGun_0161" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_18" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0163" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_1437_10" rollback="leave-zone" zone-1="Zone_Jojangre_p2">
+      <mission id="9" required-register-value="1">
+        <case object="npc:CH_SA_YuCheon_0023" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0162" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_9" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0161" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_18" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0163" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="7" zone-1="Zone_Jojangre_p2"/>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1438"/>
+    </completion>
+    <transit id="1" zone="Zone_Jojangre">
+      <destination mission-step-id="8" zone-index="2"/>
+      <destination mission-step-id="7" zone-index="2"/>
+      <destination mission-step-id="6" zone-index="2"/>
+      <destination mission-step-id="5" zone-index="2"/>
+      <destination mission-step-id="4" zone-index="2"/>
+      <destination mission-step-id="3" zone-index="2"/>
+      <destination mission-step-id="2" zone-index="2"/>
+      <destination mission-step-id="9" zone-index="2"/>
+    </transit>
+    <mission-step id="1" quest-decision="qd_1437_8" zone-1="Zone_Hasire">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_SA_JeGukGun_0161" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_PungEmpire_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0071" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0163" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1437_11" rollback="none" zone-1="Zone_Jojangre_p2">
+      <mission id="10" required-register-value="1" reward-1="1437_final_set1">
+        <case object="npc:CH_SA_JeGukGun_0181" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0162" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_9" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0169" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="zone:Zone_Jojangre_p2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_17" type="enter-zone"/>
+        <case object="npc:CH_SA_JeGukGun_0214" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1437_18" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

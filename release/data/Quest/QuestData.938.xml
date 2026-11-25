@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_938" broadcast-category="field" category="epic" completed-list="y" id="938" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_SA_BunYang_0004" party-broadcast="n" progress-mission="y" quest-decision="qd_938_2" type="talk"/>
+        <case object="zone:StartZone_Epic5thCurtain" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_938_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case item="Quest_Scroll_BackChung_0051" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+        <case object="npc:CH_SA_ChinChin_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_BunA_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JinSeoYeon_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Ryu_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_BunYang_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_SA_Library_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1" reward-1="938_final_set1">
+        <case grocery="Quest_Scroll_BackChung_0051" object="npc:CH_SA_BunYang_0007" party-broadcast="n" progress-mission="y" required-item-1="Quest_Scroll_BackChung_0051" required-item-depot="bag" required-item-loss="y" type="talk"/>
+        <case object="npc:CH_SA_BunA_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JinSeoYeon_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Ryu_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_ChinChin_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_SA_Library_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_995"/>
+    </completion>
+    <transit id="1" zone="StartZone_Default">
+      <destination mission-step-id="3" zone-index="3"/>
+      <destination mission-step-id="2" zone-index="3"/>
+      <destination mission-step-id="1" zone-index="3"/>
+      <destination mission-step-id="4" zone-index="3"/>
+    </transit>
+    <mission-step id="2" quest-decision="qd_938_3" zone-1="StartZone_Epic5thCurtain">
+      <mission id="2" required-register-value="1">
+        <fixed-reward slot-1="item:Quest_Scroll_BackChung_0051"/>
+        <case object2="zoneenv2:e_chest_1260skillbook_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

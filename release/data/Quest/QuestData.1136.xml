@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1136" category="normal" district-1="suwal" id="1136" max-repeat="1" save-type="all">
+    <acquisition level="38" preceding-quest-1="q_epic_911" preceding-quest-check="and">
+      <case acquire-quest="y" item="Quest_Scroll_SoowolPyungwon_0042" party-broadcast="n" type="talk-to-item"/>
+      <case loot-item="Quest_Scroll_SoowolPyungwon_0042" object2="npc:ME_EoInJok_0001" party-broadcast="n" type="loot"/>
+      <case loot-item="Quest_Scroll_SoowolPyungwon_0042" object2="npc:ME_EoInJok_0002" party-broadcast="n" type="loot"/>
+      <case loot-item="Quest_Scroll_SoowolPyungwon_0042" object2="npc:ME_FishmanC_0005" party-broadcast="n" type="loot"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1" reward-1="1136_final_set1">
+        <case grocery="Quest_Scroll_SoowolPyungwon_0042" object="npc:mh_orakdang_0045" party-broadcast="n" progress-mission="y" quest-decision="qd_1136_1" required-item-1="Quest_Scroll_SoowolPyungwon_0042" required-item-depot="bag" required-item-loss="y" type="talk"/>
+        <completion-loss item-1="Quest_Scroll_SoowolPyungwon_0042"/>
+      </mission>
+    </mission-step>
+    <giveup-loss item-1="Quest_Scroll_SoowolPyungwon_0042"/>
+  </quest>
+</table>

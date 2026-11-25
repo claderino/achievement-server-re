@@ -1,0 +1,80 @@
+﻿; (unnamed)  sub_15850  module=AchievementEvent.cpp  (ends before sub_159B0)
+  15850   mov      qword ptr [rsp + 8], rbx                      
+  15855   mov      qword ptr [rsp + 0x10], rbp                   
+  1585A   mov      qword ptr [rsp + 0x18], rsi                   
+  1585F   push     rdi                                           
+  15860   push     r12                                           
+  15862   push     r13                                           
+  15864   push     r14                                           
+  15866   push     r15                                           
+  15868   sub      rsp, 0x40                                     
+  1586C   movzx    edi, word ptr [rsp + 0xb0]                    
+  15874   mov      rbx, qword ptr [rsp + 0x90]                   
+  1587C   mov      qword ptr [rcx + 0x40], r8                    
+  15880   mov      qword ptr [rcx + 0x38], rdx                   
+  15884   mov      qword ptr [rcx + 0x48], r9                    
+  15888   mov      r14, r8                                       
+  1588B   mov      word ptr [rcx + 0xcc], di                     
+  15892   mov      rsi, r9                                       
+  15895   mov      rbp, rdx                                      
+  15898   mov      r13, rcx                                      
+  1589B   xor      r12d, r12d                                    
+  1589E   lea      r8, [rip + 0x686ef]                              ; L"%s"
+  158A5   mov      dword ptr [rcx + 0xc8], r12d                  
+  158AC   mov      r9, rbx                                       
+  158AF   or       rdx, 0xffffffffffffffff                       
+  158B3   add      rcx, 0xd2                                     
+  158BA   call     0x18030                                          ; sub_18030
+  158BF   movzx    eax, byte ptr [rsp + 0xa0]                    
+  158C7   movzx    r11d, byte ptr [rsp + 0x98]                   
+  158D0   movzx    r15d, byte ptr [rsp + 0xa8]                   
+  158D9   mov      byte ptr [r13 + 0x115], al                    
+  158E0   lea      rax, [r13 + 0x68]                             
+  158E4   mov      qword ptr [rsp + 0x30], rax                   
+  158E9   mov      r9, rbx                                       
+  158EC   mov      r8, rsi                                       
+  158EF   mov      rdx, r14                                      
+  158F2   mov      rcx, rbp                                      
+  158F5   mov      word ptr [rsp + 0x28], di                     
+  158FA   mov      byte ptr [r13 + 0x114], r11b                  
+  15901   mov      byte ptr [r13 + 0x116], r15b                  
+  15908   mov      byte ptr [rsp + 0x20], r15b                   
+  1590D   call     0x2d70                                           ; sub_02D70
+  15912   test     al, al                                        
+  15914   jne      0x1591a                                       
+  15916   xor      al, al                                        
+  15918   jmp      0x15990                                       
+  1591A   lea      r9, [r13 + 0xa8]                              
+  15921   lea      r8, [r13 + 0x88]                              
+  15928   movzx    edx, r15b                                     
+  1592C   mov      rcx, r14                                      
+  1592F   call     0x34f0                                           ; sub_034F0
+  15934   test     al, al                                        
+  15936   je       0x15916                                       
+  15938   mov      dword ptr [r13 + 0xc8], r12d                  
+  1593F   mov      rax, qword ptr [r13 + 0x90]                   
+  15946   cmp      qword ptr [r13 + 0x88], rax                   
+  1594D   je       0x1598e                                       
+  1594F   mov      rax, qword ptr [r13 + 0x88]                   
+  15956   mov      rcx, qword ptr [r13 + 0x90]                   
+  1595D   cmp      rax, rcx                                      
+  15960   je       0x1598e                                       
+  15962   nop      word ptr [rax + rax]                          
+  15970   mov      rdx, qword ptr [rax]                          
+  15973   add      rax, 0x18                                     
+  15977   movsx    r8d, word ptr [rdx + 0xae]                    
+  1597F   add      r12d, r8d                                     
+  15982   mov      dword ptr [r13 + 0xc8], r12d                  
+  15989   cmp      rax, rcx                                      
+  1598C   jne      0x15970                                       
+  1598E   mov      al, 1                                         
+  15990   mov      rbx, qword ptr [rsp + 0x70]                   
+  15995   mov      rbp, qword ptr [rsp + 0x78]                   
+  1599A   mov      rsi, qword ptr [rsp + 0x80]                   
+  159A2   add      rsp, 0x40                                     
+  159A6   pop      r15                                           
+  159A8   pop      r14                                           
+  159AA   pop      r13                                           
+  159AC   pop      r12                                           
+  159AE   pop      rdi                                           
+  159AF   ret                                                    

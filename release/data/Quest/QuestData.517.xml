@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_517" broadcast-category="field" category="epic" completed-list="y" district-1="deasamak" id="517" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_noklimdo_0001" party-broadcast="n" progress-mission="y" type="talk" visible-object="y">
+          <filter-set>
+            <filter field="level" op="ge" subject="case:talked:pc" subject2="case:talked:pc" type="prop" value="27"/>
+          </filter-set>
+        </case>
+        <case object="npc:ch_noklimdo_0001" party-broadcast="n" progress-mission="n" type="talk">
+          <filter-set>
+            <filter field="level" op="le" subject="case:talked:pc" subject2="case:talked:pc" type="prop" value="26"/>
+          </filter-set>
+        </case>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="zoneenv:e_onoff_saltrock_01" object2="zoneenv2:e_onoff_saltrock_01" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zoneenv:e_onoff_saltrock_02" object2="zoneenv2:e_onoff_saltrock_02" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zoneenv:e_onoff_saltrock_03" object2="zoneenv2:e_onoff_saltrock_03" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zoneenv:e_onoff_saltrock_04" object2="zoneenv2:e_onoff_saltrock_04" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zoneenv:e_onoff_saltrock_05" object2="zoneenv2:e_onoff_saltrock_05" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ch_noklimdo_0001" party-broadcast="n" type="approach" visible-object="y"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="517_final_set1">
+        <case object="npc:ch_noklimdo_0001" party-broadcast="n" progress-mission="y" type="talk" visible-object="y"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_518"/>
+    </completion>
+  </quest>
+</table>

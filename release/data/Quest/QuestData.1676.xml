@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1676" category="normal" completed-list="n" id="1676" max-repeat="1" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_epic_1653">
+      <case acquire-quest="y" object="npc:ch_sb_woodman_0007" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="3">
+        <case object2="zoneenv2:e_chest_6531_Sapling_10" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6531_Sapling_09" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6531_Sapling_08" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6531_Sapling_07" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6531_Sapling_06" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6531_Sapling_05" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6531_Sapling_04" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6531_Sapling_03" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6531_Sapling_02" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6531_Sapling_01" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="zoneenv2:e_chest_6531_BraZier_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="1676_final_set1">
+        <case object="npc:ch_sb_woodman_0007" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

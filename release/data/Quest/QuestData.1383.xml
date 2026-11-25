@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1383" broadcast-category="field" category="normal" district-1="suwal" id="1383" max-repeat="1" reset-type="daily" retired="y" save-type="all">
+  </quest>
+  <!--<acquisition level="43" preceding-quest-check="and" preceding-quest-1="q_sub_1381" preceding-quest-mission-step-1="3" check-tencent-vitality="n"></acquisition><mission-step id="1"><mission id="1" required-register-value="1"></mission></mission-step><mission-step id="2" completion-type="or"><mission id="2" required-register-value="1"></mission></mission-step><mission-step id="3"><mission id="3" required-register-value="1"></mission></mission-step><mission-step id="4"><mission id="4" reward-1="1383_final_set1" reward-2="1383_final_set2" required-register-value="1"></mission></mission-step>-->
+</table>

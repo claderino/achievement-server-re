@@ -1,0 +1,310 @@
+﻿== id 1001: n=25 desc=C69C8 fields@5E870 p1@A4520(->[0]=5E890 '├É┬ºx├Ä├╢') name@8ABF8='EVENT_KILLBOSSNPC' b1=1 b2=2 z=0 z2=0
+   [ 0] npc                      t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=12 wire~+0x00
+   [ 1] pc_first_attacker_dbid   t=3(u64) A=0x00 obj=+0x070 obj2=+0x000 wsize=8 B=0 wire~+0x08
+   [ 2] pc_last_attacker_dbid    t=3(u64) A=0x01 obj=+0x078 obj2=+0x000 wsize=8 B=0 wire~+0x10
+   [ 3] level                    t=0(u8 ) A=0x02 obj=+0x080 obj2=+0x000 wsize=1 B=0 wire~+0x18
+   [ 4] party_type               t=0(u8 ) A=0x03 obj=+0x081 obj2=+0x000 wsize=1 B=0 wire~+0x19
+   [ 5] party_member_count       t=0(u8 ) A=0x04 obj=+0x082 obj2=+0x000 wsize=1 B=0 wire~+0x1a
+   [ 6] pc1_pcdbid               t=3(u64) A=0x05 obj=+0x088 obj2=+0x000 wsize=8 B=0 wire~+0x1b
+   [ 7] pc1_level                t=0(u8 ) A=0x06 obj=+0x090 obj2=+0x000 wsize=1 B=0 wire~+0x23
+   [ 8] pc1_job                  t=0(u8 ) A=0x07 obj=+0x091 obj2=+0x000 wsize=1 B=0 wire~+0x24
+   [ 9] pc2_pcdbid               t=3(u64) A=0x08 obj=+0x098 obj2=+0x000 wsize=8 B=0 wire~+0x25
+   [10] pc2_level                t=0(u8 ) A=0x09 obj=+0x0a0 obj2=+0x000 wsize=1 B=0 wire~+0x2d
+   [11] pc2_job                  t=0(u8 ) A=0x0a obj=+0x0a1 obj2=+0x000 wsize=1 B=0 wire~+0x2e
+   [12] pc3_pcdbid               t=3(u64) A=0x0b obj=+0x0a8 obj2=+0x000 wsize=8 B=0 wire~+0x2f
+   [13] pc3_level                t=0(u8 ) A=0x0c obj=+0x0b0 obj2=+0x000 wsize=1 B=0 wire~+0x37
+   [14] pc3_job                  t=0(u8 ) A=0x0d obj=+0x0b1 obj2=+0x000 wsize=1 B=0 wire~+0x38
+   [15] pc4_pcdbid               t=3(u64) A=0x0e obj=+0x0b8 obj2=+0x000 wsize=8 B=0 wire~+0x39
+   [16] pc4_level                t=0(u8 ) A=0x0f obj=+0x0c0 obj2=+0x000 wsize=1 B=0 wire~+0x41
+   [17] pc4_job                  t=0(u8 ) A=0x10 obj=+0x0c1 obj2=+0x000 wsize=1 B=0 wire~+0x42
+   [18] pc5_pcdbid               t=3(u64) A=0x11 obj=+0x0c8 obj2=+0x000 wsize=8 B=0 wire~+0x43
+   [19] pc5_level                t=0(u8 ) A=0x12 obj=+0x0d0 obj2=+0x000 wsize=1 B=0 wire~+0x4b
+   [20] pc5_job                  t=0(u8 ) A=0x13 obj=+0x0d1 obj2=+0x000 wsize=1 B=0 wire~+0x4c
+   [21] pc6_pcdbid               t=3(u64) A=0x14 obj=+0x0d8 obj2=+0x000 wsize=8 B=0 wire~+0x4d
+   [22] pc6_level                t=0(u8 ) A=0x15 obj=+0x0e0 obj2=+0x000 wsize=1 B=0 wire~+0x55
+   [23] pc6_job                  t=0(u8 ) A=0x16 obj=+0x0e1 obj2=+0x000 wsize=1 B=0 wire~+0x56
+   [24] npc_combat_sec           t=3(u64) A=0x17 obj=+0x0e8 obj2=+0x000 wsize=8 B=0 wire~+0x57
+== id 1002: n=1 desc=C69F0 fields@5EB90 p1@A4700(->[0]=-0001 '?') name@8AC20='EVENT_KILLNPC' b1=1 b2=2 z=0 z2=0
+   [ 0] npc                      t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=12 wire~+0x00
+== id 1003: n=10 desc=C6A18 fields@5EBB0 p1@A48E0(->[0]=5EBB0 '┬ÿ┬Ñx├Ä├╢') name@8AC40='EVENT_KILLPC' b1=1 b2=2 z=0 z2=0
+   [ 0] activate_faction         t=0(u8 ) A=0x00 obj=+0x068 obj2=+0x000 wsize=1 B=0 wire~+0x00
+   [ 1] level                    t=0(u8 ) A=0x01 obj=+0x069 obj2=+0x000 wsize=1 B=0 wire~+0x01
+   [ 2] skill                    t=3(u64) A=0x02 obj=+0x070 obj2=+0x000 wsize=8 B=0 wire~+0x02
+   [ 3] killed_pcdbid            t=3(u64) A=0x03 obj=+0x078 obj2=+0x000 wsize=8 B=0 wire~+0x0a
+   [ 4] killed_activate_faction  t=0(u8 ) A=0x04 obj=+0x080 obj2=+0x000 wsize=1 B=0 wire~+0x12
+   [ 5] killed_level             t=0(u8 ) A=0x05 obj=+0x081 obj2=+0x000 wsize=1 B=0 wire~+0x13
+   [ 6] killed_job               t=0(u8 ) A=0x06 obj=+0x082 obj2=+0x000 wsize=1 B=0 wire~+0x14
+   [ 7] killed_race              t=0(u8 ) A=0x07 obj=+0x083 obj2=+0x000 wsize=1 B=0 wire~+0x15
+   [ 8] killed_sex               t=0(u8 ) A=0x08 obj=+0x084 obj2=+0x000 wsize=1 B=0 wire~+0x16
+   [ 9] zone                     t=2(u32) A=0x09 obj=+0x088 obj2=+0x000 wsize=4 B=0 wire~+0x17
+== id 1004: n=36 desc=C6A40 fields@5ECF0 p1@A4AC0(->[0]=5ECF0 '├Çix├Ä├╢') name@8AC60='EVENT_EQUIPITEM' b1=1 b2=2 z=0 z2=0
+   [ 0] hand                     t=3(u64) A=0x00 obj=+0x068 obj2=+0x000 wsize=8 B=0 wire~+0x00
+   [ 1] body                     t=3(u64) A=0x01 obj=+0x070 obj2=+0x000 wsize=8 B=0 wire~+0x08
+   [ 2] ear                      t=3(u64) A=0x02 obj=+0x078 obj2=+0x000 wsize=8 B=0 wire~+0x10
+   [ 3] eye                      t=3(u64) A=0x03 obj=+0x080 obj2=+0x000 wsize=8 B=0 wire~+0x18
+   [ 4] head                     t=3(u64) A=0x04 obj=+0x088 obj2=+0x000 wsize=8 B=0 wire~+0x20
+   [ 5] finger                   t=3(u64) A=0x05 obj=+0x090 obj2=+0x000 wsize=8 B=0 wire~+0x28
+   [ 6] neck                     t=3(u64) A=0x06 obj=+0x098 obj2=+0x000 wsize=8 B=0 wire~+0x30
+   [ 7] gem1                     t=3(u64) A=0x07 obj=+0x0a0 obj2=+0x000 wsize=8 B=0 wire~+0x38
+   [ 8] gem2                     t=3(u64) A=0x08 obj=+0x0a8 obj2=+0x000 wsize=8 B=0 wire~+0x40
+   [ 9] gem3                     t=3(u64) A=0x09 obj=+0x0b0 obj2=+0x000 wsize=8 B=0 wire~+0x48
+   [10] gem4                     t=3(u64) A=0x0a obj=+0x0b8 obj2=+0x000 wsize=8 B=0 wire~+0x50
+   [11] gem5                     t=3(u64) A=0x0b obj=+0x0c0 obj2=+0x000 wsize=8 B=0 wire~+0x58
+   [12] gem6                     t=3(u64) A=0x0c obj=+0x0c8 obj2=+0x000 wsize=8 B=0 wire~+0x60
+   [13] gem7                     t=3(u64) A=0x0d obj=+0x0d0 obj2=+0x000 wsize=8 B=0 wire~+0x68
+   [14] gem8                     t=3(u64) A=0x0e obj=+0x0d8 obj2=+0x000 wsize=8 B=0 wire~+0x70
+   [15] wrist                    t=3(u64) A=0x0f obj=+0x0e0 obj2=+0x000 wsize=8 B=0 wire~+0x78
+   [16] waist                    t=3(u64) A=0x10 obj=+0x0e8 obj2=+0x000 wsize=8 B=0 wire~+0x80
+   [17] body_attach              t=3(u64) A=0x11 obj=+0x0f0 obj2=+0x000 wsize=8 B=0 wire~+0x88
+   [18] summoned_body            t=3(u64) A=0x12 obj=+0x0f8 obj2=+0x000 wsize=8 B=0 wire~+0x90
+   [19] summoned_head            t=3(u64) A=0x13 obj=+0x100 obj2=+0x000 wsize=8 B=0 wire~+0x98
+   [20] summoned_attach          t=3(u64) A=0x14 obj=+0x108 obj2=+0x000 wsize=8 B=0 wire~+0xa0
+   [21] soul                     t=3(u64) A=0x15 obj=+0x110 obj2=+0x000 wsize=8 B=0 wire~+0xa8
+   [22] preset_gem1              t=3(u64) A=0x16 obj=+0x118 obj2=+0x000 wsize=8 B=0 wire~+0xb0
+   [23] preset_gem2              t=3(u64) A=0x17 obj=+0x120 obj2=+0x000 wsize=8 B=0 wire~+0xb8
+   [24] preset_gem3              t=3(u64) A=0x18 obj=+0x128 obj2=+0x000 wsize=8 B=0 wire~+0xc0
+   [25] preset_gem4              t=3(u64) A=0x19 obj=+0x130 obj2=+0x000 wsize=8 B=0 wire~+0xc8
+   [26] preset_gem5              t=3(u64) A=0x1a obj=+0x138 obj2=+0x000 wsize=8 B=0 wire~+0xd0
+   [27] preset_gem6              t=3(u64) A=0x1b obj=+0x140 obj2=+0x000 wsize=8 B=0 wire~+0xd8
+   [28] preset_gem7              t=3(u64) A=0x1c obj=+0x148 obj2=+0x000 wsize=8 B=0 wire~+0xe0
+   [29] preset_gem8              t=3(u64) A=0x1d obj=+0x150 obj2=+0x000 wsize=8 B=0 wire~+0xe8
+   [30] soul_2                   t=3(u64) A=0x1e obj=+0x158 obj2=+0x000 wsize=8 B=0 wire~+0xf0
+   [31] gloves                   t=3(u64) A=0x1f obj=+0x160 obj2=+0x000 wsize=8 B=0 wire~+0xf8
+   [32] pet_1                    t=3(u64) A=0x20 obj=+0x168 obj2=+0x000 wsize=8 B=0 wire~+0x100
+   [33] pet_2                    t=3(u64) A=0x21 obj=+0x170 obj2=+0x000 wsize=8 B=0 wire~+0x108
+   [34] rune_1                   t=3(u64) A=0x22 obj=+0x178 obj2=+0x000 wsize=8 B=0 wire~+0x110
+   [35] rune_2                   t=3(u64) A=0x23 obj=+0x180 obj2=+0x000 wsize=8 B=0 wire~+0x118
+== id 1005: n=1 desc=C6A68 fields@5F170 p1@A4CA0(->[0]=5F170 '┬╢w├Ä├╢') name@8AC80='EVENT_USEGROCERY' b1=1 b2=2 z=0 z2=0
+   [ 0] item                     t=3(u64) A=0x00 obj=+0x068 obj2=+0x000 wsize=8 B=10 wire~+0x00
+== id 1006: n=3 desc=C6A90 fields@5F190 p1@A4E80(->[0]=5F190 '┬áLx├Ä├╢') name@8ACA8='EVENT_EXPANDINVENTORY' b1=1 b2=2 z=0 z2=0
+   [ 0] inventory                t=0(u8 ) A=0x00 obj=+0x068 obj2=+0x000 wsize=1 B=0 wire~+0x00
+   [ 1] depot                    t=0(u8 ) A=0x01 obj=+0x069 obj2=+0x000 wsize=1 B=0 wire~+0x01
+   [ 2] wardrobe                 t=0(u8 ) A=0x02 obj=+0x06a obj2=+0x000 wsize=1 B=0 wire~+0x02
+== id 1007: n=1 desc=C6AB8 fields@5F1F0 p1@A5060(->[0]=-0001 '?') name@8ACD8='EVENT_QUESTACQUIRE' b1=1 b2=2 z=0 z2=0
+   [ 0] quest                    t=1(u16) A=0x28 obj=+0x068 obj2=+0x000 wsize=2 B=13 wire~+0x00
+== id 1008: n=2 desc=C6AE0 fields@5F210 p1@A5240(->[0]=5F230 '┬á┬óx├Ä├╢') name@8AD00='EVENT_QUESTPROGRESS' b1=1 b2=2 z=0 z2=0
+   [ 0] quest                    t=1(u16) A=0x28 obj=+0x068 obj2=+0x000 wsize=2 B=13 wire~+0x00
+   [ 1] mission_step             t=1(u16) A=0x00 obj=+0x06a obj2=+0x000 wsize=2 B=0 wire~+0x02
+== id 1009: n=1 desc=C6B08 fields@5F250 p1@A5420(->[0]=-0001 '?') name@8AD28='EVENT_QUESTCOMPLETE' b1=1 b2=2 z=0 z2=0
+   [ 0] quest                    t=1(u16) A=0x28 obj=+0x068 obj2=+0x000 wsize=2 B=13 wire~+0x00
+== id 1010: n=1 desc=C6B30 fields@5F270 p1@A5600(->[0]=-0001 '?') name@8AD50='EVENT_QUESTDISPOSE' b1=1 b2=2 z=0 z2=0
+   [ 0] quest                    t=1(u16) A=0x28 obj=+0x068 obj2=+0x000 wsize=2 B=13 wire~+0x00
+== id 1011: n=6 desc=C6B58 fields@5F290 p1@A57E0(->[0]=5F2D0 'H┬óx├Ä├╢') name@8AD78='EVENT_USESKILLTONPC' b1=1 b2=2 z=0 z2=0
+   [ 0] skill_key                t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=14 wire~+0x00
+   [ 1] target_npc               t=3(u64) A=0x29 obj=+0x070 obj2=+0x000 wsize=8 B=12 wire~+0x08
+   [ 2] effect_attribute1        t=3(u64) A=0x00 obj=+0x078 obj2=+0x000 wsize=8 B=0 wire~+0x10
+   [ 3] effect_attribute2        t=3(u64) A=0x01 obj=+0x080 obj2=+0x000 wsize=8 B=0 wire~+0x18
+   [ 4] is_critical              t=0(u8 ) A=0x02 obj=+0x088 obj2=+0x000 wsize=1 B=0 wire~+0x20
+   [ 5] is_dead                  t=0(u8 ) A=0x03 obj=+0x089 obj2=+0x000 wsize=1 B=0 wire~+0x21
+== id 1012: n=13 desc=C6B80 fields@5F350 p1@A59C0(->[0]=5F390 '┬¿┬íx├Ä├╢') name@8ADA0='EVENT_DEFENDNPCSKILL' b1=1 b2=2 z=0 z2=0
+   [ 0] caster_npc               t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=12 wire~+0x00
+   [ 1] npc_skill                t=3(u64) A=0x29 obj=+0x070 obj2=+0x000 wsize=8 B=14 wire~+0x08
+   [ 2] skill_result             t=0(u8 ) A=0x00 obj=+0x078 obj2=+0x000 wsize=1 B=0 wire~+0x10
+   [ 3] skill_key_01             t=3(u64) A=0x32 obj=+0x080 obj2=+0x000 wsize=8 B=14 wire~+0x11
+   [ 4] skill_key_02             t=3(u64) A=0x33 obj=+0x088 obj2=+0x000 wsize=8 B=14 wire~+0x19
+   [ 5] skill_key_03             t=3(u64) A=0x34 obj=+0x090 obj2=+0x000 wsize=8 B=14 wire~+0x21
+   [ 6] skill_key_04             t=3(u64) A=0x35 obj=+0x098 obj2=+0x000 wsize=8 B=14 wire~+0x29
+   [ 7] skill_key_05             t=3(u64) A=0x36 obj=+0x0a0 obj2=+0x000 wsize=8 B=14 wire~+0x31
+   [ 8] skill_key_06             t=3(u64) A=0x37 obj=+0x0a8 obj2=+0x000 wsize=8 B=14 wire~+0x39
+   [ 9] skill_key_07             t=3(u64) A=0x38 obj=+0x0b0 obj2=+0x000 wsize=8 B=14 wire~+0x41
+   [10] skill_key_08             t=3(u64) A=0x39 obj=+0x0b8 obj2=+0x000 wsize=8 B=14 wire~+0x49
+   [11] skill_key_09             t=3(u64) A=0x3a obj=+0x0c0 obj2=+0x000 wsize=8 B=14 wire~+0x51
+   [12] skill_key_10             t=3(u64) A=0x3b obj=+0x0c8 obj2=+0x000 wsize=8 B=14 wire~+0x59
+== id 1013: n=2 desc=C6BA8 fields@5F4F0 p1@A5BA0(->[0]=5F4F0 'P┬áx├Ä├╢') name@8ADD0='EVENT_INCREMENTREGISTERFROMCLIENT' b1=1 b2=2 z=0 z2=0
+   [ 0] register_id              t=1(u16) A=0x00 obj=+0x068 obj2=+0x000 wsize=2 B=0 wire~+0x00
+   [ 1] register_value           t=1(u16) A=0x01 obj=+0x06a obj2=+0x000 wsize=2 B=0 wire~+0x02
+== id 1014: n=2 desc=C6BD0 fields@5F530 p1@A5D80(->[0]=5F530 'Cu├Ä├╢') name@8AE20='EVENT_COMPLETEREQUESTFROMCLIENT' b1=1 b2=2 z=0 z2=0
+   [ 0] achievement_id           t=1(u16) A=0x00 obj=+0x068 obj2=+0x000 wsize=2 B=0 wire~+0x00
+   [ 1] achievement_step         t=1(u16) A=0x01 obj=+0x06a obj2=+0x000 wsize=2 B=0 wire~+0x02
+== id 1015: n=4 desc=C6BF8 fields@5F570 p1@A5F60(->[0]=5F570 '') name@8AE60='EVENT_PCLEVELUP' b1=1 b2=2 z=0 z2=0
+   [ 0] faction                  t=0(u8 ) A=0x00 obj=+0x068 obj2=+0x000 wsize=1 B=0 wire~+0x00
+   [ 1] faction2                 t=0(u8 ) A=0x01 obj=+0x069 obj2=+0x000 wsize=1 B=0 wire~+0x01
+   [ 2] level                    t=1(u16) A=0x02 obj=+0x06a obj2=+0x000 wsize=2 B=0 wire~+0x02
+   [ 3] mastery_level            t=1(u16) A=0x03 obj=+0x06c obj2=+0x000 wsize=2 B=0 wire~+0x04
+== id 1016: n=1 desc=C6C20 fields@5F5F0 p1@A6140(->[0]=5F5F0 ' ┬áx├Ä├╢') name@8AE80='EVENT_PCEXHAUSTION' b1=1 b2=2 z=0 z2=0
+   [ 0] dummy                    t=0(u8 ) A=0x00 obj=+0x068 obj2=+0x000 wsize=1 B=0 wire~+0x00
+== id 1017: n=2 desc=C6C48 fields@5F610 p1@A6320(->[0]=5F610 'x├ïw├Ä├╢') name@8AEA8='EVENT_PCDEAD' b1=1 b2=2 z=0 z2=0
+   [ 0] timeout                  t=0(u8 ) A=0x00 obj=+0x068 obj2=+0x000 wsize=1 B=0 wire~+0x00
+   [ 1] restoration              t=0(u8 ) A=0x01 obj=+0x069 obj2=+0x000 wsize=1 B=0 wire~+0x01
+== id 1019: n=6 desc=C6C98 fields@5F650 p1@A6500(->[0]=5F670 ';w├Ä├╢') name@8AEC8='EVENT_EXCHANGEFACTIONSCORE' b1=1 b2=2 z=0 z2=0
+   [ 0] npc_key                  t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=12 wire~+0x00
+   [ 1] faction_score            t=2(u32) A=0x00 obj=+0x070 obj2=+0x000 wsize=4 B=0 wire~+0x08
+   [ 2] old_faction_reputation   t=2(u32) A=0x01 obj=+0x074 obj2=+0x000 wsize=4 B=0 wire~+0x0c
+   [ 3] new_faction_reputation   t=2(u32) A=0x02 obj=+0x078 obj2=+0x000 wsize=4 B=0 wire~+0x10
+   [ 4] old_faction_level        t=2(u32) A=0x03 obj=+0x07c obj2=+0x000 wsize=4 B=0 wire~+0x14
+   [ 5] new_faction_level        t=2(u32) A=0x04 obj=+0x080 obj2=+0x000 wsize=4 B=0 wire~+0x18
+== id 1020: n=23 desc=C6CC0 fields@5F710 p1@A66E0(->[0]=5F850 'P┬₧x├Ä├╢') name@8AF00='EVENT_DETACHPOSTATTACHMENT' b1=1 b2=2 z=0 z2=0
+   [ 0] item_key_01              t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=10 wire~+0x00
+   [ 1] item_key_02              t=3(u64) A=0x29 obj=+0x070 obj2=+0x000 wsize=8 B=10 wire~+0x08
+   [ 2] item_key_03              t=3(u64) A=0x2a obj=+0x078 obj2=+0x000 wsize=8 B=10 wire~+0x10
+   [ 3] item_key_04              t=3(u64) A=0x2b obj=+0x080 obj2=+0x000 wsize=8 B=10 wire~+0x18
+   [ 4] item_key_05              t=3(u64) A=0x2c obj=+0x088 obj2=+0x000 wsize=8 B=10 wire~+0x20
+   [ 5] item_key_06              t=3(u64) A=0x2d obj=+0x090 obj2=+0x000 wsize=8 B=10 wire~+0x28
+   [ 6] item_key_07              t=3(u64) A=0x2e obj=+0x098 obj2=+0x000 wsize=8 B=10 wire~+0x30
+   [ 7] item_key_08              t=3(u64) A=0x2f obj=+0x0a0 obj2=+0x000 wsize=8 B=10 wire~+0x38
+   [ 8] item_key_09              t=3(u64) A=0x30 obj=+0x0a8 obj2=+0x000 wsize=8 B=10 wire~+0x40
+   [ 9] item_key_10              t=3(u64) A=0x31 obj=+0x0b0 obj2=+0x000 wsize=8 B=10 wire~+0x48
+   [10] item_count_01            t=2(u32) A=0x00 obj=+0x0b8 obj2=+0x000 wsize=4 B=0 wire~+0x50
+   [11] item_count_02            t=2(u32) A=0x01 obj=+0x0bc obj2=+0x000 wsize=4 B=0 wire~+0x54
+   [12] item_count_03            t=2(u32) A=0x02 obj=+0x0c0 obj2=+0x000 wsize=4 B=0 wire~+0x58
+   [13] item_count_04            t=2(u32) A=0x03 obj=+0x0c4 obj2=+0x000 wsize=4 B=0 wire~+0x5c
+   [14] item_count_05            t=2(u32) A=0x04 obj=+0x0c8 obj2=+0x000 wsize=4 B=0 wire~+0x60
+   [15] item_count_06            t=2(u32) A=0x05 obj=+0x0cc obj2=+0x000 wsize=4 B=0 wire~+0x64
+   [16] item_count_07            t=2(u32) A=0x06 obj=+0x0d0 obj2=+0x000 wsize=4 B=0 wire~+0x68
+   [17] item_count_08            t=2(u32) A=0x07 obj=+0x0d4 obj2=+0x000 wsize=4 B=0 wire~+0x6c
+   [18] item_count_09            t=2(u32) A=0x08 obj=+0x0d8 obj2=+0x000 wsize=4 B=0 wire~+0x70
+   [19] item_count_10            t=2(u32) A=0x09 obj=+0x0dc obj2=+0x000 wsize=4 B=0 wire~+0x74
+   [20] delivery_reason          t=0(u8 ) A=0x14 obj=+0x0e0 obj2=+0x000 wsize=1 B=0 wire~+0x78
+   [21] money                    t=3(u64) A=0x15 obj=+0x0e8 obj2=+0x000 wsize=8 B=0 wire~+0x79
+   [22] hint1                    t=3(u64) A=0x16 obj=+0x0f0 obj2=+0x000 wsize=8 B=0 wire~+0x81
+== id 1021: n=1 desc=C6CE8 fields@5F9F0 p1@A68C0(->[0]=-0001 '?') name@8AF38='EVENT_TELEPORT' b1=1 b2=2 z=0 z2=0
+   [ 0] teleport                 t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=19 wire~+0x00
+== id 1022: n=2 desc=C6D10 fields@5FA10 p1@A6AA0(->[0]=5FA30 '├É┬£x├Ä├╢') name@8AF58='EVENT_MANIPULATEENV2' b1=1 b2=2 z=0 z2=0
+   [ 0] env2_key                 t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=21 wire~+0x00
+   [ 1] env2_state               t=0(u8 ) A=0x00 obj=+0x070 obj2=+0x000 wsize=1 B=0 wire~+0x08
+== id 1023: n=4 desc=C6D38 fields@5FA50 p1@A6C80(->[0]=5FA50 '┬╕┬£x├Ä├╢') name@8AF88='EVENT_DUELRESULT' b1=1 b2=2 z=0 z2=0
+   [ 0] duel_type                t=0(u8 ) A=0x00 obj=+0x068 obj2=+0x000 wsize=1 B=0 wire~+0x00
+   [ 1] duel_result              t=0(u8 ) A=0x01 obj=+0x069 obj2=+0x000 wsize=1 B=0 wire~+0x01
+   [ 2] duel_solo_grade          t=0(u8 ) A=0x02 obj=+0x06a obj2=+0x000 wsize=1 B=0 wire~+0x02
+   [ 3] duel_team_grade          t=0(u8 ) A=0x03 obj=+0x06b obj2=+0x000 wsize=1 B=0 wire~+0x03
+== id 1024: n=2 desc=C6D60 fields@5FAD0 p1@A6E60(->[0]=5FAD0 '@┬£x├Ä├╢') name@8AFB0='EVENT_HELPRESTORATION' b1=1 b2=2 z=0 z2=0
+   [ 0] target_pcdbid            t=3(u64) A=0x00 obj=+0x068 obj2=+0x000 wsize=8 B=0 wire~+0x00
+   [ 1] zone                     t=2(u32) A=0x01 obj=+0x070 obj2=+0x000 wsize=4 B=0 wire~+0x08
+== id 1025: n=2 desc=C6D88 fields@5FB10 p1@A7040(->[0]=5FB10 '@┬£x├Ä├╢') name@8AFE0='EVENT_HELPRESURRECT' b1=1 b2=2 z=0 z2=0
+   [ 0] target_pcdbid            t=3(u64) A=0x00 obj=+0x068 obj2=+0x000 wsize=8 B=0 wire~+0x00
+   [ 1] zone                     t=2(u32) A=0x01 obj=+0x070 obj2=+0x000 wsize=4 B=0 wire~+0x08
+== id 1026: n=2 desc=C6DB0 fields@5FB50 p1@A7220(->[0]=5FB50 '┬áx├Ä├╢') name@8B008='EVENT_GETCONTRIBUTIONSCORE' b1=1 b2=2 z=0 z2=0
+   [ 0] npc_key                  t=3(u64) A=0x00 obj=+0x068 obj2=+0x000 wsize=8 B=12 wire~+0x00
+   [ 1] contribution_score       t=3(u64) A=0x01 obj=+0x070 obj2=+0x000 wsize=8 B=0 wire~+0x08
+== id 1027: n=2 desc=C6DD8 fields@5FB90 p1@A7400(->[0]=5FB90 '├Ç├ëw├Ä├╢') name@8B040='EVENT_GIVEFACTIONSCORETOREFINER' b1=1 b2=2 z=0 z2=0
+   [ 0] env2                     t=3(u64) A=0x00 obj=+0x068 obj2=+0x000 wsize=8 B=21 wire~+0x00
+   [ 1] faction_score            t=3(u64) A=0x01 obj=+0x070 obj2=+0x000 wsize=8 B=0 wire~+0x08
+== id 1028: n=2 desc=C6E00 fields@5FBD0 p1@A75E0(->[0]=5FBD0 '├░┬¢x├Ä├╢') name@8B080='EVENT_PARTYBATTLERESULT' b1=1 b2=2 z=0 z2=0
+   [ 0] party_battle_type        t=0(u8 ) A=0x00 obj=+0x068 obj2=+0x000 wsize=1 B=0 wire~+0x00
+   [ 1] party_battle_result      t=0(u8 ) A=0x01 obj=+0x069 obj2=+0x000 wsize=1 B=0 wire~+0x01
+== id 1029: n=1 desc=C6E28 fields@5FC10 p1@A77C0(->[0]=5FC10 '┬¿┬¢x├Ä├╢') name@8B0B0='EVENT_DUELBOTCHALLENGEATTRACTIONRESULT' b1=1 b2=2 z=0 z2=0
+   [ 0] finished_floor           t=2(u32) A=0x00 obj=+0x068 obj2=+0x000 wsize=4 B=0 wire~+0x00
+== id 1030: n=1 desc=C6E50 fields@5FC30 p1@A79A0(->[0]=5FC30 'H@u├Ä├╢') name@8B100='EVENT_GETFIELDPLAYPOINT' b1=1 b2=2 z=0 z2=0
+   [ 0] field_play_point         t=2(u32) A=0x00 obj=+0x068 obj2=+0x000 wsize=4 B=0 wire~+0x00
+== id 1031: n=1 desc=C6E78 fields@5FC50 p1@A7B80(->[0]=5FC50 'h┬¢x├Ä├╢') name@8B130='EVENT_SKILLTRANINGSUBJECTCOMPLETE' b1=1 b2=2 z=0 z2=0
+   [ 0] skill_training_room_subject_id t=2(u32) A=0x00 obj=+0x068 obj2=+0x000 wsize=4 B=0 wire~+0x00
+== id 1100: n=6 desc=C7940 fields@5FC70 p1@A7D60(->[0]=5FCF0 '┬╕ru├Ä├╢') name@8B178='EVENT_GROWTHITEM' b1=1 b2=2 z=0 z2=0
+   [ 0] seed_item_before_key     t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=10 wire~+0x00
+   [ 1] seed_item_after_key      t=3(u64) A=0x29 obj=+0x070 obj2=+0x000 wsize=8 B=10 wire~+0x08
+   [ 2] feed_item_key            t=3(u64) A=0x2a obj=+0x078 obj2=+0x000 wsize=8 B=10 wire~+0x10
+   [ 3] bm_item_key              t=3(u64) A=0x2b obj=+0x080 obj2=+0x000 wsize=8 B=10 wire~+0x18
+   [ 4] exp                      t=2(u32) A=0x00 obj=+0x088 obj2=+0x000 wsize=4 B=0 wire~+0x20
+   [ 5] money                    t=3(u64) A=0x01 obj=+0x090 obj2=+0x000 wsize=8 B=0 wire~+0x24
+== id 1101: n=6 desc=C7968 fields@5FD30 p1@A7F40(->[0]=5FDB0 'p├âw├Ä├╢') name@8B1A0='EVENT_AWAKENINGITEM' b1=1 b2=2 z=0 z2=0
+   [ 0] seed_item_before_key     t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=10 wire~+0x00
+   [ 1] seed_item_after_key      t=3(u64) A=0x29 obj=+0x070 obj2=+0x000 wsize=8 B=10 wire~+0x08
+   [ 2] feed_item_key            t=3(u64) A=0x2a obj=+0x078 obj2=+0x000 wsize=8 B=10 wire~+0x10
+   [ 3] bm_item_key              t=3(u64) A=0x2b obj=+0x080 obj2=+0x000 wsize=8 B=10 wire~+0x18
+   [ 4] result                   t=0(u8 ) A=0x00 obj=+0x088 obj2=+0x000 wsize=1 B=0 wire~+0x20
+   [ 5] money                    t=3(u64) A=0x01 obj=+0x090 obj2=+0x000 wsize=8 B=0 wire~+0x21
+== id 1102: n=5 desc=C7990 fields@5FDF0 p1@A8120(->[0]=5FE30 'h┬Üx├Ä├╢') name@8B1C8='EVENT_ATTACHEQUIPGEMPIECE' b1=1 b2=2 z=0 z2=0
+   [ 0] primary_item_key         t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=10 wire~+0x00
+   [ 1] secondary_item_key       t=3(u64) A=0x29 obj=+0x070 obj2=+0x000 wsize=8 B=10 wire~+0x08
+   [ 2] item_ability             t=0(u8 ) A=0x00 obj=+0x078 obj2=+0x000 wsize=1 B=0 wire~+0x10
+   [ 3] revealed_value           t=1(u16) A=0x01 obj=+0x07a obj2=+0x000 wsize=2 B=0 wire~+0x11
+   [ 4] potential_value          t=1(u16) A=0x02 obj=+0x07c obj2=+0x000 wsize=2 B=0 wire~+0x13
+== id 1103: n=21 desc=C79B8 fields@5FE90 p1@A8300(->[0]=5FFD0 '┬Öx├Ä├╢') name@8B200='EVENT_DECOMPOSEITEM' b1=1 b2=2 z=0 z2=0
+   [ 0] result_01                t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=10 wire~+0x00
+   [ 1] result_02                t=3(u64) A=0x29 obj=+0x070 obj2=+0x000 wsize=8 B=10 wire~+0x08
+   [ 2] result_03                t=3(u64) A=0x2a obj=+0x078 obj2=+0x000 wsize=8 B=10 wire~+0x10
+   [ 3] result_04                t=3(u64) A=0x2b obj=+0x080 obj2=+0x000 wsize=8 B=10 wire~+0x18
+   [ 4] result_05                t=3(u64) A=0x2c obj=+0x088 obj2=+0x000 wsize=8 B=10 wire~+0x20
+   [ 5] result_06                t=3(u64) A=0x2d obj=+0x090 obj2=+0x000 wsize=8 B=10 wire~+0x28
+   [ 6] result_07                t=3(u64) A=0x2e obj=+0x098 obj2=+0x000 wsize=8 B=10 wire~+0x30
+   [ 7] result_08                t=3(u64) A=0x2f obj=+0x0a0 obj2=+0x000 wsize=8 B=10 wire~+0x38
+   [ 8] result_09                t=3(u64) A=0x30 obj=+0x0a8 obj2=+0x000 wsize=8 B=10 wire~+0x40
+   [ 9] result_10                t=3(u64) A=0x31 obj=+0x0b0 obj2=+0x000 wsize=8 B=10 wire~+0x48
+   [10] result_count_01          t=1(u16) A=0x00 obj=+0x0b8 obj2=+0x000 wsize=2 B=0 wire~+0x50
+   [11] result_count_02          t=1(u16) A=0x01 obj=+0x0ba obj2=+0x000 wsize=2 B=0 wire~+0x52
+   [12] result_count_03          t=1(u16) A=0x02 obj=+0x0bc obj2=+0x000 wsize=2 B=0 wire~+0x54
+   [13] result_count_04          t=1(u16) A=0x03 obj=+0x0be obj2=+0x000 wsize=2 B=0 wire~+0x56
+   [14] result_count_05          t=1(u16) A=0x04 obj=+0x0c0 obj2=+0x000 wsize=2 B=0 wire~+0x58
+   [15] result_count_06          t=1(u16) A=0x05 obj=+0x0c2 obj2=+0x000 wsize=2 B=0 wire~+0x5a
+   [16] result_count_07          t=1(u16) A=0x06 obj=+0x0c4 obj2=+0x000 wsize=2 B=0 wire~+0x5c
+   [17] result_count_08          t=1(u16) A=0x07 obj=+0x0c6 obj2=+0x000 wsize=2 B=0 wire~+0x5e
+   [18] result_count_09          t=1(u16) A=0x08 obj=+0x0c8 obj2=+0x000 wsize=2 B=0 wire~+0x60
+   [19] result_count_10          t=1(u16) A=0x09 obj=+0x0ca obj2=+0x000 wsize=2 B=0 wire~+0x62
+   [20] decompose_item_key       t=3(u64) A=0x3b obj=+0x0d0 obj2=+0x000 wsize=8 B=10 wire~+0x64
+== id 1104: n=2 desc=C79E0 fields@60130 p1@A84E0(->[0]=-0001 '?') name@8B228='EVENT_ATTACHGEMTOWEAPON' b1=1 b2=2 z=0 z2=0
+   [ 0] weapon_item_key          t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=10 wire~+0x00
+   [ 1] gem_item_key             t=3(u64) A=0x29 obj=+0x070 obj2=+0x000 wsize=8 B=10 wire~+0x08
+== id 1105: n=22 desc=C7A08 fields@60170 p1@A86C0(->[0]=602B0 '┬Öx├Ä├╢') name@8B258='EVENT_TRANSFORMITEM' b1=1 b2=2 z=0 z2=0
+   [ 0] result_01                t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=10 wire~+0x00
+   [ 1] result_02                t=3(u64) A=0x29 obj=+0x070 obj2=+0x000 wsize=8 B=10 wire~+0x08
+   [ 2] result_03                t=3(u64) A=0x2a obj=+0x078 obj2=+0x000 wsize=8 B=10 wire~+0x10
+   [ 3] result_04                t=3(u64) A=0x2b obj=+0x080 obj2=+0x000 wsize=8 B=10 wire~+0x18
+   [ 4] result_05                t=3(u64) A=0x2c obj=+0x088 obj2=+0x000 wsize=8 B=10 wire~+0x20
+   [ 5] result_06                t=3(u64) A=0x2d obj=+0x090 obj2=+0x000 wsize=8 B=10 wire~+0x28
+   [ 6] result_07                t=3(u64) A=0x2e obj=+0x098 obj2=+0x000 wsize=8 B=10 wire~+0x30
+   [ 7] result_08                t=3(u64) A=0x2f obj=+0x0a0 obj2=+0x000 wsize=8 B=10 wire~+0x38
+   [ 8] result_09                t=3(u64) A=0x30 obj=+0x0a8 obj2=+0x000 wsize=8 B=10 wire~+0x40
+   [ 9] result_10                t=3(u64) A=0x31 obj=+0x0b0 obj2=+0x000 wsize=8 B=10 wire~+0x48
+   [10] result_count_01          t=1(u16) A=0x00 obj=+0x0b8 obj2=+0x000 wsize=2 B=0 wire~+0x50
+   [11] result_count_02          t=1(u16) A=0x01 obj=+0x0ba obj2=+0x000 wsize=2 B=0 wire~+0x52
+   [12] result_count_03          t=1(u16) A=0x02 obj=+0x0bc obj2=+0x000 wsize=2 B=0 wire~+0x54
+   [13] result_count_04          t=1(u16) A=0x03 obj=+0x0be obj2=+0x000 wsize=2 B=0 wire~+0x56
+   [14] result_count_05          t=1(u16) A=0x04 obj=+0x0c0 obj2=+0x000 wsize=2 B=0 wire~+0x58
+   [15] result_count_06          t=1(u16) A=0x05 obj=+0x0c2 obj2=+0x000 wsize=2 B=0 wire~+0x5a
+   [16] result_count_07          t=1(u16) A=0x06 obj=+0x0c4 obj2=+0x000 wsize=2 B=0 wire~+0x5c
+   [17] result_count_08          t=1(u16) A=0x07 obj=+0x0c6 obj2=+0x000 wsize=2 B=0 wire~+0x5e
+   [18] result_count_09          t=1(u16) A=0x08 obj=+0x0c8 obj2=+0x000 wsize=2 B=0 wire~+0x60
+   [19] result_count_10          t=1(u16) A=0x09 obj=+0x0ca obj2=+0x000 wsize=2 B=0 wire~+0x62
+   [20] recipe_key               t=3(u64) A=0x32 obj=+0x0d0 obj2=+0x000 wsize=8 B=11 wire~+0x64
+   [21] transform_result         t=0(u8 ) A=0x0a obj=+0x0d8 obj2=+0x000 wsize=1 B=0 wire~+0x6c
+== id 1106: n=1 desc=C7A30 fields@60430 p1@A88A0(->[0]=-0001 '?') name@8B280='EVENT_ZERODURABILITY' b1=1 b2=2 z=0 z2=0
+   [ 0] item_key                 t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=10 wire~+0x00
+== id 1107: n=3 desc=C7A58 fields@60450 p1@A8A80(->[0]=60470 '┬ùx├Ä├╢') name@8B2B0='EVENT_REPAIRITEM' b1=1 b2=2 z=0 z2=0
+   [ 0] item_key                 t=3(u64) A=0x28 obj=+0x068 obj2=+0x000 wsize=8 B=10 wire~+0x00
+   [ 1] old_durability           t=1(u16) A=0x00 obj=+0x070 obj2=+0x000 wsize=2 B=0 wire~+0x08
+   [ 2] new_durability           t=1(u16) A=0x01 obj=+0x072 obj2=+0x000 wsize=2 B=0 wire~+0x0a
+== id 1108: n=5 desc=C7A80 fields@604B0 p1@A8C60(->[0]=604B0 '├á┬ûx├Ä├╢') name@8B2D8='EVENT_COMPLETETAKEREWARD' b1=1 b2=2 z=0 z2=0
+   [ 0] escrow_id                t=3(u64) A=0x00 obj=+0x068 obj2=+0x000 wsize=8 B=0 wire~+0x00
+   [ 1] id                       t=1(u16) A=0x01 obj=+0x070 obj2=+0x000 wsize=2 B=0 wire~+0x08
+   [ 2] step                     t=1(u16) A=0x02 obj=+0x072 obj2=+0x000 wsize=2 B=0 wire~+0x0a
+   [ 3] job                      t=1(u16) A=0x03 obj=+0x074 obj2=+0x000 wsize=2 B=0 wire~+0x0c
+   [ 4] net_error                t=2(u32) A=0x04 obj=+0x078 obj2=+0x000 wsize=4 B=0 wire~+0x0e
+== id 1801: n=15 desc=CE6C8 fields@60550 p1@A8E40(->[0]=60550 '┬╕┬ûx├Ä├╢') name@8B310='EVENT_PCLOGIN' b1=0 b2=2 z=0 z2=0
+   [ 0] worldId                  t=1(u16) A=0x00 obj=+0x068 obj2=+0x000 wsize=2 B=0 wire~+0x00
+   [ 1] level                    t=1(u16) A=0x01 obj=+0x06a obj2=+0x000 wsize=2 B=0 wire~+0x02
+   [ 2] mastery_level            t=1(u16) A=0x02 obj=+0x06c obj2=+0x000 wsize=2 B=0 wire~+0x04
+   [ 3] faction                  t=0(u8 ) A=0x03 obj=+0x06e obj2=+0x000 wsize=1 B=0 wire~+0x06
+   [ 4] faction2                 t=0(u8 ) A=0x04 obj=+0x06f obj2=+0x000 wsize=1 B=0 wire~+0x07
+   [ 5] inventory                t=0(u8 ) A=0x05 obj=+0x070 obj2=+0x000 wsize=1 B=0 wire~+0x08
+   [ 6] depot                    t=0(u8 ) A=0x06 obj=+0x071 obj2=+0x000 wsize=1 B=0 wire~+0x09
+   [ 7] wardrobe                 t=0(u8 ) A=0x07 obj=+0x072 obj2=+0x000 wsize=1 B=0 wire~+0x0a
+   [ 8] race                     t=0(u8 ) A=0x08 obj=+0x073 obj2=+0x000 wsize=1 B=0 wire~+0x0b
+   [ 9] sex                      t=0(u8 ) A=0x09 obj=+0x074 obj2=+0x000 wsize=1 B=0 wire~+0x0c
+   [10] job                      t=0(u8 ) A=0x0a obj=+0x075 obj2=+0x000 wsize=1 B=0 wire~+0x0d
+   [11] pcid                     t=3(u64) A=0x0b obj=+0x078 obj2=+0x000 wsize=8 B=0 wire~+0x0e
+   [12] duel_solo_grade          t=0(u8 ) A=0x0c obj=+0x080 obj2=+0x000 wsize=1 B=0 wire~+0x16
+   [13] duel_team_grade          t=0(u8 ) A=0x0d obj=+0x081 obj2=+0x000 wsize=1 B=0 wire~+0x17
+   [14] pcname                   t=5(str) A=0x28 obj=+0x088 obj2=+0x090 wsize=2 B=0 wire~+0x18
+== id 1802: n=2 desc=CE6F0 fields@60730 p1@A9020(->[0]=60730 '┬╕┬ûx├Ä├╢') name@8B330='EVENT_PCLOGOUT' b1=0 b2=2 z=0 z2=0
+   [ 0] worldId                  t=1(u16) A=0x00 obj=+0x068 obj2=+0x000 wsize=2 B=0 wire~+0x00
+   [ 1] pcname                   t=5(str) A=0x28 obj=+0x070 obj2=+0x078 wsize=2 B=0 wire~+0x02
+== id 1803: n=1 desc=CE718 fields@60770 p1@A9200(->[0]=60770 ' ┬áx├Ä├╢') name@8B350='EVENT_CLUSTERCONNECTED' b1=0 b2=2 z=0 z2=0
+   [ 0] dummy                    t=1(u16) A=0x00 obj=+0x068 obj2=+0x000 wsize=2 B=0 wire~+0x00
+== id 1804: n=2 desc=CE740 fields@60790 p1@A93E0(->[0]=60790 '┬Ç┬ûx├Ä├╢') name@8B380='EVENT_CLUSTERDISCONNECTED' b1=0 b2=2 z=0 z2=0
+   [ 0] disconnected_all         t=1(u16) A=0x00 obj=+0x068 obj2=+0x000 wsize=2 B=0 wire~+0x00
+   [ 1] thread_id                t=1(u16) A=0x01 obj=+0x06a obj2=+0x000 wsize=2 B=0 wire~+0x02
+== id 1805: n=1 desc=CE768 fields@607D0 p1@A95C0(->[0]=607D0 ' ┬áx├Ä├╢') name@8B3B8='EVENT_DAEMONSTART' b1=0 b2=2 z=0 z2=0
+   [ 0] dummy                    t=1(u16) A=0x00 obj=+0x068 obj2=+0x000 wsize=2 B=0 wire~+0x00
+== id 1806: n=1 desc=CE790 fields@607F0 p1@A97A0(->[0]=607F0 ' ┬áx├Ä├╢') name@8B3E0='EVENT_DAEMONSTOP' b1=0 b2=2 z=0 z2=0
+   [ 0] dummy                    t=1(u16) A=0x00 obj=+0x068 obj2=+0x000 wsize=2 B=0 wire~+0x00
+== id 1807: n=1 desc=CE7B8 fields@60810 p1@A9980(->[0]=60810 'X┬ûx├Ä├╢') name@8B408='EVENT_PCISLOGINED' b1=0 b2=2 z=0 z2=0
+   [ 0] logined                  t=1(u16) A=0x00 obj=+0x068 obj2=+0x000 wsize=2 B=0 wire~+0x00
+== id 1901: n=2 desc=CF668 fields@60830 p1@A9B60(->[0]=60830 'P┬áx├Ä├╢') name@8B430='EVENT_DEBUGCOMMANDADDREGISTER' b1=1 b2=2 z=0 z2=0
+   [ 0] register_id              t=1(u16) A=0x00 obj=+0x068 obj2=+0x000 wsize=2 B=0 wire~+0x00
+   [ 1] register_value           t=3(u64) A=0x01 obj=+0x070 obj2=+0x000 wsize=8 B=0 wire~+0x02
+== id 1902: n=2 desc=CF690 fields@60870 p1@A9D40(->[0]=60870 'P┬áx├Ä├╢') name@8B470='EVENT_DEBUGCOMMANDSETREGISTER' b1=1 b2=2 z=0 z2=0
+   [ 0] register_id              t=1(u16) A=0x00 obj=+0x068 obj2=+0x000 wsize=2 B=0 wire~+0x00
+   [ 1] register_value           t=3(u64) A=0x01 obj=+0x070 obj2=+0x000 wsize=8 B=0 wire~+0x02
+== id 1903: n=1 desc=CF6B8 fields@608B0 p1@A9F20(->[0]=608B0 'Cu├Ä├╢') name@8B4B0='EVENT_DEBUGCOMMANDDELETEACHIEVEMENT' b1=1 b2=2 z=0 z2=0
+   [ 0] achievement_id           t=1(u16) A=0x00 obj=+0x068 obj2=+0x000 wsize=2 B=0 wire~+0x00
+== id 1904: n=1 desc=CF6E0 fields@608D0 p1@AA100(->[0]=608D0 ' ┬áx├Ä├╢') name@8B4F8='EVENT_DEBUGCOMMANDDELETEALL' b1=1 b2=2 z=0 z2=0
+   [ 0] dummy                    t=1(u16) A=0x00 obj=+0x068 obj2=+0x000 wsize=2 B=0 wire~+0x00

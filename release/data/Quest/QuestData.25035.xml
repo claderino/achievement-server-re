@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_25035" broadcast-category="field" category="dungeon" dungeon="Dungeon_NoklimdoTreasureHouse" id="25035" max-repeat="1" progress-difficulty-type-2="n" progress-difficulty-type-3="n" reset-type="none" retired="y" save-type="nothing">
+  </quest>
+  <!--<acquisition level="1" preceding-quest-check="and"><case party-broadcast="n" type="enter-portal" acquire-quest="y" object2="zoneenv2:5095_portal_5098" /><case party-broadcast="n" type="enter-portal" acquire-quest="y" object2="zoneenv2:924_potal_5096" /></acquisition><mission-step id="1"><mission id="1" required-register-value="1"><case party-broadcast="y" type="killed" progress-mission="y" object2="npc:MH_CT_NokLimDo_0002" /></mission></mission-step><transit id="1" zone="zone_NoklimdoTreasureHouse_Default"><destination mission-step-id="1" zone-index="1" /></transit>-->
+</table>

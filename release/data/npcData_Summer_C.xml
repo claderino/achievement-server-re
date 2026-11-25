@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="AIData" release-side="achievement" type="npc" version="0.232">
+	<record alias="Z_CE_SC_Basic" level="1" mastery-level="0"/>
+	<record alias="Z_CH_SC_Basic" level="1" mastery-level="0"/>
+	<record alias="Z_ME_SC_Basic" level="1" mastery-level="0"/>
+	<record alias="Z_MH_SC_Basic" level="1" mastery-level="0"/>
+	<record alias="MH_SC_SummerC_0001" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0001" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0002" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0003" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0004" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0005" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0006" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0007" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0008" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0009" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0010" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0011" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0012" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0013" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0014" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0015" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0016" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0017" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0018" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0019" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0020" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0021" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0022" level="50" mastery-level="0"/>
+	<record alias="ME_SC_DemonShadowCBig_0001" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0023" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0024" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0025" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0026" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0027" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0028" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0029" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0030" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0031" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0032" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0033" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0034" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0035" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0036" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0037" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0038" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0039" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0040" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HockRyuGo_0041" level="50" mastery-level="0"/>
+	<record alias="MH_SC_MaYeongGangGun_0001" level="50" mastery-level="0"/>
+	<record alias="MH_SC_MaYeongGangGun_0002" level="50" mastery-level="0"/>
+	<record alias="MH_SC_MaYeongGangGun_0003" level="50" mastery-level="0"/>
+	<record alias="MH_SC_MaYeongGangGun_0004" level="50" mastery-level="0"/>
+	<record alias="MH_SC_MaYeongGangGun_0005" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0001" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0002" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0003" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0004" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0005" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0006" level="50" mastery-level="0"/>
+	<record alias="MH_SC_OrakDang_0007" level="50" mastery-level="0"/>
+	<record alias="MH_SC_OrakDang_0008" level="50" mastery-level="0"/>
+	<record alias="MH_SC_OrakDang_0009" level="50" mastery-level="0"/>
+	<record alias="MH_SC_OrakDang_0010" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HaOBanng_0001" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HaOBanng_0002" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HaOBanng_0003" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HaOBanng_0004" level="50" mastery-level="0"/>
+	<record alias="ME_SC_ZombieA_0001" level="50" mastery-level="0"/>
+	<record alias="ME_SC_ZombieA_0002" level="50" mastery-level="0"/>
+	<record alias="ME_SC_ZombieA_0003" level="50" mastery-level="0"/>
+	<record alias="ME_SC_ZombieA_0004" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HaOBanng_0005" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HaOBanng_0006" level="50" mastery-level="0"/>
+	<record alias="MH_SC_BlackDragon_0001" level="50" mastery-level="0"/>
+	<record alias="MH_SC_BlackDragon_0002" level="50" mastery-level="0"/>
+	<record alias="MH_SC_BlackDragon_0003" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HongMun_0001" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HongMun_0002" level="50" mastery-level="0"/>
+	<record alias="MH_SC_HongMun_0003" level="50" mastery-level="0"/>
+	<record alias="MH_SC_MokuJin_0001" level="50" mastery-level="0"/>
+	<record alias="MH_SC_MokuJin_0002" level="50" mastery-level="0"/>
+	<record alias="MH_SC_MokuJin_0003" level="50" mastery-level="0"/>
+	<record alias="MH_SC_MokuJin_0004" level="50" mastery-level="0"/>
+	<record alias="MH_SC_RedMoKuJin_0001" level="50" mastery-level="0"/>
+	<record alias="MH_SC_BlueMokuJin_0001" level="50" mastery-level="0"/>
+	<record alias="MH_SC_RedMoKuJin_0002" level="50" mastery-level="0"/>
+	<record alias="MH_SC_BlueMokuJin_0002" level="50" mastery-level="0"/>
+	<record alias="MH_SC_MokuJin_0005" level="50" mastery-level="0"/>
+	<record alias="MH_SC_MokuJin_0006" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Pest_0001" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Pest_0002" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Pest_0003" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Pest_0004" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Juno_0001" level="50" mastery-level="0"/>
+	<record alias="ME_SC__0002" level="1" mastery-level="0"/>
+	<record alias="ME_SC_Juno_0002" level="50" mastery-level="0"/>
+	<record alias="ME_SC__0003" level="1" mastery-level="0"/>
+	<record alias="ME_SC_FishmanB_0001" level="50" mastery-level="0"/>
+	<record alias="ME_SC_CrocodileSharkTribeC2_0001" level="50" mastery-level="0"/>
+	<record alias="ME_SC_PigBaby_0001" level="50" mastery-level="0"/>
+	<record alias="ME_SC_PigBaby_0002" level="50" mastery-level="0"/>
+	<record alias="ME_SC_PigBaby_0003" level="50" mastery-level="0"/>
+	<record alias="ME_SC_PigBaby_0004" level="50" mastery-level="0"/>
+	<record alias="ME_SC_PigBaby_0005" level="50" mastery-level="0"/>
+	<record alias="ME_SC_PigBaby_0006" level="50" mastery-level="0"/>
+	<record alias="ME_SC_PigBaby_0007" level="50" mastery-level="0"/>
+	<record alias="ME_SC_PigBaby_0008" level="50" mastery-level="0"/>
+	<record alias="ME_SC_PigBaby_0009" level="50" mastery-level="0"/>
+	<record alias="ME_SC_PigBaby_0010" level="50" mastery-level="0"/>
+	<record alias="ME_SC_PigBig_0001" level="50" mastery-level="0"/>
+	<record alias="ME_SC_RewardBox_0001" level="1" mastery-level="0"/>
+	<record alias="ME_SC_GreenWheat_0001" level="50" mastery-level="0"/>
+	<record alias="CH_SC_SummerC_0001" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0011" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0012" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0013" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0014" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0015" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0016" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0017" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0018" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0019" level="50" mastery-level="0"/>
+	<record alias="MH_SC_ORakDang_0020" level="50" mastery-level="0"/>
+	<record alias="ME_SC_GreenWheat_0002" level="50" mastery-level="0"/>
+	<record alias="ME_SC_JunoBig_0001" level="50" mastery-level="0"/>
+	<record alias="ME_SC_JunoBig_0002" level="50" mastery-level="0"/>
+	<record alias="ME_SC_BelliedWaterFrog_0001" level="14" mastery-level="0"/>
+	<record alias="ME_SC_BelliedFrog_0001" level="14" mastery-level="0"/>
+	<record alias="ME_SC_BelliedFrog_0002" level="14" mastery-level="0"/>
+	<record alias="ME_SC_BelliedWaterFrog_0002" level="14" mastery-level="0"/>
+	<record alias="ME_SC_BelliedFrog_0003" level="14" mastery-level="0"/>
+	<record alias="ME_SC_BelliedFrog_0004" level="14" mastery-level="0"/>
+	<record alias="ME_SC_SeaMonster_0001" level="15" mastery-level="0"/>
+	<record alias="ME_SC_SeaMonster_0002" level="15" mastery-level="0"/>
+	<record alias="ME_SC_Bear_0001" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0001" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0002" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0003" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0004" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0005" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0006" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0007" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0008" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0009" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0010" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0011" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0012" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0013" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0014" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0015" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0016" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0017" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Master_0018" level="15" mastery-level="0"/>
+	<record alias="MH_SC_Valinia_0001" level="1" mastery-level="0"/>
+	<record alias="MH_SC_Valinia_0002" level="1" mastery-level="0"/>
+	<record alias="MH_SC_Valinia_0003" level="1" mastery-level="0"/>
+	<record alias="MH_SC_Valinia_0004" level="1" mastery-level="0"/>
+	<record alias="ME_SC_TRGuGuBung_0001" boss-npc="ME_SC_TRGuGuBung_0001_BossNpc" level="21" mastery-level="0"/>
+	<record alias="ME_SC_TRFireGorilla_0001" boss-npc="ME_SC_TRFireGorilla_0001_BossNpc" level="37" mastery-level="0"/>
+	<record alias="ME_SC_TRPoWhaRan_0001" boss-npc="ME_SC_TRPoWhaRan_0001_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_SC_TRHaeMuJin_0001" boss-npc="ME_SC_TRHaeMuJin_0001_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_SC_TRCheonRyong_0001" boss-npc="ME_SC_TRCheonRyong_0001_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_SC_TRNaHanThunder_0001" boss-npc="ME_SC_TRNaHanThunder_0001_BossNpc" level="46" mastery-level="0"/>
+	<record alias="ME_SC_TRNaHanWind_0001" boss-npc="ME_SC_TRNaHanWind_0001_BossNpc" level="46" mastery-level="0"/>
+	<record alias="ME_SC_TRGalMaWang_0001" boss-npc="ME_SC_TRGalMaWang_0001_BossNPC" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRYettyCaveBoss_0001" boss-npc="ME_SC_TRYettyCaveBoss_0001_BossNPC" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRIRuGa_0001" boss-npc="ME_SC_TRIRuGa_0001_BossNPC" level="54" mastery-level="0"/>
+	<record alias="ME_SC_TRSuRaWang_0001" boss-npc="ME_SC_TRSuRaWang_0001_BossNPC" level="54" mastery-level="0"/>
+	<record alias="MH_SC_TRBaeYiDo_0001" boss-npc="MH_SC_TRBaeYiDo_0001_BossNpc" level="53" mastery-level="0"/>
+	<record alias="ME_SC_TRDemonEmpire_0001" boss-npc="ME_SC_TRDemonEmpire_0001_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_SC_TRCheonDokRyong_0001" boss-npc="ME_SC_TRCheonDokRyong_0001_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_SC_TRDemonTwinsG_0001" boss-npc="ME_SC_TRDemonTwinsG_0001_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_SC_TRDemonTwinsP_0001" boss-npc="ME_SC_TRDemonTwinsP_0001_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_SC_TRDemonTwinsY_0001" boss-npc="ME_SC_TRDemonTwinsY_0001_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_SC_TRDemonTwinsW_0001" boss-npc="ME_SC_TRDemonTwinsW_0001_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_SC_TRMoSoonSpear_0001" boss-npc="ME_SC_TRMoSoonSpear_0001_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_SC_TRMoSoonShield_0001" boss-npc="ME_SC_TRMoSoonShield_0001_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_SC_TRChokMaWang_0001" boss-npc="ME_SC_TRChokMaWang_0001_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_SC_TRTaikan_0001" boss-npc="ME_SC_TRTaikan_0001_BossNpc" level="54" mastery-level="0"/>
+	<record alias="ME_SC_TRZaKan_0001" boss-npc="ME_SC_TRZaKan_0001_BossNpc" level="55" mastery-level="0"/>
+	<record alias="MH_SC_TRYungCheol_0001" boss-npc="MH_SC_TRYungCheol_0001_BossNpc" level="57" mastery-level="0"/>
+	<record alias="ME_SC_TRNightWindPlain_Boss_0001" boss-npc="ME_SC_TRNightWindPlain_Boss_0001_BossNpc" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRDemonJinTaePyeong_0001" boss-npc="ME_SC_TRDemonJinTaePyeong_0001_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_SC_TRAman_0001" boss-npc="ME_SC_TRAman_0001_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_SC_TRBaWoo_0001" boss-npc="ME_SC_TRBaWoo_0001_BossNpc" level="53" mastery-level="0"/>
+	<record alias="ME_SC_TRBerserkGorilla_0001" boss-npc="ME_SC_TRBerserkGorilla_0001_BossNpc" level="55" mastery-level="0"/>
+	<record alias="ME_SC_TRJinSeoYeonM_0001" boss-npc="ME_SC_TRJinSeoYeonM_0001_BossNPC" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRYoMaWang_0001" boss-npc="ME_SC_TRYoMaWang_0001_BossNpc" level="21" mastery-level="0"/>
+	<record alias="ME_SC_TRCheonGongHo_0001" boss-npc="ME_SC_TRCheonGongHo_0001_BossNpc" level="53" mastery-level="0"/>
+	<record alias="MH_SC_TRRedMoKuJin_0001" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRBlueMokujin_0001" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRGreenMokujin_0001" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRGadura_0001" boss-npc="ME_SC_TRGadura_0001_BossNPC" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRGuGuBung_0002" boss-npc="ME_SC_TRGuGuBung_0002_BossNpc" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRGuGuBung_0003" boss-npc="ME_SC_TRGuGuBung_0003_BossNpc" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRGuGuBung_0004" boss-npc="ME_SC_TRGuGuBung_0004_BossNpc" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRFireGorilla_0002" boss-npc="ME_SC_TRFireGorilla_0002_BossNpc" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRFireGorilla_0003" boss-npc="ME_SC_TRFireGorilla_0003_BossNpc" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0001" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0002" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0003" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0004" level="51" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0001" level="46" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0002" level="56" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0003" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0004" boss-npc="ME_SC_Dummy_0004_BossNPC" level="56" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0005" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0006" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0007" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0008" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0009" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0010" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0011" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0012" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0013" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0014" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0015" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0016" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0017" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0018" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0019" level="50" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0020" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRCheonRyong_0002" boss-npc="ME_SC_TRCheonRyong_0002_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_SC_TRCheonRyongDummy_0001" boss-npc="ME_SC_TRCheonRyongDummy_0001_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_SC_TRCheonRyongDummy_0002" level="46" mastery-level="0"/>
+	<record alias="ME_SC_TRNaHanElectricBall_0001" boss-npc="ME_SC_TRNaHanElectricBall_0001_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_SC_TRNaHanWindTornado_0001" boss-npc="ME_SC_TRNaHanWindTornado_0001_BossNPC" level="46" mastery-level="0"/>
+	<record alias="MH_SC_TRGhost_0001" level="48" mastery-level="0"/>
+	<record alias="ME_SC_TRJinSeoYeonMDummy_0001" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRJinSeoYeonMDummy_0002" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRJinSeoYeonMDummy_0003" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRJinSeoYeonMDummy_0004" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRJinSeoYeonMDummy_0005" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRHolyMushroom_0001" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRYettyCaveBossDummy_0001" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRYettyCaveBossDummy_0002" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRGalMaWangDummy_0001" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRScorpion_0001" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRBaWooDummy_0001" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRWN_ZombieA_0001" level="53" mastery-level="0"/>
+	<record alias="ME_SC_TRDarkAura_0001" boss-npc="ME_SC_TRDarkAura_0001_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_SC_TRSeolOkGungBoss_0001" level="54" mastery-level="0"/>
+	<record alias="ME_SC_TRSeolOkGungBoss_0002" level="54" mastery-level="0"/>
+	<record alias="MH_SC_TRSeolOkGung_0001" level="54" mastery-level="0"/>
+	<record alias="ME_SC_TRSuRaWangDummy_0001" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRSuRaWangDummy_0002" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRSeolOkGungBoss_0003" boss-npc="ME_SC_TRSeolOkGungBoss_0003_BossNPC" level="54" mastery-level="0"/>
+	<record alias="ME_SC_TRSeolOkGungBoss_0004" level="54" mastery-level="0"/>
+	<record alias="ME_SC_TRBaeYiDoMachine_0001" level="53" mastery-level="0"/>
+	<record alias="ME_SC_TRCheonGongHoDummy_0001" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRCheonGongHoDummy_0002" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRCheonGongHoDummy_0003" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRTaikanDummy_0001" level="54" mastery-level="0"/>
+	<record alias="ME_SC_TRTaikanDummy_0002" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRTaikanDummy_0003" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRZakanDummy_0001" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRZakanDummy_0002" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRZakanDummy_0003" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRBerserkGorillaElectricBall_0001" boss-npc="ME_SC_TRBerserkGorillaElectricBall_0001_BossNPC" level="55" mastery-level="0"/>
+	<record alias="ME_SC_TRMoSoonShieldDummy_0001" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRMoSoonShieldDummy_0002" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRMoSoonShieldDummy_0003" level="56" mastery-level="0"/>
+	<record alias="ME_SC_TRMoSoonShieldDummy_0004" boss-npc="ME_SC_TRMoSoonShieldDummy_0004_BossNpc" level="50" mastery-level="0"/>
+	<record alias="ME_SC_TRMoSoonShieldDummy_0005" boss-npc="ME_SC_TRMoSoonShieldDummy_0005_BossNpc" level="50" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0005" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0006" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0007" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRFireGorilla_0004" boss-npc="ME_SC_TRFireGorilla_0004_BossNpc" level="51" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0021" level="53" mastery-level="0"/>
+	<record alias="ME_SC_Rick_0001" level="56" mastery-level="0"/>
+	<record alias="ME_SC_Rick_0002" level="55" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0008" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0009" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0010" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0011" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0012" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0013" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0014" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0015" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0016" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0017" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0018" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0019" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0020" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0021" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0022" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0023" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0024" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0025" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0026" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0027" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0028" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0029" level="51" mastery-level="0"/>
+	<record alias="ME_SC_TRAncientAdamantineMan_0001" boss-npc="ME_SC_TRAncientAdamantineMan_0001_BossNpc" level="56" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0022" level="56" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0023" level="56" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0024" level="56" mastery-level="0"/>
+	<record alias="ME_SC_TRDemonSnakeBishop_0001" boss-npc="ME_SC_TRDemonSnakeBishop_0001_BossNPC" level="57" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0025" level="56" mastery-level="0"/>
+	<record alias="ME_SC_Dummy_0026" level="56" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0030" level="51" mastery-level="0"/>
+	<record alias="MH_SC_TRMokujin_0031" level="51" mastery-level="0"/>
+</table>

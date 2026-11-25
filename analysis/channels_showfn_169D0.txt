@@ -1,0 +1,278 @@
+﻿; (unnamed)  sub_169D0  module=Pc.cpp  (ends before sub_16E90)
+  169D0   mov      rax, rsp                                      
+  169D3   mov      qword ptr [rax + 0x10], rdx                   
+  169D7   push     rbp                                           
+  169D8   push     rdi                                           
+  169D9   push     r12                                           
+  169DB   sub      rsp, 0xb0                                     
+  169E2   cmp      byte ptr [r8 + 0x18], 0                       
+  169E7   mov      rdi, r8                                       
+  169EA   mov      rbp, rdx                                      
+  169ED   mov      r12, rcx                                      
+  169F0   jne      0x16e7e                                       
+  169F6   mov      qword ptr [rax - 0x20], rsi                   
+  169FA   lea      rsi, [rcx + 0x88]                             
+  16A01   mov      qword ptr [rax - 0x38], r15                   
+  16A05   mov      rax, qword ptr [rsi + 8]                      
+  16A09   or       r15d, 0xffffffff                              
+  16A0D   cmp      qword ptr [rsi], rax                          
+  16A10   je       0x16a79                                       
+  16A12   mov      r9, qword ptr [rsi]                           
+  16A15   mov      rax, qword ptr [rcx + 0x90]                   
+  16A1C   mov      rdx, r9                                       
+  16A1F   cmp      r9, rax                                       
+  16A22   je       0x16a79                                       
+  16A24   movzx    r8d, word ptr [r8 + 8]                        
+  16A29   nop      dword ptr [rax]                               
+  16A30   mov      rcx, qword ptr [rdx]                          
+  16A33   cmp      r8w, word ptr [rcx + 8]                       
+  16A38   je       0x16a45                                       
+  16A3A   add      rdx, 0x18                                     
+  16A3E   cmp      rdx, rax                                      
+  16A41   jne      0x16a30                                       
+  16A43   jmp      0x16a79                                       
+  16A45   sub      rdx, r9                                       
+  16A48   movabs   rax, 0x2aaaaaaaaaaaaaab                       
+  16A52   imul     rdx                                           
+  16A55   mov      r15, rdx                                      
+  16A58   sar      r15, 2                                        
+  16A5C   mov      rax, r15                                      
+  16A5F   shr      rax, 0x3f                                     
+  16A63   add      r15, rax                                      
+  16A66   movzx    eax, word ptr [rcx + 0xa]                     
+  16A6A   cmp      word ptr [rdi + 0xa], ax                      
+  16A6E   setle    al                                            
+  16A71   test     al, al                                        
+  16A73   jne      0x16e6e                                       
+  16A79   mov      qword ptr [rsp + 0xd0], rbx                   
+  16A81   mov      qword ptr [rsp + 0xa0], r13                   
+  16A89   xor      r13d, r13d                                    
+  16A8C   mov      qword ptr [rsp + 0x98], r14                   
+  16A94   mov      bl, 1                                         
+  16A96   cmp      byte ptr [rdi + 0x19], r13b                   
+  16A9A   jne      0x16b6f                                       
+  16AA0   cmp      qword ptr [rdi + 0x20], r13                   
+  16AA4   lea      r11, [rdi + 0x20]                             
+  16AA8   je       0x16b6f                                       
+  16AAE   mov      esi, r13d                                     
+  16AB1   mov      ebp, r13d                                     
+  16AB4   lea      r9, [rdi + 0x50]                              
+  16AB8   test     bl, bl                                        
+  16ABA   je       0x16b5f                                       
+  16AC0   mov      r8, qword ptr [r11]                           
+  16AC3   test     r8, r8                                        
+  16AC6   je       0x16b5f                                       
+  16ACC   mov      rax, qword ptr [r12 + 0x70]                   
+  16AD1   mov      rdx, qword ptr [r12 + 0x68]                   
+  16AD6   mov      r10, r13                                      
+  16AD9   cmp      rdx, rax                                      
+  16ADC   je       0x16afe                                       
+  16ADE   nop                                                    
+  16AE0   mov      rcx, qword ptr [rdx]                          
+  16AE3   cmp      word ptr [rcx + 8], r8w                       
+  16AE8   je       0x16af5                                       
+  16AEA   add      rdx, 0x18                                     
+  16AEE   cmp      rdx, rax                                      
+  16AF1   jne      0x16ae0                                       
+  16AF3   jmp      0x16afe                                       
+  16AF5   cmp      rdx, rax                                      
+  16AF8   je       0x16afe                                       
+  16AFA   mov      r10, qword ptr [rdx + 8]                      
+  16AFE   movsx    ecx, byte ptr [rdi + rbp + 0x48]              
+  16B03   dec      ecx                                           
+  16B05   je       0x16b3c                                       
+  16B07   dec      ecx                                           
+  16B09   je       0x16b30                                       
+  16B0B   dec      ecx                                           
+  16B0D   je       0x16b13                                       
+  16B0F   xor      bl, bl                                        
+  16B11   jmp      0x16b49                                       
+  16B13   mov      ecx, dword ptr [r9]                           
+  16B16   mov      edx, 1                                        
+  16B1B   shl      rdx, cl                                       
+  16B1E   dec      rdx                                           
+  16B21   mov      rax, rdx                                      
+  16B24   and      rax, r10                                      
+  16B27   cmp      rdx, rax                                      
+  16B2A   je       0x16b49                                       
+  16B2C   xor      bl, bl                                        
+  16B2E   jmp      0x16b49                                       
+  16B30   movsxd   rax, dword ptr [r9]                           
+  16B33   cmp      r10, rax                                      
+  16B36   jle      0x16b49                                       
+  16B38   xor      bl, bl                                        
+  16B3A   jmp      0x16b49                                       
+  16B3C   movsxd   rax, dword ptr [r9]                           
+  16B3F   movzx    ebx, bl                                       
+  16B42   cmp      rax, r10                                      
+  16B45   cmovg    ebx, r13d                                     
+  16B49   inc      esi                                           
+  16B4B   inc      rbp                                           
+  16B4E   add      r11, 8                                        
+  16B52   add      r9, 4                                         
+  16B56   cmp      esi, 5                                        
+  16B59   jb       0x16ab8                                       
+  16B5F   mov      rbp, qword ptr [rsp + 0xd8]                   
+  16B67   lea      rsi, [r12 + 0x88]                             
+  16B6F   mov      rax, qword ptr [rip + 0xa0c32]                   ; data_000B77A8 = 14087056
+  16B76   movzx    edx, word ptr [r12 + 0xcc]                    
+  16B7F   mov      rcx, qword ptr [rax + 0x758]                  
+  16B86   call     0xc0b0                                           ; sub_0C0B0
+  16B8B   mov      r14, rax                                      
+  16B8E   test     bl, bl                                        
+  16B90   je       0x16e3c                                       
+  16B96   mov      ebx, dword ptr [r12 + 0xc8]                   
+  16B9E   mov      qword ptr [rsp + 0x70], rdi                   
+  16BA3   mov      qword ptr [rsp + 0x78], rbp                   
+  16BA8   mov      byte ptr [rsp + 0x84], 1                      
+  16BB0   test     r15d, r15d                                    
+  16BB3   jns      0x16c57                                       
+  16BB9   movzx    eax, word ptr [rdi + 8]                       
+  16BBD   lea      rdx, [rsp + 0x70]                             
+  16BC2   mov      rcx, rsi                                      
+  16BC5   mov      word ptr [rsp + 0x80], ax                     
+  16BCD   movzx    eax, word ptr [rdi + 0xa]                     
+  16BD1   mov      word ptr [rsp + 0x82], ax                     
+  16BD9   call     0x5e50                                           ; sub_05E50
+  16BDE   movsx    r11d, word ptr [rdi + 0xae]                   
+  16BE6   add      dword ptr [r12 + 0xc8], r11d                  
+  16BEE   mov      eax, dword ptr [r12 + 0xc8]                   
+  16BF6   movsx    edx, word ptr [rdi + 0xa]                     
+  16BFA   movsx    r8d, word ptr [rdi + 8]                       
+  16BFF   mov      dword ptr [rsp + 0x50], eax                   
+  16C03   mov      rax, qword ptr [rdi + 0x10]                   
+  16C07   mov      dword ptr [rsp + 0x48], ebx                   
+  16C0B   mov      qword ptr [rsp + 0x40], rax                   
+  16C10   mov      rax, qword ptr [r12 + 0x40]                   
+  16C15   mov      dword ptr [rsp + 0x38], edx                   
+  16C19   mov      dword ptr [rsp + 0x30], r8d                   
+  16C1E   lea      rcx, [r12 + 0xd2]                             
+  16C26   mov      qword ptr [rsp + 0x28], rcx                   
+  16C2B   lea      r9, [rip + 0x75a3e]                              ; L"[pc], completed add, pcdbid:0x%I64x, pcname:%s, achievement-id:%d, achievement-step:%d, alias:%s, score-old:%d, score-new:%d"
+  16C32   lea      rdx, [rip + 0x753d7]                             ; L"Pc.cpp"
+  16C39   mov      r8d, 0x26e                                    
+  16C3F   mov      ecx, 1                                        
+  16C44   mov      qword ptr [rsp + 0x20], rax                   
+  16C49   call     0x1cee0                                          ; LogWrite
+  16C4E   movzx    r15d, r13w                                    
+  16C52   jmp      0x16d45                                       
+  16C57   mov      r8, qword ptr [rsi]                           
+  16C5A   movsxd   rax, r15d                                     
+  16C5D   mov      ecx, ebx                                      
+  16C5F   lea      rdx, [rax + rax*2]                            
+  16C63   mov      r9, qword ptr [r8 + rdx*8]                    
+  16C67   movsx    eax, word ptr [r9 + 0xae]                     
+  16C6F   sub      ecx, eax                                      
+  16C71   mov      dword ptr [r12 + 0xc8], ecx                   
+  16C79   cmp      byte ptr [r8 + rdx*8 + 0x14], 1               
+  16C7F   movzx    eax, word ptr [rdi + 8]                       
+  16C83   movzx    r15d, word ptr [r9 + 0xa]                     
+  16C88   mov      word ptr [rsp + 0x80], ax                     
+  16C90   movzx    eax, word ptr [rdi + 0xa]                     
+  16C94   mov      word ptr [rsp + 0x82], ax                     
+  16C9C   lea      rcx, [rsp + 0x70]                             
+  16CA1   je       0x16cab                                       
+  16CA3   mov      byte ptr [rsp + 0x84], 2                      
+  16CAB   mov      rax, qword ptr [rcx]                          
+  16CAE   lea      r10, [r12 + 0xd2]                             
+  16CB6   mov      qword ptr [r8 + rdx*8], rax                   
+  16CBA   mov      rax, qword ptr [rcx + 8]                      
+  16CBE   mov      qword ptr [r8 + rdx*8 + 8], rax               
+  16CC3   mov      rax, qword ptr [rcx + 0x10]                   
+  16CC7   mov      qword ptr [r8 + rdx*8 + 0x10], rax            
+  16CCC   movsx    eax, word ptr [rdi + 0xae]                    
+  16CD3   add      dword ptr [r12 + 0xc8], eax                   
+  16CDB   movsx    edx, word ptr [r9 + 0xa]                      
+  16CE0   mov      eax, dword ptr [r12 + 0xc8]                   
+  16CE8   movsx    ecx, word ptr [rdi + 0xa]                     
+  16CEC   movsx    r8d, word ptr [rdi + 8]                       
+  16CF1   mov      dword ptr [rsp + 0x60], eax                   
+  16CF5   mov      rax, qword ptr [rdi + 0x10]                   
+  16CF9   mov      dword ptr [rsp + 0x58], ebx                   
+  16CFD   mov      qword ptr [rsp + 0x50], rax                   
+  16D02   mov      rax, qword ptr [r9 + 0x10]                    
+  16D06   lea      r9, [rip + 0x75a63]                              ; L"[pc], completed step update, pcdbid:0x%I64x, pcname:%s, achievement-id:%d, achievement-step-old:%d, achievement-step-new:%d, old-alias:%s, new-alias:%s, score-old:%d, score-new:%d"
+  16D0D   mov      qword ptr [rsp + 0x48], rax                   
+  16D12   mov      rax, qword ptr [r12 + 0x40]                   
+  16D17   mov      dword ptr [rsp + 0x40], ecx                   
+  16D1B   mov      dword ptr [rsp + 0x38], edx                   
+  16D1F   mov      dword ptr [rsp + 0x30], r8d                   
+  16D24   mov      qword ptr [rsp + 0x28], r10                   
+  16D29   lea      rdx, [rip + 0x752e0]                             ; L"Pc.cpp"
+  16D30   mov      r8d, 0x27e                                    
+  16D36   mov      ecx, 1                                        
+  16D3B   mov      qword ptr [rsp + 0x20], rax                   
+  16D40   call     0x1cee0                                          ; LogWrite
+  16D45   mov      ebp, r13d                                     
+  16D48   mov      rbx, r13                                      
+  16D4B   lea      rsi, [rdi + 0x20]                             
+  16D4F   nop                                                    
+  16D50   mov      rdx, qword ptr [rsi]                          
+  16D53   test     rdx, rdx                                      
+  16D56   je       0x16d94                                       
+  16D58   cmp      byte ptr [rbx + rdi + 0x65], r13b             
+  16D5D   je       0x16d86                                       
+  16D5F   mov      rax, qword ptr [rip + 0xa0a62]                   ; data_000B77C8 = 48124800
+  16D66   mov      rcx, qword ptr [rax + 0xe0]                   
+  16D6D   mov      rax, qword ptr [rcx]                          
+  16D70   call     qword ptr [rax + 0x70]                        
+  16D73   test     rax, rax                                      
+  16D76   je       0x16d86                                       
+  16D78   xor      r8d, r8d                                      
+  16D7B   mov      rdx, rax                                      
+  16D7E   mov      rcx, r12                                      
+  16D81   call     0x15e40                                          ; sub_15E40
+  16D86   inc      ebp                                           
+  16D88   inc      rbx                                           
+  16D8B   add      rsi, 8                                        
+  16D8F   cmp      ebp, 5                                        
+  16D92   jb       0x16d50                                       
+  16D94   mov      byte ptr [r12 + 0xcf], 1                      
+  16D9D   test     r14, r14                                      
+  16DA0   je       0x16e56                                       
+  16DA6   mov      rax, qword ptr [rdi + 8]                      
+  16DAA   mov      qword ptr [rsp + 0xe0], rax                   
+  16DB2   shr      rax, 0x10                                     
+  16DB6   inc      ax                                            
+  16DB9   mov      word ptr [rsp + 0xe2], ax                     
+  16DC1   mov      rax, qword ptr [rip + 0xa0a00]                   ; data_000B77C8 = 48124800
+  16DC8   mov      rcx, qword ptr [rax + 0x80]                   
+  16DCF   mov      rdx, qword ptr [rsp + 0xe0]                   
+  16DD7   mov      rax, qword ptr [rcx]                          
+  16DDA   call     qword ptr [rax + 0x70]                        
+  16DDD   movsx    edx, word ptr [rdi + 8]                       
+  16DE1   movsx    ecx, r15w                                     
+  16DE5   test     rax, rax                                      
+  16DE8   movsx    eax, word ptr [rdi + 0xa]                     
+  16DEC   lea      r9, [r12 + 0xd2]                              
+  16DF4   sete     r13b                                          
+  16DF8   mov      r8d, 0xa                                      
+  16DFE   mov      dword ptr [rsp + 0x50], r13d                  
+  16E03   mov      dword ptr [rsp + 0x48], eax                   
+  16E07   mov      rax, qword ptr [r12 + 0x38]                   
+  16E0C   mov      dword ptr [rsp + 0x40], ecx                   
+  16E10   mov      dword ptr [rsp + 0x38], edx                   
+  16E14   mov      qword ptr [rsp + 0x30], rax                   
+  16E19   mov      rax, qword ptr [r12 + 0x48]                   
+  16E1E   lea      rdx, [rip + 0x75ab3]                             ; "hsqqqhhhc"
+  16E25   mov      rcx, r14                                      
+  16E28   mov      qword ptr [rsp + 0x28], rax                   
+  16E2D   mov      rax, qword ptr [r12 + 0x40]                   
+  16E32   mov      qword ptr [rsp + 0x20], rax                   
+  16E37   call     0x25d60                                          ; sub_25D60
+  16E3C   test     r14, r14                                      
+  16E3F   je       0x16e56                                       
+  16E41   lea      rdx, [rip + 0x62638]                             ; L"AchievementSessionHandler.cpp"
+  16E48   mov      r8d, 0x217                                    
+  16E4E   mov      rcx, r14                                      
+  16E51   call     0x14c0                                           ; RefCnt_Release
+  16E56   mov      r14, qword ptr [rsp + 0x98]                   
+  16E5E   mov      r13, qword ptr [rsp + 0xa0]                   
+  16E66   mov      rbx, qword ptr [rsp + 0xd0]                   
+  16E6E   mov      rsi, qword ptr [rsp + 0xa8]                   
+  16E76   mov      r15, qword ptr [rsp + 0x90]                   
+  16E7E   add      rsp, 0xb0                                     
+  16E85   pop      r12                                           
+  16E87   pop      rdi                                           
+  16E88   pop      rbp                                           
+  16E89   ret                                                    

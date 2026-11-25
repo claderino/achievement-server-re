@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1041" attraction-1="classic-field-zone:Haemoojin_Classic" broadcast-category="field" category="normal" district-1="suwal" id="1041" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" level="43" preceding-quest-1="q_sub_1035" preceding-quest-check="or" preceding-quest-retired-1="q_sub_1127">
+      <case acquire-quest="y" completion-count="1" object="npc:CH_KyeongChunMaeng_0068" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:CH_KyeongChunMaeng_0068" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="20">
+        <case object2="npc:ME_FishmanA_0008" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_FishmanBStaff_0009" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_FishmanC_0014" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1041_final_set1" reward-2="1041_final_set2">
+        <case completion-count="1" object="npc:CH_KyeongChunMaeng_0068" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="1" completion-count-op="lt" object="npc:CH_KyeongChunMaeng_0068" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

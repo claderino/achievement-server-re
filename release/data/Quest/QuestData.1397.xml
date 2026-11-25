@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1397" broadcast-category="field" category="normal" id="1397" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition level="45" preceding-quest-1="q_epic_1420" preceding-quest-2="q_epic_1545" preceding-quest-check="or">
+      <case acquire-quest="y" fielditem="Q_SpeargunA_0001" gadget-required="dont-care" party-broadcast="n" type="pick-up-fielditem"/>
+      <case acquire-quest="y" fielditem="Q_FlameThrower_Water_02" gadget-required="dont-care" party-broadcast="n" type="pick-up-fielditem"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="50">
+        <case object2="npc:ME_SA_NokLimDo_0012" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission id="2" required-register-value="10">
+        <case object2="npc:ME_SA_NokLimDo_0038" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="3" required-register-value="1" reward-1="1397_final_set1" reward-2="1397_final_set2">
+        <case object="npc:CH_SA_BaramContents_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

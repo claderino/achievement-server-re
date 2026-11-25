@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_645" broadcast-category="field" category="normal" district-1="deasamak" id="645" max-repeat="1" save-type="all">
+    <acquisition level="27" preceding-quest-1="q_epic_517" preceding-quest-check="and">
+      <case acquire-quest="y" drop-gadget="y" object="npc:ch_ilmimun_0003" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case drop-gadget="n" gadget="Q_SmokedA" gadget-required="carry" object="npc:ch_tomun_012" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case drop-gadget="y" gadget-required="empty" object="npc:ch_ilmimun_0003" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="645_final_set1">
+        <case gadget="Q_SmokedA" gadget-required="carry-and-remove" object="npc:ch_vagabond_006" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case drop-gadget="y" gadget-required="empty" object="npc:ch_tomun_012" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

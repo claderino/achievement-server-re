@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_463" broadcast-category="field" category="normal" district-1="jeryoungrim" id="463" max-repeat="1" save-type="all">
+    <acquisition level="16" preceding-quest-1="q_epic_316" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ch_jakyoungdan_037" type="talk"/>
+    </acquisition>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_jakyoungdan_038" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="3">
+      <mission id="3" required-register-value="1" reward-1="463_final_set1">
+        <case object="npc:ch_jakyoungdan_037" progress-mission="y" type="talk"/>
+        <case object="npc:ch_jakyoungdan_038" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case gadget="q_liquorpota" gadget-required="carry-and-remove" object="npc:ch_jakyoungdan_038" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case drop-gadget="y" gadget-required="empty" object="zoneenv:e_onoff_mushroompot_01" object2="zoneenv2:e_onoff_mushroompot_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object="zoneenv:e_onoff_mushroompot_02" object2="zoneenv2:e_onoff_mushroompot_02" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object="zoneenv:e_onoff_mushroompot_03" object2="zoneenv2:e_onoff_mushroompot_03" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

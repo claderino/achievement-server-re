@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1431" broadcast-category="field" category="epic" completed-list="y" id="1431" max-repeat="1" save-type="all">
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:Zone_Kyukre_p1" party-broadcast="n" progress-mission="y" quest-decision="qd_1431_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1431_2" rollback="leave-zone" zone-1="Zone_Kyukre_p1">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_SA_Tanposa_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Kyukre_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1431_11" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_Kyukre_p1"/>
+    </mission-step>
+    <mission-step id="3" rollback="leave-zone">
+      <mission id="3" required-register-value="1">
+        <case idx="1" object="npc:CH_SA_Tanposa_0001" party-broadcast="n" progress-mission="y" type="npc-bleeding-occured"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_Kyukre_p1"/>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1431_10" rollback="leave-zone" zone-1="zone_kyukre_p1">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_SA_Tanposa_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Kyukre_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1431_3" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="4" zone-1="Zone_Kyukre_p1"/>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1431_4" rollback="leave-zone" zone-1="Zone_Kyukre_p1">
+      <mission id="5" required-register-value="1">
+        <case object2="zoneenv2:5616_foot_1" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="zone:Zone_Kyukre_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1431_3" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="4" zone-1="Zone_Kyukre_p1"/>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1431_5" rollback="leave-zone" zone-1="Zone_Kyukre_p1">
+      <mission id="6" required-register-value="1">
+        <case idx="1" object="npc:CH_SA_Iorak_0001" party-broadcast="n" progress-mission="y" type="npc-bleeding-occured"/>
+        <case object="zone:Zone_Kyukre_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1431_6" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="4" zone-1="Zone_Kyukre_p1"/>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_SA_Iorak_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Kyukre_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1431_7" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_1431_9" zone-1="zone_kyukre_p1">
+      <mission id="8" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_SA_JinSoA_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Kyukre_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1431_8" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1431_13" zone-1="Zone_Dohousere">
+      <mission id="9" required-register-value="1" reward-1="1431_final_set1">
+        <case object="npc:CH_SA_YuCheon_0009" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Dohousere" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1431_12" type="enter-zone"/>
+        <case object="npc:CH_SA_JeGukGun_0048" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0049" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0050" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <acquisition level="1"/>
+    <transit id="1" zone="Zone_Kyukre">
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_1432"/>
+    </completion>
+    <transit id="2" zone="Zone_Dohousere_D">
+      <destination mission-step-id="9" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1564" broadcast-category="field" category="normal" id="1564" max-repeat="1" reset-by-acquire-time="daily" reset-type="daily" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_epic_1513" preceding-quest-check="and">
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:ch_sb_geonwon_0163" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:ch_sb_geonwon_0163" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:ch_sb_board_0004" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="12">
+        <case object2="npc:mh_sb_poacher_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_sb_poacher_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_sb_poacher_0003" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_sb_poacher_0004" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_sb_poacher_0005" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission id="2" required-register-value="1">
+        <case object2="npc:mh_sb_barbarianbow_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="3" required-register-value="1" reward-1="1564_final_set1" reward-2="1564_final_set2">
+        <case completion-count="1" completion-count-op="lt" object="npc:ch_sb_geonwon_0162" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="1" object="npc:ch_sb_geonwon_0162" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

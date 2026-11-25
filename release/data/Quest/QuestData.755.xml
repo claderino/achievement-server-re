@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_755" broadcast-category="field" category="normal" district-1="deasamak" id="755" max-repeat="1" save-type="all">
+    <acquisition level="29" preceding-quest-1="q_epic_522" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ce_padol_0001" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1" rollback="none">
+      <mission id="1" required-register-value="1">
+        <case convoy="sub_755_zcon" convoy-member-1="1" convoy-member-2="2" object="npc:ce_jindol_0001" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object="zone:zone_dogimudom" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_755_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" rollback="leave-zone">
+      <mission id="2" required-register-value="1">
+        <case convoy="sub_755_zcon" object="zone:zone_dogimudom" party-broadcast="y" progress-mission="y" type="convoy-arrived"/>
+      </mission>
+      <mission-step-fail dispose-quest="y" zone-1="zone_dogimudom">
+        <case convoy="sub_755_zcon" object="zone:zone_dogimudom" party-broadcast="n" progress-mission="reaction-only" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="755_final_set1">
+        <case object="npc:ce_padol_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

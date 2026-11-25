@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1032" broadcast-category="field" category="normal" district-1="suwal" id="1032" max-repeat="1" save-type="all">
+    <acquisition level="40" preceding-quest-1="q_epic_922" preceding-quest-2="q_sub_1002" preceding-quest-3="q_sub_1026" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:CH_WolChon_0012" party-broadcast="n" progress-mission="n" type="talk" visible-object="n"/>
+      <case object="npc:CH_WolChon_0013" party-broadcast="n" type="approach" visible-object="n"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case drop-gadget="y" object="npc:CH_IlMiMun_0009" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_Hunter_0017" party-broadcast="n" type="approach" visible-object="n"/>
+        <case object="npc:CH_Hunter_0016" party-broadcast="n" type="approach" visible-object="n"/>
+        <case object="npc:CH_Hunter_0015" party-broadcast="n" type="approach" visible-object="n"/>
+        <case object="npc:CH_WolChon_0013" party-broadcast="n" type="approach" visible-object="n"/>
+        <case object="npc:CH_WolChon_0012" party-broadcast="n" type="approach" visible-object="n"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case gadget="Q_SmokedA_2" gadget-required="carry-and-remove" object="npc:CH_WolChon_0012" party-broadcast="n" progress-mission="y" type="talk" visible-object="n"/>
+        <case drop-gadget="y" gadget-required="empty" object="npc:CH_IlMiMun_0009" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+        <case object="npc:CH_Hunter_0017" party-broadcast="n" type="approach" visible-object="n"/>
+        <case object="npc:CH_Hunter_0016" party-broadcast="n" type="approach" visible-object="n"/>
+        <case object="npc:CH_Hunter_0015" party-broadcast="n" type="approach" visible-object="n"/>
+        <case object="npc:CH_WolChon_0013" party-broadcast="n" type="approach" visible-object="n"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="1032_final_set1">
+        <case object="npc:CH_ManGeumDang_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_WolChon_0012" party-broadcast="n" type="approach" visible-object="n"/>
+        <case object="npc:CH_WolChon_0013" party-broadcast="n" type="approach" visible-object="n"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

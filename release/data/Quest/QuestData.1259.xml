@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1259" broadcast-category="field" category="normal" district-1="suwal" id="1259" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" level="41" preceding-quest-1="q_epic_925" preceding-quest-check="and" preceding-quest-mission-step-1="3">
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:CH_KyeongChunMaeng_0036" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:CE_Board_0006" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:CH_KyeongChunMaeng_0036" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_KyeongChunMaeng_0037" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_AnGaeSup_BeubKi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1259_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1259_3" zone-1="zone_angaesup_beubki">
+      <mission id="2" required-register-value="1">
+        <case object="zoneenv:e_chest_beobgi_jail_door_01" object2="zoneenv2:e_chest_beobgi_jail_door_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="zone:zone_AnGaeSup_BeubKi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1259_2" type="enter-zone"/>
+        <case object="npc:CH_KyeongChunMaeng_0038" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_KyeongChunMaeng_0038" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_AnGaeSup_BeubKi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1259_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1259_6" zone-1="zone_angaesup_beubki">
+      <mission id="4" required-register-value="4">
+        <case object="zoneenv:e_chest_repair_toolbox_01" object2="zoneenv2:e_chest_repair_toolbox_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="zoneenv:e_chest_repair_toolbox_02" object2="zoneenv2:e_chest_repair_toolbox_02" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="zoneenv:e_chest_repair_toolbox_03" object2="zoneenv2:e_chest_repair_toolbox_03" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="zoneenv:e_chest_repair_toolbox_04" object2="zoneenv2:e_chest_repair_toolbox_04" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="zone:zone_AnGaeSup_BeubKi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1259_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1259_8" zone-1="zone_angaesup_beubki">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CH_KyeongChunMaeng_0038" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_AnGaeSup_BeubKi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1259_7" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1259_10" zone-1="zone_angaesup_beubki">
+      <mission id="6" required-register-value="1">
+        <case object="zoneenv:e_destroy_aerator_01" object2="zoneenv2:e_destroy_aerator_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="zone:zone_AnGaeSup_BeubKi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1259_9" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_KyeongChunMaeng_0038" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_AnGaeSup_BeubKi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1259_11" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" time-limit="900" time-limit-type="until" zone-1="zone_angaesup_beubki">
+      <mission id="8" required-register-value="4">
+        <case object="zoneenv:e_chest_beobgi_filebox_01" object2="zoneenv2:e_chest_beobgi_filebox_01" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zoneenv:e_chest_beobgi_filebox_02" object2="zoneenv2:e_chest_beobgi_filebox_02" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zoneenv:e_chest_beobgi_filebox_03" object2="zoneenv2:e_chest_beobgi_filebox_03" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zoneenv:e_chest_beobgi_filebox_04" object2="zoneenv2:e_chest_beobgi_filebox_04" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_1259_12" rollback-step-id="7" zone-1="zone_angaesup_beubki"/>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1259_14" zone-1="zone_angaesup_beubki">
+      <mission id="9" required-register-value="1">
+        <case object="npc:CH_KyeongChunMaeng_0038" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_AnGaeSup_BeubKi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1259_13" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case object="npc:CH_KyeongChunMaeng_0036" party-broadcast="n" progress-mission="y" type="approach"/>
+        <case object="zone:zone_AnGaeSup_BeubKi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1259_15" type="enter-zone"/>
+        <case object="npc:CH_KyeongChunMaeng_0041" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:CH_KyeongChunMaeng_0040" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:CH_KyeongChunMaeng_0039" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:MH_GyeongCheonMaeng_0005" party-broadcast="n" progress-mission="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1" reward-1="1259_final_set1" reward-2="1259_final_set2">
+        <case completion-count="1" completion-count-op="lt" object="npc:CH_KyeongChunMaeng_0036" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="1" object="npc:CH_KyeongChunMaeng_0036" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="0" fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+        <case object="npc:CH_KyeongChunMaeng_0041" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:CH_KyeongChunMaeng_0040" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:CH_KyeongChunMaeng_0039" party-broadcast="n" progress-mission="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case object="npc:MH_GyeongCheonMaeng_0005" party-broadcast="n" progress-mission="y" type="approach"/>
+        <case object="zone:zone_AnGaeSup_BeubKi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1259_15" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

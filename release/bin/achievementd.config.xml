@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Production-equivalent config for the reconstructed AchievementDaemon.
+     Paths are rooted at this release folder; when dropped in place of
+     D:\service\AchievementDaemon the values match the production install. -->
+<config module='achievement-daemon'>
+ 	<!-- ==== path ==== -->
+ 	<!-- [REQ] full root path -->
+	<option name='root-path' value='C:\serverside_re\achievement\release\'/>
+ 	<!-- [REQ] full log path -->
+	<option name='log-path' value='C:\serverside_re\achievement\release\log\'/>
+ 	<!-- [REQ] full config path -->
+	<option name='config-path' value='C:\serverside_re\achievement\release\config\'/>
+ 	<!-- [REQ] full data path -->
+	<option name='data-path' value='C:\serverside_re\achievement\release\data\'/>
+ 	<!-- ==== certification ==== -->
+ 	<!-- [REQ] certification file path: production DB config (same as D:\service install) -->
+	<option name='cert' value='D:\service\DBConfig\Achievementd.cfg'/>
+ 	<!-- ==== network configuration ==== -->
+ 	<!-- [OPT] daemon internal access port -->
+	<option name='internal-port' value='22200'/>
+ 	<!-- [OPT] ManagementDaemon access port -->
+	<option name='manage-port' value='32200'/>
+ 	<!-- [OPT] alert log send address (ip:port) -->
+	<option name='alert-send-address' value='127.0.0.1:21102'/>
+ 	<!-- [OPT] ping 사용 여부. default:yes -->
+	<option name='ping-enable' value='yes'/>
+ 	<!-- [OPT] 해당 시간 동안 ping패킷이 오지 않으면 접속 해제. default:30000 (30sec) -->
+	<option name='check-ping-time' value='30000'/>
+ 	<!-- [OPT] 옵션에 설정된 시간동안 ping패킷이 오지 않았을 때 접속 해제 유무. default:yes -->
+	<option name='disconnect-when-ping-timeout' value='yes'/>
+ 	<!-- ==== system configuration ==== -->
+ 	<!-- [REQ] log file codepage, write numeric value only. etc) CP_ACP(0, default), CP_949(949), CP_UTF8(65001) -->
+	<option name='log-codepage' value='0'/>
+ 	<!-- [OPT] 0: no dump, 1: minimal dump, 2: full dump(default) -->
+	<option name='dump-type' value='2'/>
+ 	<!-- [OPT] 0 is system recommend -->
+	<option name='worker-thread' value='0'/>
+ 	<!-- [OPT] 0 is system recommend -->
+	<option name='event-thread' value='0'/>
+ 	<!-- [OPT] max pc count (total universe), default:400,000 -->
+	<option name='max-pc-count' value='500000'/>
+ 	<!-- [OPT] update cycle (db/client), default:3000ms -->
+	<option name='update-cycle' value='3000'/>
+ 	<!-- ==== debug configuration ==== -->
+ 	<!-- [OPT] if set y, log when register updated -->
+	<option name='log-register-change' value='no'/>
+ </config>

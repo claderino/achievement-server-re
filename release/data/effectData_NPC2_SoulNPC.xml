@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="achievement" type="effect" version="0.237">
+	<record alias="ME_SoulNpc_Bulletproof_buff" id="59037410" type="Modify-Ability-150"/>
+	<record alias="ME_SoulNpc_Bulletproof_feedback1" id="59037411" type="Modify-Ability-135"/>
+	<record alias="ME_SoulNpc_Bulletproof_feedback2" id="59037412" type="kneel"/>
+	<record alias="ME_SoulNpc_DamageShield_buff" id="59037610" type="Modify-Ability-151"/>
+	<record alias="ME_SoulNpc_DamageShield_Damage" id="59037611" type="force-attack"/>
+	<record alias="ME_SoulNpc_PowerPosion_bleeding" id="59037310" type="bleeding"/>
+	<record alias="ME_SoulNpc_RecoveryDown_debuff" id="59037510" type="Modify-Ability-223"/>
+	<record alias="ME_SoulNpc_Flash_debuff" id="59037710" type="flash"/>
+	<record alias="ME_SoulNpc_Shackles_freezing" id="59037810" type="frostbite"/>
+	<record alias="ME_SoulNpc_Grab_Inhalation_Pull" id="59037910" type="knockback"/>
+	<record alias="ME_SoulNpc_Grab_Inhalation_freezing" id="59037911" type="frostbite"/>
+	<record alias="ME_SoulNpc_Bind_debuff" id="59038010" type="stun"/>
+	<record alias="ME_SoulNpc_Shove_dashBlock" id="59038110" type="dash-block"/>
+	<record alias="ME_SoulNpc_Weak_maxhp_debuff" id="59038210" type="Modify-Ability-224"/>
+	<record alias="ME_SoulNpc_Phantom_debuff" id="59038310" type="Modify-Ability-225"/>
+	<record alias="ME_SoulNpc_Bloodsucking_buff" id="59038410" type="Modify-Ability-141"/>
+	<record alias="ME_SoulNpc_Heal_buff" id="59038411" type="melee-physical-attack-drain"/>
+	<record alias="ME_SoulNpc_Rage_buff" id="59038510" type="Modify-Ability-152"/>
+</table>

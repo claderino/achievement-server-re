@@ -1,0 +1,1000 @@
+AchievementDaemon.exe 0.0.210.567 - string survey (20322 strings in the image)
+
+#### LOG TAGS (tag baked into the format string; count, then every message) ####
+
+[achievement-db]  x41
+    0753A0  get transaction failed, query:%s, pcdbid:0x%I64x
+    075450  failed to prepare sql, query:%s, pcdbid:0x%I64x
+    0754E0  bind failed(retValue), query:%s, db-error-code:%d, pcdbid:0x%I64x
+    075590  bind failed(pcdbid), query:%s, db-error-code:%d, pcdbid:0x%I64x
+    075640  bind failed(register-id), query:%s, db-error-code:%d, pcdbid:0x%I64x
+    0756F0  bind failed(register-version), query:%s, db-error-code:%d
+    075790  bind failed(register-value), query:%s, db-error-code:%d
+    075830  execute transaction fail, query:%s, db-error-code:%d, pcdbid:0x%I64x
+    0758E0  db error, query:%s, db-error-code:%d, pcdbid:0x%I64x
+    075970  failed to fetch, query:%s, pcdbid:0x%I64x
+    0759F0  cannot load achievement record; no data record, query:%s, pcdbid:0x%I64x, pc-job:%d, register-id:%d, register-version:%d, register-value:%I64d
+    075B40  reset achievement register; invalid version, query:%s, pcdbid:0x%I64x, register-id:%d, old-register-version:%d, new-register-version:%d, old-register-value:%I64d
+    075CC0  bind failed(achievement-id), query:%s, db-error-code:%d, pcdbid:0x%I64x
+    075D80  bind failed(achievement-step), query:%s, db-error-code:%d
+    075E20  bind failed(completed-data), query:%s, db-error-code:%d
+    075EC0  bind failed(achievement-reward-step), query:%s, db-error-code:%d
+    075F70  cannot load achievement record; no data record, query:%s, pcdbid:0x%I64x, achievement-id:%d, achievement-step:%d
+    076080  bind failed(retValue), query:%s, pcdbid:0x%I64x
+    076110  bind failed(pcdbid), query:%s, pcdbid:0x%I64x
+    076190  bind failed(id), query:%s, pcdbid:0x%I64x
+    076210  bind failed(version), query:%s, pcdbid:0x%I64x
+    0762A0  bind failed(value), query:%s, pcdbid:0x%I64x
+    076320  execute transaction fail, query:%s, db-error-code:%d, pcdbid:0x%I64x, register-id:%d, register-version:%d, register-value:%I64d
+    076450  db error, query:%s, db-error-code:%d, pcdbid:0x%I64x, register-id:%d, register-version:%d, register-value:%I64d
+    076560  get transaction failed
+    0765C0  failed to prepare sql, query:%s
+    076630  bind failed(step), query:%s, pcdbid:0x%I64x
+    0766B0  bind failed(completed), query:%s, pcdbid:0x%I64x
+    076740  execute transaction fail, query:%s, db-error-code:%d, pcdbid:0x%I64x, achievement-id:%d, achievement-step:%d, completed:%I64d
+    076860  db error, query:%s, db-error-code:%d, pcdbid:0x%I64x, achievement-id:%d, achievement-step:%d, completed:%I64d
+    076960  get transaction failed, query:%s, pcdbid:0x%I64x, achievement-id:%d
+    076A10  failed to prepare sql, query:%s, pcdbid:0x%I64x, achievement-id:%d
+    076AC0  bind failed(retValue), query:%s, pcdbid:0x%I64x, achievement-id:%d
+    076B70  bind failed(pcdbid), query:%s, pcdbid:0x%I64x, achievement-id:%d
+    076C20  bind failed(id), query:%s, pcdbid:0x%I64x, achievement-id:%d
+    076CC0  execute transaction fail, query:%s, pcdbid:0x%I64x, achievement-id:%d
+    076D70  db error, query:%s, pcdbid:0x%I64x, achievement-id:%d
+    076E00  execute transaction fail, query:%s, db-error-code:%d, pcdbid:0x%I64x, achievement-id:%d, reward-step:%d
+    076F00  db error, query:%s, db-error-code:%d, pcdbid:0x%I64x, achievement-id:%d, reward-step:%d
+    076FE0  execute transaction fail, query:%s, pcdbid:0x%I64x
+    077070  db error, query:%s, pcdbid:0x%I64x
+
+[session]  x32
+    091CB0  OnConnect failed, id:%I64x, this:%p
+    091D10  Connection::Accept failed, id:%I64x, this:%p, error:%d
+    091DA0  OnAccept failed, id:%I64x, this:%p
+    091E00  accepted from, port id: %u, session id:%I64x, this:%p, ip:%s, port:%d, socket:%p
+    091EC0  trying to reconnect after %d msec, id:%I64x, this:%p, addr:(%s:%d)
+    091F60  network module is terminated; cancel reconnect, id:%I64x, this:%p
+    092000  cannot reconnect session; option is not set or no timer, id:%I64x, this:%p
+    0920B0  connect is alive; cannot reconnect, id:%I64x, this:%p, state:%d
+    092150  connect timeout, id:%I64x, this:%p
+    0921B0  reconnect failed; add to global timer error, id:%I64x, this:%p
+    092250  invalid state; cancel reconnect, id:%I64x, this:%p, state:%d
+    0922E0  reconnect failed; add to global timer error, id:%I64x, this:%p, error:%d
+    092390  something remain to send, id:%I64x, this:%p
+    092400  close called; stop reconnect, id:%I64x, this:%p, state:%d, result:%s
+    0924A0  close called; remove session, id:%I64x, this:%p, state:%d
+    092530  close called; don't remove session, id:%I64x, this:%p, state:%d
+    0925D0  recv error, not connected, id:%I64x, this:%p, state:%d
+    092660  recv error; Connection::AsyncRecv failed, id:%I64x, this:%p, error:%d
+    092710  recv zero; socket has closed, id:%I64x, this:%p
+    092790  invalid received size, id:%I64x, this:%p, bytes:%d
+    092810  handle packet failed, id:%I64x, this:%p
+    092880  next recv error, id:%I64x, this:%p, error:%d
+    0928F0  next send error, id:%I64x, this:%p, error:%d
+    092960  CompleteAsyncConnect failed, id:%I64x, this:%p, error:%d
+    0929F0  first recv error, id:%I64x, this:%p, error:%d
+    092B00  packet handler failed, id:%I64x, this:%p, port-running:%s
+    092B90  clear recv buffer error, id:%I64x, this:%p
+    092C20  cannot send packet; not connected, id:%I64x, this:%p, state:%d, socket:%I32x
+    092CD0  cannot send packet; async send failed, id:%I64x, this:%p, state:%d, socket:%I32x, error:%d
+    094080  removed, port-id:%u, session-id:%I64x, session:%p
+    0941B0  created, port-id:%u, session-id:%I64x, session:%p
+    094E20  test, reconnect, this:%p, addr:(%s:%d)
+
+[%s]  x25
+    08FE70  cannot open console, daemon: %s
+    08FEC0  cannot start, daemon: %s
+    08FF00  reload failed; not running
+    08FF50  cooldown failed; not running
+    08FFA0  starting, daemon: %s, version: %s
+    08FFF0  log initialize failed, daemon: %s
+    090040  Starting, daemon: %s, version: %s, desc: %s
+    0900B0  Network Configuration, daemon: %s, hostname: %s, public: %s, internal: %s
+    090150  initialize error, daemon: %s
+    0901A0  network initialize error, daemon: %s
+    0901F8  onStart fail, daemon: %s
+    090240  start, daemon: %s, version: %s, loading time: %I64d
+    0902C0  start, daemon: %s, version: %s
+    090310  stop, daemon: %s, version: %s
+    090360  stopping, daemon: %s, version: %s
+    0903B0  stopped, daemon: %s, version: %s
+    090400  service control dispatcher faild, daemon: %s, code: %s
+    0904A0  internal address is not found; set public address
+    090510  public address is not found
+    090560  no wait; wait interval is less than threshold, wait: %d, threshold: %d
+    091688  ==== %s ====
+    0916B0  %s : %d
+    0916D0  %s : %I64d
+    0916F8  %s : %f
+    091728  %s : %s
+
+[achievement-event]  x20
+    08CBE0  invalid register id, pcdbid:0x%I64x, cluster-id:%d, register-id:%d, register-value:%d
+    08CCC0  cannot increment from client, pcdbid:0x%I64x, cluster-id:%d, register-id:%d, register-value:%d
+    08CDB0  invalid achievement id / step, pcdbid:0x%I64x, cluster-id:%d, achievement-id:%d, achievement-step:%d
+    08CEB0  cannot complete from client, pcdbid:0x%I64x, cluster-id:%d, achievement-id:%d, achievement-step:%d
+    08CFA0  unknown delivery reason, pcdbid:0x%I64x, cluster-id:%d, reason:%d
+    08D050  AchievementGrowthItemEvent; invalid seed item before key, pcdbid:0x%I64x, cluster-id:%d, seed-item-before-key:0x%I64x
+    08D1B0  AchievementGrowthItemEvent; invalid seed item after key, pcdbid:0x%I64x, cluster-id:%d, seed-item-after-key:0x%I64x
+    08D2D0  AchievementGrowthItemEvent; invalid feed item key, pcdbid:0x%I64x, cluster-id:%d, feed-item-key:0x%I64x
+    08D3D0  AchievementAwakeningItemEvent; invalid seed item before key, pcdbid:0x%I64x, cluster-id:%d, seed-item-before-key:0x%I64x
+    08D4F0  AchievementAwakeningItemEvent; invalid seed item after key, pcdbid:0x%I64x, cluster-id:%d, seed-item-after-key:0x%I64x
+    08D610  AchievementAttachEquipGemPieceEvent; invalid primary item key, pcdbid:0x%I64x, cluster-id:%d, primary-item-key:0x%I64x
+    08D730  AchievementAttachEquipGemPieceEvent; invalid secondary item key, pcdbid:0x%I64x, cluster-id:%d, secondary-item-key:0x%I64x
+    08D850  AchievementDecomposeItemEvent; invalid decompose item key, pcdbid:0x%I64x, cluster-id:%d, decompose-item-key:0x%I64x
+    08D970  AchievementAttachGemToWeaponEvent; invalid weapon item key, pcdbid:0x%I64x, cluster-id:%d, weapon-item-key:0x%I64x
+    08DA80  AchievementAttachGemToWeaponEvent; invalid gem item key (invalid key), pcdbid:0x%I64x, cluster-id:%d, gem-item-key:0x%I64x
+    08DBA0  AchievementAttachGemToWeaponEvent; invalid gem item key (not weapon gem), pcdbid:0x%I64x, cluster-id:%d, gem-item-key:0x%I64x
+    08DCD0  AchievementTransformItemEvent; invalid transformed item key, pcdbid:0x%I64x, cluster-id:%d, result-01:0x%I64x
+    08DDE0  AchievementTransformItemEvent; invalid transform result, pcdbid:0x%I64x, cluster-id:%d, result:%d
+    08DED0  AchievementZeroDurabilityEvent; invalid item key, pcdbid:0x%I64x, cluster-id:%d, item-key:0x%I64x
+    08DFC0  AchievementRepairItemEvent; invalid item key, pcdbid:0x%I64x, cluster-id:%d, item-key:0x%I64x
+
+[achievement-daemon]  x16
+    074290  cannot execute, error:%d
+    0742F0  failed to initialize db, dbId:%d
+    074360  failed to initialize data manager.
+    0743E0  failed to load matching-ruledata.
+    074610  failed to initialize achievement log
+    074690  failed to initialize achievement event manager
+    074720  cannot create achievement-game channel manager
+    0747B0  cannot create achievement-manage channel manager
+    074840  cannot load ip list, filename:%s
+    0748B0  failed to initialize network.
+    074940  cannot open achievement-daemon port, port:%d
+    0749D0  cannot open achievement-manage port, port:%d
+    074A60  network initialize ok.
+    074AC0  start
+    074AF8  shutdown
+    074B40  unknown event object id, id: %d, object: %p
+
+[achievement-game]  x16
+    079510  session accepted, session-id:0x%I64x
+    079630  session closeed, session-id:0x%I64x
+    0796E0  invalid packet size, session:0x%I64x, size:%d
+    079770  invalid command, session:0x%I64x, command:%d
+    079800  packet process failed, session:0x%I64x, command:%d
+    079890  invalid packet; not authorized, session:0x%I64x, command:%d
+    079D20  ping timeout, session-id:0x%I64x, cluster-id:%d, last-received:%I64d, current:%I64d, diff:%I64d
+    079E10  disconnect by ping, session-id:0x%I64x, cluster-id:%d, last-received:%I64d, current:%I64d, diff:%I64d
+    079F10  channel get failed, cluster-id:%d
+    079F90  hello failed; decompose failed, session:0x%I64x
+    07A020  hello failed; invalid version, session:0x%I64x, received-version:%d, received-event:%d, current-version:%d, current-event:%d
+    07A150  hello failed; not allowed ip, session:0x%I64x, ip:%s
+    07A1F0  hello failed; cannot create channel, session:0x%I64x
+    07A290  hello success, session:0x%I64x, cluster-id:%d
+    07A320  ping failed; decompose failed
+    07A390  ping received, cluster-id:%d, count:%I64d
+
+[achievement-manage]  x15
+    07A7B0  session accepted, session-id:0x%I64x
+    07A8D0  session closeed, session-id:0x%I64x
+    07A950  invalid packet size, session:0x%I64x, size:%d
+    07A9E0  invalid command, session:0x%I64x, command:%d
+    07AA70  packet process failed, session:0x%I64x, command:%d
+    07AB10  invalid packet; not authorized, session:0x%I64x, command:%d
+    07ABC0  remove from manager, session-id:0x%I64x
+    07AC40  add to manager, session-id:0x%I64x
+    07ACC0  hello failed; decompose failed, session:0x%I64x
+    07AD50  hello failed, invalid version, session:0x%I64x, received-version:%d, current-version:%d
+    07AE30  hello failed, cannot create channel, session:0x%I64x
+    07AED0  hello success, session:0x%I64x
+    07AF50  ping failed; decompose failed, session:0x%I64x
+    07AFE0  check failed; decompose failed, session:0x%I64x
+    07B080  pc login check, session:0x%I64x, pcdbid:0x%I64x, tid:%I64d, result:%d
+
+[pc]  x14
+    078070  pc load success, tid:%I64d, pcdbid:0x%I64x, pcname:%s, cluster-id:%d, hint:0x%I64x
+    0785F0  pc unload success, tid:%I64d, pcdbid:0x%I64x, pcname:%s, cluster-id:%d, hint:0x%I64x
+    08BE90  relogin, old-pcname:%s, old-pcdbid:0x%I64x, old-pcid:0x%I64x, old-cluster-id:%d, old-tid:0x%I64x, new-pcname:%s, new-pcdbid:0x%I64x, new-pcid:0x%I64x, new-cluster-id:%d, new-tid:0x%I64x
+    08C020  register update(add), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, old:%I64d, new:%I64d
+    08C0F0  register add(add), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, new:%I64d
+    08C1A0  register update(set), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, old:%I64d, new:%I64d
+    08C270  register add(set), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, new:%I64d
+    08C320  register update(bitwise or), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, old:0x%I64x, new:0x%I64x
+    08C410  register add(bitwise or), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, new:0x%I64x
+    08C4E0  0 == nowCompleteStep && -1 == nowRewardStep
+    08C550  true == record->complete_from_client || 0 == record->register_ref[0]
+    08C5F0  false == prevRecord.IsValid(), id:%d, step:%d, job:%d(%d)
+    08C670  completed add, pcdbid:0x%I64x, pcname:%s, achievement-id:%d, achievement-step:%d, alias:%s, score-old:%d, score-new:%d
+    08C770  completed step update, pcdbid:0x%I64x, pcname:%s, achievement-id:%d, achievement-step-old:%d, achievement-step-new:%d, old-alias:%s, new-alias:%s, score-old:%d, score-new:%d
+
+[packet]  x10
+    08E360  pdr->offset %d >= CurHeader->size %d - HEADER_SIZE %d
+    08E430  packet is null pointer
+    08E480  not enough free size in packet, free size:%d, format:%s
+    08E510  too many nested Repeat Format, current depth:%d, format:%s
+    08E5A0  invalid PushRepeatCount call when format is not 'C', format:%s, index:%d
+    08E650  invalid PushRepeatCount call when inner format is not 'C', format:%s, index:%d, innerFormat:%s, innerIndex:%d
+    08E740  invalid pop opertion , top:%d
+    08E790  invalid pop repeat operation when format's start[top] is not 'C', format:%s, top:%d, start[top]:%d
+    08E870  invalid pop repeat operation when sub format's start[top] is not 'C', format:%s, subformat:%s, top:%d, start[top]:%d
+    08E970  invalid buffer size, size:%d
+
+[pipe-console]  x10
+    0931D0  cannot start pipe command process thread, error:%d
+    093260  cannot start pipe thread, error:%d
+    0932F0  invalid request, cmd:%s
+    0934B0  WaitForMultipleObject error, error:%d
+    093520  connect failed, error:%d
+    093580  invalid pipe state, state:%d
+    093620  cannot initialize pipe; create event failed, error:%d
+    0936B0  cannot initialize pipe; create named pipe failed, error:%d
+    093750  cannot connect pipe; ConnectNamedPipe failed, error:%d
+    0937E0  disconnect named pipe failed, error:%d
+
+[event-thread]  x9
+    077EC0  invalid pc found; remove old pc, old-pcdbid:0x%I64x, old-pcname:%s, pcdbid:0x%I64x, pcname:%s
+    077FA0  cannot make pc id; sparse index full, pcdbid:0x%I64x, pcname:%s, pc-map:%d, density:%d
+    078130  cannot remove pc; cannot find pc from pcmap, pcdbid:0x%I64x, pcname:%s
+    0781E0  cannot remove pc; cannot find pc from sparse map (other pc), pcdbid:0x%I64x, pcname:%s, sparse-pcdbid:0x%I64x, sparse-pcname:%s
+    078300  cannot remove pc; cannot find pc from sparse map (already NULL), pcdbid:0x%I64x, pcname:%s
+    0783E0  cannot remove pc; cannot find pc from density map (other pc), pcdbid:0x%I64x, pcname:%s, density-pcdbid:0x%I64x, density-pcname:%s
+    078510  cannot remove pc; cannot find pc from density map (already NULL), pcdbid:0x%I64x, pcname:%s
+    0786B0  cannot process event; invalid tid, pcdbid:0x%I64x, event-id:%d, hint:0x%I64x, event-tid:%I64d, pc-tid:%I64d
+    0787B0  cannot process event; invalid pc or event id, pcdbid:0x%I64x, event-id:%d, hint:0x%I64x
+
+[event-manager]  x7
+    078880  cannot create event thread array; memory allocation failed
+    078920  cannot create pc count per thread; memory allocation failed
+    0789C0  cannot create event thread; memory allocation failed
+    078A50  event thread start failed, error:%d
+    078AC0  cannot create pc unload all event, cluster-id:%d
+    078B50  cannot create pc unload all event
+    078BE0  cannot post event; pc not found, pcdbid:0x%I64x, cluster-id:%d, event-id:%d, event-name:%s, found:%s
+
+[daemon-list]  x7
+    079998  %s missing.
+    0799D0  xml-reader version invalid
+    079A30  xml-reader version invalid, current version:%s, loaded version:%s
+    079AE0  xml-reader create failed
+    079B30  xml-reader initialize failed
+    079B90  no root in document
+    079CC0  dump, cluster-id:%d, ip:%s
+
+[datamanager]  x7
+    07DD90  InitInstance, datareader version invalid, loaded:%s, required:%s
+    07DE30  InitInstance, datareader setup failed
+    07DEA0  InitInstance, datareader creation failed
+    07DF10  InitInstance, aliasmap & elreader creation failed
+    07E5D0  invalid reference, achievement-register null type, register:%s, achievement:%s
+    07E970  cannot set increment-from-client; invalid subtype, alias:%s, id:%d, subtype:%d
+    07EA30  cannot set persistant; invalid subtype, alias:%s, id:%d, subtype:%s
+
+[config]  x6
+    091300  cannot load xml reader library, file: %s
+    091370  xml reader check version failed, file: %s, required: %s, loaded: %s, platform binary:%d
+    091440  xml reader library initialize failed.
+    091500  cannot create xml config, file: %s
+    091560  xml config library initialize failed, file: %s, error: %s
+    0915F0  cannot load config, file: %s, error: %s
+
+[achievement-parse]  x5
+    08A800  packet decompose failed
+    08A8A0  create event failed; invalid event id, event-id:%d, pcdbid:%I64x, time:%I64d
+    08A970  create event failed; decompose failed, event-id:%d, pcdbid:%I64x, time:%I64d
+    08AA40  create event failed; decompose string failed, event-id:%d, pcdbid:%I64x, time:%I64d
+    08AB20  create event failed; string allocation failed, event-id:%d, pcdbid:%I64x, time:%I64d
+
+[worker]  x5
+    094300  run flag has off; stop, id: %d
+    094360  catch terminiate event, id: %d
+    0943C0  event object handle failed, id: %d
+    094420  IOCP error, error: %d
+    094460  stopped, id: %d
+
+[achievement]  x4
+    07A420  increment register from client event; decompose failed, pcdbid:0x%I64x
+    07A4D0  increment register from client event; create failed, pcdbid:0x%I64x, cluster-id:%d, register-id:%d, register-value:%d
+    07A5E0  complete achievement from client; decompose failed, pcdbid:0x%I64x
+    07A690  complete achievement from client event; create failed, pcdbid:0x%I64x, cluster-id:%d, achievement-id:%d, achievement-step:%d
+
+[perf-counter]  x3
+    074450  cannot initialize performance counter
+    0744E0  cannot create performance counter instance, name:%s
+    074570  cannot initialize performance counter instance, name:%s
+
+[achievementd]  x3
+    079420  flush completed, timeover:%s
+    0794C0  flushing now, remain:%d
+    0796A0  flush started
+
+[refcnt-history]  x3
+    090980  already dumped, ptr:0x%p, tag:0x%08x
+    0909F0  history dump, ptr:0x%p, tag:0x%08x, history-count:%d, history-max:%d
+    090AE0  ptr:0x%p, tag:0x%08x, time:%s, thread-id:%d, seq:%d, op:%s, ref:%d, calc-ref:%d, file:%s, line:%d
+
+[listener]  x3
+    095010  handle failed event received, port:%d, id:%u, socket:%I64x, internal:%I64x
+    0950E0  port is not opened, id:%d, port:%d
+    095160  cannot make new session, port:%d, remote-address:(%s:%d)
+
+[achievement-log]  x2
+    079190  write to line failed; invalid length, event-id:%d
+    079220  write to buffer failed; invalid length, event-id:%d
+
+[pc-load]  x2
+    08CAC0  pc create failed; memory allocation failed, pcdbid:0x%I64x, pcname:%s
+    08CB70  pc load failed, pcdbid:0x%I64x, pcname:%s
+
+[port]  x2
+    093F80  cannot make session, id: %d
+    094140  Cannot find empty slot in session list, id: %d
+
+[memory]  x2
+    094900  static page memory not initialized
+    094960  static page memory full, free size: %d, size: %d
+
+[datareader]  x1
+    07DD30  %s
+
+[log]  x1
+    090D60  file create error, fname:%s, error:%d, trycount:%d
+
+[delayed release]  x1
+    092EA0  allocation failed, callback:%p, ref1:%p, ref2:%p, ref3:%p
+
+[thread]  x1
+    093390  thread frozen, name:%s, id:0x%08x, frozen-seconds:%d, max-frozen-seconds:%d
+
+[connection]  x1
+    094D50  Accept failed, invalid parameter SOCKET:0x%I64x, ipaddress:%d, port:%d
+
+#### SQL (57) ####
+    073FE0 .rdata  W == CRASH == [ref obj], DO NOT USE DELETE on RefCntObject, file:%s, line:%d
+    074290 .rdata  W [achievement-daemon], cannot execute, error:%d
+    0744E0 .rdata  W [perf-counter], cannot create performance counter instance, name:%s
+    074720 .rdata  W [achievement-daemon], cannot create achievement-game channel manager
+    0747B0 .rdata  W [achievement-daemon], cannot create achievement-manage channel manager
+    075020 .rdata  W {? = CALL dbo.usp_DeleteCompletedAll(?)}
+    075080 .rdata  W {? = CALL dbo.usp_DeleteRegisterAll(?)}
+    0750D0 .rdata  W {? = CALL dbo.usp_UpdateTakeStepReward(?,?,?)}
+    075130 .rdata  W {? = CALL dbo.usp_DeleteCompleted(?,?)}
+    075180 .rdata  W {? = CALL dbo.usp_UpdateCompleted(?,?,?,?)}
+    0751E0 .rdata  W {? = CALL dbo.usp_InsertCompleted(?,?,?,?)}
+    075240 .rdata  W {? = CALL dbo.usp_UpdateRegister(?,?,?,?)}
+    0752A0 .rdata  W {? = CALL dbo.usp_InsertRegister(?,?,?,?)}
+    075300 .rdata  W {? = CALL dbo.usp_LoadCompleted(?)}
+    075350 .rdata  W {? = CALL dbo.usp_LoadRegisters(?)}
+    075830 .rdata  W [achievement-db], execute transaction fail, query:%s, db-error-code:%d, pcdbid:0x%I64x
+    076320 .rdata  W [achievement-db], execute transaction fail, query:%s, db-error-code:%d, pcdbid:0x%I64x, register-id:%d, register-version:%d, register-value:%I64d
+    076740 .rdata  W [achievement-db], execute transaction fail, query:%s, db-error-code:%d, pcdbid:0x%I64x, achievement-id:%d, achievement-step:%d, completed:%I64d
+    076CC0 .rdata  W [achievement-db], execute transaction fail, query:%s, pcdbid:0x%I64x, achievement-id:%d
+    076E00 .rdata  W [achievement-db], execute transaction fail, query:%s, db-error-code:%d, pcdbid:0x%I64x, achievement-id:%d, reward-step:%d
+    076FE0 .rdata  W [achievement-db], execute transaction fail, query:%s, pcdbid:0x%I64x
+    077220 .rdata  W update-cycle
+    0774C0 .rdata  W update cycle (db/client), default:3000ms
+    078880 .rdata  W [event-manager], cannot create event thread array; memory allocation failed
+    078920 .rdata  W [event-manager], cannot create pc count per thread; memory allocation failed
+    0789C0 .rdata  W [event-manager], cannot create event thread; memory allocation failed
+    078AC0 .rdata  W [event-manager], cannot create pc unload all event, cluster-id:%d
+    078B50 .rdata  W [event-manager], cannot create pc unload all event
+    079AE0 .rdata  W [daemon-list], xml-reader create failed
+    07A1F0 .rdata  W [achievement-game], hello failed; cannot create channel, session:0x%I64x
+    07A4D0 .rdata  W [achievement], increment register from client event; create failed, pcdbid:0x%I64x, cluster-id:%d, register-id:%d, register-value:%d
+    07A690 .rdata  W [achievement], complete achievement from client event; create failed, pcdbid:0x%I64x, cluster-id:%d, achievement-id:%d, achievement-step:%d
+    07AE30 .rdata  W [achievement-manage], hello failed, cannot create channel, session:0x%I64x
+    07FFB0 .rdata  W execute
+    083750 .rdata  W immediately-exec
+    088A70 .rdata  W exec-5
+    088A90 .rdata  W exec-4
+    088AB0 .rdata  W exec-3
+    088AD0 .rdata  W exec-2
+    088AF0 .rdata  W exec-1
+    08A8A0 .rdata  W [achievement-parse], create event failed; invalid event id, event-id:%d, pcdbid:%I64x, time:%I64d
+    08A970 .rdata  W [achievement-parse], create event failed; decompose failed, event-id:%d, pcdbid:%I64x, time:%I64d
+    08AA40 .rdata  W [achievement-parse], create event failed; decompose string failed, event-id:%d, pcdbid:%I64x, time:%I64d
+    08AB20 .rdata  W [achievement-parse], create event failed; string allocation failed, event-id:%d, pcdbid:%I64x, time:%I64d
+    08C020 .rdata  W [pc], register update(add), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, old:%I64d, new:%I64d
+    08C1A0 .rdata  W [pc], register update(set), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, old:%I64d, new:%I64d
+    08C320 .rdata  W [pc], register update(bitwise or), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, old:0x%I64x, new:0x%I64x
+    08C770 .rdata  W [pc], completed step update, pcdbid:0x%I64x, pcname:%s, achievement-id:%d, achievement-step-old:%d, achievement-step-new:%d, old-alias:%s, new-alias:%s, score-old:%d, score-new:%d
+    08CAC0 .rdata  W [pc-load], pc create failed; memory allocation failed, pcdbid:0x%I64x, pcname:%s
+    08E5A0 .rdata  W [packet], invalid PushRepeatCount call when format is not 'C', format:%s, index:%d
+    08E650 .rdata  W [packet], invalid PushRepeatCount call when inner format is not 'C', format:%s, index:%d, innerFormat:%s, innerIndex:%d
+    08EE2C .rdata  A Call Stacks:
+    08F3E0 .rdata  W DbTransaction::Execute(), Not initialized
+    090D60 .rdata  W [log], file create error, fname:%s, error:%d, trycount:%d
+    091500 .rdata  W [config], cannot create xml config, file: %s
+    093620 .rdata  W [pipe-console], cannot initialize pipe; create event failed, error:%d
+    0936B0 .rdata  W [pipe-console], cannot initialize pipe; create named pipe failed, error:%d
+
+#### PROC (0) ####
+
+#### DATAFILE (2) ####
+    074150 .rdata  W achievementd-iplist.xml
+    077420 .rdata  W achievementd.config.xml
+
+#### DLL (17) ####
+    079930 .rdata  W XmlReader_sv64.dll
+    08ED40 .rdata  W dbghelp.dll
+    090680 .rdata  W advapi32.dll
+    093950 .rdata  W bsConsole_sv64.dll
+    26BA76 .bns1   A SHELL32.dll
+    26BD6C .bns1   A KERNEL32.dll
+    26FF96 .bns1   A WS2_32.dll
+    27A73C .bns1   A MSVCP100.dll
+    27BE58 .bns1   A VERSION.dll
+    2A7CCA .bns1   A SHLWAPI.dll
+    2B7FDC .bns1   A USER32.dll
+    2CD256 .bns1   A vAADVAPI32.dll
+    3E473E .bns1   A IPHLPAPI.DLL
+    3FA6E6 .bns1   A ODBC32.dll
+    400196 .bns1   A WINMM.dll
+    405734 .bns1   A MSVCR100.dll
+    56A3BC .rsrc   W AchievementDaemon.exe
+
+#### LOGTAG (239) ####
+    0742F0 .rdata  W [achievement-daemon], failed to initialize db, dbId:%d
+    074360 .rdata  W [achievement-daemon], failed to initialize data manager.
+    0743E0 .rdata  W [achievement-daemon], failed to load matching-ruledata.
+    074450 .rdata  W [perf-counter], cannot initialize performance counter
+    074570 .rdata  W [perf-counter], cannot initialize performance counter instance, name:%s
+    074610 .rdata  W [achievement-daemon], failed to initialize achievement log
+    074690 .rdata  W [achievement-daemon], failed to initialize achievement event manager
+    074840 .rdata  W [achievement-daemon], cannot load ip list, filename:%s
+    0748B0 .rdata  W [achievement-daemon], failed to initialize network.
+    074940 .rdata  W [achievement-daemon], cannot open achievement-daemon port, port:%d
+    0749D0 .rdata  W [achievement-daemon], cannot open achievement-manage port, port:%d
+    074A60 .rdata  W [achievement-daemon], network initialize ok.
+    074AC0 .rdata  W [achievement-daemon], start
+    074AF8 .rdata  W [achievement-daemon], shutdown
+    074B40 .rdata  W [achievement-daemon], unknown event object id, id: %d, object: %p
+    0753A0 .rdata  W [achievement-db], get transaction failed, query:%s, pcdbid:0x%I64x
+    075450 .rdata  W [achievement-db], failed to prepare sql, query:%s, pcdbid:0x%I64x
+    0754E0 .rdata  W [achievement-db], bind failed(retValue), query:%s, db-error-code:%d, pcdbid:0x%I64x
+    075590 .rdata  W [achievement-db], bind failed(pcdbid), query:%s, db-error-code:%d, pcdbid:0x%I64x
+    075640 .rdata  W [achievement-db], bind failed(register-id), query:%s, db-error-code:%d, pcdbid:0x%I64x
+    0756F0 .rdata  W [achievement-db], bind failed(register-version), query:%s, db-error-code:%d
+    075790 .rdata  W [achievement-db], bind failed(register-value), query:%s, db-error-code:%d
+    0758E0 .rdata  W [achievement-db], db error, query:%s, db-error-code:%d, pcdbid:0x%I64x
+    075970 .rdata  W [achievement-db], failed to fetch, query:%s, pcdbid:0x%I64x
+    0759F0 .rdata  W [achievement-db], cannot load achievement record; no data record, query:%s, pcdbid:0x%I64x, pc-job:%d, register-id:%d, register-version:%d, register-value:%I64d
+    075B40 .rdata  W [achievement-db], reset achievement register; invalid version, query:%s, pcdbid:0x%I64x, register-id:%d, old-register-version:%d, new-register-version:%d, old-register-value:%I64d
+    075CC0 .rdata  W [achievement-db], bind failed(achievement-id), query:%s, db-error-code:%d, pcdbid:0x%I64x
+    075D80 .rdata  W [achievement-db], bind failed(achievement-step), query:%s, db-error-code:%d
+    075E20 .rdata  W [achievement-db], bind failed(completed-data), query:%s, db-error-code:%d
+    075EC0 .rdata  W [achievement-db], bind failed(achievement-reward-step), query:%s, db-error-code:%d
+    075F70 .rdata  W [achievement-db], cannot load achievement record; no data record, query:%s, pcdbid:0x%I64x, achievement-id:%d, achievement-step:%d
+    076080 .rdata  W [achievement-db], bind failed(retValue), query:%s, pcdbid:0x%I64x
+    076110 .rdata  W [achievement-db], bind failed(pcdbid), query:%s, pcdbid:0x%I64x
+    076190 .rdata  W [achievement-db], bind failed(id), query:%s, pcdbid:0x%I64x
+    076210 .rdata  W [achievement-db], bind failed(version), query:%s, pcdbid:0x%I64x
+    0762A0 .rdata  W [achievement-db], bind failed(value), query:%s, pcdbid:0x%I64x
+    076450 .rdata  W [achievement-db], db error, query:%s, db-error-code:%d, pcdbid:0x%I64x, register-id:%d, register-version:%d, register-value:%I64d
+    076560 .rdata  W [achievement-db], get transaction failed
+    0765C0 .rdata  W [achievement-db], failed to prepare sql, query:%s
+    076630 .rdata  W [achievement-db], bind failed(step), query:%s, pcdbid:0x%I64x
+    0766B0 .rdata  W [achievement-db], bind failed(completed), query:%s, pcdbid:0x%I64x
+    076860 .rdata  W [achievement-db], db error, query:%s, db-error-code:%d, pcdbid:0x%I64x, achievement-id:%d, achievement-step:%d, completed:%I64d
+    076960 .rdata  W [achievement-db], get transaction failed, query:%s, pcdbid:0x%I64x, achievement-id:%d
+    076A10 .rdata  W [achievement-db], failed to prepare sql, query:%s, pcdbid:0x%I64x, achievement-id:%d
+    076AC0 .rdata  W [achievement-db], bind failed(retValue), query:%s, pcdbid:0x%I64x, achievement-id:%d
+    076B70 .rdata  W [achievement-db], bind failed(pcdbid), query:%s, pcdbid:0x%I64x, achievement-id:%d
+    076C20 .rdata  W [achievement-db], bind failed(id), query:%s, pcdbid:0x%I64x, achievement-id:%d
+    076D70 .rdata  W [achievement-db], db error, query:%s, pcdbid:0x%I64x, achievement-id:%d
+    076F00 .rdata  W [achievement-db], db error, query:%s, db-error-code:%d, pcdbid:0x%I64x, achievement-id:%d, reward-step:%d
+    077070 .rdata  W [achievement-db], db error, query:%s, pcdbid:0x%I64x
+    077EC0 .rdata  W [event-thread], invalid pc found; remove old pc, old-pcdbid:0x%I64x, old-pcname:%s, pcdbid:0x%I64x, pcname:%s
+    077FA0 .rdata  W [event-thread], cannot make pc id; sparse index full, pcdbid:0x%I64x, pcname:%s, pc-map:%d, density:%d
+    078070 .rdata  W [pc], pc load success, tid:%I64d, pcdbid:0x%I64x, pcname:%s, cluster-id:%d, hint:0x%I64x
+    078130 .rdata  W [event-thread], cannot remove pc; cannot find pc from pcmap, pcdbid:0x%I64x, pcname:%s
+    0781E0 .rdata  W [event-thread], cannot remove pc; cannot find pc from sparse map (other pc), pcdbid:0x%I64x, pcname:%s, sparse-pcdbid:0x%I64x, sparse-pcname:%s
+    078300 .rdata  W [event-thread], cannot remove pc; cannot find pc from sparse map (already NULL), pcdbid:0x%I64x, pcname:%s
+    0783E0 .rdata  W [event-thread], cannot remove pc; cannot find pc from density map (other pc), pcdbid:0x%I64x, pcname:%s, density-pcdbid:0x%I64x, density-pcname:%s
+    078510 .rdata  W [event-thread], cannot remove pc; cannot find pc from density map (already NULL), pcdbid:0x%I64x, pcname:%s
+    0785F0 .rdata  W [pc], pc unload success, tid:%I64d, pcdbid:0x%I64x, pcname:%s, cluster-id:%d, hint:0x%I64x
+    0786B0 .rdata  W [event-thread], cannot process event; invalid tid, pcdbid:0x%I64x, event-id:%d, hint:0x%I64x, event-tid:%I64d, pc-tid:%I64d
+    0787B0 .rdata  W [event-thread], cannot process event; invalid pc or event id, pcdbid:0x%I64x, event-id:%d, hint:0x%I64x
+    078A50 .rdata  W [event-manager], event thread start failed, error:%d
+    078BE0 .rdata  W [event-manager], cannot post event; pc not found, pcdbid:0x%I64x, cluster-id:%d, event-id:%d, event-name:%s, found:%s
+    079190 .rdata  W [achievement-log], write to line failed; invalid length, event-id:%d
+    079220 .rdata  W [achievement-log], write to buffer failed; invalid length, event-id:%d
+    079420 .rdata  W [achievementd], flush completed, timeover:%s
+    0794C0 .rdata  W [achievementd], flushing now, remain:%d
+    079510 .rdata  W [achievement-game], session accepted, session-id:0x%I64x
+    079630 .rdata  W [achievement-game], session closeed, session-id:0x%I64x
+    0796A0 .rdata  W [achievementd], flush started
+    0796E0 .rdata  W [achievement-game], invalid packet size, session:0x%I64x, size:%d
+    079770 .rdata  W [achievement-game], invalid command, session:0x%I64x, command:%d
+    079800 .rdata  W [achievement-game], packet process failed, session:0x%I64x, command:%d
+    079890 .rdata  W [achievement-game], invalid packet; not authorized, session:0x%I64x, command:%d
+    079998 .rdata  W [daemon-list], %s missing.
+    0799D0 .rdata  W [daemon-list], xml-reader version invalid
+    079A30 .rdata  W [daemon-list], xml-reader version invalid, current version:%s, loaded version:%s
+    079B30 .rdata  W [daemon-list], xml-reader initialize failed
+    079B90 .rdata  W [daemon-list], no root in document
+    079CC0 .rdata  W [daemon-list], dump, cluster-id:%d, ip:%s
+    079D20 .rdata  W [achievement-game], ping timeout, session-id:0x%I64x, cluster-id:%d, last-received:%I64d, current:%I64d, diff:%I64d
+    079E10 .rdata  W [achievement-game], disconnect by ping, session-id:0x%I64x, cluster-id:%d, last-received:%I64d, current:%I64d, diff:%I64d
+    079F10 .rdata  W [achievement-game], channel get failed, cluster-id:%d
+    079F90 .rdata  W [achievement-game], hello failed; decompose failed, session:0x%I64x
+    07A020 .rdata  W [achievement-game], hello failed; invalid version, session:0x%I64x, received-version:%d, received-event:%d, current-version:%d, current-event:%d
+    07A150 .rdata  W [achievement-game], hello failed; not allowed ip, session:0x%I64x, ip:%s
+    07A290 .rdata  W [achievement-game], hello success, session:0x%I64x, cluster-id:%d
+    07A320 .rdata  W [achievement-game], ping failed; decompose failed
+    07A390 .rdata  W [achievement-game], ping received, cluster-id:%d, count:%I64d
+    07A420 .rdata  W [achievement], increment register from client event; decompose failed, pcdbid:0x%I64x
+    07A5E0 .rdata  W [achievement], complete achievement from client; decompose failed, pcdbid:0x%I64x
+    07A7B0 .rdata  W [achievement-manage], session accepted, session-id:0x%I64x
+    07A8D0 .rdata  W [achievement-manage], session closeed, session-id:0x%I64x
+    07A950 .rdata  W [achievement-manage], invalid packet size, session:0x%I64x, size:%d
+    07A9E0 .rdata  W [achievement-manage], invalid command, session:0x%I64x, command:%d
+    07AA70 .rdata  W [achievement-manage], packet process failed, session:0x%I64x, command:%d
+    07AB10 .rdata  W [achievement-manage], invalid packet; not authorized, session:0x%I64x, command:%d
+    07ABC0 .rdata  W [achievement-manage], remove from manager, session-id:0x%I64x
+    07AC40 .rdata  W [achievement-manage], add to manager, session-id:0x%I64x
+    07ACC0 .rdata  W [achievement-manage], hello failed; decompose failed, session:0x%I64x
+    07AD50 .rdata  W [achievement-manage], hello failed, invalid version, session:0x%I64x, received-version:%d, current-version:%d
+    07AED0 .rdata  W [achievement-manage], hello success, session:0x%I64x
+    07AF50 .rdata  W [achievement-manage], ping failed; decompose failed, session:0x%I64x
+    07AFE0 .rdata  W [achievement-manage], check failed; decompose failed, session:0x%I64x
+    07B080 .rdata  W [achievement-manage], pc login check, session:0x%I64x, pcdbid:0x%I64x, tid:%I64d, result:%d
+    07DD30 .rdata  W [datareader], %s
+    07DD90 .rdata  W [datamanager], InitInstance, datareader version invalid, loaded:%s, required:%s
+    07DE30 .rdata  W [datamanager], InitInstance, datareader setup failed
+    07DEA0 .rdata  W [datamanager], InitInstance, datareader creation failed
+    07DF10 .rdata  W [datamanager], InitInstance, aliasmap & elreader creation failed
+    07E5D0 .rdata  W [datamanager], invalid reference, achievement-register null type, register:%s, achievement:%s
+    07E970 .rdata  W [datamanager], cannot set increment-from-client; invalid subtype, alias:%s, id:%d, subtype:%d
+    07EA30 .rdata  W [datamanager], cannot set persistant; invalid subtype, alias:%s, id:%d, subtype:%s
+    08A800 .rdata  W [achievement-parse], packet decompose failed
+    08BE90 .rdata  W [pc], relogin, old-pcname:%s, old-pcdbid:0x%I64x, old-pcid:0x%I64x, old-cluster-id:%d, old-tid:0x%I64x, new-pcname:%s, new-pcdbid:0x%I64x, new-pcid:0x%I64x, new-cluster-id:%d, new-tid:0x%I64x
+    08C0F0 .rdata  W [pc], register add(add), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, new:%I64d
+    08C270 .rdata  W [pc], register add(set), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, new:%I64d
+    08C410 .rdata  W [pc], register add(bitwise or), pcdbid:0x%I64x, pcname:%s, register-id:%d, alias:%s, new:0x%I64x
+    08C4E0 .rdata  W [pc], 0 == nowCompleteStep && -1 == nowRewardStep
+    08C550 .rdata  W [pc], true == record->complete_from_client || 0 == record->register_ref[0]
+    08C5F0 .rdata  W [pc], false == prevRecord.IsValid(), id:%d, step:%d, job:%d(%d)
+    08C670 .rdata  W [pc], completed add, pcdbid:0x%I64x, pcname:%s, achievement-id:%d, achievement-step:%d, alias:%s, score-old:%d, score-new:%d
+    08CB70 .rdata  W [pc-load], pc load failed, pcdbid:0x%I64x, pcname:%s
+    08CBE0 .rdata  W [achievement-event], invalid register id, pcdbid:0x%I64x, cluster-id:%d, register-id:%d, register-value:%d
+    08CCC0 .rdata  W [achievement-event], cannot increment from client, pcdbid:0x%I64x, cluster-id:%d, register-id:%d, register-value:%d
+    08CDB0 .rdata  W [achievement-event], invalid achievement id / step, pcdbid:0x%I64x, cluster-id:%d, achievement-id:%d, achievement-step:%d
+    08CEB0 .rdata  W [achievement-event], cannot complete from client, pcdbid:0x%I64x, cluster-id:%d, achievement-id:%d, achievement-step:%d
+    08CFA0 .rdata  W [achievement-event], unknown delivery reason, pcdbid:0x%I64x, cluster-id:%d, reason:%d
+    08D050 .rdata  W [achievement-event], AchievementGrowthItemEvent; invalid seed item before key, pcdbid:0x%I64x, cluster-id:%d, seed-item-before-key:0x%I64x
+    08D1B0 .rdata  W [achievement-event], AchievementGrowthItemEvent; invalid seed item after key, pcdbid:0x%I64x, cluster-id:%d, seed-item-after-key:0x%I64x
+    08D2D0 .rdata  W [achievement-event], AchievementGrowthItemEvent; invalid feed item key, pcdbid:0x%I64x, cluster-id:%d, feed-item-key:0x%I64x
+    08D3D0 .rdata  W [achievement-event], AchievementAwakeningItemEvent; invalid seed item before key, pcdbid:0x%I64x, cluster-id:%d, seed-item-before-key:0x%I64x
+    08D4F0 .rdata  W [achievement-event], AchievementAwakeningItemEvent; invalid seed item after key, pcdbid:0x%I64x, cluster-id:%d, seed-item-after-key:0x%I64x
+    08D610 .rdata  W [achievement-event], AchievementAttachEquipGemPieceEvent; invalid primary item key, pcdbid:0x%I64x, cluster-id:%d, primary-item-key:0x%I64x
+    08D730 .rdata  W [achievement-event], AchievementAttachEquipGemPieceEvent; invalid secondary item key, pcdbid:0x%I64x, cluster-id:%d, secondary-item-key:0x%I64x
+    08D850 .rdata  W [achievement-event], AchievementDecomposeItemEvent; invalid decompose item key, pcdbid:0x%I64x, cluster-id:%d, decompose-item-key:0x%I64x
+    08D970 .rdata  W [achievement-event], AchievementAttachGemToWeaponEvent; invalid weapon item key, pcdbid:0x%I64x, cluster-id:%d, weapon-item-key:0x%I64x
+    08DA80 .rdata  W [achievement-event], AchievementAttachGemToWeaponEvent; invalid gem item key (invalid key), pcdbid:0x%I64x, cluster-id:%d, gem-item-key:0x%I64x
+    08DBA0 .rdata  W [achievement-event], AchievementAttachGemToWeaponEvent; invalid gem item key (not weapon gem), pcdbid:0x%I64x, cluster-id:%d, gem-item-key:0x%I64x
+    08DCD0 .rdata  W [achievement-event], AchievementTransformItemEvent; invalid transformed item key, pcdbid:0x%I64x, cluster-id:%d, result-01:0x%I64x
+    08DDE0 .rdata  W [achievement-event], AchievementTransformItemEvent; invalid transform result, pcdbid:0x%I64x, cluster-id:%d, result:%d
+    08DED0 .rdata  W [achievement-event], AchievementZeroDurabilityEvent; invalid item key, pcdbid:0x%I64x, cluster-id:%d, item-key:0x%I64x
+    08DFC0 .rdata  W [achievement-event], AchievementRepairItemEvent; invalid item key, pcdbid:0x%I64x, cluster-id:%d, item-key:0x%I64x
+    08E360 .rdata  W [packet], pdr->offset %d >= CurHeader->size %d - HEADER_SIZE %d
+    08E430 .rdata  W [packet], packet is null pointer
+    08E480 .rdata  W [packet], not enough free size in packet, free size:%d, format:%s
+    08E510 .rdata  W [packet], too many nested Repeat Format, current depth:%d, format:%s
+    08E740 .rdata  W [packet], invalid pop opertion , top:%d
+    08E790 .rdata  W [packet], invalid pop repeat operation when format's start[top] is not 'C', format:%s, top:%d, start[top]:%d
+    08E870 .rdata  W [packet], invalid pop repeat operation when sub format's start[top] is not 'C', format:%s, subformat:%s, top:%d, start[top]:%d
+    08E970 .rdata  W [packet], invalid buffer size, size:%d
+    08FE70 .rdata  W [%s], cannot open console, daemon: %s
+    08FEC0 .rdata  W [%s], cannot start, daemon: %s
+    08FF00 .rdata  W [%s], reload failed; not running
+    08FF50 .rdata  W [%s], cooldown failed; not running
+    08FFA0 .rdata  W [%s], starting, daemon: %s, version: %s
+    08FFF0 .rdata  W [%s], log initialize failed, daemon: %s
+    090040 .rdata  W [%s], Starting, daemon: %s, version: %s, desc: %s
+    0900B0 .rdata  W [%s], Network Configuration, daemon: %s, hostname: %s, public: %s, internal: %s
+    090150 .rdata  W [%s], initialize error, daemon: %s
+    0901A0 .rdata  W [%s], network initialize error, daemon: %s
+    0901F8 .rdata  W [%s], onStart fail, daemon: %s
+    090240 .rdata  W [%s], start, daemon: %s, version: %s, loading time: %I64d
+    0902C0 .rdata  W [%s], start, daemon: %s, version: %s
+    090310 .rdata  W [%s], stop, daemon: %s, version: %s
+    090360 .rdata  W [%s], stopping, daemon: %s, version: %s
+    0903B0 .rdata  W [%s], stopped, daemon: %s, version: %s
+    090400 .rdata  W [%s], service control dispatcher faild, daemon: %s, code: %s
+    0904A0 .rdata  W [%s], internal address is not found; set public address
+    090510 .rdata  W [%s], public address is not found
+    090560 .rdata  W [%s], no wait; wait interval is less than threshold, wait: %d, threshold: %d
+    090980 .rdata  W [refcnt-history], already dumped, ptr:0x%p, tag:0x%08x
+    0909F0 .rdata  W [refcnt-history], history dump, ptr:0x%p, tag:0x%08x, history-count:%d, history-max:%d
+    090AE0 .rdata  W [refcnt-history], ptr:0x%p, tag:0x%08x, time:%s, thread-id:%d, seq:%d, op:%s, ref:%d, calc-ref:%d, file:%s, line:%d
+    091300 .rdata  W [config], cannot load xml reader library, file: %s
+    091370 .rdata  W [config], xml reader check version failed, file: %s, required: %s, loaded: %s, platform binary:%d
+    091440 .rdata  W [config], xml reader library initialize failed.
+    091560 .rdata  W [config], xml config library initialize failed, file: %s, error: %s
+    0915F0 .rdata  W [config], cannot load config, file: %s, error: %s
+    091688 .rdata  W [%s], ==== %s ====
+    0916B0 .rdata  W [%s], %s : %d
+    0916D0 .rdata  W [%s], %s : %I64d
+    0916F8 .rdata  W [%s], %s : %f
+    091728 .rdata  W [%s], %s : %s
+    091CB0 .rdata  W [session], OnConnect failed, id:%I64x, this:%p
+    091D10 .rdata  W [session], Connection::Accept failed, id:%I64x, this:%p, error:%d
+    091DA0 .rdata  W [session], OnAccept failed, id:%I64x, this:%p
+    091E00 .rdata  W [session], accepted from, port id: %u, session id:%I64x, this:%p, ip:%s, port:%d, socket:%p
+    091EC0 .rdata  W [session], trying to reconnect after %d msec, id:%I64x, this:%p, addr:(%s:%d)
+    091F60 .rdata  W [session], network module is terminated; cancel reconnect, id:%I64x, this:%p
+    092000 .rdata  W [session], cannot reconnect session; option is not set or no timer, id:%I64x, this:%p
+    0920B0 .rdata  W [session], connect is alive; cannot reconnect, id:%I64x, this:%p, state:%d
+    092150 .rdata  W [session], connect timeout, id:%I64x, this:%p
+    0921B0 .rdata  W [session], reconnect failed; add to global timer error, id:%I64x, this:%p
+    092250 .rdata  W [session], invalid state; cancel reconnect, id:%I64x, this:%p, state:%d
+    0922E0 .rdata  W [session], reconnect failed; add to global timer error, id:%I64x, this:%p, error:%d
+    092390 .rdata  W [session], something remain to send, id:%I64x, this:%p
+    092400 .rdata  W [session], close called; stop reconnect, id:%I64x, this:%p, state:%d, result:%s
+    0924A0 .rdata  W [session], close called; remove session, id:%I64x, this:%p, state:%d
+    092530 .rdata  W [session], close called; don't remove session, id:%I64x, this:%p, state:%d
+    0925D0 .rdata  W [session], recv error, not connected, id:%I64x, this:%p, state:%d
+    092660 .rdata  W [session], recv error; Connection::AsyncRecv failed, id:%I64x, this:%p, error:%d
+    092710 .rdata  W [session], recv zero; socket has closed, id:%I64x, this:%p
+    092790 .rdata  W [session], invalid received size, id:%I64x, this:%p, bytes:%d
+    092810 .rdata  W [session], handle packet failed, id:%I64x, this:%p
+    092880 .rdata  W [session], next recv error, id:%I64x, this:%p, error:%d
+    0928F0 .rdata  W [session], next send error, id:%I64x, this:%p, error:%d
+    092960 .rdata  W [session], CompleteAsyncConnect failed, id:%I64x, this:%p, error:%d
+    0929F0 .rdata  W [session], first recv error, id:%I64x, this:%p, error:%d
+    092B00 .rdata  W [session], packet handler failed, id:%I64x, this:%p, port-running:%s
+    092B90 .rdata  W [session], clear recv buffer error, id:%I64x, this:%p
+    092C20 .rdata  W [session], cannot send packet; not connected, id:%I64x, this:%p, state:%d, socket:%I32x
+    092CD0 .rdata  W [session], cannot send packet; async send failed, id:%I64x, this:%p, state:%d, socket:%I32x, error:%d
+    092EA0 .rdata  W [delayed release], allocation failed, callback:%p, ref1:%p, ref2:%p, ref3:%p
+    0931D0 .rdata  W [pipe-console], cannot start pipe command process thread, error:%d
+    093260 .rdata  W [pipe-console], cannot start pipe thread, error:%d
+    0932F0 .rdata  W [pipe-console], invalid request, cmd:%s
+    093390 .rdata  W [thread], thread frozen, name:%s, id:0x%08x, frozen-seconds:%d, max-frozen-seconds:%d
+    0934B0 .rdata  W [pipe-console], WaitForMultipleObject error, error:%d
+    093520 .rdata  W [pipe-console], connect failed, error:%d
+    093580 .rdata  W [pipe-console], invalid pipe state, state:%d
+    093750 .rdata  W [pipe-console], cannot connect pipe; ConnectNamedPipe failed, error:%d
+    0937E0 .rdata  W [pipe-console], disconnect named pipe failed, error:%d
+    093F80 .rdata  W [port], cannot make session, id: %d
+    094080 .rdata  W [session], removed, port-id:%u, session-id:%I64x, session:%p
+    094140 .rdata  W [port], Cannot find empty slot in session list, id: %d
+    0941B0 .rdata  W [session], created, port-id:%u, session-id:%I64x, session:%p
+    094300 .rdata  W [worker], run flag has off; stop, id: %d
+    094360 .rdata  W [worker], catch terminiate event, id: %d
+    0943C0 .rdata  W [worker], event object handle failed, id: %d
+    094420 .rdata  W [worker], IOCP error, error: %d
+    094460 .rdata  W [worker], stopped, id: %d
+    094900 .rdata  W [memory], static page memory not initialized
+    094960 .rdata  W [memory], static page memory full, free size: %d, size: %d
+    094D50 .rdata  W [connection], Accept failed, invalid parameter SOCKET:0x%I64x, ipaddress:%d, port:%d
+    094E20 .rdata  W [session], test, reconnect, this:%p, addr:(%s:%d)
+    095010 .rdata  W [listener], handle failed event received, port:%d, id:%u, socket:%I64x, internal:%I64x
+    0950E0 .rdata  W [listener], port is not opened, id:%d, port:%d
+    095160 .rdata  W [listener], cannot make new session, port:%d, remote-address:(%s:%d)
+
+#### FORMAT (138) ####
+    002FA6 .text   A tlfD;
+    00306C .text   A tlfD;
+    003132 .text   A tlfD;
+    003748 .text   A tnfD;
+    003811 .text   A tofD;
+    0038E0 .text   A tsfD;
+    0039B2 .text   A tsfD;
+    018773 .text   A AxfD;
+    02ABEB .text   A HcCHI;
+    075CA8 .rdata  A hsqqqhhhqq
+    07DCD0 .rdata  W boss
+    0864C0 .rdata  W food
+    087920 .rdata  W bossf
+    08C8D8 .rdata  A hsqqqhhhc
+    08C8E8 .rdata  A hEqqhhh
+    100636 .bns0   A MzfD;
+    10E9C6 .bns0   A HAXfE;
+    10FF04 .bns0   A APfD;
+    110144 .bns0   A TtfA;
+    11C6F2 .bns0   A osfD;
+    1275AE .bns0   A cxVf;
+    129367 .bns0   A AXfE;
+    136E60 .bns0   A AXfE;
+    13835F .bns0   A yDwDUfA;
+    144CA1 .bns0   A JWcMf;
+    14976F .bns0   A QBfE;
+    157966 .bns0   A cxVH;
+    15AC45 .bns0   A AXfE;
+    15D034 .bns0   A V5AXfD;
+    15EE6A .bns0   A uamE;
+    1650DD .bns0   A e2Zx4;
+    16A115 .bns0   A v0fD;
+    16D9A4 .bns0   A 5jtLLH;
+    17A9CD .bns0   A APfE;
+    17B093 .bns0   A AXfA;
+    17C1A3 .bns0   A APfD;
+    180AB9 .bns0   A gHfD;
+    181BD5 .bns0   A d3fE;
+    18BFE2 .bns0   A UZKYfD;
+    18DA4C .bns0   A AXfA;
+    1906E3 .bns0   A APfD;
+    19A98E .bns0   A t4ffD;
+    1A2925 .bns0   A AXfA;
+    1A8C66 .bns0   A AXfE;
+    1A93BB .bns0   A U0fE;
+    1AF540 .bns0   A lNoM;
+    1B62DA .bns0   A AXfE;
+    1BDAD8 .bns0   A 4jfA;
+    1C13C3 .bns0   A 44xfA;
+    1C2339 .bns0   A YkfE;
+    1C3FF4 .bns0   A AXfA;
+    1C5668 .bns0   A cEfD;
+    1CCA9B .bns0   A AXfA;
+    1D6990 .bns0   A T3fD;
+    1E68D4 .bns0   A dzdfE;
+    1E7AAE .bns0   A AXfD;
+    1FA561 .bns0   A d0bfD;
+    1FC3E4 .bns0   A NhfD;
+    1FF363 .bns0   A fhfD;
+    20D13B .bns0   A OY0A;
+    20D6C6 .bns0   A mtfA;
+    214B74 .bns0   A AXfD;
+    21C44B .bns0   A ZevH;
+    21D040 .bns0   A YUuk;
+    21ECC1 .bns0   A AXfE;
+    223C64 .bns0   A hCpmH;
+    2359C5 .bns0   A AXfA;
+    250C0E .bns1   A 9hj1x;
+    297F91 .bns1   A 7S4ovZSG;
+    29E82F .bns1   A x7J8;
+    2B657C .bns1   A riK6;
+    2D4EEA .bns1   A f5rQ;
+    2DF2B6 .bns1   A IpiR;
+    2E3D6C .bns1   A Hy0v;
+    2EA8B5 .bns1   A XIofT;
+    30B447 .bns1   A 8Oad;
+    334F94 .bns1   A ZM1n;
+    347264 .bns1   A ALMf;
+    36DB4A .bns1   A I1Kx;
+    387299 .bns1   A PXEX;
+    3897E1 .bns1   A zO1wxR;
+    3CC5A2 .bns1   A 0Zs7;
+    3D2ADB .bns1   A O0Fj;
+    40FF7F .bns1   A hRqZ;
+    4115C4 .bns1   A zUwd;
+    413BB7 .bns1   A yyG6;
+    42E762 .bns1   A U0fE;
+    42FE4E .bns1   A ZevH;
+    434361 .bns1   A AXfA;
+    44838C .bns1   A 44xfA;
+    44ED65 .bns1   A QBfE;
+    44FB2F .bns1   A APfE;
+    456358 .bns1   A APfD;
+    468A02 .bns1   A cxVf;
+    469312 .bns1   A JWcMf;
+    46F540 .bns1   A d3fE;
+    47FD3B .bns1   A yDwDUfA;
+    480A74 .bns1   A T3fD;
+    4877EA .bns1   A YUuk;
+    489B4D .bns1   A e2Zx4;
+    48F133 .bns1   A APfD;
+    490012 .bns1   A MzfD;
+    4A296A .bns1   A uamE;
+    4A6922 .bns1   A AXfE;
+    4ABE40 .bns1   A dzdfE;
+    4AF765 .bns1   A AXfE;
+    4B419B .bns1   A gHfD;
+    4C3B9B .bns1   A fhfD;
+    4C4AAD .bns1   A AXfD;
+    4C5A44 .bns1   A OY0A;
+    4C74BD .bns1   A d0bfD;
+    4CCE18 .bns1   A UZKYfD;
+    4CF3A4 .bns1   A cxVH;
+    4D001F .bns1   A AXfA;
+    4D5DA1 .bns1   A HAXfE;
+    4DE8E3 .bns1   A AXfA;
+    4E2669 .bns1   A cEfD;
+    4E5126 .bns1   A NhfD;
+    4EAD01 .bns1   A V5AXfD;
+    4F8681 .bns1   A t4ffD;
+    4FF4AF .bns1   A v0fD;
+    5062F0 .bns1   A hCpmH;
+    517403 .bns1   A lNoM;
+    51D3D9 .bns1   A AXfE;
+    51D591 .bns1   A 5jtLLH;
+    51D8C0 .bns1   A AXfE;
+    51F5A8 .bns1   A AXfA;
+    5245B0 .bns1   A YkfE;
+    5246AB .bns1   A APfD;
+    527594 .bns1   A AXfA;
+    527D62 .bns1   A mtfA;
+    52B9F7 .bns1   A AXfD;
+    52FD9A .bns1   A AXfE;
+    530037 .bns1   A AXfA;
+    5434CA .bns1   A TtfA;
+    544899 .bns1   A 4jfA;
+    5458E8 .bns1   A osfD;
+    5486B3 .bns1   A AXfE;
+
+#### PIPE_SVC_REG (2) ####
+    0935E0 .rdata  W \\.\pipe\bns_daemon_%08x
+    093AF0 .rdata  W reportStatusToSCManager(SERVICE_START_PENDING) failed
+
+#### URL (0) ####
+
+#### SOURCE (83) ####
+    052858 .rdata  W src\DataReader.cpp
+    052950 .rdata  W src\DataReaderImpl.cpp
+    052DE0 .rdata  W src\ElReaderImpl.cpp
+    052E20 .rdata  W e:\dailybuild01\platformbinary-garena-0.0.210\depot\branch\210grn\program\library\datareader\src\StlMemory.h
+    053078 .rdata  W src\AliasImpl.cpp
+    0530A0 .rdata  W e:\dailybuild01\platformbinary-garena-0.0.210\depot\branch\210grn\program\library\datareader\src\DefMemory.h
+    0533B0 .rdata  W src\QuestTableImpl.cpp
+    0534B8 .rdata  W src\BinaryDataFile.cpp
+    053528 .rdata  W src\AssociativeTable.cpp
+    053708 .rdata  W src\AutoKeyTable.cpp
+    0539D0 .rdata  W e:\dailybuild01\achievementdaemon-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\Memory.h
+    053B60 .rdata  W e:\dailybuild01\achievementdaemon-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\PacketUtil.h
+    053C50 .rdata  A e:\dailybuild01\achievementdaemon-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\PacketUtil.h
+    053CC8 .rdata  W ..\Packet\FragmentPacket.cpp
+    073EF0 .rdata  W e:\dailybuild01\achievementdaemon-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\RefCntObject.h
+    074258 .rdata  W AchievementDaemon.cpp
+    075428 .rdata  W AchievementDB.cpp
+    077100 .rdata  W E:\DailyBuild01\AchievementDaemon-GARENA-0.0.210\depot\Branch\210GRN\Program\Server\BloodLib\include\StlMemory.h
+    077A10 .rdata  W E:\DailyBuild01\AchievementDaemon-GARENA-0.0.210\depot\Branch\210GRN\Program\Server\BloodLib\include\RefCntObject.h
+    077AF8 .rdata  W AchievementEvent.cpp
+    077CF0 .rdata  W AchievementEventList.cpp
+    077E88 .rdata  W AchievementEventManager.cpp
+    078FD0 .rdata  W AchievementLog.cpp
+    0792E0 .rdata  W E:\DailyBuild01\AchievementDaemon-GARENA-0.0.210\depot\Branch\210GRN\Program\Server\BloodLib\include\Channel.h
+    079480 .rdata  W AchievementSessionHandler.cpp
+    07B140 .rdata  W e:\dailybuild01\achievementdaemon-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\StlMemory.h
+    07DD58 .rdata  W data\DataManager.cpp
+    08A860 .rdata  W ParseAchievementEvent.cpp
+    08C010 .rdata  W Pc.cpp
+    08CA80 .rdata  W ProcessAchievementEvent.cpp
+    08D170 .rdata  W ProcessAchievementItemEvent.cpp
+    08E0C8 .rdata  W source\AlertSender.cpp
+    08E208 .rdata  W source\Log.cpp
+    08E280 .rdata  W source\Packet.cpp
+    08E2A8 .rdata  A source\Packet.cpp
+    08E3E0 .rdata  W source\PacketUtil.cpp
+    08E410 .rdata  A source\PacketUtil.cpp
+    08EEE8 .rdata  W source\CrashHandler.cpp
+    08EF18 .rdata  A source\CrashHandler.cpp
+    08F220 .rdata  W source\Db.cpp
+    08F240 .rdata  A source\Db.cpp
+    08FD68 .rdata  W source\Daemon.cpp
+    08FDE0 .rdata  A source\Daemon.cpp
+    090800 .rdata  W e:\dailybuild01\achievementdaemon-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\Lock.h
+    0908E0 .rdata  A e:\dailybuild01\achievementdaemon-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\Lock.h
+    090950 .rdata  W source\RefCntObject.cpp
+    090BC8 .rdata  W source\LogMedia.cpp
+    090C20 .rdata  W source\LogFile.cpp
+    090D40 .rdata  A source\LogFile.cpp
+    090E18 .rdata  W source\Network.cpp
+    090E40 .rdata  A source\Network.cpp
+    090F90 .rdata  W source\PacketBufferHandler.cpp
+    091098 .rdata  W source\Memory.cpp
+    091150 .rdata  W source\LogNetwork.cpp
+    0911D8 .rdata  W source\Channel.cpp
+    091200 .rdata  A source\Channel.cpp
+    091658 .rdata  W source\DaemonConfig.cpp
+    091758 .rdata  W source\Thread.cpp
+    0917B0 .rdata  W source\PacketBuffer.cpp
+    0917E0 .rdata  A source\PacketBuffer.cpp
+    091AB0 .rdata  W source\Timer.cpp
+    091AD8 .rdata  A source\Timer.cpp
+    091B58 .rdata  W source\LogBuffer.cpp
+    091C50 .rdata  W source\StringBuilder.cpp
+    091C88 .rdata  W source\Session.cpp
+    092C00 .rdata  A source\Session.cpp
+    092E60 .rdata  W source\DelayedRelease.cpp
+    0931A0 .rdata  W source\PipeConsole.cpp
+    093440 .rdata  A source\PipeConsole.cpp
+    0938C0 .rdata  W source\WindowConsole.cpp
+    093A40 .rdata  W source\WinServiceConsole.cpp
+    093A80 .rdata  A source\WinServiceConsole.cpp
+    093EE0 .rdata  W source\Port.cpp
+    094040 .rdata  A source\Port.cpp
+    0942A0 .rdata  W source\IoWorkerThread.cpp
+    0942D8 .rdata  A source\IoWorkerThread.cpp
+    094520 .rdata  W E:\DailyBuild01\AchievementDaemon-GARENA-0.0.210\depot\Branch\210GRN\Program\Server\BloodLib\include\MemoryManager.h
+    094698 .rdata  W source\MemoryManager.cpp
+    094B18 .rdata  W source\SessionBuffer.cpp
+    094D08 .rdata  W source\Connection.cpp
+    094D38 .rdata  A source\Connection.cpp
+    094F50 .rdata  W source\Listener.cpp
+    094F78 .rdata  A source\Listener.cpp
+
+#### RTTI (103) ####
+    0A41B0 .data   A .?AVtype_info@@
+    0B5368 .data   A .?AVFragmentPacketSplitter@@
+    0B5398 .data   A .?AVPacketSplitter@@
+    0B53C0 .data   A .?AVRepeatPacketComposer@@
+    0B53F0 .data   A .?AVPacketComposer@@
+    0B5418 .data   A .?AVPacketFormatIterator@@
+    0B5448 .data   A .?AVUpdatePerfCounter@@
+    0B5470 .data   A .?AVCheckPingTimer@@
+    0B5498 .data   A .?AVTrustedPacketBufferHandler@@
+    0B54D0 .data   A .?AVDaemon@@
+    0B54F0 .data   A .?AVAchievementDaemon@@
+    0B5518 .data   A .?AVAchievementCounterSet@@
+    0B5548 .data   A .?AVCounterSet@@
+    0B5570 .data   A .?AVAchievementManageSessionHandler@@
+    0B55A8 .data   A .?AVAchievementGameSessionHandler@@
+    0B55E0 .data   A .?AVSessionHandler@@
+    0B5608 .data   A .?AVPacketBufferHandler@@
+    0B5638 .data   A .?AVTimer@@
+    0B5658 .data   A .?AVDynamicEventObject@@
+    0B5688 .data   A .?AVEventObject@@
+    0B56B0 .data   A .?AVRefCntObject@@
+    0B56D8 .data   A .?AVAchievementEvent@@
+    0B5700 .data   A .?AVDynamicRefCntObj@@
+    0B5728 .data   A .?AVTimerQueue@@
+    0B5750 .data   A .?AVPcUpdateQueue@@
+    0B5778 .data   A .?AVAchievementEventThread@@
+    0B57A8 .data   A .?AVThread@@
+    0B57C8 .data   A .?AVAchievementLog@@
+    0B57F0 .data   A .?AVAchievementdFlushTimer@@
+    0B5820 .data   A .?AVAchievementManageChannel@@
+    0B5850 .data   A .?AVChannel@@
+    0B5870 .data   A .?AVAchievementGameChannel@@
+    0B58A0 .data   A .?AVRepeatPacketDecomposer@@
+    0B58D0 .data   A .?AVPacketDecomposer@@
+    0B58F8 .data   A .?AVDataLogger@Data@@
+    0B5920 .data   A .?AVDrNullDataTable@@
+    0B5948 .data   A .?AVDrDataTable@@
+    0B5970 .data   A .?AVDrLog@@
+    0B5990 .data   A .?AVDrTable@@
+    0B59B0 .data   A .?AVAchievementDebugCommandDeleteAllEvent@@
+    0B59F0 .data   A .?AVAchievementDebugCommandDeleteAchievementEvent@@
+    0B5A38 .data   A .?AVAchievementDebugCommandSetRegisterEvent@@
+    0B5A78 .data   A .?AVAchievementDebugCommandAddRegisterEvent@@
+    0B5AB8 .data   A .?AVAchievementPcIsLoginedEvent@@
+    0B5AF0 .data   A .?AVAchievementDaemonStopEvent@@
+    0B5B28 .data   A .?AVAchievementDaemonStartEvent@@
+    0B5B60 .data   A .?AVAchievementClusterDisconnectedEvent@@
+    0B5BA0 .data   A .?AVAchievementClusterConnectedEvent@@
+    0B5BD8 .data   A .?AVAchievementPcLogoutEvent@@
+    0B5C08 .data   A .?AVAchievementPcLoginEvent@@
+    0B5C38 .data   A .?AVAchievementCompleteTakeRewardEvent@@
+    0B5C78 .data   A .?AVAchievementRepairItemEvent@@
+    0B5CB0 .data   A .?AVAchievementZeroDurabilityEvent@@
+    0B5CE8 .data   A .?AVAchievementTransformItemEvent@@
+    0B5D20 .data   A .?AVAchievementAttachGemToWeaponEvent@@
+    0B5D58 .data   A .?AVAchievementDecomposeItemEvent@@
+    0B5D90 .data   A .?AVAchievementAttachEquipGemPieceEvent@@
+    0B5DD0 .data   A .?AVAchievementAwakeningItemEvent@@
+    0B5E08 .data   A .?AVAchievementGrowthItemEvent@@
+    0B5E40 .data   A .?AVAchievementSkillTraningSubjectCompleteEvent@@
+    0B5E88 .data   A .?AVAchievementGetFieldPlayPointEvent@@
+    0B5EC0 .data   A .?AVAchievementDuelBotChallengeAttractionResultEvent@@
+    0B5F08 .data   A .?AVAchievementPartyBattleResultEvent@@
+    0B5F40 .data   A .?AVAchievementGiveFactionScoreToRefinerEvent@@
+    0B5F80 .data   A .?AVAchievementGetContributionScoreEvent@@
+    0B5FC0 .data   A .?AVAchievementHelpResurrectEvent@@
+    0B5FF8 .data   A .?AVAchievementHelpRestorationEvent@@
+    0B6030 .data   A .?AVAchievementDuelResultEvent@@
+    0B6068 .data   A .?AVAchievementManipulateEnv2Event@@
+    0B60A0 .data   A .?AVAchievementTeleportEvent@@
+    0B60D0 .data   A .?AVAchievementDetachPostAttachmentEvent@@
+    0B6110 .data   A .?AVAchievementExchangeFactionScoreEvent@@
+    0B6150 .data   A .?AVAchievementPcDeadEvent@@
+    0B6180 .data   A .?AVAchievementPcExhaustionEvent@@
+    0B61B8 .data   A .?AVAchievementPcLevelUpEvent@@
+    0B61F0 .data   A .?AVAchievementCompleteRequestFromClientEvent@@
+    0B6230 .data   A .?AVAchievementIncrementRegisterFromClientEvent@@
+    0B6278 .data   A .?AVAchievementDefendNpcSkillEvent@@
+    0B62B0 .data   A .?AVAchievementUseSkillToNpcEvent@@
+    0B62E8 .data   A .?AVAchievementQuestDisposeEvent@@
+    0B6320 .data   A .?AVAchievementQuestCompleteEvent@@
+    0B6358 .data   A .?AVAchievementQuestProgressEvent@@
+    0B6390 .data   A .?AVAchievementQuestAcquireEvent@@
+    0B63C8 .data   A .?AVAchievementExpandInventoryEvent@@
+    0B6400 .data   A .?AVAchievementUseGroceryEvent@@
+    0B6438 .data   A .?AVAchievementEquipItemEvent@@
+    0B6468 .data   A .?AVAchievementKillPcEvent@@
+    0B6498 .data   A .?AVAchievementKillNpcEvent@@
+    0B64C8 .data   A .?AVAchievementKillBossNpcEvent@@
+    0B6500 .data   A .?AVPc@@
+    0B65C8 .data   A .?AVNIC@@
+    0B65E8 .data   A .?AVRsaPublic@@
+    0B6608 .data   A .?AVRsa@@
+    0B6628 .data   A .?AVCrypto@@
+    0B6648 .data   A .?AVRipemd160@@
+    0B6668 .data   A .?AVCryptoHash@@
+    0B6690 .data   A .?AVAes128@@
+    0B66B0 .data   A .?AVCtr@@
+    0B66D0 .data   A .?AVCryptoMode@@
+    0B66F8 .data   A .?AVOaepEncoder@@
+    0B6720 .data   A .?AVCryptoEncoder@@
+    0B6748 .data   A .?AVBlowfish@@
+    0B6768 .data   A .?AVRipemd128@@

@@ -1,0 +1,120 @@
+=== 183E0 sub_183E0 size=471 module=ProcessAchievementEvent.cpp
+   STR 08CA80 'ProcessAchievementEvent.cpp'
+   STR 08CAC0 '[pc-load], pc create failed; memory allocation failed, pcdbid:0x%I64x, pcname:%s'
+   STR 08CB70 '[pc-load], pc load failed, pcdbid:0x%I64x, pcname:%s'
+   CALL sub_15660
+   CALL LogWrite
+   CALL sub_15850
+   CALL sub_07390
+   CALL sub_159B0
+   CALL sub_17120
+   CALL sub_18160
+   CALL sub_18060
+   DATA ['0xb7428']
+=== 185C0 sub_185C0 size=76 module=ProcessAchievementEvent.cpp
+   CALL sub_07C60
+   CALL sub_07740
+   IMP ['MSVCR100.dll!_time64']
+=== 18610 sub_18610 size=3 module=ProcessAchievementEvent.cpp
+=== 18620 sub_18620 size=32 module=ProcessAchievementEvent.cpp
+=== 18640 sub_18640 size=692 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   CALL __security_check_cookie
+   DATA ['0xa41c0', '0xb77c8']
+=== 18900 sub_18900 size=344 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 18A60 ProcessAchievementEvent_CheckMatchingRule size=263 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 18B70 sub_18B70 size=1218 module=ProcessAchievementEvent.cpp
+   CALL sub_160E0
+   CALL __security_check_cookie
+   DATA ['0xa41c0', '0xb77c8']
+=== 19040 sub_19040 size=674 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   CALL sub_160E0
+   DATA ['0xb77c8']
+=== 192F0 sub_192F0 size=32 module=ProcessAchievementEvent.cpp
+=== 19310 sub_19310 size=557 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 19540 sub_19540 size=680 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 197F0 sub_197F0 size=919 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   CALL __security_check_cookie
+   DATA ['0xa41c0', '0xb77c8']
+=== 19B90 sub_19B90 size=220 module=ProcessAchievementEvent.cpp
+   STR 08CBE0 '[achievement-event], invalid register id, pcdbid:0x%I64x, cluster-id:%d, register-id:%d, register-value:%d'
+   STR 08CA80 'ProcessAchievementEvent.cpp'
+   STR 08CCC0 '[achievement-event], cannot increment from client, pcdbid:0x%I64x, cluster-id:%d, register-id:%d, register-value:%d'
+   CALL LogWrite
+   DATA ['0xb77c8']
+=== 19C70 sub_19C70 size=325 module=ProcessAchievementEvent.cpp
+   STR 08CDB0 '[achievement-event], invalid achievement id / step, pcdbid:0x%I64x, cluster-id:%d, achievement-id:%d, achievement-step:%d'
+   STR 08CA80 'ProcessAchievementEvent.cpp'
+   STR 08CEB0 '[achievement-event], cannot complete from client, pcdbid:0x%I64x, cluster-id:%d, achievement-id:%d, achievement-step:%d'
+   CALL LogWrite
+   IMP ['MSVCR100.dll!_time64']
+   DATA ['0xb77c8']
+=== 19DC0 sub_19DC0 size=90 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 19E20 sub_19E20 size=135 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 19EB0 sub_19EB0 size=32 module=ProcessAchievementEvent.cpp
+=== 19ED0 sub_19ED0 size=320 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1A010 sub_1A010 size=135 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1A0A0 sub_1A0A0 size=126 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1A120 sub_1A120 size=1120 module=ProcessAchievementEvent.cpp
+   STR 08CFA0 '[achievement-event], unknown delivery reason, pcdbid:0x%I64x, cluster-id:%d, reason:%d'
+   STR 08CA80 'ProcessAchievementEvent.cpp'
+   CALL sub_15B20
+   CALL sub_160E0
+   CALL __security_check_cookie
+   CALL LogWrite
+   DATA ['0xa41c0', '0xb77c8']
+=== 1A580 sub_1A580 size=72 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1A5D0 sub_1A5D0 size=72 module=ProcessAchievementEvent.cpp
+   CALL sub_15E40
+   DATA ['0xb77c8']
+=== 1A620 sub_1A620 size=16 module=ProcessAchievementEvent.cpp
+=== 1A630 sub_1A630 size=16 module=ProcessAchievementEvent.cpp
+=== 1A640 sub_1A640 size=155 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1A6E0 sub_1A6E0 size=158 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1A780 sub_1A780 size=158 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1A820 sub_1A820 size=536 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1AA40 sub_1AA40 size=215 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1AB20 sub_1AB20 size=296 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1AC50 sub_1AC50 size=109 module=ProcessAchievementEvent.cpp
+   CALL sub_15E40
+   DATA ['0xb77c8']
+=== 1ACC0 sub_1ACC0 size=109 module=ProcessAchievementEvent.cpp
+   CALL sub_15B20
+   DATA ['0xb77c8']
+=== 1AD30 sub_1AD30 size=275 module=ProcessAchievementEvent.cpp
+   CALL sub_160E0
+   DATA ['0xb77c8']

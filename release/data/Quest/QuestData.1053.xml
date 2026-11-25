@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1053" attraction-1="classic-field-zone:SnakeScalesVally_Classic" attraction-2="Dungeon:Dungeon_SnakeScalesVally" broadcast-category="field" category="normal" id="1053" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" level="45" preceding-quest-1="q_sub_1044" preceding-quest-check="and">
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:CH_CT_Adventurer_0015" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:CE_CT_Board_0037" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:CH_CT_Adventurer_0015" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="10">
+        <case object2="zoneenv2:e_Chest_soulpot_08" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_soulpot_07" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_soulpot_06" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_soulpot_05" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_soulpot_04" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_soulpot_03" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_soulpot_02" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_soulpot_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_sculpture_10" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_sculpture_09" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_sculpture_08" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_sculpture_07" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_sculpture_06" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_sculpture_05" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_sculpture_04" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_sculpture_03" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_sculpture_02" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_sculpture_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+      </mission>
+      <mission id="2" required-register-value="100">
+        <case object2="npc:ME_CT_BaBaJok_0011" party-broadcast="y" progress-mission="y" progress-value="3" type="killed"/>
+        <case object2="npc:ME_CT_ChuAngKa_0013" party-broadcast="y" progress-mission="y" progress-value="3" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0004" party-broadcast="y" progress-mission="y" progress-value="3" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0012" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_SnakeWoman_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_SnakeMan_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0030" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0029" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0028" party-broadcast="y" progress-mission="y" progress-value="2" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0010" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_ChuAngKa_0015" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_ChuAngKa_0014" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0023" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0017" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0007" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0006" party-broadcast="y" progress-mission="y" progress-value="2" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0005" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0003" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0024" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0008" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0009" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0022" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_CT_BaBaJok_0025" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="3" required-register-value="1" reward-1="1053_final_set1" reward-2="1053_final_set2">
+        <case completion-count="0" completion-count-op="ge" object="npc:CH_CT_Adventurer_0015" progress-mission="y" type="talk"/>
+        <case fee="y" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1645" category="epic" completed-list="y" id="1645" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="5">
+        <case object2="npc:ME_WA_Epic8_Elephant_0004" party-broadcast="y" prob="100" progress-mission="y" quest-symbol-drop-prob="80" type="loot"/>
+        <case object2="npc:ME_WA_Epic8_Elephant_0003" party-broadcast="y" prob="100" progress-mission="y" quest-symbol-drop-prob="80" type="loot"/>
+        <case object2="npc:ME_WA_Epic8_Elephant_0002" party-broadcast="y" prob="100" progress-mission="y" quest-symbol-drop-prob="80" type="loot"/>
+        <case object2="npc:ME_WA_Epic8_Elephant_0001" party-broadcast="y" prob="100" progress-mission="y" quest-symbol-drop-prob="80" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_JinMeong_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_GrayDesert" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1645_03" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="10">
+        <case object2="npc:ME_WA_Epic8_Zombie_0013" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0012" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="zoneenv2:e_Chest_6516_lantern_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_6516_lantern_02" party-broadcast="n" progress-mission="reaction-only" remove-grocery="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_6516_lantern_03" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_6516_lantern_04" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_6516_lantern_05" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_6516_lantern_06" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_6516_lantern_07" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_6516_lantern_08" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_6516_lantern_09" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="zone:zone_LeftOutAltar_Epic8_1" party-broadcast="n" progress-mission="y" quest-decision="qd_1645_05" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_JinMeong_0005" party-broadcast="n" progress-mission="y" quest-decision="qd_1645_3" type="talk"/>
+        <case object="zone:zone_LeftOutAltar_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1645_06" type="enter-zone"/>
+        <case object="npc:MH_WA_Epic8_CheolMuGoe_0002" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" rollback="leave-zone">
+      <mission id="7" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_JinMeong_0005" party-broadcast="n" progress-mission="y" quest-decision="qd_1645_4" type="npc-manipulate"/>
+        <case object="zone:zone_LeftOutAltar_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1645_07" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="zone_LeftOutAltar_Epic8_1"/>
+    </mission-step>
+    <mission-step id="9" rollback="leave-zone">
+      <mission id="9" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_JinMeong_0005" party-broadcast="n" progress-mission="y" quest-decision="qd_1645_6" type="talk"/>
+        <case object="zone:zone_LeftOutAltar_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1645_08" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="zone_LeftOutAltar_Epic8_1"/>
+    </mission-step>
+    <mission-step id="10" rollback="leave-zone">
+      <mission id="10" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1645_final_set1">
+        <case object="npc:MH_WA_Epic8_CheolMuGoe_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_1645_5" type="talk"/>
+        <case object="zone:zone_LeftOutAltar_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1645_09" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="zone_LeftOutAltar_Epic8_1"/>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="npc:ME_WA_Epic8_Elephant_0021" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object="zone:zone_BigBoneTomb_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1645_01" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="2" zone="zone_LeftOutAltar_D">
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+    </transit>
+    <transit id="1" zone="zone_BigBoneTomb_D">
+      <destination mission-step-id="2" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_1646"/>
+    </completion>
+    <mission-step id="8" quest-decision="qd_1645_7" rollback="leave-zone" zone-1="zone_LeftOutAltar_Epic8_1">
+      <mission id="8" required-register-value="15">
+        <case object2="npc:ME_WA_Epic8_Zombie_0015" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:zone_LeftOutAltar_Epic8_1" party-broadcast="n" progress-mission="y" quest-decision="qd_1645_010" type="enter-zone"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0014" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail dispose-quest="n" rollback-step-id="6" zone-1="zone_LeftOutAltar_Epic8_1"/>
+    </mission-step>
+  </quest>
+</table>

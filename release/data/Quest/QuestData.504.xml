@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_504" category="epic" completed-list="y" district-1="deasamak" id="504" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_murimmaeng_0011" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_HanSiRangHouse" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_503_9" type="enter-zone"/>
+        <case object="npc:ch_soyeonhwa_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_honchungyo_0009" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_HanSiRangHouse" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_503_9" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_unguksoldier_002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case approach-social="q_504_m3_app_1" object="npc:ch_murimmaeng_0011" party-broadcast="n" type="approach"/>
+        <case object="zone:zone_HanSiRangHouse" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_503_9" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case loot-item="quest_scroll_daesamak_0012" object2="zoneenv2:e_onoff_3000drycorpse_01" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case loot-item="quest_scroll_daesamak_0012" object2="zoneenv2:e_onoff_3000drycorpse_02" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case loot-item="quest_scroll_daesamak_0012" object2="zoneenv2:e_onoff_3000drycorpse_03" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object="zone:zone_HanSiRangHouse" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_503_9" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1" reward-1="504_final_set1">
+        <case grocery="quest_scroll_daesamak_0012" object="npc:ch_unguksoldier_001" party-broadcast="n" progress-mission="y" quest-decision="qd_504_1" required-item-1="quest_scroll_daesamak_0012" required-item-depot="bag" required-item-loss="y" type="talk"/>
+        <case object="zone:zone_HanSiRangHouse" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_504_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_505"/>
+    </completion>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1" reset-teleport-recycle-time="y">
+        <case item="Quest_Scroll_DaeSaMak_0012" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+        <case object="zone:zone_HanSiRangHouse" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_503_9" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

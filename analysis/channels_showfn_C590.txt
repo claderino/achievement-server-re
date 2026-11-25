@@ -1,0 +1,68 @@
+﻿; HandleAchievementGame_PingReq  sub_0C590  module=AchievementSessionHandler.cpp  (ends before sub_0C6C0)
+  0C590   mov      qword ptr [rsp + 8], rbx                      
+  0C595   push     rdi                                           
+  0C596   sub      rsp, 0x40                                     
+  0C59A   mov      rbx, rcx                                      
+  0C59D   mov      rax, rdx                                      
+  0C5A0   lea      rcx, [rsp + 0x60]                             
+  0C5A5   xor      edi, edi                                      
+  0C5A7   mov      qword ptr [rsp + 0x20], rcx                   
+  0C5AC   lea      r9, [rsp + 0x30]                              
+  0C5B1   lea      r8, [rsp + 0x68]                              
+  0C5B6   lea      rdx, [rip + 0x6dd57]                             ; "hqh"
+  0C5BD   mov      rcx, rax                                      
+  0C5C0   mov      qword ptr [rsp + 0x30], rdi                   
+  0C5C5   mov      word ptr [rsp + 0x60], di                     
+  0C5CA   call     0x1d660                                          ; Packet_Decompose
+  0C5CF   cmp      di, ax                                        
+  0C5D2   jb       0xc5fc                                        
+  0C5D4   lea      r9, [rip + 0x6dd45]                              ; L"[achievement-game], ping failed; decompose failed"
+  0C5DB   lea      rdx, [rip + 0x6ce9e]                             ; L"AchievementSessionHandler.cpp"
+  0C5E2   mov      r8d, 0x266                                    
+  0C5E8   xor      ecx, ecx                                      
+  0C5EA   call     0x1cee0                                          ; LogWrite
+  0C5EF   mov      al, 1                                         
+  0C5F1   mov      rbx, qword ptr [rsp + 0x50]                   
+  0C5F6   add      rsp, 0x40                                     
+  0C5FA   pop      rdi                                           
+  0C5FB   ret                                                    
+  0C5FC   movsx    eax, word ptr [rsp + 0x60]                    
+  0C601   mov      r9, qword ptr [rsp + 0x30]                    
+  0C606   lea      rdx, [rip + 0x6dd07]                             ; "hqh"
+  0C60D   mov      r8d, 5                                        
+  0C613   mov      rcx, rbx                                      
+  0C616   mov      dword ptr [rsp + 0x20], eax                   
+  0C61A   call     0x2a5d0                                          ; sub_2A5D0
+  0C61F   mov      rcx, qword ptr [rbx + 0xc0]                   
+  0C626   test     rcx, rcx                                      
+  0C629   je       0xc67c                                        
+  0C62B   cmp      byte ptr [rbx + 0xd0], dil                    
+  0C632   jne      0xc67c                                        
+  0C634   lea      rdx, [rip + 0x8564d]                             ; L"src\Session.cpp"
+  0C63B   mov      r8d, 0x407                                    
+  0C641   call     0x66c0                                           ; RefCnt_AddRef
+  0C646   mov      rbx, qword ptr [rbx + 0xc0]                   
+  0C64D   test     rbx, rbx                                      
+  0C650   je       0xc67c                                        
+  0C652   call     qword ptr [rip + 0x45af0]                        ; __imp_KERNEL32.dll!GetTickCount64
+  0C658   mov      r8, qword ptr [rip + 0xab331]                    ; data_000B7990 = 14087056
+  0C65F   lea      rdx, [rip + 0x85622]                             ; L"src\Session.cpp"
+  0C666   sub      rax, qword ptr [r8 + 0x38]                    
+  0C66A   mov      r8d, 0x40f                                    
+  0C670   mov      rcx, rbx                                      
+  0C673   mov      qword ptr [rbx + 0x30], rax                   
+  0C677   call     0x14c0                                           ; RefCnt_Release
+  0C67C   movsx    ecx, word ptr [rsp + 0x60]                    
+  0C681   mov      rax, qword ptr [rsp + 0x30]                   
+  0C686   lea      r9, [rip + 0x6dd03]                              ; L"[achievement-game], ping received, cluster-id:%d, count:%I64d"
+  0C68D   mov      qword ptr [rsp + 0x28], rax                   
+  0C692   mov      dword ptr [rsp + 0x20], ecx                   
+  0C696   lea      rdx, [rip + 0x6cde3]                             ; L"AchievementSessionHandler.cpp"
+  0C69D   mov      ecx, 1                                        
+  0C6A2   mov      r8d, 0x273                                    
+  0C6A8   call     0x1cee0                                          ; LogWrite
+  0C6AD   mov      rbx, qword ptr [rsp + 0x50]                   
+  0C6B2   mov      al, 1                                         
+  0C6B4   add      rsp, 0x40                                     
+  0C6B8   pop      rdi                                           
+  0C6B9   ret                                                    

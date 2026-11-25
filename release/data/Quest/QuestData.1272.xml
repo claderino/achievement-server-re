@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest activated-faction="factionmain1" alias="q_sub_1272" category="normal" district-1="suwal" id="1272" main-faction="factionmain1" max-repeat="1" save-type="all">
+    <acquisition faction="factionmain1" level="41" preceding-quest-1="q_epic_928" preceding-quest-check="and">
+      <case acquire-quest="y" party-broadcast="n" type="talk-to-self"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1" reward-1="1272_final_set1">
+        <case object="npc:ch_murimmaeng_0027" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set>
+            <filter subject2="case:talked:pc" type="active-faction" value="factionmain1"/>
+          </filter-set>
+        </case>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

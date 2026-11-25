@@ -1,0 +1,1749 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="ItemData" release-side="achievement" type="item" version="1.316">
+	<record alias="Wand_of_Huma" equip-type="weapon" id="1000" level="1" type="weapon"/>
+	<record alias="Fishing_of_WaterBelliedFrog" equip-type="weapon" id="1001" level="1" type="weapon"/>
+	<record alias="Torch_of_FireBelliedFrog" equip-type="weapon" id="1002" level="1" type="weapon"/>
+	<record alias="Wand_of_BelliedFrog" equip-type="weapon" id="1003" level="1" type="weapon"/>
+	<record alias="Ax_of_PotAxPartyA" equip-type="weapon" id="1004" level="1" type="weapon"/>
+	<record alias="Ax_of_PotAxPartyB" equip-type="weapon" id="1005" level="1" type="weapon"/>
+	<record alias="Ax_of_PotAxPartyC-1" equip-type="weapon" id="1006" level="1" type="weapon"/>
+	<record alias="Ax_of_PotAxPartyC-2" equip-type="weapon" id="1007" level="1" type="weapon"/>
+	<record alias="Gauntlet_of_CrocodileSharkA" equip-type="weapon" id="1008" level="1" type="weapon"/>
+	<record alias="Hammer_of_CrocodileSharkB" equip-type="weapon" id="1009" level="1" type="weapon"/>
+	<record alias="Hammer_of_CrocodileSharkC" equip-type="weapon" id="1010" level="1" type="weapon"/>
+	<record alias="Sword_of_SkullFighter" equip-type="weapon" id="1011" level="1" type="weapon"/>
+	<record alias="Wand_of_SkullSorcery" equip-type="weapon" id="1012" level="1" type="weapon"/>
+	<record alias="Sword_of_DeadSwordMan" equip-type="weapon" id="1013" level="1" type="weapon"/>
+	<record alias="Lantern_of_Moran" equip-type="weapon" id="1014" level="1" type="weapon"/>
+	<record alias="GreatSword_of_TurtleMan" equip-type="weapon" id="1015" level="1" type="weapon"/>
+	<record alias="Gadget_Bomb" equip-type="weapon" id="1016" level="1" type="weapon"/>
+	<record alias="Gulgul" equip-type="weapon" id="1017" level="1" type="weapon"/>
+	<record alias="Sword_of_Hades" equip-type="weapon" id="1018" level="1" type="weapon"/>
+	<record alias="Shield_of_Hades" equip-type="weapon" id="1019" level="1" type="weapon"/>
+	<record alias="LargeAxe_of_Skeleton_Chief" equip-type="weapon" id="1020" level="1" type="weapon"/>
+	<record alias="NPC_Wand_of_Huma" equip-type="weapon" id="1021" level="1" type="weapon"/>
+	<record alias="NPC_Fishing_of_WaterBelliedFrog" equip-type="weapon" id="1022" level="1" type="weapon"/>
+	<record alias="NPC_Torch_of_FireBelliedFrog" equip-type="weapon" id="1023" level="1" type="weapon"/>
+	<record alias="NPC_Wand_of_BelliedFrog" equip-type="weapon" id="1024" level="1" type="weapon"/>
+	<record alias="NPC_Ax_of_PotAxPartyA" equip-type="weapon" id="1025" level="1" type="weapon"/>
+	<record alias="NPC_Ax_of_PotAxPartyB" equip-type="weapon" id="1026" level="1" type="weapon"/>
+	<record alias="NPC_Ax_of_PotAxPartyC-1" equip-type="weapon" id="1027" level="1" type="weapon"/>
+	<record alias="NPC_Ax_of_PotAxPartyC-2" equip-type="weapon" id="1028" level="1" type="weapon"/>
+	<record alias="NPC_Gauntlet_of_CrocodileSharkA" equip-type="weapon" id="1029" level="1" type="weapon"/>
+	<record alias="NPC_Hammer_of_CrocodileSharkB" equip-type="weapon" id="1030" level="1" type="weapon"/>
+	<record alias="NPC_Hammer_of_CrocodileSharkC" equip-type="weapon" id="1031" level="1" type="weapon"/>
+	<record alias="NPC_Sword_of_SkullFighter" equip-type="weapon" id="1032" level="1" type="weapon"/>
+	<record alias="NPC_Wand_of_SkullSorcery" equip-type="weapon" id="1033" level="1" type="weapon"/>
+	<record alias="NPC_Sword_of_DeadSwordMan" equip-type="weapon" id="1034" level="1" type="weapon"/>
+	<record alias="NPC_Lantern_of_Moran" equip-type="weapon" id="1035" level="1" type="weapon"/>
+	<record alias="NPC_GreatSword_of_TurtleMan" equip-type="weapon" id="1036" level="1" type="weapon"/>
+	<record alias="NPC_Gadget_Bomb" equip-type="weapon" id="1037" level="1" type="weapon"/>
+	<record alias="NPC_Gulgul" equip-type="weapon" id="1038" level="1" type="weapon"/>
+	<record alias="NPC_Sword_of_Hades" equip-type="weapon" id="1039" level="1" type="weapon"/>
+	<record alias="NPC_Shield_of_Hades" equip-type="weapon" id="1040" level="1" type="weapon"/>
+	<record alias="NPC_LargeAxe_of_Skeleton_Chief" equip-type="weapon" id="1041" level="1" type="weapon"/>
+	<record alias="NPC_Thunder_fist" equip-type="weapon" id="1042" level="1" type="weapon"/>
+	<record alias="NPC_Aurabangle_of_Tri_Circle_Black" equip-type="weapon" id="1043" level="1" type="weapon"/>
+	<record alias="NPC_Pistol" equip-type="weapon" id="1044" level="1" type="weapon"/>
+	<record alias="NPC_Rifle" equip-type="weapon" id="1045" level="1" type="weapon"/>
+	<record alias="NPC_Set_Hades" equip-type="weapon" id="1046" level="1" type="weapon"/>
+	<record alias="NPC_Bow_1" equip-type="weapon" id="1047" level="1" type="weapon"/>
+	<record alias="NPC_Bow_2" equip-type="weapon" id="1048" level="1" type="weapon"/>
+	<record alias="NPC_Staff_of_SkullSorcery" equip-type="weapon" id="1049" level="1" type="weapon"/>
+	<record alias="NPC_Pot_of_SkullSorcery" equip-type="weapon" id="1050" level="1" type="weapon"/>
+	<record alias="NPC_Set_of_SkullSorcery" equip-type="weapon" id="1051" level="1" type="weapon"/>
+	<record alias="NPC_Sword_01_StrangeMokey" equip-type="weapon" id="1052" level="1" type="weapon"/>
+	<record alias="NPC_Sword_02_StrangeMokey" equip-type="weapon" id="1053" level="1" type="weapon"/>
+	<record alias="NPC_PoisonNeedle_01_Dark" equip-type="weapon" id="1054" level="1" type="weapon"/>
+	<record alias="NPC_Sword_01_Dark" equip-type="weapon" id="1055" level="1" type="weapon"/>
+	<record alias="NPC_Swrod_Shield_01_Dark" equip-type="weapon" id="1056" level="1" type="weapon"/>
+	<record alias="NPC_Set_GhostPot" equip-type="weapon" id="1057" level="1" type="weapon"/>
+	<record alias="NPC_Artillery" equip-type="weapon" id="1058" level="1" type="weapon"/>
+	<record alias="NPC_Sword_of_Bloody_cloud" equip-type="weapon" id="1059" level="1" type="weapon"/>
+	<record alias="NPC_DarkCrazyTribeD_Shield" equip-type="weapon" id="1060" level="1" type="weapon"/>
+	<record alias="NPC_Aurabangle_01" equip-type="weapon" id="1061" level="1" type="weapon"/>
+	<record alias="NPC_Ax_01" equip-type="weapon" id="1062" level="1" type="weapon"/>
+	<record alias="NPC_AdamantineManA" equip-type="weapon" id="1063" level="1" type="weapon"/>
+	<record alias="NPC_Hammer_of_RockMonster" equip-type="weapon" id="1064" level="1" type="weapon"/>
+	<record alias="NPC_Ax_PotAxPartyLeader" equip-type="weapon" id="1065" level="1" type="weapon"/>
+	<record alias="NPC_GunMa" equip-type="weapon" id="1066" level="1" type="weapon"/>
+	<record alias="NPC_Transparent_Gauntlet" equip-type="weapon" id="1067" level="1" type="weapon"/>
+	<record alias="Start_zone_Sword" equip-type="weapon" id="1068" item-grade="2" level="1" type="weapon"/>
+	<record alias="Start_zone_Gauntlet" equip-type="weapon" id="1069" item-grade="2" level="1" type="weapon"/>
+	<record alias="Start_zone_Aura-bangle" equip-type="weapon" id="1070" item-grade="2" level="1" type="weapon"/>
+	<record alias="Start_zone_Dagger" equip-type="weapon" id="1071" item-grade="2" level="1" type="weapon"/>
+	<record alias="Start_zone_Ax" equip-type="weapon" id="1072" item-grade="2" level="1" type="weapon"/>
+	<record alias="Start_zone_Staff" equip-type="weapon" id="1073" item-grade="2" level="1" type="weapon"/>
+	<record alias="NPC_Transparent_sword" equip-type="weapon" id="1074" level="1" type="weapon"/>
+	<record alias="NPC_Transparent_aura_bangle" equip-type="weapon" id="1075" level="1" type="weapon"/>
+	<record alias="NPC_Transparent_two_handed_axe" equip-type="weapon" id="1076" level="1" type="weapon"/>
+	<record alias="NPC_Transparent_dagger" equip-type="weapon" id="1077" level="1" type="weapon"/>
+	<record alias="NPC_Transparent_staff" equip-type="weapon" id="1078" level="1" type="weapon"/>
+	<record alias="NPC_Bronze_bell_hammer" equip-type="weapon" id="1079" level="1" type="weapon"/>
+	<record alias="NPC_DemonShadow" equip-type="weapon" id="1080" level="1" type="weapon"/>
+	<record alias="NPC_BoneMaskBigA_01" equip-type="weapon" id="1081" level="1" type="weapon"/>
+	<record alias="NPC_BoneMaskBigA_02" equip-type="weapon" id="1082" level="1" type="weapon"/>
+	<record alias="NPC_BoneMaskBigA_03" equip-type="weapon" id="1083" level="1" type="weapon"/>
+	<record alias="NPC_DarkCrazyTribeC_Staff" equip-type="weapon" id="1084" level="1" type="weapon"/>
+	<record alias="NPC_JinSeoYeon" equip-type="weapon" id="1085" level="1" type="weapon"/>
+	<record alias="NPC_pickaxe" equip-type="weapon" id="1086" level="1" type="weapon"/>
+	<record alias="NPC_Sword_01to05" id="1087" level="1" type="weapon"/>
+	<record alias="NPC_Sword_06to10" id="1088" level="1" type="weapon"/>
+	<record alias="NPC_Sword_11to15" id="1089" level="1" type="weapon"/>
+	<record alias="NPC_Sword_16to20" id="1090" level="1" type="weapon"/>
+	<record alias="NPC_Sword_21to25" id="1091" level="1" type="weapon"/>
+	<record alias="NPC_Sword_26to30" id="1092" level="1" type="weapon"/>
+	<record alias="NPC_Sword_31to35" id="1093" level="1" type="weapon"/>
+	<record alias="NPC_Sword_36to40" id="1094" level="1" type="weapon"/>
+	<record alias="NPC_Sword_41to45" id="1095" level="1" type="weapon"/>
+	<record alias="NPC_Sword_46to50" id="1096" level="1" type="weapon"/>
+	<record alias="NPC_gauntlet_01to05" id="1097" level="1" type="weapon"/>
+	<record alias="NPC_gauntlet_06to10" id="1098" level="1" type="weapon"/>
+	<record alias="NPC_gauntlet_11to15" id="1099" level="1" type="weapon"/>
+	<record alias="NPC_gauntlet_16to20" id="1100" level="1" type="weapon"/>
+	<record alias="NPC_gauntlet_21to25" id="1101" level="1" type="weapon"/>
+	<record alias="NPC_gauntlet_26to30" id="1102" level="1" type="weapon"/>
+	<record alias="NPC_gauntlet_31to35" id="1103" level="1" type="weapon"/>
+	<record alias="NPC_gauntlet_36to40" id="1104" level="1" type="weapon"/>
+	<record alias="NPC_gauntlet_41to45" id="1105" level="1" type="weapon"/>
+	<record alias="NPC_gauntlet_46to50" id="1106" level="1" type="weapon"/>
+	<record alias="NPC_aura_bangle_01to05" id="1107" level="1" type="weapon"/>
+	<record alias="NPC_aura_bangle_06to10" id="1108" level="1" type="weapon"/>
+	<record alias="NPC_aura_bangle_11to15" id="1109" level="1" type="weapon"/>
+	<record alias="NPC_aura_bangle_16to20" id="1110" level="1" type="weapon"/>
+	<record alias="NPC_aura_bangle_21to25" id="1111" level="1" type="weapon"/>
+	<record alias="NPC_aura_bangle_26to30" id="1112" level="1" type="weapon"/>
+	<record alias="NPC_aura_bangle_31to35" id="1113" level="1" type="weapon"/>
+	<record alias="NPC_aura_bangle_36to40" id="1114" level="1" type="weapon"/>
+	<record alias="NPC_aura_bangle_41to45" id="1115" level="1" type="weapon"/>
+	<record alias="NPC_aura_bangle_46to50" id="1116" level="1" type="weapon"/>
+	<record alias="NPC_axe_01to05" id="1117" level="1" type="weapon"/>
+	<record alias="NPC_axe_06to10" id="1118" level="1" type="weapon"/>
+	<record alias="NPC_axe_11to15" id="1119" level="1" type="weapon"/>
+	<record alias="NPC_axe_16to20" id="1120" level="1" type="weapon"/>
+	<record alias="NPC_axe_21to25" id="1121" level="1" type="weapon"/>
+	<record alias="NPC_axe_26to30" id="1122" level="1" type="weapon"/>
+	<record alias="NPC_axe_31to35" id="1123" level="1" type="weapon"/>
+	<record alias="NPC_axe_36to40" id="1124" level="1" type="weapon"/>
+	<record alias="NPC_axe_41to45" id="1125" level="1" type="weapon"/>
+	<record alias="NPC_axe_46to50" id="1126" level="1" type="weapon"/>
+	<record alias="NPC_dagger_01to05" equip-type="weapon" id="1127" level="1" type="weapon"/>
+	<record alias="NPC_dagger_06to10" equip-type="weapon" id="1128" level="1" type="weapon"/>
+	<record alias="NPC_dagger_11to15" equip-type="weapon" id="1129" level="1" type="weapon"/>
+	<record alias="NPC_dagger_16to20" equip-type="weapon" id="1130" level="1" type="weapon"/>
+	<record alias="NPC_dagger_21to25" equip-type="weapon" id="1131" level="1" type="weapon"/>
+	<record alias="NPC_dagger_26to30" equip-type="weapon" id="1132" level="1" type="weapon"/>
+	<record alias="NPC_dagger_31to35" equip-type="weapon" id="1133" level="1" type="weapon"/>
+	<record alias="NPC_dagger_36to40" equip-type="weapon" id="1134" level="1" type="weapon"/>
+	<record alias="NPC_dagger_41to45" equip-type="weapon" id="1135" level="1" type="weapon"/>
+	<record alias="NPC_dagger_46to50" equip-type="weapon" id="1136" level="1" type="weapon"/>
+	<record alias="NPC_staff_01to05" id="1137" level="1" type="weapon"/>
+	<record alias="NPC_staff_06to10" id="1138" level="1" type="weapon"/>
+	<record alias="NPC_staff_11to15" id="1139" level="1" type="weapon"/>
+	<record alias="NPC_staff_16to20" id="1140" level="1" type="weapon"/>
+	<record alias="NPC_staff_21to25" id="1141" level="1" type="weapon"/>
+	<record alias="NPC_staff_26to30" id="1142" level="1" type="weapon"/>
+	<record alias="NPC_staff_31to35" id="1143" level="1" type="weapon"/>
+	<record alias="NPC_staff_36to40" id="1144" level="1" type="weapon"/>
+	<record alias="NPC_staff_41to45" id="1145" level="1" type="weapon"/>
+	<record alias="NPC_staff_46to50" id="1146" level="1" type="weapon"/>
+	<record alias="NPC_gugubung_axe" id="1147" level="1" type="weapon"/>
+	<record alias="NPC_SW_UnbalancedZombieB" id="1148" level="1" type="weapon"/>
+	<record alias="NPC_yuran" equip-type="weapon" id="1149" level="1" type="weapon"/>
+	<record alias="NPC_SW_Worker" equip-type="weapon" id="1150" level="1" type="weapon"/>
+	<record alias="NPC_Transparent_rifle" equip-type="weapon" id="1151" level="1" type="weapon"/>
+	<record alias="NPC_TA_BokGonPe_01" equip-type="weapon" id="1152" level="1" type="weapon"/>
+	<record alias="NPC_TA_BokGonPe_02" equip-type="weapon" id="1153" level="1" type="weapon"/>
+	<record alias="NPC_TA_BokGonPe_03" equip-type="weapon" id="1154" level="1" type="weapon"/>
+	<record alias="NPC_Common_Pickax_0001" equip-type="weapon" id="1155" level="1" type="weapon"/>
+	<record alias="NPC_Common_Bow_0001" equip-type="weapon" id="1156" level="1" type="weapon"/>
+	<record alias="NPC_Common_Pitchfork_0001" equip-type="weapon" id="1157" level="1" type="weapon"/>
+	<record alias="NPC_Model_DokebiAssassin_0001" equip-type="weapon" id="1158" level="1" type="weapon"/>
+	<record alias="NPC_Model_PigTribeC_0001" equip-type="weapon" id="1159" level="1" type="weapon"/>
+	<record alias="NPC_Model_CrocodileSharkTribeD_0001" equip-type="weapon" id="1160" level="1" type="weapon"/>
+	<record alias="NPC_Model_CrocodileSharkTribeD_0002" equip-type="weapon" id="1161" level="1" type="weapon"/>
+	<record alias="NPC_Model_PigTribeA_0001" equip-type="weapon" id="1162" level="1" type="weapon"/>
+	<record alias="NPC_Model_FishmanA_0001" equip-type="weapon" id="1163" level="1" type="weapon"/>
+	<record alias="NPC_Model_FishmanBStaff_0001" equip-type="weapon" id="1164" level="1" type="weapon"/>
+	<record alias="NPC_Model_FishmanC_0001" equip-type="weapon" id="1165" level="1" type="weapon"/>
+	<record alias="NPC_Model_NakWonDaeSung_0001" equip-type="weapon" id="1166" level="1" type="weapon"/>
+	<record alias="NPC_Model_SkullBPick_0001" equip-type="weapon" id="1167" level="1" type="weapon"/>
+	<record alias="NPC_Common_Bow_0002" equip-type="weapon" id="1168" level="1" type="weapon"/>
+	<record alias="NPC_Common_Spear_0001" equip-type="weapon" id="1169" level="1" type="weapon"/>
+	<record alias="NPC_Common_Spear_0002" equip-type="weapon" id="1170" level="1" type="weapon"/>
+	<record alias="NPC_Common_Etc_0001" equip-type="weapon" id="1171" level="1" type="weapon"/>
+	<record alias="NPC_Common_Sword_0001" equip-type="weapon" id="1172" level="1" type="weapon"/>
+	<record alias="NPC_Model_DarkCrazyTribeA_0001" equip-type="weapon" id="1173" level="1" type="weapon"/>
+	<record alias="NPC_Model_Hades_0001" equip-type="weapon" id="1174" level="1" type="weapon"/>
+	<record alias="NPC_GatlingGunWoman_0001" equip-type="weapon" id="1175" level="1" type="weapon"/>
+	<record alias="NPC_PigTribeB_0001" equip-type="weapon" id="1176" level="1" type="weapon"/>
+	<record alias="NPC_SummonCat_0001" equip-type="weapon" id="1177" level="1" type="weapon"/>
+	<record alias="NPC_SummonCat_0002" equip-type="weapon" id="1178" level="1" type="weapon"/>
+	<record alias="NPC_SummonCat_0003" equip-type="weapon" id="1179" level="1" type="weapon"/>
+	<record alias="NPC_CrocodileSharkTribeC2_0001" equip-type="weapon" id="1180" level="1" type="weapon"/>
+	<record alias="NPC_FrogTribeC_0001" equip-type="weapon" id="1181" level="1" type="weapon"/>
+	<record alias="NPC_GolemLeader_0001" equip-type="weapon" id="1182" level="1" type="weapon"/>
+	<record alias="NPC_DokebiGon_0001" equip-type="weapon" id="1183" level="1" type="weapon"/>
+	<record alias="NPC_UnbalanceZombie_0001" equip-type="weapon" id="1184" level="1" type="weapon"/>
+	<record alias="NPC_FrogTribeCLeader_0001" equip-type="weapon" id="1185" level="1" type="weapon"/>
+	<record alias="NPC_Common_two-handed-axe_0100" equip-type="weapon" id="1186" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0100" equip-type="weapon" id="1187" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0101" equip-type="weapon" id="1188" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0102" equip-type="weapon" id="1189" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0103" equip-type="weapon" id="1190" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0104" equip-type="weapon" id="1191" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0105" equip-type="weapon" id="1192" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0106" equip-type="weapon" id="1193" level="1" type="weapon"/>
+	<record alias="NPC_Common_gauntlet_0100" equip-type="weapon" id="1194" level="1" type="weapon"/>
+	<record alias="NPC_Common_gauntlet_0101" equip-type="weapon" id="1195" level="1" type="weapon"/>
+	<record alias="NPC_Common_gauntlet_0102" equip-type="weapon" id="1196" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0100" equip-type="weapon" id="1197" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0101" equip-type="weapon" id="1198" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0102" equip-type="weapon" id="1199" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0103" equip-type="weapon" id="1200" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0104" equip-type="weapon" id="1201" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0105" equip-type="weapon" id="1202" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0106" equip-type="weapon" id="1203" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0107" equip-type="weapon" id="1204" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0108" equip-type="weapon" id="1205" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0109" equip-type="weapon" id="1206" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0110" equip-type="weapon" id="1207" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0111" equip-type="weapon" id="1208" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0112" equip-type="weapon" id="1209" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0113" equip-type="weapon" id="1210" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0114" equip-type="weapon" id="1211" level="1" type="weapon"/>
+	<record alias="NPC_Common_staff_0100" equip-type="weapon" id="1212" level="1" type="weapon"/>
+	<record alias="NPC_Common_staff_0101" equip-type="weapon" id="1213" level="1" type="weapon"/>
+	<record alias="NPC_Common_staff_0102" equip-type="weapon" id="1214" level="1" type="weapon"/>
+	<record alias="NPC_Common_two-handed-axe_0101" equip-type="weapon" id="1215" level="1" type="weapon"/>
+	<record alias="NPC_Common_two-handed-axe_0102" equip-type="weapon" id="1216" level="1" type="weapon"/>
+	<record alias="NPC_Common_two-handed-axe_0103" equip-type="weapon" id="1217" level="1" type="weapon"/>
+	<record alias="NPC_Common_dagger_0100" equip-type="weapon" id="1218" level="1" type="weapon"/>
+	<record alias="NPC_Common_dagger_0101" equip-type="weapon" id="1219" level="1" type="weapon"/>
+	<record alias="NPC_Common_dagger_0102" equip-type="weapon" id="1220" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0107" equip-type="weapon" id="1221" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0108" equip-type="weapon" id="1222" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0109" equip-type="weapon" id="1223" level="1" type="weapon"/>
+	<record alias="NPC_Common_gauntlet_0103" equip-type="weapon" id="1224" level="1" type="weapon"/>
+	<record alias="NPC_Common_gauntlet_0104" equip-type="weapon" id="1225" level="1" type="weapon"/>
+	<record alias="NPC_Common_gauntlet_0105" equip-type="weapon" id="1226" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0115" equip-type="weapon" id="1227" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0116" equip-type="weapon" id="1228" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0117" equip-type="weapon" id="1229" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0118" equip-type="weapon" id="1230" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0119" equip-type="weapon" id="1231" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0120" equip-type="weapon" id="1232" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0121" equip-type="weapon" id="1233" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0122" equip-type="weapon" id="1234" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0123" equip-type="weapon" id="1235" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0124" equip-type="weapon" id="1236" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0125" equip-type="weapon" id="1237" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0126" equip-type="weapon" id="1238" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0127" equip-type="weapon" id="1239" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0128" equip-type="weapon" id="1240" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0129" equip-type="weapon" id="1241" level="1" type="weapon"/>
+	<record alias="NPC_Common_staff_0103" equip-type="weapon" id="1242" level="1" type="weapon"/>
+	<record alias="NPC_Common_two-handed-axe_0104" equip-type="weapon" id="1243" level="1" type="weapon"/>
+	<record alias="NPC_Common_two-handed-axe_0105" equip-type="weapon" id="1244" level="1" type="weapon"/>
+	<record alias="NPC_Common_two-handed-axe_0106" equip-type="weapon" id="1245" level="1" type="weapon"/>
+	<record alias="NPC_Common_dagger_0103" equip-type="weapon" id="1246" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0110" equip-type="weapon" id="1247" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0111" equip-type="weapon" id="1248" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0112" equip-type="weapon" id="1249" level="1" type="weapon"/>
+	<record alias="NPC_Common_gauntlet_0106" equip-type="weapon" id="1250" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0130" equip-type="weapon" id="1251" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0131" equip-type="weapon" id="1252" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0132" equip-type="weapon" id="1253" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0133" equip-type="weapon" id="1254" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0134" equip-type="weapon" id="1255" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0135" equip-type="weapon" id="1256" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0136" equip-type="weapon" id="1257" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0137" equip-type="weapon" id="1258" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0138" equip-type="weapon" id="1259" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0139" equip-type="weapon" id="1260" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0140" equip-type="weapon" id="1261" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0141" equip-type="weapon" id="1262" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0142" equip-type="weapon" id="1263" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0143" equip-type="weapon" id="1264" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0144" equip-type="weapon" id="1265" level="1" type="weapon"/>
+	<record alias="NPC_Common_staff_0104" equip-type="weapon" id="1266" level="1" type="weapon"/>
+	<record alias="NPC_Common_two-handed-axe_0107" equip-type="weapon" id="1267" level="1" type="weapon"/>
+	<record alias="NPC_Common_dagger_0104" equip-type="weapon" id="1268" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0113" equip-type="weapon" id="1269" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0114" equip-type="weapon" id="1270" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0115" equip-type="weapon" id="1271" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0116" equip-type="weapon" id="1272" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0117" equip-type="weapon" id="1273" level="1" type="weapon"/>
+	<record alias="NPC_Common_gauntlet_0107" equip-type="weapon" id="1274" level="1" type="weapon"/>
+	<record alias="NPC_Common_gauntlet_0108" equip-type="weapon" id="1275" level="1" type="weapon"/>
+	<record alias="NPC_Common_gauntlet_0109" equip-type="weapon" id="1276" level="1" type="weapon"/>
+	<record alias="NPC_Common_gauntlet_0110" equip-type="weapon" id="1277" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0145" equip-type="weapon" id="1278" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0146" equip-type="weapon" id="1279" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0147" equip-type="weapon" id="1280" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0148" equip-type="weapon" id="1281" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0149" equip-type="weapon" id="1282" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0150" equip-type="weapon" id="1283" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0151" equip-type="weapon" id="1284" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0152" equip-type="weapon" id="1285" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0153" equip-type="weapon" id="1286" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0154" equip-type="weapon" id="1287" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0155" equip-type="weapon" id="1288" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0156" equip-type="weapon" id="1289" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0157" equip-type="weapon" id="1290" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0158" equip-type="weapon" id="1291" level="1" type="weapon"/>
+	<record alias="NPC_Common_aura-bangle_0159" equip-type="weapon" id="1292" level="1" type="weapon"/>
+	<record alias="NPC_Common_staff_0105" equip-type="weapon" id="1293" level="1" type="weapon"/>
+	<record alias="NPC_Common_staff_0106" equip-type="weapon" id="1294" level="1" type="weapon"/>
+	<record alias="NPC_Common_staff_0107" equip-type="weapon" id="1295" level="1" type="weapon"/>
+	<record alias="NPC_Common_staff_0108" equip-type="weapon" id="1296" level="1" type="weapon"/>
+	<record alias="NPC_Common_two-handed-axe_0108" equip-type="weapon" id="1297" level="1" type="weapon"/>
+	<record alias="NPC_Common_two-handed-axe_0109" equip-type="weapon" id="1298" level="1" type="weapon"/>
+	<record alias="NPC_Common_two-handed-axe_0110" equip-type="weapon" id="1299" level="1" type="weapon"/>
+	<record alias="NPC_Common_two-handed-axe_0111" equip-type="weapon" id="1300" level="1" type="weapon"/>
+	<record alias="NPC_Common_dagger_0105" equip-type="weapon" id="1301" level="1" type="weapon"/>
+	<record alias="NPC_Common_dagger_0106" equip-type="weapon" id="1302" level="1" type="weapon"/>
+	<record alias="NPC_Common_dagger_0107" equip-type="weapon" id="1303" level="1" type="weapon"/>
+	<record alias="NPC_Common_dagger_0108" equip-type="weapon" id="1304" level="1" type="weapon"/>
+	<record alias="NPC_Common_bow_0100" equip-type="weapon" id="1305" level="1" type="weapon"/>
+	<record alias="NPC_DokebiJin_0001" equip-type="weapon" id="1306" level="1" type="weapon"/>
+	<record alias="NPC_Common_gauntlet_0111" equip-type="weapon" id="1307" level="1" type="weapon"/>
+	<record alias="NPC_Common_gauntlet_0112" equip-type="weapon" id="1308" level="1" type="weapon"/>
+	<record alias="NPC_WooMaWang_0001" equip-type="weapon" id="1309" level="1" type="weapon"/>
+	<record alias="NPC_Common_sword_0118" equip-type="weapon" id="1310" level="1" type="weapon"/>
+	<record alias="NPC_AdamantineManASmall_sword_0119" equip-type="weapon" id="1311" level="1" type="weapon"/>
+	<record alias="NPC_SnakeMan_0120" equip-type="weapon" id="1312" level="1" type="weapon"/>
+	<record alias="NPC_GolemLeader_0121" equip-type="weapon" id="1313" level="1" type="weapon"/>
+	<record alias="NPC_GolemLeader_0122" equip-type="weapon" id="1314" level="1" type="weapon"/>
+	<record alias="NPC_BabaA_0123" equip-type="weapon" id="1315" level="1" type="weapon"/>
+	<record alias="NPC_BabaB_0124" equip-type="weapon" id="1316" level="1" type="weapon"/>
+	<record alias="NPC_BabaLeader_0125" equip-type="weapon" id="1317" level="1" type="weapon"/>
+	<record alias="NPC_AdamantineManGhost_0126" equip-type="weapon" id="1318" level="1" type="weapon"/>
+	<record alias="NPC_DarkMoonStoneGolemLeader_0127" equip-type="weapon" id="1319" level="1" type="weapon"/>
+	<record alias="NPC_TogaTribeA_0128" equip-type="weapon" id="1320" level="1" type="weapon"/>
+	<record alias="NPC_TogaTribeB_0129" equip-type="weapon" id="1321" level="1" type="weapon"/>
+	<record alias="NPC_TogaTribeC_0130" equip-type="weapon" id="1322" level="1" type="weapon"/>
+	<record alias="NPC_TogaTribeD_0131" equip-type="weapon" id="1323" level="1" type="weapon"/>
+	<record alias="NPC_DokkebiGonB_0132" equip-type="weapon" id="1324" level="1" type="weapon"/>
+	<record alias="NPC_PigTribeD_0133" equip-type="weapon" id="1325" level="1" type="weapon"/>
+	<record alias="NPC_PigTribeE_0134" equip-type="weapon" id="1326" level="1" type="weapon"/>
+	<record alias="NPC_SnakeSoldier_0135" equip-type="weapon" id="1327" level="1" type="weapon"/>
+	<record alias="NPC_DarkBullSwordman_0136" equip-type="weapon" id="1328" level="1" type="weapon"/>
+	<record alias="NPC_DarkRatKing_0136" equip-type="weapon" id="1329" level="1" type="weapon"/>
+	<record alias="NPC_DarkBullKing_0138" equip-type="weapon" id="1330" level="1" type="weapon"/>
+	<record alias="NPC_LionHeadTribeA_0139" equip-type="weapon" id="1331" level="1" type="weapon"/>
+	<record alias="NPC_LionHeadTribeB_0140" equip-type="weapon" id="1332" level="1" type="weapon"/>
+	<record alias="NPC_GolemLeader_0141" equip-type="weapon" id="1333" level="1" type="weapon"/>
+	<record alias="NPC_GolemLeader_0142" equip-type="weapon" id="1334" level="1" type="weapon"/>
+	<record alias="NPC_GolemLeader_0143" equip-type="weapon" id="1335" level="1" type="weapon"/>
+	<record alias="NPC_GolemLeader_0144" equip-type="weapon" id="1336" level="1" type="weapon"/>
+	<record alias="NPC_NakWonDaeSung_0145" equip-type="weapon" id="1337" level="1" type="weapon"/>
+	<record alias="BabaB2_0146" equip-type="weapon" id="1338" level="1" type="weapon"/>
+	<record alias="BabaC_0147" equip-type="weapon" id="1339" level="1" type="weapon"/>
+	<record alias="InsectTribeGrasshopperA_0148" equip-type="weapon" id="1340" level="1" type="weapon"/>
+	<record alias="InsectTribeGrasshopperB_0149" equip-type="weapon" id="1341" level="1" type="weapon"/>
+	<record alias="Flazard_0150" equip-type="weapon" id="1342" level="1" type="weapon"/>
+	<record alias="DoubleAxe_0151" equip-type="weapon" id="1343" level="1" type="weapon"/>
+	<record alias="NPC_BabyPodae_0152" equip-type="weapon" id="1344" level="1" type="weapon"/>
+	<record alias="NPC_SwordShield_0153" equip-type="weapon" id="1345" level="1" type="weapon"/>
+	<record alias="NPC_FatManGold_0154" equip-type="weapon" id="1346" level="1" type="weapon"/>
+	<record alias="NPC_FatManSilver_0155" equip-type="weapon" id="1347" level="1" type="weapon"/>
+	<record alias="NPC_SwordShield_0156" equip-type="weapon" id="1348" level="1" type="weapon"/>
+	<record alias="NPC_SwordShield_0157" equip-type="weapon" id="1349" level="1" type="weapon"/>
+	<record alias="NPC_Spear_0158" equip-type="weapon" id="1350" level="1" type="weapon"/>
+	<record alias="NPC_JinSeoYeonSmall_0159" equip-type="weapon" id="1351" level="1" type="weapon"/>
+	<record alias="NPC_MigungSword_0001" equip-type="weapon" id="1352" level="1" type="weapon"/>
+	<record alias="NPC_MigungGauntlet_0001" equip-type="weapon" id="1353" level="1" type="weapon"/>
+	<record alias="NPC_MigungAura-bangle_0001" equip-type="weapon" id="1354" level="1" type="weapon"/>
+	<record alias="NPC_MigungAura-bangle_0002" equip-type="weapon" id="1355" level="1" type="weapon"/>
+	<record alias="NPC_MigungAura-bangle_0003" equip-type="weapon" id="1356" level="1" type="weapon"/>
+	<record alias="NPC_MigungAura-bangle_0004" equip-type="weapon" id="1357" level="1" type="weapon"/>
+	<record alias="NPC_MigungAura-bangle_0005" equip-type="weapon" id="1358" level="1" type="weapon"/>
+	<record alias="NPC_MigungRifle_0001" equip-type="weapon" id="1359" level="1" type="weapon"/>
+	<record alias="NPC_MigungAxe_0001" equip-type="weapon" id="1360" level="1" type="weapon"/>
+	<record alias="NPC_MigungDagger_0001" equip-type="weapon" id="1361" level="1" type="weapon"/>
+	<record alias="NPC_DokebiAssassin_0002" equip-type="weapon" id="1362" level="1" type="weapon"/>
+	<record alias="NPC_DokebiJin_0002" equip-type="weapon" id="1363" level="1" type="weapon"/>
+	<record alias="NPC_DokebiGon_0002" equip-type="weapon" id="1364" level="1" type="weapon"/>
+	<record alias="NPC_MigungSword_0002" equip-type="weapon" id="1365" level="1" type="weapon"/>
+	<record alias="NPC_MigungSword_0003" equip-type="weapon" id="1366" level="1" type="weapon"/>
+	<record alias="NPC_AncientGolem_0001" equip-type="weapon" id="1367" level="1" type="weapon"/>
+	<record alias="NPC_Zakan_0001" equip-type="weapon" id="1368" level="1" type="weapon"/>
+	<record alias="AncientMechTwinsA_0001" equip-type="weapon" id="1369" level="1" type="weapon"/>
+	<record alias="AncientMechTwinsB_0001" equip-type="weapon" id="1370" level="1" type="weapon"/>
+	<record alias="NPC_Model_DarkCrazyTribeA_0002" equip-type="weapon" id="1371" level="1" type="weapon"/>
+	<record alias="NPC_Model_DarkCrazyTribeB_0001" equip-type="weapon" id="1372" level="1" type="weapon"/>
+	<record alias="NPC_Model_DarkCrazyTribeC_0001" equip-type="weapon" id="1373" level="1" type="weapon"/>
+	<record alias="NPC_Model_DarkCrazyTribeD_0001" equip-type="weapon" id="1374" level="1" type="weapon"/>
+	<record alias="NPC_Model_DarkCrazyTribeB_0002" equip-type="weapon" id="1375" level="1" type="weapon"/>
+	<record alias="NPC_GatlingGunWoman_0002" equip-type="weapon" id="1376" level="1" type="weapon"/>
+	<record alias="NPC_DemonA_Sword_0001" equip-type="weapon" id="1377" level="1" type="weapon"/>
+	<record alias="NPC_DemonA_Axe_0001" equip-type="weapon" id="1378" level="1" type="weapon"/>
+	<record alias="NPC_DemonA_Bow_0001" equip-type="weapon" id="1379" level="1" type="weapon"/>
+	<record alias="NPC_DemonA_Spear_0001" equip-type="weapon" id="1380" level="1" type="weapon"/>
+	<record alias="NPC_DemonA_Shield_0001" equip-type="weapon" id="1381" level="1" type="weapon"/>
+	<record alias="NPC_SW_UnbalancedZombieB_0001" id="1382" level="1" type="weapon"/>
+	<record alias="NPC_InsectTribeStagBeetle_0001" equip-type="weapon" id="1383" level="1" type="weapon"/>
+	<record alias="NPC_SW_UnbalancedZombieB_0002" id="1384" level="1" type="weapon"/>
+	<record alias="NPC_SW_UnbalancedZombieB_0003" id="1385" level="1" type="weapon"/>
+	<record alias="NPC_SW_UnbalancedZombieB_0004" id="1386" level="1" type="weapon"/>
+	<record alias="NPC_SnakeSoldier_0136" equip-type="weapon" id="1387" level="1" type="weapon"/>
+	<record alias="NPC_SnakeSoldier_0137" equip-type="weapon" id="1388" level="1" type="weapon"/>
+	<record alias="NPC_SnakeSoldier_0138" equip-type="weapon" id="1389" level="1" type="weapon"/>
+	<record alias="NPC_SoyangsangScimitar_0001" equip-type="weapon" id="1390" level="1" type="weapon"/>
+	<record alias="NPC_IORak_Pistol_0001" equip-type="weapon" id="1391" level="1" type="weapon"/>
+	<record alias="NPC_BoneMaskBigA_04" equip-type="weapon" id="1392" level="1" type="weapon"/>
+	<record alias="NPC_BoneMaskBigA_05" equip-type="weapon" id="1393" level="1" type="weapon"/>
+	<record alias="NPC_BoneMaskThinA_01" equip-type="weapon" id="1394" level="1" type="weapon"/>
+	<record alias="NPC_BoneMaskThinA_02" equip-type="weapon" id="1395" level="1" type="weapon"/>
+	<record alias="NPC_gugubung_axe_col2" id="1396" level="1" type="weapon"/>
+	<record alias="NPC_gugubung_axe_col3" id="1397" level="1" type="weapon"/>
+	<record alias="NPC_JinWoong_01" id="1398" level="1" type="weapon"/>
+	<record alias="NPC_YooChun_01" id="1399" level="1" type="weapon"/>
+	<record alias="NPC_GunMaYum_01" id="1400" level="1" type="weapon"/>
+	<record alias="NPC_GunMaYum_02" id="1401" level="1" type="weapon"/>
+	<record alias="NPC_GunMaHye_01" id="1402" level="1" type="weapon"/>
+	<record alias="NPC_SoyangsangScimitar_0002" equip-type="weapon" id="1403" level="1" type="weapon"/>
+	<record alias="NPC_DemonBoneMaskBig_0001" equip-type="weapon" id="1404" level="1" type="weapon"/>
+	<record alias="NPC_DarkCrazyTribeB_Night_0001" equip-type="weapon" id="1405" level="1" type="weapon"/>
+	<record alias="NPC_DarkCrazyTribeC_Night_0001" equip-type="weapon" id="1406" level="1" type="weapon"/>
+	<record alias="NPC_DarkCrazyTribeD_Night_0001" equip-type="weapon" id="1407" level="1" type="weapon"/>
+	<record alias="NPC_BabaB_Night_0001" equip-type="weapon" id="1408" level="1" type="weapon"/>
+	<record alias="NPC_BabaA_Night_0001" equip-type="weapon" id="1409" level="1" type="weapon"/>
+	<record alias="NPC_WooMaWang_Night_0001" equip-type="weapon" id="1410" level="1" type="weapon"/>
+	<record alias="NPC_PigTribeC_Night_0001" equip-type="weapon" id="1411" level="1" type="weapon"/>
+	<record alias="NPC_DarkCrazyTribeA_Night_0001" equip-type="weapon" id="1412" level="1" type="weapon"/>
+	<record alias="NPC_WooMaWang_Night_0002" equip-type="weapon" id="1413" level="1" type="weapon"/>
+	<record alias="NPC_PigTribeC_Night_0002" equip-type="weapon" id="1414" level="1" type="weapon"/>
+	<record alias="NPC_Raid_UnbalancedZombieB_01" equip-type="weapon" id="1415" level="1" type="weapon"/>
+	<record alias="NPC_Raid_FrogTribeCLeader_01" equip-type="weapon" id="1416" level="1" type="weapon"/>
+	<record alias="NPC_Raid_DokebiGonNamed_01" equip-type="weapon" id="1417" level="1" type="weapon"/>
+	<record alias="NPC_Raid_GateKeeper_01" equip-type="weapon" id="1418" level="1" type="weapon"/>
+	<record alias="NPC_Raid_BulDoJang_01" equip-type="weapon" id="1419" level="1" type="weapon"/>
+	<record alias="NPC_Raid_GolemLeaderLava_01" equip-type="weapon" id="1420" level="1" type="weapon"/>
+	<record alias="NPC_RuneMechaYacha_0001" equip-type="weapon" id="1421" level="1" type="weapon"/>
+	<record alias="NPC_RuneMechaYacha_0002" equip-type="weapon" id="1422" level="1" type="weapon"/>
+	<record alias="NPC_SnowBandit_0001" equip-type="weapon" id="1423" level="1" type="weapon"/>
+	<record alias="NPC_AnthroCrocodile_0001" equip-type="weapon" id="1424" level="1" type="weapon"/>
+	<record alias="NPC_AnthroElephant_0001" equip-type="weapon" id="1425" level="1" type="weapon"/>
+	<record alias="NPC_GhostMaskMonsterC_0001" equip-type="weapon" id="1426" level="1" type="weapon"/>
+	<record alias="NPC_MyungSisters_0001" equip-type="weapon" id="1427" level="1" type="weapon"/>
+	<record alias="NPC_MyungSisters_0002" equip-type="weapon" id="1428" level="1" type="weapon"/>
+	<record alias="NPC_SacrificeGrave_Shield_01" equip-type="weapon" id="1429" level="1" type="weapon"/>
+	<record alias="NPC_DarkCrazyTribeC_Raid_0001" equip-type="weapon" id="1430" level="1" type="weapon"/>
+	<record alias="NPC_DarkCrazyTribeD_Raid_0001" equip-type="weapon" id="1431" level="1" type="weapon"/>
+	<record alias="NPC_Raid_Zakan_0002" equip-type="weapon" id="1432" level="1" type="weapon"/>
+	<record alias="NPC_Raid_MooSung_0001" equip-type="weapon" id="1433" level="1" type="weapon"/>
+	<record alias="NPC_PigTribeC_Raid_0001" equip-type="weapon" id="1434" level="1" type="weapon"/>
+	<record alias="NPC_Raid_UnbalancedZombieB_02" equip-type="weapon" id="1435" level="1" type="weapon"/>
+	<record alias="NPC_RuneMechaYacha_0003" equip-type="weapon" id="1436" level="1" type="weapon"/>
+	<record alias="NPC_Raid_MooSung_0002" equip-type="weapon" id="1437" level="1" type="weapon"/>
+	<record alias="NPC_ElephantKing_0001" equip-type="weapon" id="1438" level="1" type="weapon"/>
+	<record alias="NPC_ChameleonTribe_0001" equip-type="weapon" id="1439" level="1" type="weapon"/>
+	<record alias="NPC_ChameleonTribe_0002" equip-type="weapon" id="1440" level="1" type="weapon"/>
+	<record alias="NPC_ChameleonTribe_0003" equip-type="weapon" id="1441" level="1" type="weapon"/>
+	<record alias="NPC_ChameleonTribe_0004" equip-type="weapon" id="1442" level="1" type="weapon"/>
+	<record alias="NPC_PirateGhostA_0001" equip-type="weapon" id="1443" level="1" type="weapon"/>
+	<record alias="NPC_PirateGhostA_0002" equip-type="weapon" id="1444" level="1" type="weapon"/>
+	<record alias="NPC_PirateGhostA_0003" equip-type="weapon" id="1445" level="1" type="weapon"/>
+	<record alias="NPC_PirateGhostA_0004" equip-type="weapon" id="1446" level="1" type="weapon"/>
+	<record alias="NPC_AnthroCrocodile_0002" equip-type="weapon" id="1447" level="1" type="weapon"/>
+	<record alias="NPC_AnthroCrocodile_0003" equip-type="weapon" id="1448" level="1" type="weapon"/>
+	<record alias="NPC_AnthroElephant_0002" equip-type="weapon" id="1449" level="1" type="weapon"/>
+	<record alias="NPC_Cheolmugoe_0001" equip-type="weapon" id="1450" level="1" type="weapon"/>
+	<record alias="NPC_NamGung_0001" equip-type="weapon" id="1451" level="1" type="weapon"/>
+	<record alias="NPC_NamGung_0002" equip-type="weapon" id="1452" level="1" type="weapon"/>
+	<record alias="NPC_NamGung_0003" equip-type="weapon" id="1453" level="1" type="weapon"/>
+	<record alias="NPC_NamGung_0004" equip-type="weapon" id="1454" level="1" type="weapon"/>
+	<record alias="NPC_NamGung_0005" equip-type="weapon" id="1455" level="1" type="weapon"/>
+	<record alias="NPC_UnbalanceZombie_0002" equip-type="weapon" id="1456" level="1" type="weapon"/>
+	<record alias="NPC_PirateGhostABig_0001" equip-type="weapon" id="1457" level="1" type="weapon"/>
+	<record alias="NPC_SoyangsangScimitar_0003" equip-type="weapon" id="1458" level="1" type="weapon"/>
+	<record alias="NPC_MechanicEmperor_0001" equip-type="weapon" id="1459" level="1" type="weapon"/>
+	<record alias="NPC_MechanicChameleon_0001" equip-type="weapon" id="1460" level="1" type="weapon"/>
+	<record alias="NPC_MechanicCrocodile_0002" equip-type="weapon" id="1461" level="1" type="weapon"/>
+	<record alias="NPC_MechanicCrocodile_0001" equip-type="weapon" id="1462" level="1" type="weapon"/>
+	<record alias="NPC_MechanicCrocodile_0003" equip-type="weapon" id="1463" level="1" type="weapon"/>
+	<record alias="NPC_MechanicCrocodile_0004" equip-type="weapon" id="1464" level="1" type="weapon"/>
+	<record alias="NPC_MechanicChameleon_0002" equip-type="weapon" id="1465" level="1" type="weapon"/>
+	<record alias="NPC_MechanicChameleon_0004" equip-type="weapon" id="1466" level="1" type="weapon"/>
+	<record alias="NPC_MechanicNakWonDaeSung_0001" equip-type="weapon" id="1467" level="1" type="weapon"/>
+	<record alias="NPC_MechanicChameleon_0003" equip-type="weapon" id="1468" level="1" type="weapon"/>
+	<record alias="NPC_MechanicSword_0001" equip-type="weapon" id="1469" level="1" type="weapon"/>
+	<record alias="NPC_MechanicSwordShield_0002" equip-type="weapon" id="1470" level="1" type="weapon"/>
+	<record alias="NPC_MechanicAxe_0001" equip-type="weapon" id="1471" level="1" type="weapon"/>
+	<record alias="NPC_MechanicGauntlet_0001" equip-type="weapon" id="1472" level="1" type="weapon"/>
+	<record alias="NPC_MechanicAura-bangle_0001" equip-type="weapon" id="1473" level="1" type="weapon"/>
+	<record alias="NPC_MechanicDagger_0001" equip-type="weapon" id="1474" level="1" type="weapon"/>
+	<record alias="NPC_MechanicRifle_0001" equip-type="weapon" id="1475" level="1" type="weapon"/>
+	<record alias="NPC_AnthroCrocodile_0004" equip-type="weapon" id="1476" level="1" type="weapon"/>
+	<record alias="NPC_AnthroCrocodile_0005" equip-type="weapon" id="1477" level="1" type="weapon"/>
+	<record alias="NPC_AnthroCrocodile_0006" equip-type="weapon" id="1478" level="1" type="weapon"/>
+	<record alias="NPC_CheonSangCrocodileSharkTribe" equip-type="weapon" id="1479" level="1" type="weapon"/>
+	<record alias="NPC_CheonSangBoneMaskBigA_01" equip-type="weapon" id="1480" level="1" type="weapon"/>
+	<record alias="NPC_IceSura_0001" equip-type="weapon" id="1481" level="1" type="weapon"/>
+	<record alias="NPC_FireSura_0001" equip-type="weapon" id="1482" level="1" type="weapon"/>
+	<record alias="NPC_SoulGauntlet_0001" equip-type="weapon" id="1483" level="1" type="weapon"/>
+	<record alias="NPC_FatManBandageA_01" equip-type="weapon" id="1484" level="1" type="weapon"/>
+	<record alias="NPC_FatManBandageB_01" equip-type="weapon" id="1485" level="1" type="weapon"/>
+	<record alias="NPC_PoHwaMae_0001" equip-type="weapon" id="1486" level="1" type="weapon"/>
+	<record alias="NPC_PigTribeC_Raid_0002" equip-type="weapon" id="1487" level="1" type="weapon"/>
+	<record alias="NPC_GoatSwordManB_0001" equip-type="weapon" id="1488" level="1" type="weapon"/>
+	<record alias="NPC_Common_Spear_0003" equip-type="weapon" id="1489" level="1" type="weapon"/>
+	<record alias="NPC_BerserkWolfA_0001" equip-type="weapon" id="1490" level="1" type="weapon"/>
+	<record alias="NPC_SecretRoomBoss_0001" equip-type="weapon" id="1491" level="1" type="weapon"/>
+	<record alias="NPC_BerserkWolfC_0001" equip-type="weapon" id="1492" level="1" type="weapon"/>
+	<record alias="NPC_WarlockSword_01to05" equip-type="weapon" id="1493" level="1" type="weapon"/>
+	<record alias="NPC_WarlockSword_06to10" equip-type="weapon" id="1494" level="1" type="weapon"/>
+	<record alias="NPC_WarlockSword_11to15" equip-type="weapon" id="1495" level="1" type="weapon"/>
+	<record alias="NPC_WarlockSword_16to20" equip-type="weapon" id="1496" level="1" type="weapon"/>
+	<record alias="NPC_WarlockSword_21to25" equip-type="weapon" id="1497" level="1" type="weapon"/>
+	<record alias="NPC_WarlockSword_26to30" equip-type="weapon" id="1498" level="1" type="weapon"/>
+	<record alias="NPC_WarlockSword_31to35" equip-type="weapon" id="1499" level="1" type="weapon"/>
+	<record alias="NPC_WarlockSword_36to40" equip-type="weapon" id="1500" level="1" type="weapon"/>
+	<record alias="NPC_WarlockSword_41to45" equip-type="weapon" id="1501" level="1" type="weapon"/>
+	<record alias="NPC_WarlockSword_46to50" equip-type="weapon" id="1502" level="1" type="weapon"/>
+	<record alias="NPC_SnowBandit_0002" equip-type="weapon" id="1503" level="1" type="weapon"/>
+	<record alias="NPC_GoatSwordManC_0001" equip-type="weapon" id="1504" level="1" type="weapon"/>
+	<record alias="NPC_NonameMan_0001" equip-type="weapon" id="1505" level="1" type="weapon"/>
+	<record alias="NPC_BerserkWolfB_0001" equip-type="weapon" id="1506" level="1" type="weapon"/>
+	<record alias="NPC_SnowBandit_0003" equip-type="weapon" id="1507" level="1" type="weapon"/>
+	<record alias="NPC_SnowBandit_0004" equip-type="weapon" id="1508" level="1" type="weapon"/>
+	<record alias="NPC_BadBoy_0001" equip-type="weapon" id="1509" level="1" type="weapon"/>
+	<record alias="NPC_BadBoy_0002" equip-type="weapon" id="1510" level="1" type="weapon"/>
+	<record alias="NPC_RuneMechaAdmantine_0001" equip-type="weapon" id="1511" level="1" type="weapon"/>
+	<record alias="NPC_RuneMechaAdmantine_0002" equip-type="weapon" id="1512" level="1" type="weapon"/>
+	<record alias="NPC_RuneMechaAdmantine_0003" equip-type="weapon" id="1513" level="1" type="weapon"/>
+	<record alias="NPC_DemonA_Red_Gauntlet" equip-type="weapon" id="1514" level="1" type="weapon"/>
+	<record alias="Weapon_SW_Legendry" equip-type="weapon" id="10000" item-grade="7" level="1" type="weapon"/>
+	<record alias="Weapon_GT_Legendry" equip-type="weapon" id="10001" item-grade="7" level="1" type="weapon"/>
+	<record alias="Weapon_AB_Legendry" equip-type="weapon" id="10002" item-grade="7" level="1" type="weapon"/>
+	<record alias="Weapon_TA_Legendry" equip-type="weapon" id="10003" item-grade="7" level="1" type="weapon"/>
+	<record alias="Weapon_DG_Legendry" equip-type="weapon" id="10004" item-grade="7" level="1" type="weapon"/>
+	<record alias="Weapon_ST_Legendry" equip-type="weapon" id="10005" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv01" brand="ItemBrand_General_Weapon_2150" equip-type="weapon" id="10006" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv01" equip-type="weapon" id="10007" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv01" equip-type="weapon" id="10008" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv01" equip-type="weapon" id="10009" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv01" equip-type="weapon" id="10010" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv01" equip-type="weapon" id="10011" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv02" brand="ItemBrand_General_Weapon_2265" equip-type="weapon" id="10012" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv02" equip-type="weapon" id="10013" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv02" equip-type="weapon" id="10014" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv02" equip-type="weapon" id="10015" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv02" equip-type="weapon" id="10016" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv02" equip-type="weapon" id="10017" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv03" brand="ItemBrand_General_Weapon_2264" equip-type="weapon" id="10018" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv03" equip-type="weapon" id="10019" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv03" equip-type="weapon" id="10020" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv03" equip-type="weapon" id="10021" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv03" equip-type="weapon" id="10022" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv03" equip-type="weapon" id="10023" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv04" equip-type="weapon" id="10024" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv04" equip-type="weapon" id="10025" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv04" equip-type="weapon" id="10026" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv04" equip-type="weapon" id="10027" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv04" equip-type="weapon" id="10028" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv04" equip-type="weapon" id="10029" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv05" equip-type="weapon" id="10030" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv05" equip-type="weapon" id="10031" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv05" equip-type="weapon" id="10032" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv05" equip-type="weapon" id="10033" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv05" equip-type="weapon" id="10034" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv05" equip-type="weapon" id="10035" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv06" equip-type="weapon" id="10036" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv06" equip-type="weapon" id="10037" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv06" equip-type="weapon" id="10038" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv06" equip-type="weapon" id="10039" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv06" equip-type="weapon" id="10040" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv06" equip-type="weapon" id="10041" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv07" equip-type="weapon" id="10042" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv07" equip-type="weapon" id="10043" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv07" equip-type="weapon" id="10044" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv07" equip-type="weapon" id="10045" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv07" equip-type="weapon" id="10046" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv07" equip-type="weapon" id="10047" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv08" equip-type="weapon" id="10048" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv08" equip-type="weapon" id="10049" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv08" equip-type="weapon" id="10050" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv08" equip-type="weapon" id="10051" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv08" equip-type="weapon" id="10052" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv08" equip-type="weapon" id="10053" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv09" equip-type="weapon" id="10054" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv09" equip-type="weapon" id="10055" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv09" equip-type="weapon" id="10056" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv09" equip-type="weapon" id="10057" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv09" equip-type="weapon" id="10058" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv09" equip-type="weapon" id="10059" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv10" equip-type="weapon" id="10060" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv10" equip-type="weapon" id="10061" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv10" equip-type="weapon" id="10062" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv10" equip-type="weapon" id="10063" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv10" equip-type="weapon" id="10064" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv10" equip-type="weapon" id="10065" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv11" equip-type="weapon" id="10066" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv11" equip-type="weapon" id="10067" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv11" equip-type="weapon" id="10068" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv11" equip-type="weapon" id="10069" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv11" equip-type="weapon" id="10070" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv11" equip-type="weapon" id="10071" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv12" equip-type="weapon" id="10072" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv12" equip-type="weapon" id="10073" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv12" equip-type="weapon" id="10074" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv12" equip-type="weapon" id="10075" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv12" equip-type="weapon" id="10076" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv12" equip-type="weapon" id="10077" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv13" equip-type="weapon" id="10078" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv13" equip-type="weapon" id="10079" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv13" equip-type="weapon" id="10080" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv13" equip-type="weapon" id="10081" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv13" equip-type="weapon" id="10082" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv13" equip-type="weapon" id="10083" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv14" equip-type="weapon" id="10084" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv14" equip-type="weapon" id="10085" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv14" equip-type="weapon" id="10086" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv14" equip-type="weapon" id="10087" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv14" equip-type="weapon" id="10088" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv14" equip-type="weapon" id="10089" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv15" equip-type="weapon" id="10090" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv15" equip-type="weapon" id="10091" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv15" equip-type="weapon" id="10092" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv15" equip-type="weapon" id="10093" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv15" equip-type="weapon" id="10094" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv15" equip-type="weapon" id="10095" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv16" equip-type="weapon" id="10096" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv16" equip-type="weapon" id="10097" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv16" equip-type="weapon" id="10098" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv16" equip-type="weapon" id="10099" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv16" equip-type="weapon" id="10100" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv16" equip-type="weapon" id="10101" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv17" equip-type="weapon" id="10102" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv17" equip-type="weapon" id="10103" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv17" equip-type="weapon" id="10104" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv17" equip-type="weapon" id="10105" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv17" equip-type="weapon" id="10106" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv17" equip-type="weapon" id="10107" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv18" equip-type="weapon" id="10108" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv18" equip-type="weapon" id="10109" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv18" equip-type="weapon" id="10110" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv18" equip-type="weapon" id="10111" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv18" equip-type="weapon" id="10112" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv18" equip-type="weapon" id="10113" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv19" equip-type="weapon" id="10114" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv19" equip-type="weapon" id="10115" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv19" equip-type="weapon" id="10116" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv19" equip-type="weapon" id="10117" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv19" equip-type="weapon" id="10118" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv19" equip-type="weapon" id="10119" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv20" equip-type="weapon" id="10120" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv20" equip-type="weapon" id="10121" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv20" equip-type="weapon" id="10122" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv20" equip-type="weapon" id="10123" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv20" equip-type="weapon" id="10124" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv20" equip-type="weapon" id="10125" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv21" equip-type="weapon" id="10126" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv21" equip-type="weapon" id="10127" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv21" equip-type="weapon" id="10128" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv21" equip-type="weapon" id="10129" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv21" equip-type="weapon" id="10130" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv21" equip-type="weapon" id="10131" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv22" equip-type="weapon" id="10132" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv22" equip-type="weapon" id="10133" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv22" equip-type="weapon" id="10134" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv22" equip-type="weapon" id="10135" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv22" equip-type="weapon" id="10136" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv22" equip-type="weapon" id="10137" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv23" equip-type="weapon" id="10138" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv23" equip-type="weapon" id="10139" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv23" equip-type="weapon" id="10140" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv23" equip-type="weapon" id="10141" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv23" equip-type="weapon" id="10142" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv23" equip-type="weapon" id="10143" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv24" equip-type="weapon" id="10144" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv24" equip-type="weapon" id="10145" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv24" equip-type="weapon" id="10146" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv24" equip-type="weapon" id="10147" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv24" equip-type="weapon" id="10148" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv24" equip-type="weapon" id="10149" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv25" equip-type="weapon" id="10150" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv25" equip-type="weapon" id="10151" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv25" equip-type="weapon" id="10152" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv25" equip-type="weapon" id="10153" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv25" equip-type="weapon" id="10154" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv25" equip-type="weapon" id="10155" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv26" equip-type="weapon" id="10156" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv26" equip-type="weapon" id="10157" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv26" equip-type="weapon" id="10158" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv26" equip-type="weapon" id="10159" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv26" equip-type="weapon" id="10160" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv26" equip-type="weapon" id="10161" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv27" equip-type="weapon" id="10162" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv27" equip-type="weapon" id="10163" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv27" equip-type="weapon" id="10164" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv27" equip-type="weapon" id="10165" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv27" equip-type="weapon" id="10166" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv27" equip-type="weapon" id="10167" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv28" equip-type="weapon" id="10168" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv28" equip-type="weapon" id="10169" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv28" equip-type="weapon" id="10170" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv28" equip-type="weapon" id="10171" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv28" equip-type="weapon" id="10172" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv28" equip-type="weapon" id="10173" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv29" equip-type="weapon" id="10174" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv29" equip-type="weapon" id="10175" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv29" equip-type="weapon" id="10176" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv29" equip-type="weapon" id="10177" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv29" equip-type="weapon" id="10178" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv29" equip-type="weapon" id="10179" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv30" equip-type="weapon" id="10180" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv30" equip-type="weapon" id="10181" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv30" equip-type="weapon" id="10182" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv30" equip-type="weapon" id="10183" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv30" equip-type="weapon" id="10184" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv30" equip-type="weapon" id="10185" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv31" equip-type="weapon" id="10186" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv31" equip-type="weapon" id="10187" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv31" equip-type="weapon" id="10188" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv31" equip-type="weapon" id="10189" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv31" equip-type="weapon" id="10190" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv31" equip-type="weapon" id="10191" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv32" equip-type="weapon" id="10192" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv32" equip-type="weapon" id="10193" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv32" equip-type="weapon" id="10194" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv32" equip-type="weapon" id="10195" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv32" equip-type="weapon" id="10196" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv32" equip-type="weapon" id="10197" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv33" equip-type="weapon" id="10198" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv33" equip-type="weapon" id="10199" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv33" equip-type="weapon" id="10200" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv33" equip-type="weapon" id="10201" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv33" equip-type="weapon" id="10202" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv33" equip-type="weapon" id="10203" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv34" equip-type="weapon" id="10204" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv34" equip-type="weapon" id="10205" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv34" equip-type="weapon" id="10206" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv34" equip-type="weapon" id="10207" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv34" equip-type="weapon" id="10208" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv34" equip-type="weapon" id="10209" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv35" equip-type="weapon" id="10210" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv35" equip-type="weapon" id="10211" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv35" equip-type="weapon" id="10212" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv35" equip-type="weapon" id="10213" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv35" equip-type="weapon" id="10214" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv35" equip-type="weapon" id="10215" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv36" equip-type="weapon" id="10216" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv36" equip-type="weapon" id="10217" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv36" equip-type="weapon" id="10218" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv36" equip-type="weapon" id="10219" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv36" equip-type="weapon" id="10220" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv36" equip-type="weapon" id="10221" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv37" equip-type="weapon" id="10222" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv37" equip-type="weapon" id="10223" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv37" equip-type="weapon" id="10224" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv37" equip-type="weapon" id="10225" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv37" equip-type="weapon" id="10226" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv37" equip-type="weapon" id="10227" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv38" equip-type="weapon" id="10228" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv38" equip-type="weapon" id="10229" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv38" equip-type="weapon" id="10230" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv38" equip-type="weapon" id="10231" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv38" equip-type="weapon" id="10232" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv38" equip-type="weapon" id="10233" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv39" equip-type="weapon" id="10234" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv39" equip-type="weapon" id="10235" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv39" equip-type="weapon" id="10236" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv39" equip-type="weapon" id="10237" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv39" equip-type="weapon" id="10238" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv39" equip-type="weapon" id="10239" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv40" equip-type="weapon" id="10240" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv40" equip-type="weapon" id="10241" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv40" equip-type="weapon" id="10242" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv40" equip-type="weapon" id="10243" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv40" equip-type="weapon" id="10244" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv40" equip-type="weapon" id="10245" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv41" equip-type="weapon" id="10246" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv41" equip-type="weapon" id="10247" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv41" equip-type="weapon" id="10248" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv41" equip-type="weapon" id="10249" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv41" equip-type="weapon" id="10250" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv41" equip-type="weapon" id="10251" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv42" equip-type="weapon" id="10252" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv42" equip-type="weapon" id="10253" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv42" equip-type="weapon" id="10254" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv42" equip-type="weapon" id="10255" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv42" equip-type="weapon" id="10256" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv42" equip-type="weapon" id="10257" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv43" equip-type="weapon" id="10258" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv43" equip-type="weapon" id="10259" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv43" equip-type="weapon" id="10260" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv43" equip-type="weapon" id="10261" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv43" equip-type="weapon" id="10262" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv43" equip-type="weapon" id="10263" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv44" equip-type="weapon" id="10264" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv44" equip-type="weapon" id="10265" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv44" equip-type="weapon" id="10266" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv44" equip-type="weapon" id="10267" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv44" equip-type="weapon" id="10268" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv44" equip-type="weapon" id="10269" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv45" equip-type="weapon" id="10270" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv45" equip-type="weapon" id="10271" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv45" equip-type="weapon" id="10272" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv45" equip-type="weapon" id="10273" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv45" equip-type="weapon" id="10274" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv45" equip-type="weapon" id="10275" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv46" equip-type="weapon" id="10276" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv46" equip-type="weapon" id="10277" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv46" equip-type="weapon" id="10278" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv46" equip-type="weapon" id="10279" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv46" equip-type="weapon" id="10280" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv46" equip-type="weapon" id="10281" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv47" equip-type="weapon" id="10282" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv47" equip-type="weapon" id="10283" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv47" equip-type="weapon" id="10284" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv47" equip-type="weapon" id="10285" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv47" equip-type="weapon" id="10286" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv47" equip-type="weapon" id="10287" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv48" equip-type="weapon" id="10288" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv48" equip-type="weapon" id="10289" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv48" equip-type="weapon" id="10290" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv48" equip-type="weapon" id="10291" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv48" equip-type="weapon" id="10292" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv48" equip-type="weapon" id="10293" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv49" equip-type="weapon" id="10294" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv49" equip-type="weapon" id="10295" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv49" equip-type="weapon" id="10296" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv49" equip-type="weapon" id="10297" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv49" equip-type="weapon" id="10298" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv49" equip-type="weapon" id="10299" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Lv50" equip-type="weapon" id="10300" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Lv50" equip-type="weapon" id="10301" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Lv50" equip-type="weapon" id="10302" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Lv50" equip-type="weapon" id="10303" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Lv50" equip-type="weapon" id="10304" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Lv50" equip-type="weapon" id="10305" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv01" equip-type="weapon" id="10306" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv01" equip-type="weapon" id="10307" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv01" equip-type="weapon" id="10308" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv01" equip-type="weapon" id="10309" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv01" equip-type="weapon" id="10310" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv01" equip-type="weapon" id="10311" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv02" equip-type="weapon" id="10312" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv02" equip-type="weapon" id="10313" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv02" equip-type="weapon" id="10314" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv02" equip-type="weapon" id="10315" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv02" equip-type="weapon" id="10316" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv02" equip-type="weapon" id="10317" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv03" equip-type="weapon" id="10318" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv03" equip-type="weapon" id="10319" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv03" equip-type="weapon" id="10320" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv03" equip-type="weapon" id="10321" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv03" equip-type="weapon" id="10322" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv03" equip-type="weapon" id="10323" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv04" equip-type="weapon" id="10324" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv04" equip-type="weapon" id="10325" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv04" equip-type="weapon" id="10326" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv04" equip-type="weapon" id="10327" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv04" equip-type="weapon" id="10328" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv04" equip-type="weapon" id="10329" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv05" equip-type="weapon" id="10330" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv05" equip-type="weapon" id="10331" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv05" equip-type="weapon" id="10332" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv05" equip-type="weapon" id="10333" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv05" equip-type="weapon" id="10334" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv05" equip-type="weapon" id="10335" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv06" equip-type="weapon" id="10336" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv06" equip-type="weapon" id="10337" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv06" equip-type="weapon" id="10338" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv06" equip-type="weapon" id="10339" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv06" equip-type="weapon" id="10340" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv06" equip-type="weapon" id="10341" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv07" equip-type="weapon" id="10342" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv07" equip-type="weapon" id="10343" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv07" equip-type="weapon" id="10344" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv07" equip-type="weapon" id="10345" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv07" equip-type="weapon" id="10346" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv07" equip-type="weapon" id="10347" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv08" equip-type="weapon" id="10348" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv08" equip-type="weapon" id="10349" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv08" equip-type="weapon" id="10350" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv08" equip-type="weapon" id="10351" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv08" equip-type="weapon" id="10352" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv08" equip-type="weapon" id="10353" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv09" equip-type="weapon" id="10354" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv09" equip-type="weapon" id="10355" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv09" equip-type="weapon" id="10356" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv09" equip-type="weapon" id="10357" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv09" equip-type="weapon" id="10358" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv09" equip-type="weapon" id="10359" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv10" equip-type="weapon" id="10360" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv10" equip-type="weapon" id="10361" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv10" equip-type="weapon" id="10362" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv10" equip-type="weapon" id="10363" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv10" equip-type="weapon" id="10364" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv10" equip-type="weapon" id="10365" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv11" equip-type="weapon" id="10366" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv11" equip-type="weapon" id="10367" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv11" equip-type="weapon" id="10368" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv11" equip-type="weapon" id="10369" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv11" equip-type="weapon" id="10370" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv11" equip-type="weapon" id="10371" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv12" equip-type="weapon" id="10372" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv12" equip-type="weapon" id="10373" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv12" equip-type="weapon" id="10374" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv12" equip-type="weapon" id="10375" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv12" equip-type="weapon" id="10376" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv12" equip-type="weapon" id="10377" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv13" equip-type="weapon" id="10378" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv13" equip-type="weapon" id="10379" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv13" equip-type="weapon" id="10380" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv13" equip-type="weapon" id="10381" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv13" equip-type="weapon" id="10382" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv13" equip-type="weapon" id="10383" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv14" equip-type="weapon" id="10384" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv14" equip-type="weapon" id="10385" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv14" equip-type="weapon" id="10386" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv14" equip-type="weapon" id="10387" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv14" equip-type="weapon" id="10388" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv14" equip-type="weapon" id="10389" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv15" equip-type="weapon" id="10390" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv15" equip-type="weapon" id="10391" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv15" equip-type="weapon" id="10392" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv15" equip-type="weapon" id="10393" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv15" equip-type="weapon" id="10394" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv15" equip-type="weapon" id="10395" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv16" equip-type="weapon" id="10396" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv16" equip-type="weapon" id="10397" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv16" equip-type="weapon" id="10398" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv16" equip-type="weapon" id="10399" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv16" equip-type="weapon" id="10400" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv16" equip-type="weapon" id="10401" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv17" equip-type="weapon" id="10402" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv17" equip-type="weapon" id="10403" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv17" equip-type="weapon" id="10404" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv17" equip-type="weapon" id="10405" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv17" equip-type="weapon" id="10406" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv17" equip-type="weapon" id="10407" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv18" equip-type="weapon" id="10408" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv18" equip-type="weapon" id="10409" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv18" equip-type="weapon" id="10410" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv18" equip-type="weapon" id="10411" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv18" equip-type="weapon" id="10412" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv18" equip-type="weapon" id="10413" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv19" equip-type="weapon" id="10414" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv19" equip-type="weapon" id="10415" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv19" equip-type="weapon" id="10416" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv19" equip-type="weapon" id="10417" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv19" equip-type="weapon" id="10418" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv19" equip-type="weapon" id="10419" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv20" equip-type="weapon" id="10420" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv20" equip-type="weapon" id="10421" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv20" equip-type="weapon" id="10422" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv20" equip-type="weapon" id="10423" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv20" equip-type="weapon" id="10424" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv20" equip-type="weapon" id="10425" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv21" equip-type="weapon" id="10426" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv21" equip-type="weapon" id="10427" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv21" equip-type="weapon" id="10428" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv21" equip-type="weapon" id="10429" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv21" equip-type="weapon" id="10430" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv21" equip-type="weapon" id="10431" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv22" equip-type="weapon" id="10432" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv22" equip-type="weapon" id="10433" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv22" equip-type="weapon" id="10434" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv22" equip-type="weapon" id="10435" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv22" equip-type="weapon" id="10436" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv22" equip-type="weapon" id="10437" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv23" equip-type="weapon" id="10438" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv23" equip-type="weapon" id="10439" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv23" equip-type="weapon" id="10440" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv23" equip-type="weapon" id="10441" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv23" equip-type="weapon" id="10442" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv23" equip-type="weapon" id="10443" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv24" equip-type="weapon" id="10444" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv24" equip-type="weapon" id="10445" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv24" equip-type="weapon" id="10446" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv24" equip-type="weapon" id="10447" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv24" equip-type="weapon" id="10448" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv24" equip-type="weapon" id="10449" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv25" equip-type="weapon" id="10450" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv25" equip-type="weapon" id="10451" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv25" equip-type="weapon" id="10452" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv25" equip-type="weapon" id="10453" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv25" equip-type="weapon" id="10454" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv25" equip-type="weapon" id="10455" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv26" equip-type="weapon" id="10456" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv26" equip-type="weapon" id="10457" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv26" equip-type="weapon" id="10458" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv26" equip-type="weapon" id="10459" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv26" equip-type="weapon" id="10460" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv26" equip-type="weapon" id="10461" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv27" equip-type="weapon" id="10462" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv27" equip-type="weapon" id="10463" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv27" equip-type="weapon" id="10464" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv27" equip-type="weapon" id="10465" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv27" equip-type="weapon" id="10466" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv27" equip-type="weapon" id="10467" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv28" equip-type="weapon" id="10468" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv28" equip-type="weapon" id="10469" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv28" equip-type="weapon" id="10470" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv28" equip-type="weapon" id="10471" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv28" equip-type="weapon" id="10472" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv28" equip-type="weapon" id="10473" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv29" equip-type="weapon" id="10474" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv29" equip-type="weapon" id="10475" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv29" equip-type="weapon" id="10476" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv29" equip-type="weapon" id="10477" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv29" equip-type="weapon" id="10478" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv29" equip-type="weapon" id="10479" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv30" equip-type="weapon" id="10480" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv30" equip-type="weapon" id="10481" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv30" equip-type="weapon" id="10482" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv30" equip-type="weapon" id="10483" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv30" equip-type="weapon" id="10484" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv30" equip-type="weapon" id="10485" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv31" equip-type="weapon" id="10486" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv31" equip-type="weapon" id="10487" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv31" equip-type="weapon" id="10488" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv31" equip-type="weapon" id="10489" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv31" equip-type="weapon" id="10490" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv31" equip-type="weapon" id="10491" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv32" equip-type="weapon" id="10492" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv32" equip-type="weapon" id="10493" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv32" equip-type="weapon" id="10494" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv32" equip-type="weapon" id="10495" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv32" equip-type="weapon" id="10496" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv32" equip-type="weapon" id="10497" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv33" equip-type="weapon" id="10498" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv33" equip-type="weapon" id="10499" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv33" equip-type="weapon" id="10500" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv33" equip-type="weapon" id="10501" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv33" equip-type="weapon" id="10502" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv33" equip-type="weapon" id="10503" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv34" equip-type="weapon" id="10504" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv34" equip-type="weapon" id="10505" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv34" equip-type="weapon" id="10506" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv34" equip-type="weapon" id="10507" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv34" equip-type="weapon" id="10508" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv34" equip-type="weapon" id="10509" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv35" equip-type="weapon" id="10510" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv35" equip-type="weapon" id="10511" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv35" equip-type="weapon" id="10512" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv35" equip-type="weapon" id="10513" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv35" equip-type="weapon" id="10514" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv35" equip-type="weapon" id="10515" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv36" equip-type="weapon" id="10516" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv36" equip-type="weapon" id="10517" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv36" equip-type="weapon" id="10518" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv36" equip-type="weapon" id="10519" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv36" equip-type="weapon" id="10520" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv36" equip-type="weapon" id="10521" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv37" equip-type="weapon" id="10522" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv37" equip-type="weapon" id="10523" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv37" equip-type="weapon" id="10524" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv37" equip-type="weapon" id="10525" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv37" equip-type="weapon" id="10526" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv37" equip-type="weapon" id="10527" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv38" equip-type="weapon" id="10528" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv38" equip-type="weapon" id="10529" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv38" equip-type="weapon" id="10530" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv38" equip-type="weapon" id="10531" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv38" equip-type="weapon" id="10532" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv38" equip-type="weapon" id="10533" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv39" equip-type="weapon" id="10534" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv39" equip-type="weapon" id="10535" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv39" equip-type="weapon" id="10536" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv39" equip-type="weapon" id="10537" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv39" equip-type="weapon" id="10538" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv39" equip-type="weapon" id="10539" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv40" equip-type="weapon" id="10540" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv40" equip-type="weapon" id="10541" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv40" equip-type="weapon" id="10542" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv40" equip-type="weapon" id="10543" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv40" equip-type="weapon" id="10544" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv40" equip-type="weapon" id="10545" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv41" equip-type="weapon" id="10546" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv41" equip-type="weapon" id="10547" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv41" equip-type="weapon" id="10548" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv41" equip-type="weapon" id="10549" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv41" equip-type="weapon" id="10550" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv41" equip-type="weapon" id="10551" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv42" equip-type="weapon" id="10552" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv42" equip-type="weapon" id="10553" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv42" equip-type="weapon" id="10554" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv42" equip-type="weapon" id="10555" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv42" equip-type="weapon" id="10556" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv42" equip-type="weapon" id="10557" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv43" equip-type="weapon" id="10558" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv43" equip-type="weapon" id="10559" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv43" equip-type="weapon" id="10560" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv43" equip-type="weapon" id="10561" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv43" equip-type="weapon" id="10562" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv43" equip-type="weapon" id="10563" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv44" equip-type="weapon" id="10564" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv44" equip-type="weapon" id="10565" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv44" equip-type="weapon" id="10566" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv44" equip-type="weapon" id="10567" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv44" equip-type="weapon" id="10568" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv44" equip-type="weapon" id="10569" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv45" equip-type="weapon" id="10570" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv45" equip-type="weapon" id="10571" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv45" equip-type="weapon" id="10572" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv45" equip-type="weapon" id="10573" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv45" equip-type="weapon" id="10574" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv45" equip-type="weapon" id="10575" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv46" equip-type="weapon" id="10576" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv46" equip-type="weapon" id="10577" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv46" equip-type="weapon" id="10578" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv46" equip-type="weapon" id="10579" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv46" equip-type="weapon" id="10580" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv46" equip-type="weapon" id="10581" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv47" equip-type="weapon" id="10582" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv47" equip-type="weapon" id="10583" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv47" equip-type="weapon" id="10584" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv47" equip-type="weapon" id="10585" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv47" equip-type="weapon" id="10586" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv47" equip-type="weapon" id="10587" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv48" equip-type="weapon" id="10588" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv48" equip-type="weapon" id="10589" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv48" equip-type="weapon" id="10590" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv48" equip-type="weapon" id="10591" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv48" equip-type="weapon" id="10592" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv48" equip-type="weapon" id="10593" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv49" equip-type="weapon" id="10594" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv49" equip-type="weapon" id="10595" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv49" equip-type="weapon" id="10596" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv49" equip-type="weapon" id="10597" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv49" equip-type="weapon" id="10598" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv49" equip-type="weapon" id="10599" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type1_Lv50" equip-type="weapon" id="10600" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type1_Lv50" equip-type="weapon" id="10601" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type1_Lv50" equip-type="weapon" id="10602" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type1_Lv50" equip-type="weapon" id="10603" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type1_Lv50" equip-type="weapon" id="10604" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type1_Lv50" equip-type="weapon" id="10605" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv01" equip-type="weapon" id="10606" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv01" equip-type="weapon" id="10607" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv01" equip-type="weapon" id="10608" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv01" equip-type="weapon" id="10609" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv01" equip-type="weapon" id="10610" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv01" equip-type="weapon" id="10611" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv02" equip-type="weapon" id="10612" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv02" equip-type="weapon" id="10613" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv02" equip-type="weapon" id="10614" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv02" equip-type="weapon" id="10615" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv02" equip-type="weapon" id="10616" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv02" equip-type="weapon" id="10617" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv03" equip-type="weapon" id="10618" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv03" equip-type="weapon" id="10619" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv03" equip-type="weapon" id="10620" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv03" equip-type="weapon" id="10621" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv03" equip-type="weapon" id="10622" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv03" equip-type="weapon" id="10623" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv04" equip-type="weapon" id="10624" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv04" equip-type="weapon" id="10625" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv04" equip-type="weapon" id="10626" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv04" equip-type="weapon" id="10627" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv04" equip-type="weapon" id="10628" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv04" equip-type="weapon" id="10629" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv05" equip-type="weapon" id="10630" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv05" equip-type="weapon" id="10631" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv05" equip-type="weapon" id="10632" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv05" equip-type="weapon" id="10633" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv05" equip-type="weapon" id="10634" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv05" equip-type="weapon" id="10635" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv06" equip-type="weapon" id="10636" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv06" equip-type="weapon" id="10637" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv06" equip-type="weapon" id="10638" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv06" equip-type="weapon" id="10639" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv06" equip-type="weapon" id="10640" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv06" equip-type="weapon" id="10641" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv07" equip-type="weapon" id="10642" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv07" equip-type="weapon" id="10643" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv07" equip-type="weapon" id="10644" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv07" equip-type="weapon" id="10645" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv07" equip-type="weapon" id="10646" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv07" equip-type="weapon" id="10647" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv08" equip-type="weapon" id="10648" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv08" equip-type="weapon" id="10649" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv08" equip-type="weapon" id="10650" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv08" equip-type="weapon" id="10651" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv08" equip-type="weapon" id="10652" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv08" equip-type="weapon" id="10653" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv09" equip-type="weapon" id="10654" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv09" equip-type="weapon" id="10655" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv09" equip-type="weapon" id="10656" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv09" equip-type="weapon" id="10657" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv09" equip-type="weapon" id="10658" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv09" equip-type="weapon" id="10659" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv10" equip-type="weapon" id="10660" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv10" equip-type="weapon" id="10661" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv10" equip-type="weapon" id="10662" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv10" equip-type="weapon" id="10663" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv10" equip-type="weapon" id="10664" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv10" equip-type="weapon" id="10665" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv11" equip-type="weapon" id="10666" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv11" equip-type="weapon" id="10667" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv11" equip-type="weapon" id="10668" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv11" equip-type="weapon" id="10669" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv11" equip-type="weapon" id="10670" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv11" equip-type="weapon" id="10671" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv12" equip-type="weapon" id="10672" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv12" equip-type="weapon" id="10673" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv12" equip-type="weapon" id="10674" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv12" equip-type="weapon" id="10675" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv12" equip-type="weapon" id="10676" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv12" equip-type="weapon" id="10677" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv13" equip-type="weapon" id="10678" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv13" equip-type="weapon" id="10679" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv13" equip-type="weapon" id="10680" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv13" equip-type="weapon" id="10681" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv13" equip-type="weapon" id="10682" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv13" equip-type="weapon" id="10683" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv14" equip-type="weapon" id="10684" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv14" equip-type="weapon" id="10685" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv14" equip-type="weapon" id="10686" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv14" equip-type="weapon" id="10687" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv14" equip-type="weapon" id="10688" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv14" equip-type="weapon" id="10689" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv15" equip-type="weapon" id="10690" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv15" equip-type="weapon" id="10691" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv15" equip-type="weapon" id="10692" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv15" equip-type="weapon" id="10693" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv15" equip-type="weapon" id="10694" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv15" equip-type="weapon" id="10695" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv16" equip-type="weapon" id="10696" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv16" equip-type="weapon" id="10697" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv16" equip-type="weapon" id="10698" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv16" equip-type="weapon" id="10699" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv16" equip-type="weapon" id="10700" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv16" equip-type="weapon" id="10701" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv17" equip-type="weapon" id="10702" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv17" equip-type="weapon" id="10703" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv17" equip-type="weapon" id="10704" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv17" equip-type="weapon" id="10705" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv17" equip-type="weapon" id="10706" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv17" equip-type="weapon" id="10707" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv18" equip-type="weapon" id="10708" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv18" equip-type="weapon" id="10709" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv18" equip-type="weapon" id="10710" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv18" equip-type="weapon" id="10711" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv18" equip-type="weapon" id="10712" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv18" equip-type="weapon" id="10713" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv19" equip-type="weapon" id="10714" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv19" equip-type="weapon" id="10715" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv19" equip-type="weapon" id="10716" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv19" equip-type="weapon" id="10717" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv19" equip-type="weapon" id="10718" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv19" equip-type="weapon" id="10719" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv20" equip-type="weapon" id="10720" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv20" equip-type="weapon" id="10721" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv20" equip-type="weapon" id="10722" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv20" equip-type="weapon" id="10723" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv20" equip-type="weapon" id="10724" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv20" equip-type="weapon" id="10725" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv21" equip-type="weapon" id="10726" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv21" equip-type="weapon" id="10727" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv21" equip-type="weapon" id="10728" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv21" equip-type="weapon" id="10729" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv21" equip-type="weapon" id="10730" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv21" equip-type="weapon" id="10731" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv22" equip-type="weapon" id="10732" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv22" equip-type="weapon" id="10733" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv22" equip-type="weapon" id="10734" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv22" equip-type="weapon" id="10735" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv22" equip-type="weapon" id="10736" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv22" equip-type="weapon" id="10737" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv23" equip-type="weapon" id="10738" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv23" equip-type="weapon" id="10739" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv23" equip-type="weapon" id="10740" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv23" equip-type="weapon" id="10741" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv23" equip-type="weapon" id="10742" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv23" equip-type="weapon" id="10743" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv24" equip-type="weapon" id="10744" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv24" equip-type="weapon" id="10745" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv24" equip-type="weapon" id="10746" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv24" equip-type="weapon" id="10747" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv24" equip-type="weapon" id="10748" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv24" equip-type="weapon" id="10749" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv25" equip-type="weapon" id="10750" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv25" equip-type="weapon" id="10751" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv25" equip-type="weapon" id="10752" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv25" equip-type="weapon" id="10753" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv25" equip-type="weapon" id="10754" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv25" equip-type="weapon" id="10755" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv26" equip-type="weapon" id="10756" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv26" equip-type="weapon" id="10757" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv26" equip-type="weapon" id="10758" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv26" equip-type="weapon" id="10759" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv26" equip-type="weapon" id="10760" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv26" equip-type="weapon" id="10761" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv27" equip-type="weapon" id="10762" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv27" equip-type="weapon" id="10763" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv27" equip-type="weapon" id="10764" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv27" equip-type="weapon" id="10765" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv27" equip-type="weapon" id="10766" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv27" equip-type="weapon" id="10767" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv28" equip-type="weapon" id="10768" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv28" equip-type="weapon" id="10769" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv28" equip-type="weapon" id="10770" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv28" equip-type="weapon" id="10771" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv28" equip-type="weapon" id="10772" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv28" equip-type="weapon" id="10773" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv29" equip-type="weapon" id="10774" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv29" equip-type="weapon" id="10775" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv29" equip-type="weapon" id="10776" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv29" equip-type="weapon" id="10777" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv29" equip-type="weapon" id="10778" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv29" equip-type="weapon" id="10779" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv30" equip-type="weapon" id="10780" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv30" equip-type="weapon" id="10781" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv30" equip-type="weapon" id="10782" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv30" equip-type="weapon" id="10783" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv30" equip-type="weapon" id="10784" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv30" equip-type="weapon" id="10785" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv31" equip-type="weapon" id="10786" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv31" equip-type="weapon" id="10787" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv31" equip-type="weapon" id="10788" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv31" equip-type="weapon" id="10789" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv31" equip-type="weapon" id="10790" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv31" equip-type="weapon" id="10791" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv32" equip-type="weapon" id="10792" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv32" equip-type="weapon" id="10793" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv32" equip-type="weapon" id="10794" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv32" equip-type="weapon" id="10795" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv32" equip-type="weapon" id="10796" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv32" equip-type="weapon" id="10797" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv33" equip-type="weapon" id="10798" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv33" equip-type="weapon" id="10799" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv33" equip-type="weapon" id="10800" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv33" equip-type="weapon" id="10801" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv33" equip-type="weapon" id="10802" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv33" equip-type="weapon" id="10803" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv34" equip-type="weapon" id="10804" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv34" equip-type="weapon" id="10805" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv34" equip-type="weapon" id="10806" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv34" equip-type="weapon" id="10807" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv34" equip-type="weapon" id="10808" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv34" equip-type="weapon" id="10809" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv35" equip-type="weapon" id="10810" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv35" equip-type="weapon" id="10811" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv35" equip-type="weapon" id="10812" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv35" equip-type="weapon" id="10813" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv35" equip-type="weapon" id="10814" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv35" equip-type="weapon" id="10815" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv36" equip-type="weapon" id="10816" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv36" equip-type="weapon" id="10817" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv36" equip-type="weapon" id="10818" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv36" equip-type="weapon" id="10819" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv36" equip-type="weapon" id="10820" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv36" equip-type="weapon" id="10821" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv37" equip-type="weapon" id="10822" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv37" equip-type="weapon" id="10823" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv37" equip-type="weapon" id="10824" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv37" equip-type="weapon" id="10825" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv37" equip-type="weapon" id="10826" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv37" equip-type="weapon" id="10827" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv38" equip-type="weapon" id="10828" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv38" equip-type="weapon" id="10829" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv38" equip-type="weapon" id="10830" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv38" equip-type="weapon" id="10831" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv38" equip-type="weapon" id="10832" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv38" equip-type="weapon" id="10833" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv39" equip-type="weapon" id="10834" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv39" equip-type="weapon" id="10835" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv39" equip-type="weapon" id="10836" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv39" equip-type="weapon" id="10837" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv39" equip-type="weapon" id="10838" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv39" equip-type="weapon" id="10839" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv40" equip-type="weapon" id="10840" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv40" equip-type="weapon" id="10841" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv40" equip-type="weapon" id="10842" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv40" equip-type="weapon" id="10843" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv40" equip-type="weapon" id="10844" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv40" equip-type="weapon" id="10845" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv41" equip-type="weapon" id="10846" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv41" equip-type="weapon" id="10847" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv41" equip-type="weapon" id="10848" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv41" equip-type="weapon" id="10849" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv41" equip-type="weapon" id="10850" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv41" equip-type="weapon" id="10851" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv42" equip-type="weapon" id="10852" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv42" equip-type="weapon" id="10853" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv42" equip-type="weapon" id="10854" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv42" equip-type="weapon" id="10855" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv42" equip-type="weapon" id="10856" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv42" equip-type="weapon" id="10857" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv43" equip-type="weapon" id="10858" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv43" equip-type="weapon" id="10859" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv43" equip-type="weapon" id="10860" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv43" equip-type="weapon" id="10861" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv43" equip-type="weapon" id="10862" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv43" equip-type="weapon" id="10863" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv44" equip-type="weapon" id="10864" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv44" equip-type="weapon" id="10865" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv44" equip-type="weapon" id="10866" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv44" equip-type="weapon" id="10867" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv44" equip-type="weapon" id="10868" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv44" equip-type="weapon" id="10869" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv45" equip-type="weapon" id="10870" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv45" equip-type="weapon" id="10871" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv45" equip-type="weapon" id="10872" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv45" equip-type="weapon" id="10873" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv45" equip-type="weapon" id="10874" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv45" equip-type="weapon" id="10875" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv46" equip-type="weapon" id="10876" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv46" equip-type="weapon" id="10877" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv46" equip-type="weapon" id="10878" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv46" equip-type="weapon" id="10879" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv46" equip-type="weapon" id="10880" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv46" equip-type="weapon" id="10881" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv47" equip-type="weapon" id="10882" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv47" equip-type="weapon" id="10883" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv47" equip-type="weapon" id="10884" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv47" equip-type="weapon" id="10885" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv47" equip-type="weapon" id="10886" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv47" equip-type="weapon" id="10887" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv48" equip-type="weapon" id="10888" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv48" equip-type="weapon" id="10889" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv48" equip-type="weapon" id="10890" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv48" equip-type="weapon" id="10891" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv48" equip-type="weapon" id="10892" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv48" equip-type="weapon" id="10893" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv49" equip-type="weapon" id="10894" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv49" equip-type="weapon" id="10895" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv49" equip-type="weapon" id="10896" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv49" equip-type="weapon" id="10897" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv49" equip-type="weapon" id="10898" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv49" equip-type="weapon" id="10899" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type2_Lv50" equip-type="weapon" id="10900" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type2_Lv50" equip-type="weapon" id="10901" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type2_Lv50" equip-type="weapon" id="10902" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type2_Lv50" equip-type="weapon" id="10903" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type2_Lv50" equip-type="weapon" id="10904" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type2_Lv50" equip-type="weapon" id="10905" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv01" equip-type="weapon" id="10906" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv01" equip-type="weapon" id="10907" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv01" equip-type="weapon" id="10908" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv01" equip-type="weapon" id="10909" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv01" equip-type="weapon" id="10910" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv01" equip-type="weapon" id="10911" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv02" equip-type="weapon" id="10912" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv02" equip-type="weapon" id="10913" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv02" equip-type="weapon" id="10914" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv02" equip-type="weapon" id="10915" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv02" equip-type="weapon" id="10916" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv02" equip-type="weapon" id="10917" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv03" equip-type="weapon" id="10918" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv03" equip-type="weapon" id="10919" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv03" equip-type="weapon" id="10920" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv03" equip-type="weapon" id="10921" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv03" equip-type="weapon" id="10922" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv03" equip-type="weapon" id="10923" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv04" equip-type="weapon" id="10924" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv04" equip-type="weapon" id="10925" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv04" equip-type="weapon" id="10926" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv04" equip-type="weapon" id="10927" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv04" equip-type="weapon" id="10928" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv04" equip-type="weapon" id="10929" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv05" equip-type="weapon" id="10930" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv05" equip-type="weapon" id="10931" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv05" equip-type="weapon" id="10932" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv05" equip-type="weapon" id="10933" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv05" equip-type="weapon" id="10934" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv05" equip-type="weapon" id="10935" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv06" equip-type="weapon" id="10936" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv06" equip-type="weapon" id="10937" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv06" equip-type="weapon" id="10938" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv06" equip-type="weapon" id="10939" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv06" equip-type="weapon" id="10940" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv06" equip-type="weapon" id="10941" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv07" equip-type="weapon" id="10942" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv07" equip-type="weapon" id="10943" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv07" equip-type="weapon" id="10944" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv07" equip-type="weapon" id="10945" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv07" equip-type="weapon" id="10946" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv07" equip-type="weapon" id="10947" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv08" equip-type="weapon" id="10948" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv08" equip-type="weapon" id="10949" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv08" equip-type="weapon" id="10950" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv08" equip-type="weapon" id="10951" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv08" equip-type="weapon" id="10952" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv08" equip-type="weapon" id="10953" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv09" equip-type="weapon" id="10954" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv09" equip-type="weapon" id="10955" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv09" equip-type="weapon" id="10956" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv09" equip-type="weapon" id="10957" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv09" equip-type="weapon" id="10958" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv09" equip-type="weapon" id="10959" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv10" equip-type="weapon" id="10960" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv10" equip-type="weapon" id="10961" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv10" equip-type="weapon" id="10962" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv10" equip-type="weapon" id="10963" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv10" equip-type="weapon" id="10964" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv10" equip-type="weapon" id="10965" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv11" equip-type="weapon" id="10966" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv11" equip-type="weapon" id="10967" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv11" equip-type="weapon" id="10968" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv11" equip-type="weapon" id="10969" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv11" equip-type="weapon" id="10970" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv11" equip-type="weapon" id="10971" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv12" equip-type="weapon" id="10972" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv12" equip-type="weapon" id="10973" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv12" equip-type="weapon" id="10974" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv12" equip-type="weapon" id="10975" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv12" equip-type="weapon" id="10976" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv12" equip-type="weapon" id="10977" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv13" equip-type="weapon" id="10978" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv13" equip-type="weapon" id="10979" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv13" equip-type="weapon" id="10980" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv13" equip-type="weapon" id="10981" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv13" equip-type="weapon" id="10982" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv13" equip-type="weapon" id="10983" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv14" equip-type="weapon" id="10984" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv14" equip-type="weapon" id="10985" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv14" equip-type="weapon" id="10986" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv14" equip-type="weapon" id="10987" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv14" equip-type="weapon" id="10988" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv14" equip-type="weapon" id="10989" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv15" equip-type="weapon" id="10990" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv15" equip-type="weapon" id="10991" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv15" equip-type="weapon" id="10992" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv15" equip-type="weapon" id="10993" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv15" equip-type="weapon" id="10994" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv15" equip-type="weapon" id="10995" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv16" equip-type="weapon" id="10996" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv16" equip-type="weapon" id="10997" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv16" equip-type="weapon" id="10998" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv16" equip-type="weapon" id="10999" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv16" equip-type="weapon" id="11000" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv16" equip-type="weapon" id="11001" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv17" equip-type="weapon" id="11002" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv17" equip-type="weapon" id="11003" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv17" equip-type="weapon" id="11004" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv17" equip-type="weapon" id="11005" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv17" equip-type="weapon" id="11006" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv17" equip-type="weapon" id="11007" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv18" equip-type="weapon" id="11008" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv18" equip-type="weapon" id="11009" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv18" equip-type="weapon" id="11010" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv18" equip-type="weapon" id="11011" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv18" equip-type="weapon" id="11012" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv18" equip-type="weapon" id="11013" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv19" equip-type="weapon" id="11014" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv19" equip-type="weapon" id="11015" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv19" equip-type="weapon" id="11016" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv19" equip-type="weapon" id="11017" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv19" equip-type="weapon" id="11018" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv19" equip-type="weapon" id="11019" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv20" equip-type="weapon" id="11020" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv20" equip-type="weapon" id="11021" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv20" equip-type="weapon" id="11022" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv20" equip-type="weapon" id="11023" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv20" equip-type="weapon" id="11024" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv20" equip-type="weapon" id="11025" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv21" equip-type="weapon" id="11026" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv21" equip-type="weapon" id="11027" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv21" equip-type="weapon" id="11028" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv21" equip-type="weapon" id="11029" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv21" equip-type="weapon" id="11030" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv21" equip-type="weapon" id="11031" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv22" equip-type="weapon" id="11032" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv22" equip-type="weapon" id="11033" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv22" equip-type="weapon" id="11034" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv22" equip-type="weapon" id="11035" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv22" equip-type="weapon" id="11036" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv22" equip-type="weapon" id="11037" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv23" equip-type="weapon" id="11038" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv23" equip-type="weapon" id="11039" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv23" equip-type="weapon" id="11040" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv23" equip-type="weapon" id="11041" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv23" equip-type="weapon" id="11042" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv23" equip-type="weapon" id="11043" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv24" equip-type="weapon" id="11044" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv24" equip-type="weapon" id="11045" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv24" equip-type="weapon" id="11046" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv24" equip-type="weapon" id="11047" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv24" equip-type="weapon" id="11048" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv24" equip-type="weapon" id="11049" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv25" equip-type="weapon" id="11050" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv25" equip-type="weapon" id="11051" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv25" equip-type="weapon" id="11052" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv25" equip-type="weapon" id="11053" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv25" equip-type="weapon" id="11054" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv25" equip-type="weapon" id="11055" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv26" equip-type="weapon" id="11056" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv26" equip-type="weapon" id="11057" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv26" equip-type="weapon" id="11058" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv26" equip-type="weapon" id="11059" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv26" equip-type="weapon" id="11060" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv26" equip-type="weapon" id="11061" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv27" equip-type="weapon" id="11062" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv27" equip-type="weapon" id="11063" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv27" equip-type="weapon" id="11064" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv27" equip-type="weapon" id="11065" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv27" equip-type="weapon" id="11066" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv27" equip-type="weapon" id="11067" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv28" equip-type="weapon" id="11068" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv28" equip-type="weapon" id="11069" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv28" equip-type="weapon" id="11070" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv28" equip-type="weapon" id="11071" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv28" equip-type="weapon" id="11072" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv28" equip-type="weapon" id="11073" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv29" equip-type="weapon" id="11074" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv29" equip-type="weapon" id="11075" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv29" equip-type="weapon" id="11076" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv29" equip-type="weapon" id="11077" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv29" equip-type="weapon" id="11078" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv29" equip-type="weapon" id="11079" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv30" equip-type="weapon" id="11080" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv30" equip-type="weapon" id="11081" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv30" equip-type="weapon" id="11082" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv30" equip-type="weapon" id="11083" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv30" equip-type="weapon" id="11084" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv30" equip-type="weapon" id="11085" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv31" equip-type="weapon" id="11086" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv31" equip-type="weapon" id="11087" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv31" equip-type="weapon" id="11088" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv31" equip-type="weapon" id="11089" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv31" equip-type="weapon" id="11090" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv31" equip-type="weapon" id="11091" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv32" equip-type="weapon" id="11092" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv32" equip-type="weapon" id="11093" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv32" equip-type="weapon" id="11094" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv32" equip-type="weapon" id="11095" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv32" equip-type="weapon" id="11096" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv32" equip-type="weapon" id="11097" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv33" equip-type="weapon" id="11098" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv33" equip-type="weapon" id="11099" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv33" equip-type="weapon" id="11100" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv33" equip-type="weapon" id="11101" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv33" equip-type="weapon" id="11102" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv33" equip-type="weapon" id="11103" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv34" equip-type="weapon" id="11104" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv34" equip-type="weapon" id="11105" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv34" equip-type="weapon" id="11106" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv34" equip-type="weapon" id="11107" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv34" equip-type="weapon" id="11108" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv34" equip-type="weapon" id="11109" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv35" equip-type="weapon" id="11110" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv35" equip-type="weapon" id="11111" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv35" equip-type="weapon" id="11112" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv35" equip-type="weapon" id="11113" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv35" equip-type="weapon" id="11114" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv35" equip-type="weapon" id="11115" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv36" equip-type="weapon" id="11116" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv36" equip-type="weapon" id="11117" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv36" equip-type="weapon" id="11118" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv36" equip-type="weapon" id="11119" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv36" equip-type="weapon" id="11120" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv36" equip-type="weapon" id="11121" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv37" equip-type="weapon" id="11122" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv37" equip-type="weapon" id="11123" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv37" equip-type="weapon" id="11124" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv37" equip-type="weapon" id="11125" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv37" equip-type="weapon" id="11126" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv37" equip-type="weapon" id="11127" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv38" equip-type="weapon" id="11128" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv38" equip-type="weapon" id="11129" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv38" equip-type="weapon" id="11130" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv38" equip-type="weapon" id="11131" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv38" equip-type="weapon" id="11132" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv38" equip-type="weapon" id="11133" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv39" equip-type="weapon" id="11134" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv39" equip-type="weapon" id="11135" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv39" equip-type="weapon" id="11136" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv39" equip-type="weapon" id="11137" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv39" equip-type="weapon" id="11138" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv39" equip-type="weapon" id="11139" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv40" equip-type="weapon" id="11140" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv40" equip-type="weapon" id="11141" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv40" equip-type="weapon" id="11142" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv40" equip-type="weapon" id="11143" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv40" equip-type="weapon" id="11144" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv40" equip-type="weapon" id="11145" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv41" equip-type="weapon" id="11146" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv41" equip-type="weapon" id="11147" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv41" equip-type="weapon" id="11148" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv41" equip-type="weapon" id="11149" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv41" equip-type="weapon" id="11150" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv41" equip-type="weapon" id="11151" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv42" equip-type="weapon" id="11152" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv42" equip-type="weapon" id="11153" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv42" equip-type="weapon" id="11154" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv42" equip-type="weapon" id="11155" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv42" equip-type="weapon" id="11156" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv42" equip-type="weapon" id="11157" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv43" equip-type="weapon" id="11158" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv43" equip-type="weapon" id="11159" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv43" equip-type="weapon" id="11160" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv43" equip-type="weapon" id="11161" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv43" equip-type="weapon" id="11162" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv43" equip-type="weapon" id="11163" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv44" equip-type="weapon" id="11164" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv44" equip-type="weapon" id="11165" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv44" equip-type="weapon" id="11166" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv44" equip-type="weapon" id="11167" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv44" equip-type="weapon" id="11168" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv44" equip-type="weapon" id="11169" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv45" equip-type="weapon" id="11170" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv45" equip-type="weapon" id="11171" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv45" equip-type="weapon" id="11172" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv45" equip-type="weapon" id="11173" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv45" equip-type="weapon" id="11174" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv45" equip-type="weapon" id="11175" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv46" equip-type="weapon" id="11176" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv46" equip-type="weapon" id="11177" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv46" equip-type="weapon" id="11178" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv46" equip-type="weapon" id="11179" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv46" equip-type="weapon" id="11180" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv46" equip-type="weapon" id="11181" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv47" equip-type="weapon" id="11182" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv47" equip-type="weapon" id="11183" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv47" equip-type="weapon" id="11184" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv47" equip-type="weapon" id="11185" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv47" equip-type="weapon" id="11186" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv47" equip-type="weapon" id="11187" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv48" equip-type="weapon" id="11188" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv48" equip-type="weapon" id="11189" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv48" equip-type="weapon" id="11190" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv48" equip-type="weapon" id="11191" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv48" equip-type="weapon" id="11192" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv48" equip-type="weapon" id="11193" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv49" equip-type="weapon" id="11194" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv49" equip-type="weapon" id="11195" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv49" equip-type="weapon" id="11196" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv49" equip-type="weapon" id="11197" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv49" equip-type="weapon" id="11198" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv49" equip-type="weapon" id="11199" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type3_Lv50" brand="ItemBrand_Test_Weapon_0001" equip-type="weapon" id="11200" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Gauntlet_Type3_Lv50" equip-type="weapon" id="11201" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Staff_Type3_Lv50" equip-type="weapon" id="11202" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Aura-bangle_Type3_Lv50" equip-type="weapon" id="11203" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Axe_Type3_Lv50" equip-type="weapon" id="11204" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Dagger_Type3_Lv50" equip-type="weapon" id="11205" item-grade="2" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv01_101" equip-type="weapon" id="11214" item-grade="7" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv01_102" equip-type="weapon" id="11214" item-grade="7" level="2" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv01_103" equip-type="weapon" id="11214" item-grade="7" level="3" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv01_104" equip-type="weapon" id="11214" item-grade="7" level="4" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv01_105" equip-type="weapon" id="11214" item-grade="7" level="5" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv01_106" equip-type="weapon" id="11214" item-grade="7" level="6" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv01_107" equip-type="weapon" id="11214" item-grade="7" level="7" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv01_108" equip-type="weapon" id="11214" item-grade="7" level="8" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv01_109" equip-type="weapon" id="11214" item-grade="7" level="9" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv01_110" equip-type="weapon" id="11214" item-grade="7" level="10" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv02_101" equip-type="weapon" id="11215" item-grade="8" level="1" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv02_102" equip-type="weapon" id="11215" item-grade="8" level="2" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv02_103" equip-type="weapon" id="11215" item-grade="8" level="3" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv02_104" equip-type="weapon" id="11215" item-grade="8" level="4" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv02_105" equip-type="weapon" id="11215" item-grade="8" level="5" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv02_106" equip-type="weapon" id="11215" item-grade="8" level="6" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv02_107" equip-type="weapon" id="11215" item-grade="8" level="7" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv02_108" equip-type="weapon" id="11215" item-grade="8" level="8" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv02_109" equip-type="weapon" id="11215" item-grade="8" level="9" type="weapon"/>
+	<record alias="Test_Sword_Type4_Lv02_110" equip-type="weapon" id="11215" item-grade="8" level="10" type="weapon"/>
+	<record alias="Lobby_Sword" equip-type="weapon" id="301338" level="1" type="weapon"/>
+	<record alias="Lobby_Gauntlet" equip-type="weapon" id="301339" level="1" type="weapon"/>
+	<record alias="Lobby_Aura-Bangle" equip-type="weapon" id="301340" level="1" type="weapon"/>
+	<record alias="Lobby_Staff" equip-type="weapon" id="301341" level="1" type="weapon"/>
+	<record alias="Lobby_Dagger" equip-type="weapon" id="301342" level="1" type="weapon"/>
+	<record alias="Lobby_Axe" equip-type="weapon" id="301343" level="1" type="weapon"/>
+</table>

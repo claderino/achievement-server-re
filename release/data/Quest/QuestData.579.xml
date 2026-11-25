@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_579" broadcast-category="field" category="normal" district-1="deasamak" id="579" max-repeat="1" save-type="all">
+    <acquisition level="22" preceding-quest-1="q_epic_506" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ch_shaman_028" party-broadcast="n" type="talk" visible-object="n"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:me_belliedfrog_0001" party-broadcast="n" progress-mission="y" type="approach"/>
+        <case object="zone:zone_gagurigul" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_579_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:me_belliedfrog_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_gagurigul" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_579_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_collector_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="5">
+        <case object="zoneenv:e_onoff_herbgrass_07" object2="zoneenv2:e_onoff_herbgrass_07" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zoneenv:e_onoff_herbgrass_06" object2="zoneenv2:e_onoff_herbgrass_06" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zoneenv:e_onoff_herbgrass_05" object2="zoneenv2:e_onoff_herbgrass_05" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zoneenv:e_onoff_herbgrass_04" object2="zoneenv2:e_onoff_herbgrass_04" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zoneenv:e_onoff_herbgrass_03" object2="zoneenv2:e_onoff_herbgrass_03" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zoneenv:e_onoff_herbgrass_02" object2="zoneenv2:e_onoff_herbgrass_02" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zoneenv:e_onoff_herbgrass_01" object2="zoneenv2:e_onoff_herbgrass_01" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1" reward-1="579_final_set1">
+        <case object="npc:ce_belliedfrog_004" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

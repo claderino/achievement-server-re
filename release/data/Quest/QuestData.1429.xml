@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1429" category="epic" completed-list="y" id="1429" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ce_sa_jegukgun_0188" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0047" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0046" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_ORakDang_0019" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_NokLimDo_0014" party-broadcast="n" progress-mission="y" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ce_sa_jegukgun_0188" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0047" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0046" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_ORakDang_0019" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_NokLimDo_0014" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ce_sa_jegukgun_0188" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0047" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0046" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_NokLimDo_0014" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_ORakDang_0019" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1429_1" zone-1="zone_richtown">
+      <mission id="4" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1429_final_set1">
+        <case object="npc:ce_sa_jegukgun_0188" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0047" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0046" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_ORakDang_0019" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_NokLimDo_0014" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0113" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1430"/>
+    </completion>
+  </quest>
+</table>

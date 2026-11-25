@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1428" broadcast-category="field" category="epic" completed-list="y" id="1428" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="zoneenv2:5530_foot_1" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="npc:CH_SA_ORakDang_0018" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_YuCheon_0005" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0228" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0227" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JangUng_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_SA_YuCheon_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0228" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0227" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JangUng_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" zone-1="Zone_Richtown">
+      <mission id="3" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_SA_JangUng_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_Citizen_0104" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="zone:zone_richtown" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_1428_1" zone-1="Zone_DyeingFactory_p">
+      <mission id="7" required-register-value="1">
+        <case object="zone:Zone_DyeingFactory_p" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_1428_3" rollback="leave-zone" zone-1="Zone_DyeingFactory_p">
+      <mission id="8" required-register-value="1">
+        <case object="npc:CH_SA_JeGukGun_0196" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_DyeingFactory_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1428_2" type="enter-zone"/>
+        <case object="npc:CH_SA_Citizen_0106" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0108" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="7" zone-1="Zone_DyeingFactory_p"/>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1428_5" rollback="leave-zone" zone-1="Zone_DyeingFactory_p">
+      <mission id="9" required-register-value="1" reset-teleport-recycle-time="y">
+        <case idx="3" object="npc:CH_SA_NokLimDo_0013" party-broadcast="y" progress-mission="y" type="npc-bleeding-occured"/>
+        <case object="zone:Zone_DyeingFactory_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1428_4" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="7" zone-1="Zone_DyeingFactory_p"/>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1" reward-1="1428_final_set1">
+        <case object="npc:CH_SA_YuCheon_0007" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Richtown_h1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1428_6" type="enter-zone"/>
+        <case object="npc:ce_sa_jegukgun_0188" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0047" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JeGukGun_0046" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_ORakDang_0019" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_NokLimDo_0014" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="Zone_DyeingFactory">
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_1429"/>
+    </completion>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case object="zone:Zone_Richtown_h1" party-broadcast="n" progress-mission="y" quest-decision="qd_1428_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1428_7" zone-1="zone_richtown">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CH_SA_JeGukGun_0045" party-broadcast="y" progress-mission="y" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:ch_sa_jegukgun_0045" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

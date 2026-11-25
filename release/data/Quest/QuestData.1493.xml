@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1493" broadcast-category="field" category="normal" id="1493" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_sub_1294" preceding-quest-2="q_sub_1372" preceding-quest-check="or">
+      <case acquire-quest="y" object="npc:CH_WC_HoBeopoe_0030" party-broadcast="n" progress-mission="y" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="2" required-register-value="20" reset-teleport-recycle-time="y">
+        <case object2="npc:MH_WC_HockRyuGo_0041" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:MH_WC_HockRyuGo_0042" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:MH_WC_HockRyuGo_0043" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:MH_WC_HockRyuGo_0044" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:MH_WC_HockRyuGo_0045" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:MH_WC_DemonHuman_0010" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:MH_WC_DemonHuman_0011" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:MH_WC_DemonHuman_0012" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:MH_WC_DemonHuman_0013" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:MH_WC_HockRyuGo_0038" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+      <mission id="1" required-register-value="20" reset-teleport-recycle-time="y">
+        <case object2="npc:MH_WC_HockRyuGo_0033" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_WC_HockRyuGo_0034" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_WC_HockRyuGo_0035" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_WC_HockRyuGo_0036" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_WC_HockRyuGo_0037" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_WC_HockRyuGo_0040" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="3" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1493_final_set1" reward-2="1493_final_set2">
+        <case object="npc:CH_WC_HoBeopoe_0030" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

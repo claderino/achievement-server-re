@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1570" broadcast-category="field" category="normal" id="1570" max-repeat="1" reset-by-acquire-time="daily" reset-type="daily" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_epic_1515" preceding-quest-check="and">
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:ch_sb_geonwon_0255" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:ch_sb_geonwon_0255" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="8">
+        <case object2="zoneenv2:e_chest_6150_mackerel_01" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6150_mackerel_02" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6150_mackerel_03" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6150_mackerel_04" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6150_mackerel_05" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6150_mackerel_06" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6150_mackerel_07" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6150_mackerel_08" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6150_mackerel_09" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_6150_mackerel_10" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1570_final_set1" reward-2="1570_final_set2">
+        <case completion-count="1" completion-count-op="lt" object="npc:ch_sb_geonwon_0255" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="0" fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+        <case completion-count="1" object="npc:ch_sb_geonwon_0255" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_747" broadcast-category="field" category="normal" id="747" max-repeat="1" retired="y" save-type="all">
+  </quest>
+  <!--<acquisition level="45" preceding-quest-check="and"><case party-broadcast="n" type="talk" acquire-quest="y" object="npc:CH_CT_PungWeol_0030" /></acquisition><mission-step id="1"><mission id="1" required-register-value="1"><case party-broadcast="y" type="manipulate" progress-mission="y" object2="zoneenv2:e_chest_wardrobe_01" /></mission></mission-step><mission-step id="2"><mission id="2" required-register-value="1"><case party-broadcast="n" type="talk" object="npc:CH_CT_InJeolMi_0001" progress-mission="y" /></mission></mission-step><mission-step id="3"><mission id="3" required-register-value="1" reward-1="747_final_set1"><case party-broadcast="n" type="talk" object="npc:CH_CT_PungWeol_0030" progress-mission="y" /><case party-broadcast="n" type="approach" object="npc:CH_CT_InJeolMi_0001" /></mission></mission-step>-->
+</table>

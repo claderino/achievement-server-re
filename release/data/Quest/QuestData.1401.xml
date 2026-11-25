@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1401" attraction-1="classic-field-zone:windplain_majuk" broadcast-category="field" category="normal" id="1401" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition level="45" preceding-quest-1="q_epic_1420" preceding-quest-2="q_epic_293" preceding-quest-3="q_epic_1545" preceding-quest-check="or">
+      <case acquire-quest="y" grocery="Quest_Scroll_BackChung_0067" item="Quest_Scroll_BackChung_0067" party-broadcast="n" required-item-1="Quest_Scroll_BackChung_0067" required-item-depot="bag" required-item-loss="y" type="talk-to-item"/>
+      <case loot-item="Quest_Scroll_BackChung_0067" object2="npc:ME_CT_SkullSorcery_0014" party-broadcast="n" quest-symbol-drop-prob="16" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0067" object2="npc:ME_CT_SkullCaptain_0013" party-broadcast="n" quest-symbol-drop-prob="16" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0067" object2="npc:ME_CT_RuneMechaMine_0006" party-broadcast="n" quest-symbol-drop-prob="16" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0067" object2="npc:ME_CT_RuneMechaBattle_0024" party-broadcast="n" quest-symbol-drop-prob="16" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0067" object2="npc:ME_CT_RuneMechaBattle_0022" party-broadcast="n" quest-symbol-drop-prob="16" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0067" object2="npc:ME_CT_RuneMechaB_0005" party-broadcast="n" quest-symbol-drop-prob="16" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0067" object2="npc:ME_CT_RuneMechaB_0004" party-broadcast="n" quest-symbol-drop-prob="16" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0067" object2="npc:ME_CT_KangSiFat_0002" party-broadcast="n" type="loot"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="5">
+        <case object2="zoneenv2:e_chest_NokLim_box_06" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_NokLim_box_05" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_NokLim_box_04" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_NokLim_box_03" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_NokLim_box_02" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_NokLim_box_01" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1401_final_set1" reward-2="1401_final_set2">
+        <case object="npc:CH_SA_BaramContents_0004" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

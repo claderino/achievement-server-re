@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_521" category="epic" completed-list="y" district-1="deasamak" id="521" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_JinSoA_0015" party-broadcast="n" type="approach"/>
+        <case loot-item="quest_521" object2="zoneenv2:e_onoff_billpaper_01" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_door_jinsoadoor_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object="zone:zone_SYHBang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_520_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case item="quest_521" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+        <case object="npc:CH_JinSoA_0015" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case grocery="quest_521" object="npc:ch_yeharang_003" party-broadcast="n" progress-mission="y" required-item-1="quest_521" required-item-depot="bag" required-item-loss="y" type="talk"/>
+        <case object="npc:CH_JinSoA_0015" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_soyeonhwa_008" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_SYHBang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_521_1" type="enter-zone"/>
+        <case object2="zoneenv2:e_door_soyeonout_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_521_2" zone-1="zone_syhbang">
+      <mission id="5" required-register-value="1" reward-1="521_final_set1">
+        <case object="npc:ch_noklimdo_0002" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set>
+            <filter field="level" op="ge" subject2="case:talked:pc" type="prop" value="30"/>
+          </filter-set>
+        </case>
+        <case object="zone:zone_SYHBang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_521_1" type="enter-zone"/>
+        <case object2="zoneenv2:e_door_soyeonout_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object="npc:ch_noklimdo_0002" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set>
+            <filter field="level" op="le" subject2="case:talked:pc" type="prop" value="29"/>
+          </filter-set>
+        </case>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_YeHaRangBang">
+      <destination mission-step-id="3" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_522"/>
+    </completion>
+  </quest>
+</table>

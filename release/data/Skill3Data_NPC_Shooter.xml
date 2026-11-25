@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="achievement" type="skill3" version="3.232">
+	<record alias="MH_Shooter_Rifle_Curtain_Fire" id="5514006" type="active-skill" variation-id="1"/>
+	<record alias="MH_Shooter_Rifle_reload" id="5514007" type="active-skill" variation-id="1"/>
+	<record alias="MH_Shooter_Rifle_Suppressing_Fire" id="5514008" type="active-skill" variation-id="1"/>
+	<record alias="MH_Shooter_Rifle_Piercing_shot" id="5514009" type="active-skill" variation-id="1"/>
+	<record alias="MH_Shooter_Rifle_sharpshooting" id="5514012" type="active-skill" variation-id="1"/>
+	<record alias="MH_Shooter_Rifle_Piercing_shot_Q" id="5514501" type="active-skill" variation-id="1"/>
+	<record alias="MH_Shooter_DualPistol_back_tumbling_Lv1" id="5514502" type="active-skill" variation-id="1"/>
+	<record alias="MH_Shooter_Rifle_sharpshooting_Q" id="5514503" type="active-skill" variation-id="1"/>
+	<record alias="MH_Shooter_Rifle_sharpshooting_Q_kneel" id="5514504" type="active-skill" variation-id="1"/>
+	<record alias="MH_Shooter_Rifle_Sliding" id="5514505" type="active-skill" variation-id="1"/>
+</table>

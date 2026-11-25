@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1647" category="epic" completed-list="y" id="1647" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:zone_CabinForest_Epic8_1" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_NamedKun_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case fail-quest-decision="qd_1647_01" object="zone:zone_CabinForest_Epic8_1" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="5" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_NamedKun_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_1647_1" type="talk"/>
+        <case object="zone:zone_CabinForest_Epic8_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1647_03" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="6" required-register-value="1">
+        <case acquire-quest="n" object="zone:zone_OrdealRoad_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1647_04" type="enter-zone"/>
+        <case object="npc:MH_WA_Epic8_0155" party-broadcast="n" progress-mission="y" quest-decision="qd_1647_2" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" rollback="leave-zone">
+      <mission id="7" required-register-value="1">
+        <case object="npc:ME_WA_Epic8_GoldBird_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1647_3" type="npc-manipulate"/>
+        <case object="zone:zone_OrdealRoad_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1647_05" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_OrdealRoad_Epic8_1"/>
+    </mission-step>
+    <mission-step id="7" rollback="leave-zone">
+      <mission id="8" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_0155" party-broadcast="n" progress-mission="y" quest-decision="qd_1647_4" type="talk"/>
+        <case object="zone:zone_OrdealRoad_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1647_06" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_OrdealRoad_Epic8_1"/>
+    </mission-step>
+    <mission-step id="8" rollback="leave-zone">
+      <mission id="9" required-register-value="1">
+        <case object2="zoneenv2:6535_foot_4" party-broadcast="n" progress-mission="y" quest-decision="qd_1647_5" type="env-entered"/>
+        <case object="zone:zone_OrdealRoad_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1647_07" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_OrdealRoad_Epic8_1"/>
+    </mission-step>
+    <mission-step id="10" rollback="none">
+      <mission id="11" required-register-value="1">
+        <case object="zone:zone_SuchunVillage" party-broadcast="n" progress-mission="y" quest-decision="qd_1647_08" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="5">
+        <case object2="zoneenv2:e_Chest_6531_pebble_07" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_Chest_6531_pebble_06" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_Chest_6531_pebble_05" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_Chest_6531_pebble_04" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_Chest_6531_pebble_03" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_Chest_6531_pebble_02" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_Chest_6531_pebble_01" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zone:zone_PhantomForest" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1647_02" type="enter-zone"/>
+        <case object2="zoneenv2:e_Chest_6531_pebble_08" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+      <mission id="4" required-register-value="3">
+        <case object="zone:zone_PhantomForest" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1647_02" type="enter-zone"/>
+        <case object2="zoneenv2:e_Chest_6531_goldtree_01" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_Chest_6531_goldtree_02" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_Chest_6531_goldtree_03" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <transit id="3" zone="zone_OrdealRoad_D">
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+    </transit>
+    <transit id="1" zone="zone_CabinForest_D">
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_1648"/>
+    </completion>
+    <mission-step id="11">
+      <mission id="12" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1647_final_set1">
+        <case object="npc:MH_WA_Epic8_kun_0012" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case acquire-quest="n" object="zone:zone_SuchunVillage" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1647_08" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="2" zone="zone_CabinForest_D">
+      <destination mission-step-id="4" zone-index="2"/>
+    </transit>
+    <mission-step id="9" rollback="leave-zone">
+      <mission id="10" required-register-value="1">
+        <case object2="npc:ME_WA_Dummy_0057" party-broadcast="n" progress-mission="y" quest-decision="qd_1647_6" type="pc-social"/>
+        <case object="zone:zone_OrdealRoad_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1647_09" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_OrdealRoad_Epic8_1"/>
+    </mission-step>
+  </quest>
+</table>

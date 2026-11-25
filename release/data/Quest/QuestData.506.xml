@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_506" category="epic" completed-list="y" district-1="deasamak" id="506" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_shaman_025" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_BaekMoo" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_505_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object2="zoneenv2:3061_worm2" party-broadcast="n" progress-mission="y" quest-decision="qd_506_1" type="env-entered"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1" reward-1="506_final_set1">
+        <case object="npc:ch_shaman_025" party-broadcast="n" progress-mission="y" quest-decision="qd_506_6" type="talk"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_507"/>
+    </completion>
+    <mission-step id="2" quest-decision="qd_506_3" zone-1="zone_namudungchi">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_seonggundang_0005" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object="zone:zone_namudungchi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_506_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_takki_party_2">
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

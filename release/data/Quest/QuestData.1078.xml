@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1078" broadcast-category="field" category="normal" district-1="suwal" id="1078" max-repeat="1" save-type="all">
+    <acquisition level="42" preceding-quest-1="q_epic_928" preceding-quest-check="and" preceding-quest-mission-step-1="4">
+      <case acquire-quest="y" object="npc:ch_heungbu_0003" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="4">
+        <case object="npc:ME_HyeolPung_0008" object2="npc:ME_HyeolPung_0008" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1078_final_set1">
+        <case object="npc:ch_heungbu_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ce_pigbaby_0007" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ce_pigbaby_0006" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ce_pigbaby_0005" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

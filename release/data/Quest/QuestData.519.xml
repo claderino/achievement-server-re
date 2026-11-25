@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_519" broadcast-category="field" category="epic" completed-list="y" district-1="deasamak" id="519" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_tomun_011" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_jinsoa_0003" party-broadcast="n" progress-mission="y" type="talk" visible-object="y"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="zone:zone_chungsungburak_2" party-broadcast="n" progress-mission="y" quest-decision="qd_519_2" type="enter-zone"/>
+        <case object="npc:ch_jinsoa_0003" party-broadcast="n" progress-mission="n" type="approach" visible-object="y"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case convoy="epic_519_con" object="npc:ch_soyeonhwa_0004" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_ChungSungBuRak_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_519_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_519_4" rollback="leave-zone" zone-1="zone_ChungSungBuRak_2">
+      <mission id="5" required-register-value="1">
+        <case convoy="epic_519_con" object="zone:zone_ChungSungBuRak_2" party-broadcast="n" progress-mission="y" type="convoy-arrived"/>
+        <case object="zoneenv:e_FootSwitch_519_Play" object2="zoneenv2:e_FootSwitch_519_Play" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_519_3" type="env-entered"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_519_5" rollback-step-id="4" zone-1="zone_ChungSungBuRak_2">
+        <case convoy="epic_519_con" object="zone:zone_ChungSungBuRak_2" party-broadcast="n" progress-mission="reaction-only" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:ch_baekunsunsa_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_519_6" type="talk"/>
+        <case object="zone:zone_ChungSungBuRak_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_519_7" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object="npc:ch_soyeonhwa_0004" party-broadcast="n" progress-mission="y" quest-decision="qd_519_8" type="talk"/>
+        <case object="zone:zone_ChungSungBuRak_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_519_9" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1" reward-1="519_final_set1">
+        <case object="npc:ch_jinsoa_0004" party-broadcast="n" progress-mission="y" type="talk" visible-object="y"/>
+        <case object="zone:zone_mjnaru_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_519_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_ChungSungBuRak_1">
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <complete zone-index="2"/>
+      <destination mission-step-id="8" zone-index="2"/>
+    </transit>
+    <transit id="2" zone="zone_MJNaru_1">
+      <destination mission-step-id="8" zone-index="1"/>
+      <complete zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_520"/>
+    </completion>
+  </quest>
+</table>

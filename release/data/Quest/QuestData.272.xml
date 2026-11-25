@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_272" broadcast-category="field" category="epic" completed-list="n" id="272" max-repeat="1" retired="y" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:Zone_TaePungJeon_p" party-broadcast="n" progress-mission="y" quest-decision="qd_272_1" type="enter-zone"/>
+        <case object="npc:CE_CT_ThiefCat_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_Guard_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_272_3" zone-1="Zone_TaePungJeon_p">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:CH_CT_DongHun_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zone:Zone_TaePungJeon_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_272_2" type="enter-zone"/>
+        <case object="npc:CE_CT_ThiefCat_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0014" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_DeaHwan_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_KwangRyeol_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_272_5" zone-1="Zone_TaePungJeon_p">
+      <mission id="4" required-register-value="1">
+        <case object2="npc:CH_CT_JiYeon_0003" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zone:Zone_TaePungJeon_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_272_4" type="enter-zone"/>
+        <case object="npc:CE_CT_ThiefCat_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0016" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0014" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_DeaHwan_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_272_9" zone-1="Zone_TaePungJeon_p">
+      <mission id="6" required-register-value="1">
+        <case object2="npc:CH_CT_DeaHwan_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zone:Zone_TaePungJeon_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_272_8" type="enter-zone"/>
+        <case object="npc:CH_CT_PungEmpire_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0012" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0013" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0014" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0016" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_ThiefCat_0011" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case idx="3" object="npc:CH_CT_DoCheonPung_0006" party-broadcast="n" progress-mission="y" quest-decision="qd_272_13" type="npc-bleeding-occured"/>
+        <case object="zone:Zone_TaePungJeon_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_272_12" type="enter-zone"/>
+        <case object="npc:CH_CT_PungEmpire_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0012" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0013" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0014" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0016" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_ThiefCat_0011" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_272_7" zone-1="Zone_TaePungJeon_p">
+      <mission id="5" required-register-value="1">
+        <case object2="npc:CH_CT_KwangRyeol_0003" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zone:Zone_TaePungJeon_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_272_6" type="enter-zone"/>
+        <case object="npc:CH_CT_PungEmpire_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0012" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0014" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0016" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_ThiefCat_0011" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_272_11" zone-1="Zone_TaePungJeon_p">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_CT_DoCheonPung_0006" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_TaePungJeon_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_272_10" type="enter-zone"/>
+        <case object="npc:CH_CT_PungEmpire_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0012" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0013" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0014" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0016" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_ThiefCat_0011" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_272_14" zone-1="Zone_TaePungJeon_p">
+      <mission id="9" required-register-value="1">
+        <case object="npc:CH_CT_PungEmpire_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_PungEmpire_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0012" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0013" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0014" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0016" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_ThiefCat_0011" party-broadcast="n" type="approach"/>
+        <case object="zone:Zone_TaePungJeon_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_272_16" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case object2="npc:CE_CT_Dummy_0014" party-broadcast="n" progress-mission="y" type="pc-social"/>
+        <case object="npc:CH_CT_PungEmpire_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0012" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0013" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0014" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0016" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_ThiefCat_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0086" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case object="npc:CH_CT_PungEmpire_0086" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_PungEmpire_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0012" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0013" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0014" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0016" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_ThiefCat_0011" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1" reward-1="272_final_set1">
+        <case object="npc:CH_CT_PungEmpire_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_PungEmpire_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0012" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0013" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0014" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0016" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_ThiefCat_0011" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="Zone_TaePungJeon">
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_273"/>
+    </completion>
+    <mission-step id="2" quest-decision="qd_272_15" zone-1="Zone_TaePungJeon_p">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_CT_PungEmpire_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_TaePungJeon_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_272_1" type="enter-zone"/>
+        <case object="npc:CE_CT_ThiefCat_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0016" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0014" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_DeaHwan_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_KwangRyeol_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JiYeon_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_DongHun_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

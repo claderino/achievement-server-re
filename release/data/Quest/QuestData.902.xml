@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_902" category="epic" completed-list="y" district-1="suwal" id="902" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1" quest-decision="qd_901_26" zone-1="zone_youngrinbong_5">
+      <mission id="1" required-register-value="3">
+        <case object="zone:zone_youngrinchn__night" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <case object="npc:MH_YeongLin_0001" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:MH_YeongLin_0002" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:MH_YeongLin_0003" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_901_26" zone-1="zone_youngrinbong_5">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_YeongLin_0074" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_youngrinbong_5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_901_25" type="enter-zone"/>
+        <case object="npc:mh_yeonglin_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_yeonglin_0037" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_yeonglin_0039" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_yeonglin_0021" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" rollback="leave-zone">
+      <mission id="3" required-register-value="8">
+        <case object2="npc:MH_JeGukGun_0312" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_jegukgun_0313" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_jegukgun_0314" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_jegukgun_0315" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:ch_yeonglin_0021" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_yeonglin_0023" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_yeonglin_0037" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_yeonglin_0038" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_yeonglin_0039" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_yeonglin_0022" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_902_12" rollback-step-id="2" zone-1="zone_youngrinbong_5"/>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_901_27" zone-1="zone_youngrinbong_5">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_YeongLin_0074" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_youngrinbong_5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_901_25" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" rollback="leave-zone">
+      <mission id="5" required-register-value="1">
+        <case object2="zoneenv2:e_chest_yeongrinalter_03" progress-mission="y" type="manipulate"/>
+        <case object="npc:ch_yeonglin_0021" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_yeonglin_0023" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_yeonglin_0037" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_yeonglin_0038" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_yeonglin_0039" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_yeonglin_0022" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_902_21" rollback-step-id="4" zone-1="zone_youngrinbong_5"/>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:ch_yeonglin_0010" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_yeonglin_0010" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="3">
+        <case object2="zoneenv2:e_chest_healthyflower_05" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_healthyflower_04" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_healthyflower_03" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_healthyflower_02" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_healthyflower_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case idx="1" object="npc:me_golem_0020" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_902_10" type="npc-bleeding-occured">
+          <filter-set>
+            <filter op="eq" subject2="case:npc-bleeding-occured:npc:reg-1" type="number" value="0"/>
+          </filter-set>
+        </case>
+        <case object="npc:me_golem_0020" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_902_3" type="npc-manipulate">
+          <filter-set>
+            <filter spawn="a_4500_10" subject2="case:npc-manipulate:npc" type="npc-spawn"/>
+          </filter-set>
+          <filter-set>
+            <filter spawn="a_4500_12" subject2="case:npc-manipulate:npc" type="npc-spawn"/>
+          </filter-set>
+          <filter-set>
+            <filter spawn="a_4500_14" subject2="case:npc-manipulate:npc" type="npc-spawn"/>
+          </filter-set>
+          <filter-set>
+            <filter spawn="a_4500_16" subject2="case:npc-manipulate:npc" type="npc-spawn"/>
+          </filter-set>
+          <filter-set>
+            <filter spawn="a_4500_17" subject2="case:npc-manipulate:npc" type="npc-spawn"/>
+          </filter-set>
+        </case>
+        <case object="npc:me_golem_0020" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_902_4" type="npc-manipulate">
+          <filter-set>
+            <filter spawn="a_4500_11" subject2="case:npc-manipulate:npc" type="npc-spawn"/>
+          </filter-set>
+          <filter-set>
+            <filter spawn="a_4500_13" subject2="case:npc-manipulate:npc" type="npc-spawn"/>
+          </filter-set>
+          <filter-set>
+            <filter spawn="a_4500_15" subject2="case:npc-manipulate:npc" type="npc-spawn"/>
+          </filter-set>
+          <filter-set>
+            <filter spawn="a_4500_20" subject2="case:npc-manipulate:npc" type="npc-spawn"/>
+          </filter-set>
+          <filter-set>
+            <filter spawn="a_4500_18" subject2="case:npc-manipulate:npc" type="npc-spawn"/>
+          </filter-set>
+        </case>
+        <case object="npc:ch_yeonglin_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case object="npc:ch_yeonglin_0002" progress-mission="y" quest-decision="qd_902_2" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="9" required-register-value="1">
+        <case loot-item="Quest_Scroll_SoowolPyungwon_0029" object2="npc:mh_jegukgun_0249" progress-mission="y" quest-symbol-drop-prob="20" type="loot"/>
+        <case loot-item="Quest_Scroll_SoowolPyungwon_0029" object2="npc:mh_jegukgun_0020" progress-mission="y" quest-symbol-drop-prob="20" type="loot"/>
+        <case loot-item="Quest_Scroll_SoowolPyungwon_0029" object2="npc:mh_jegukgun_0248" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="20" type="loot"/>
+        <case loot-item="Quest_Scroll_SoowolPyungwon_0029" object2="npc:mh_jegukgun_0016" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="20" type="loot"/>
+        <case loot-item="Quest_Scroll_SoowolPyungwon_0029" object2="npc:mh_jegukgun_0017" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="20" type="loot"/>
+        <case loot-item="Quest_Scroll_SoowolPyungwon_0029" object2="npc:mh_jegukgun_0264" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="20" type="loot"/>
+        <case loot-item="Quest_Scroll_SoowolPyungwon_0029" object2="npc:mh_jegukgun_0273" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="20" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case item="Quest_Scroll_SoowolPyungwon_0029" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1" reward-1="902_final_set1">
+        <case grocery="Quest_Scroll_SoowolPyungwon_0029" object="npc:CH_YeongLin_0002" progress-mission="y" quest-decision="qd_902_2" required-item-1="Quest_Scroll_SoowolPyungwon_0029" required-item-depot="bag" required-item-loss="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_903"/>
+    </completion>
+    <transit id="1" zone="zone_youngrinchn">
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_YoungRinBong_6">
+      <destination mission-step-id="1" zone-index="5"/>
+      <destination mission-step-id="2" zone-index="5"/>
+      <destination mission-step-id="3" zone-index="5"/>
+      <destination mission-step-id="4" zone-index="5"/>
+      <destination mission-step-id="5" zone-index="5"/>
+    </transit>
+    <transit id="3" zone="zone_YouTaeWal_0">
+      <destination mission-step-id="8" zone-index="2"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="2"/>
+      <destination mission-step-id="10" zone-index="2"/>
+      <destination mission-step-id="11" zone-index="2"/>
+    </transit>
+  </quest>
+</table>

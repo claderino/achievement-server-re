@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_533" category="epic" completed-list="y" district-1="deasamak" id="533" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_unguksoldier_0015" party-broadcast="n" progress-mission="y" quest-decision="qd_533_2" type="talk"/>
+        <case object="zone:zone_MuChon_Sul_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_533_1" type="enter-zone"/>
+        <case approach-social="q_533_m1_app_1" object="npc:ch_unguksoldier_0016" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="zone:zone_ChangGo_2" party-broadcast="n" progress-mission="y" quest-decision="qd_533_8" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_ildong_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_533_9" type="talk"/>
+        <case object="zone:zone_ChangGo_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_533_8" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object2="zoneenv2:e_footswitch_949" party-broadcast="n" progress-mission="y" quest-decision="qd_533_4" type="env-entered"/>
+        <case object="zone:zone_ChangGo_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_533_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_533_11" zone-1="zone_ChangGo_2">
+      <mission id="5" required-register-value="1">
+        <case object="npc:ch_jinsoa_0009" party-broadcast="n" progress-mission="y" quest-decision="qd_533_5" type="talk"/>
+        <case object="zone:zone_ChangGo_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_533_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_533_10" zone-1="zone_muchon_sul_2">
+      <mission id="6" required-register-value="1" reward-1="533_final_set1">
+        <case object="npc:ch_unguksoldier_0015" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case approach-social="q_533_m6_app_1" object="npc:ch_unguksoldier_0016" party-broadcast="n" type="approach"/>
+        <case object="zone:zone_muchon_sul_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_533_7" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_MuChon_Sul_1">
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_ChangGo_1">
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+    </transit>
+    <transit id="3" zone="zone_MuChon_1">
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_542"/>
+    </completion>
+  </quest>
+</table>

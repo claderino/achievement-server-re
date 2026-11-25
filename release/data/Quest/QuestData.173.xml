@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_173" broadcast-category="always" category="normal" district-1="jeryoungrim" id="173" max-repeat="1" retired="y" save-type="all" tutorial="y">
+    <acquisition level="11" production-exp="0" production-id="production-type-6">
+      <case acquire-quest="y" item="General_Grocery_ProduceRecipe_0033" type="talk-to-item"/>
+      <acquisition-loss item-1="General_Grocery_ProduceRecipe_0033" item-count-1="1"/>
+    </acquisition>
+  </quest>
+</table>

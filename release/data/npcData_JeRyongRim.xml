@@ -1,0 +1,1252 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="AIData" release-side="achievement" type="npc" version="0.232">
+	<record alias="Z_CE_JR_Basic" level="1" mastery-level="0"/>
+	<record alias="Z_CH_JR_Basic" level="1" mastery-level="0"/>
+	<record alias="Z_ME_JR_Basic" level="1" mastery-level="0"/>
+	<record alias="Z_MH_JR_Basic" level="1" mastery-level="0"/>
+	<record alias="Mob_JinM_ChungGak_Plunder_KFF_001" faction="4" level="4" mastery-level="0"/>
+	<record alias="Mob_JinM_ChungGak_Plunder_Swd_001" faction="4" level="4" mastery-level="0"/>
+	<record alias="Mob_Etc_MFlt_Spctr_Pdungn_Lantern_Lizard_001" level="4" mastery-level="0"/>
+	<record alias="Mob_4LegR_MLnd_Spctr_GrassBeast_Green_001" level="5" mastery-level="0"/>
+	<record alias="Mob_JinM_PDungn_ChungGak_Plunder_KFF_001" level="4" mastery-level="0"/>
+	<record alias="Mob_Etc_MFlt_Spctr_Lantern_Lizard_001" level="5" mastery-level="0"/>
+	<record alias="Mob_Hnm_MLnd_Spctr_GangSi_Baby_001" level="5" mastery-level="0"/>
+	<record alias="Mob_Hnm_MLnd_Spctr_PDungn_GangSi_Baby_001" level="8" mastery-level="0"/>
+	<record alias="Mob_JinM_ChungGak_Plunder_CrsBow_001" level="9" mastery-level="0"/>
+	<record alias="Mob_Hmn_MLnd_Soul_PDungn_Zombie_001" level="8" mastery-level="0"/>
+	<record alias="Mob_Hmn_MLnd_Soul_Zombie_001" level="6" mastery-level="0"/>
+	<record alias="Mob_JinM_ChungGak_Plunder_Sht_001" level="9" mastery-level="0"/>
+	<record alias="Mob_2Leg_MLnd_Spctr_Mushroom_Walker_001" level="11" mastery-level="0"/>
+	<record alias="Mob_JinM_Bandit_Member_Clb_002" level="11" mastery-level="0"/>
+	<record alias="Mob_JinM_Practitioner_Crazy_KFF_001" level="13" mastery-level="0"/>
+	<record alias="Mob_JinM_Bandit_Member_Fst_002" level="11" mastery-level="0"/>
+	<record alias="Mob_4LegR_MLnd_Spctr_Weird_GrassBeast_001" level="12" mastery-level="0"/>
+	<record alias="Mob_JinM_Practitioner_Crazy_Des_001" level="13" mastery-level="0"/>
+	<record alias="Mob_JimM_Utnsl_Doll_Swd_001" level="15" mastery-level="0"/>
+	<record alias="Mob_GonM_Obj_Doll_KFF_001" level="15" mastery-level="0"/>
+	<record alias="Mob_4LegR_MLnd_Beast_PungJer_001" level="13" mastery-level="0"/>
+	<record alias="Mob_Hmn_MFlt_Soul_Moran_001" level="13" mastery-level="0"/>
+	<record alias="Mob_4LegR_MLnd_Spctr_GrassBeast_Green_003" level="17" mastery-level="0"/>
+	<record alias="Mob_JinM_Bandit_Member_Sht_001" level="16" mastery-level="0"/>
+	<record alias="Mob_Etc_MLnd_Beast_Crab_Hermit_002" level="18" mastery-level="0"/>
+	<record alias="Mob_Etc_MLnd_Spctr_GeneralWorld_001" level="16" mastery-level="0"/>
+	<record alias="Mob_Hmn_MLnd_BMan_HangARi_001" level="18" mastery-level="0"/>
+	<record alias="Mob_2Leg_MLnd_Spctr_Mushroom_Walker_002" level="18" mastery-level="0"/>
+	<record alias="Mob_JinM_Bandit_Member_Axe_001" level="17" mastery-level="0"/>
+	<record alias="Mob_Hmn_MLnd_BMan_HangARi_002" level="18" mastery-level="0"/>
+	<record alias="Mob_JinM_ChungGak_Plunder_CrsBow_002" faction="4" level="19" mastery-level="0"/>
+	<record alias="Mob_Etc_Mset_Spctr_Mushroom_Snake_001" level="18" mastery-level="0"/>
+	<record alias="Mob_Hmn_MLnd_BMan_HangARi_003" level="18" mastery-level="0"/>
+	<record alias="Mob_JinM_ChungGak_Plunder_CrsBow_003" faction="4" level="19" mastery-level="0"/>
+	<record alias="Mob_JinM_ChungGak_Plunder_Sht_002" faction="4" level="22" mastery-level="0"/>
+	<record alias="Mob_JinM_ChungGak_Plunder_Sht_003" faction="4" level="22" mastery-level="0"/>
+	<record alias="Mob_Hmn_2LegR_MLnd_Specter_DeadSwordMan_001" level="20" mastery-level="0"/>
+	<record alias="Mob_GonM_ChungGak_EunGwangSam_001" level="20" mastery-level="0"/>
+	<record alias="Mob_JinM_ChungGak_EunGwangIl_001" faction="4" level="20" mastery-level="0"/>
+	<record alias="Mob_JinM_Bandit_Member_Fst_Q_001" level="8" mastery-level="0"/>
+	<record alias="Mob_JimM_Utnsl_Shm_MaJoMan_Q_001" level="8" mastery-level="0"/>
+	<record alias="Mob_Hmn_MLnd_Soul_PDungn_Zombie_Q_001" level="6" mastery-level="0"/>
+	<record alias="Mob_Hmn_2LegR_MLnd_Spctr_PDungn_DeadSwordMan_Q_002" level="13" mastery-level="0"/>
+	<record alias="Mob_JinM_Practitioner_Crazy_Foc_001" level="13" mastery-level="0"/>
+	<record alias="Mob_4LegR_MLnd_Spctr_GrassBeast_Green_Q_001" level="14" mastery-level="0"/>
+	<record alias="Mob_JinM_Bandit_Member_Sht_Q_001" level="17" mastery-level="0"/>
+	<record alias="Mob_JinM_Practitioner_Crazy_Swd_Q_001" faction="4" level="19" mastery-level="0"/>
+	<record alias="Mob_Hmn_2LegR_MLnd_Spctr_DeadSwordMan_Q_001" faction="4" level="19" mastery-level="0"/>
+	<record alias="Mob_Hmn_2LegR_MLnd_Spctr_DeadSwordMan_Q_003" level="20" mastery-level="0"/>
+	<record alias="Mob_4LegR_MLnd_Beast_Pig_Baby_001" level="1" mastery-level="0"/>
+	<record alias="Mob_JinM_ChungGak_Plunder_KFF_Q_002" faction="4" level="5" mastery-level="0"/>
+	<record alias="ME_Bandit_001" level="8" mastery-level="0"/>
+	<record alias="MH_Bandit_005" level="6" mastery-level="0"/>
+	<record alias="MH_Bandit_006" level="6" mastery-level="0"/>
+	<record alias="MH_Bandit_007" level="6" mastery-level="0"/>
+	<record alias="MH_OccultDoll_001" level="15" mastery-level="0"/>
+	<record alias="MH_OccultDoll_002" level="15" mastery-level="0"/>
+	<record alias="ME_Moran_003" level="15" mastery-level="0"/>
+	<record alias="MH_ChungGak_011" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_012" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_Practitioner_002" level="14" mastery-level="0"/>
+	<record alias="ME_BlueCrab_001" level="1" mastery-level="0"/>
+	<record alias="ME_Mushroom_002" level="14" mastery-level="0"/>
+	<record alias="ME_SoraCrab_004" level="4" mastery-level="0"/>
+	<record alias="ME_PigBig_002" level="9" mastery-level="0"/>
+	<record alias="ME_BelliedFrog_002" level="14" mastery-level="0"/>
+	<record alias="ME_KingFrog_003" level="14" mastery-level="0"/>
+	<record alias="ME_PungMid_001" level="6" mastery-level="0"/>
+	<record alias="ME_PotAxPartyLeader_001" boss-npc="ME_PotAxPartyLeader_001_BossNpc" level="18" mastery-level="0"/>
+	<record alias="ME_RockMonster_001" level="20" mastery-level="0"/>
+	<record alias="MH_ChungGak_018" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_KangSiTall_001" boss-npc="MH_KangSiTall_001_BossNpc" level="6" mastery-level="0"/>
+	<record alias="MH_ChungGak_020" faction="4" level="5" mastery-level="0"/>
+	<record alias="MH_ChungGak_023" faction="4" level="5" mastery-level="0"/>
+	<record alias="MH_Bandit_010" level="6" mastery-level="0"/>
+	<record alias="MH_Bandit_013" level="6" mastery-level="0"/>
+	<record alias="ME_Pest_005" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_037" faction="4" level="22" mastery-level="0"/>
+	<record alias="MH_ChungGak_039" faction="4" level="22" mastery-level="0"/>
+	<record alias="ME_PotAxPartyB_001" level="18" mastery-level="0"/>
+	<record alias="ME_PotAxPartyA_002" level="17" mastery-level="0"/>
+	<record alias="MH_ChungGak_042" level="8" mastery-level="0"/>
+	<record alias="MH_ChungGak_046" faction="4" level="20" mastery-level="0"/>
+	<record alias="MH_ChungGak_048" faction="4" level="20" mastery-level="0"/>
+	<record alias="MH_ChungGak_049" faction="4" level="20" mastery-level="0"/>
+	<record alias="MH_ChungGak_050" faction="4" level="20" mastery-level="0"/>
+	<record alias="ME_PotAxPartyB_002" level="18" mastery-level="0"/>
+	<record alias="ME_PotAxPartyA_003" level="18" mastery-level="0"/>
+	<record alias="ME_PotAxPartyA_004" level="18" mastery-level="0"/>
+	<record alias="MH_MokuJin_0001" level="1" mastery-level="0"/>
+	<record alias="MH_RedMoKuJin_0001" level="1" mastery-level="0"/>
+	<record alias="MH_BlueMokuJin_0001" level="1" mastery-level="0"/>
+	<record alias="ME_HeukUnGoi_0001" level="3" mastery-level="0"/>
+	<record alias="MH_MuSung_0001" level="35" mastery-level="0"/>
+	<record alias="MH_HeukUnGoe_0001" level="3" mastery-level="0"/>
+	<record alias="MH_MokuJin_0002" level="1" mastery-level="0"/>
+	<record alias="MH_MokuJin_0004" level="1" mastery-level="0"/>
+	<record alias="MH_MokuJin_0005" level="1" mastery-level="0"/>
+	<record alias="MH_MokuJin_0006" level="1" mastery-level="0"/>
+	<record alias="MH_MokuJin_0007" level="1" mastery-level="0"/>
+	<record alias="ME_Pest_0007" level="6" mastery-level="0"/>
+	<record alias="MH_ChungGak_0001" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0002" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0003" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0004" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0005" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0006" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0007" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0008" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0009" level="6" mastery-level="0"/>
+	<record alias="ME_Deer_0001" level="14" mastery-level="0"/>
+	<record alias="ME_Noctiluca_0002" level="17" mastery-level="0"/>
+	<record alias="ME_Dog_0001" level="9" mastery-level="0"/>
+	<record alias="MH_BumBak_0001" level="18" mastery-level="0"/>
+	<record alias="MH_Ghost_0002" level="12" mastery-level="0"/>
+	<record alias="ME_GrassBeast_0002" level="5" mastery-level="0"/>
+	<record alias="MH_ChungGak_0011" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0012" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0013" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0014" level="1" mastery-level="0"/>
+	<record alias="MH_ZombieA_0003" level="8" mastery-level="0"/>
+	<record alias="MH_NokLimDo_0001" level="17" mastery-level="0"/>
+	<record alias="ME_ZombieA_0004" level="8" mastery-level="0"/>
+	<record alias="MH_ChungGak_0017" level="9" mastery-level="0"/>
+	<record alias="ME_PestSmall_0001" level="12" mastery-level="0"/>
+	<record alias="ME_PestSmall_0002" level="14" mastery-level="0"/>
+	<record alias="ME_PestSmall_0003" level="14" mastery-level="0"/>
+	<record alias="ME_Pest_0010" level="14" mastery-level="0"/>
+	<record alias="ME_BelliedFrog_0002" level="14" mastery-level="0"/>
+	<record alias="ME_BelliedFireFrog_0001" level="14" mastery-level="0"/>
+	<record alias="ME_Scorpion_0003" level="14" mastery-level="0"/>
+	<record alias="ME_BelliedFrog_0003" level="1" mastery-level="0"/>
+	<record alias="ME_KingFrog_0001" level="15" mastery-level="0"/>
+	<record alias="ME_PungJer_0001" level="15" mastery-level="0"/>
+	<record alias="ME_KangSi_0001" level="16" mastery-level="0"/>
+	<record alias="ME_KangSi_0002" level="16" mastery-level="0"/>
+	<record alias="ME_KangSi_0004" level="16" mastery-level="0"/>
+	<record alias="ME_ZombieA_0017" level="16" mastery-level="0"/>
+	<record alias="ME_ZombieA_0019" level="16" mastery-level="0"/>
+	<record alias="ME_KangSiTall_0001" level="16" mastery-level="0"/>
+	<record alias="ME_KangSiTall_0002" level="16" mastery-level="0"/>
+	<record alias="ME_KangSiTall_0004" level="16" mastery-level="0"/>
+	<record alias="MH_EunGwangIl_0001" faction="4" level="23" mastery-level="0"/>
+	<record alias="MH_Shaman_0001" level="16" mastery-level="0"/>
+	<record alias="MH_Shaman_0002" level="16" mastery-level="0"/>
+	<record alias="MH_YuRan_0002" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0026" faction="4" level="20" mastery-level="0"/>
+	<record alias="MH_CheongRyeongCtzn_0001" level="20" mastery-level="0"/>
+	<record alias="MH_Bandit_0003" level="10" mastery-level="0"/>
+	<record alias="MH_Bandit_0004" level="10" mastery-level="0"/>
+	<record alias="MH_Bandit_0005" level="16" mastery-level="0"/>
+	<record alias="MH_Bandit_0006" level="16" mastery-level="0"/>
+	<record alias="MH_Bandit_0007" level="16" mastery-level="0"/>
+	<record alias="MH_JaKyoungDan_0008" level="16" mastery-level="0"/>
+	<record alias="MH_JaKyoungDan_0009" level="16" mastery-level="0"/>
+	<record alias="ME_HeukRyongChae_0001" level="17" mastery-level="0"/>
+	<record alias="ME_HeukRyongChae_0002" level="17" mastery-level="0"/>
+	<record alias="ME_Scorpion_0004" level="14" mastery-level="0"/>
+	<record alias="ME_Transparent_0001" level="20" mastery-level="0"/>
+	<record alias="MH_Shaman_0003" level="16" mastery-level="0"/>
+	<record alias="MH_Shaman_0004" level="16" mastery-level="0"/>
+	<record alias="ME_PestSmall_0005" level="14" mastery-level="0"/>
+	<record alias="ME_PigBaby_0003" level="1" mastery-level="0"/>
+	<record alias="ME_DeadSwordMan_0003" level="20" mastery-level="0"/>
+	<record alias="ME_Wolf_0004" level="20" mastery-level="0"/>
+	<record alias="ME_Wolf_0005" level="20" mastery-level="0"/>
+	<record alias="ME_PestSmall_0006" level="14" mastery-level="0"/>
+	<record alias="ME_JunoEgg_0003" level="14" mastery-level="0"/>
+	<record alias="MH_ChungGak_0041" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_0042" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_0043" level="9" mastery-level="0"/>
+	<record alias="MH_Practitioner_0001" faction="4" level="20" mastery-level="0"/>
+	<record alias="MH_Bandit_0010" level="16" mastery-level="0"/>
+	<record alias="MH_ChungGak_0044" level="16" mastery-level="0"/>
+	<record alias="MH_ChungGak_0046" level="16" mastery-level="0"/>
+	<record alias="MH_ChungGak_0048" level="16" mastery-level="0"/>
+	<record alias="MH_ZombieA_0004" level="8" mastery-level="0"/>
+	<record alias="ME_Dummy_0014" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_0050" faction="4" level="20" mastery-level="0"/>
+	<record alias="ME_Wolf_0015" level="5" mastery-level="0"/>
+	<record alias="MH_RedMoKuJin_0002" level="1" mastery-level="0"/>
+	<record alias="MH_RedMoKuJin_0003" level="1" mastery-level="0"/>
+	<record alias="ME_HeukUnGoi_0003" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0051" level="16" mastery-level="0"/>
+	<record alias="MH_ChungGak_0052" level="16" mastery-level="0"/>
+	<record alias="MH_ChungGak_0053" level="16" mastery-level="0"/>
+	<record alias="MH_ChungGak_0054" level="16" mastery-level="0"/>
+	<record alias="MH_ChungGak_0059" level="16" mastery-level="0"/>
+	<record alias="MH_ChungGak_0060" level="16" mastery-level="0"/>
+	<record alias="MH_ChungGak_0063" level="16" mastery-level="0"/>
+	<record alias="ME_ZombieA_0037" level="16" mastery-level="0"/>
+	<record alias="ME_KangSiTall_0006" level="16" mastery-level="0"/>
+	<record alias="ME_Pest_0015" level="16" mastery-level="0"/>
+	<record alias="MH_ChungGak_0064" level="17" mastery-level="0"/>
+	<record alias="MH_ChungGak_0068" level="4" mastery-level="0"/>
+	<record alias="MH_ChungGak_0069" level="4" mastery-level="0"/>
+	<record alias="MH_ChungGak_0070" level="4" mastery-level="0"/>
+	<record alias="MH_ChungGak_0072" level="16" mastery-level="0"/>
+	<record alias="MH_ChungGak_0075" level="16" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0003" level="6" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0004" level="6" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0005" level="6" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0006" level="6" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0007" level="6" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0008" level="6" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0009" level="6" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0010" level="8" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0011" level="8" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0012" level="8" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0013" level="8" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0016" level="8" mastery-level="0"/>
+	<record alias="MH_ChungGak_0077" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0078" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0079" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0080" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0081" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0082" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0083" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0084" faction="4" level="4" mastery-level="0"/>
+	<record alias="MH_ChungGak_0085" faction="4" level="4" mastery-level="0"/>
+	<record alias="MH_ChungGak_0086" faction="4" level="4" mastery-level="0"/>
+	<record alias="MH_ChungGak_0087" faction="4" level="4" mastery-level="0"/>
+	<record alias="MH_ChungGak_0088" faction="4" level="4" mastery-level="0"/>
+	<record alias="MH_ChungGak_0089" faction="4" level="4" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0017" level="7" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0018" level="7" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0019" level="7" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0020" level="7" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0021" level="16" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0022" level="16" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0023" level="16" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0024" level="16" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0025" level="17" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0026" level="17" mastery-level="0"/>
+	<record alias="MH_ChungGak_0090" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0091" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0092" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0093" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0094" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0095" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0096" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0097" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0098" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0099" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0027" level="11" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0028" level="11" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0029" level="11" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0030" level="11" mastery-level="0"/>
+	<record alias="MH_Madman_0002" level="12" mastery-level="0"/>
+	<record alias="MH_Madman_0003" level="12" mastery-level="0"/>
+	<record alias="MH_Madman_0004" level="12" mastery-level="0"/>
+	<record alias="MH_Madman_0005" level="12" mastery-level="0"/>
+	<record alias="ME_Fishman_0001" level="18" mastery-level="0"/>
+	<record alias="ME_Fishman_0002" level="18" mastery-level="0"/>
+	<record alias="ME_Fishman_0003" level="18" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0031" level="10" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0032" level="10" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0033" level="10" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0034" level="10" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0035" level="10" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0036" level="10" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0037" level="10" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0038" level="10" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0039" level="10" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0040" level="10" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0041" level="10" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0042" level="10" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0043" level="13" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0044" level="13" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0045" level="13" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0046" level="13" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0047" level="13" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0048" level="13" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0049" level="13" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0050" level="13" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0051" level="13" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0052" level="13" mastery-level="0"/>
+	<record alias="ME_SaMyoJeong_0011" level="12" mastery-level="0"/>
+	<record alias="ME_TreeGoblin_0014" level="12" mastery-level="0"/>
+	<record alias="ME_Moran_0001" level="12" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0055" level="17" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0056" level="17" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0057" level="17" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0058" level="17" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0059" level="17" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0063" level="17" mastery-level="0"/>
+	<record alias="MH_Bandit_0020" level="17" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0064" level="7" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0065" level="7" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0066" level="7" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0067" level="7" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0068" level="7" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0069" level="7" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0070" level="7" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0071" level="7" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0072" level="7" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0073" level="7" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0074" level="7" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0075" level="7" mastery-level="0"/>
+	<record alias="ME_GrassBeast_0010" level="7" mastery-level="0"/>
+	<record alias="ME_GrassBeast_0011" level="7" mastery-level="0"/>
+	<record alias="ME_SaMyoJeong_0014" level="7" mastery-level="0"/>
+	<record alias="ME_SaMyoJeong_0015" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0001" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0002" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0003" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0004" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0005" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0006" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0007" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0008" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0009" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0010" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0011" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0012" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0013" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0014" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0015" level="15" mastery-level="0"/>
+	<record alias="MH_Trainee_0016" level="15" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0076" level="11" mastery-level="0"/>
+	<record alias="ME_Noctiluca_0010" level="12" mastery-level="0"/>
+	<record alias="MH_ChungGak_0100" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0101" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0102" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0103" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0104" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0105" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_Militaire_0001" level="6" mastery-level="0"/>
+	<record alias="MH_Militaire_0002" level="6" mastery-level="0"/>
+	<record alias="MH_Madman_0006" level="12" mastery-level="0"/>
+	<record alias="MH_Madman_0007" level="12" mastery-level="0"/>
+	<record alias="MH_Madman_0008" level="12" mastery-level="0"/>
+	<record alias="ME_BelliedFrog_0015" level="10" mastery-level="0"/>
+	<record alias="ME_Ghost_0007" level="4" mastery-level="0"/>
+	<record alias="ME_Ghost_0008" level="4" mastery-level="0"/>
+	<record alias="MH_KangSi_0008" level="6" mastery-level="0"/>
+	<record alias="MH_KangSiTall_0008" level="6" mastery-level="0"/>
+	<record alias="MH_HwaJung_0001" level="8" mastery-level="0"/>
+	<record alias="MH_MokuJin_0009" level="10" mastery-level="0"/>
+	<record alias="MH_HwaJung_0002" level="14" mastery-level="0"/>
+	<record alias="MH_HeukRyongChae_0003" level="14" mastery-level="0"/>
+	<record alias="MH_HeukRyongChae_0004" level="14" mastery-level="0"/>
+	<record alias="MH_HeukRyongChae_0005" level="14" mastery-level="0"/>
+	<record alias="MH_Ghost_0010" level="4" mastery-level="0"/>
+	<record alias="MH_Ghost_0011" level="4" mastery-level="0"/>
+	<record alias="MH_Ghost_0012" level="4" mastery-level="0"/>
+	<record alias="MH_HeukRyongChae_0006" level="8" mastery-level="0"/>
+	<record alias="MH_HeukRyongChae_0007" level="6" mastery-level="0"/>
+	<record alias="MH_MokuJin_0012" level="10" mastery-level="0"/>
+	<record alias="MH_MokuJin_0013" level="10" mastery-level="0"/>
+	<record alias="MH_MokuJin_0014" level="10" mastery-level="0"/>
+	<record alias="MH_Master_0001" level="12" mastery-level="0"/>
+	<record alias="ME_ZombieA_0039" level="6" mastery-level="0"/>
+	<record alias="ME_ZombieA_0040" level="6" mastery-level="0"/>
+	<record alias="ME_KangSiTallScaleDown1_0001" level="6" mastery-level="0"/>
+	<record alias="ME_KangSiTallScaleDown1_0002" level="6" mastery-level="0"/>
+	<record alias="ME_BelliedFireFrog_0003" level="8" mastery-level="0"/>
+	<record alias="ME_BelliedFireFrog_0004" level="8" mastery-level="0"/>
+	<record alias="ME_BelliedFireFrog_0005" level="8" mastery-level="0"/>
+	<record alias="ME_KingFrog_0005" level="8" mastery-level="0"/>
+	<record alias="MH_MokuJin_0016" level="10" mastery-level="0"/>
+	<record alias="MH_MokuJin_0017" level="10" mastery-level="0"/>
+	<record alias="MH_MokuJin_0018" level="10" mastery-level="0"/>
+	<record alias="MH_MokuJin_0019" level="10" mastery-level="0"/>
+	<record alias="MH_MokuJin_0020" level="10" mastery-level="0"/>
+	<record alias="MH_MokuJin_0021" level="10" mastery-level="0"/>
+	<record alias="MH_MokuJin_0022" level="10" mastery-level="0"/>
+	<record alias="MH_MokuJin_0023" level="10" mastery-level="0"/>
+	<record alias="MH_MokuJin_0024" level="10" mastery-level="0"/>
+	<record alias="MH_MokuJin_0025" level="10" mastery-level="0"/>
+	<record alias="MH_MokuJin_0026" level="10" mastery-level="0"/>
+	<record alias="MH_Practitioner_0009" level="12" mastery-level="0"/>
+	<record alias="MH_MokuJin_0028" level="6" mastery-level="0"/>
+	<record alias="MH_MokuJin_0029" level="6" mastery-level="0"/>
+	<record alias="MH_MokuJin_0030" level="8" mastery-level="0"/>
+	<record alias="ME_Moran_0002" level="10" mastery-level="0"/>
+	<record alias="ME_Moran_0003" level="12" mastery-level="0"/>
+	<record alias="ME_ZombieA_0041" level="16" mastery-level="0"/>
+	<record alias="MH_HeukRyongChae_0008" level="17" mastery-level="0"/>
+	<record alias="ME_SkullCaptain_0006" level="20" mastery-level="0"/>
+	<record alias="ME_SkullSorcery_0011" level="20" mastery-level="0"/>
+	<record alias="ME_SkullFighter_0012" level="20" mastery-level="0"/>
+	<record alias="ME_SkullSorcery_0012" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0027" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0028" level="20" mastery-level="0"/>
+	<record alias="ME_Nucleus_0001" boss-npc="ME_Nucleus_0001_BossNPC" level="27" mastery-level="0"/>
+	<record alias="ME_GolemLeader_0004" level="27" mastery-level="0"/>
+	<record alias="ME_GolemLeader_0005" level="27" mastery-level="0"/>
+	<record alias="ME_GolemLeader_0006" level="27" mastery-level="0"/>
+	<record alias="ME_GolemLeader_0007" level="27" mastery-level="0"/>
+	<record alias="ME_Golem_0004" level="26" mastery-level="0"/>
+	<record alias="ME_GolemScaleDown1_0001" level="25" mastery-level="0"/>
+	<record alias="ME_GolemScaleDown1_0002" level="25" mastery-level="0"/>
+	<record alias="ME_GolemScaleDown1_0003" level="25" mastery-level="0"/>
+	<record alias="ME_GolemScaleDown1_0004" level="25" mastery-level="0"/>
+	<record alias="ME_GolemScaleDown1_0005" level="27" mastery-level="0"/>
+	<record alias="ME_Dummy_0029" level="19" mastery-level="0"/>
+	<record alias="MH_BlueMokuJin_0004" level="1" mastery-level="0"/>
+	<record alias="MH_ChungGak_0111" faction="4" level="19" mastery-level="0"/>
+	<record alias="MH_ChungGak_0112" faction="4" level="19" mastery-level="0"/>
+	<record alias="ME_Dummy_0032" level="10" mastery-level="0"/>
+	<record alias="ME_Guard_0007" level="12" mastery-level="0"/>
+	<record alias="ME_SkullFighter_0013" level="20" mastery-level="0"/>
+	<record alias="ME_ZombieA_0044" level="17" mastery-level="0"/>
+	<record alias="ME_SkullFighter_0014" level="20" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0080" level="6" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0081" level="6" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0082" level="17" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0083" level="17" mastery-level="0"/>
+	<record alias="MH_ChungGak_0141" level="16" mastery-level="0"/>
+	<record alias="MH_ChungGak_0142" level="16" mastery-level="0"/>
+	<record alias="MH_ChungGak_0143" level="16" mastery-level="0"/>
+	<record alias="ME_Dummy_0043" level="10" mastery-level="0"/>
+	<record alias="MH_Bandit_0021" level="17" mastery-level="0"/>
+	<record alias="MH_Bandit_0022" level="17" mastery-level="0"/>
+	<record alias="MH_Bandit_0023" level="17" mastery-level="0"/>
+	<record alias="MH_Bandit_0024" level="17" mastery-level="0"/>
+	<record alias="MH_Bandit_0025" level="17" mastery-level="0"/>
+	<record alias="MH_Bandit_0026" level="17" mastery-level="0"/>
+	<record alias="MH_Bandit_0027" level="17" mastery-level="0"/>
+	<record alias="MH_Bandit_0028" level="17" mastery-level="0"/>
+	<record alias="MH_HeukRyongChae_0009" level="14" mastery-level="0"/>
+	<record alias="MH_HeukRyongChae_0010" level="14" mastery-level="0"/>
+	<record alias="MH_HeukRyongChae_0011" level="14" mastery-level="0"/>
+	<record alias="MH_HeukRyongChae_0012" level="14" mastery-level="0"/>
+	<record alias="MH_ChungGak_0178" faction="4" level="20" mastery-level="0"/>
+	<record alias="MH_ChungGak_0179" faction="4" level="20" mastery-level="0"/>
+	<record alias="MH_HwaJung_0004" level="6" mastery-level="0"/>
+	<record alias="MH_HwaJung_0005" level="8" mastery-level="0"/>
+	<record alias="MH_HwaJung_0006" level="10" mastery-level="0"/>
+	<record alias="MH_HwaJung_0007" level="10" mastery-level="0"/>
+	<record alias="MH_HwaJung_0008" level="12" mastery-level="0"/>
+	<record alias="MH_HwaJung_0009" level="14" mastery-level="0"/>
+	<record alias="ME_BelliedFrog_0023" level="10" mastery-level="0"/>
+	<record alias="ME_Dummy_0048" level="10" mastery-level="0"/>
+	<record alias="ME_Dummy_0049" level="10" mastery-level="0"/>
+	<record alias="MH_MokuJin_0032" level="14" mastery-level="0"/>
+	<record alias="MH_Ghost_0014" level="4" mastery-level="0"/>
+	<record alias="MH_Ghost_0015" level="4" mastery-level="0"/>
+	<record alias="ME_Dummy_0051" level="10" mastery-level="0"/>
+	<record alias="ME_PestSmall_0009" level="10" mastery-level="0"/>
+	<record alias="ME_Pest_0018" level="10" mastery-level="0"/>
+	<record alias="ME_Dummy_0055" level="10" mastery-level="0"/>
+	<record alias="ME_Dummy_0056" level="10" mastery-level="0"/>
+	<record alias="MH_HeukRyongChae_0013" level="8" mastery-level="0"/>
+	<record alias="MH_HeukRyongChae_0014" level="8" mastery-level="0"/>
+	<record alias="MH_Ghost_0016" level="4" mastery-level="0"/>
+	<record alias="MH_Ghost_0017" level="4" mastery-level="0"/>
+	<record alias="MH_Ghost_0018" level="4" mastery-level="0"/>
+	<record alias="ME_Dummy_0057" level="10" mastery-level="0"/>
+	<record alias="MH_Madman_0009" level="12" mastery-level="0"/>
+	<record alias="MH_Madman_0010" level="12" mastery-level="0"/>
+	<record alias="MH_Madman_0011" level="12" mastery-level="0"/>
+	<record alias="MH_Bandit_0029" level="17" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0084" level="17" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0085" level="17" mastery-level="0"/>
+	<record alias="MH_NokRimDo_0086" level="17" mastery-level="0"/>
+	<record alias="MH_RedMoKuJin_0005" level="6" mastery-level="0"/>
+	<record alias="MH_BlueMokuJin_0005" level="6" mastery-level="0"/>
+	<record alias="MH_MokuJin_0039" level="4" mastery-level="0"/>
+	<record alias="MH_MokuJin_0041" level="4" mastery-level="0"/>
+	<record alias="MH_MokuJin_0042" level="4" mastery-level="0"/>
+	<record alias="MH_MokuJin_0043" level="4" mastery-level="0"/>
+	<record alias="MH_MokuJin_0045" level="4" mastery-level="0"/>
+	<record alias="MH_MokuJin_0046" level="8" mastery-level="0"/>
+	<record alias="MH_MokuJin_0047" level="8" mastery-level="0"/>
+	<record alias="MH_MokuJin_0048" level="8" mastery-level="0"/>
+	<record alias="ME_Dummy_0058" level="10" mastery-level="0"/>
+	<record alias="MH_MokuJin_0051" level="14" mastery-level="0"/>
+	<record alias="ME_SummonCat_0001" level="6" mastery-level="0"/>
+	<record alias="ME_SummonCat_0002" level="8" mastery-level="0"/>
+	<record alias="ME_SummonCat_0003" level="10" mastery-level="0"/>
+	<record alias="MH_SummonHunter_0001" level="6" mastery-level="0"/>
+	<record alias="MH_SummonHunter_0002" level="8" mastery-level="0"/>
+	<record alias="MH_SummonHunter_0003" level="10" mastery-level="0"/>
+	<record alias="MH_SummonHunter_0004" level="12" mastery-level="0"/>
+	<record alias="ME_ZombieA_0045" level="16" mastery-level="0"/>
+	<record alias="ME_SummonCat_0004" level="12" mastery-level="0"/>
+	<record alias="ME_Golem_0026" level="26" mastery-level="0"/>
+	<record alias="ME_Golem_0027" level="26" mastery-level="0"/>
+	<record alias="ME_Golem_0028" level="26" mastery-level="0"/>
+	<record alias="ME_Golem_0029" level="26" mastery-level="0"/>
+	<record alias="ME_Fishman_0004" level="18" mastery-level="0"/>
+	<record alias="ME_Fishman_0005" level="18" mastery-level="0"/>
+	<record alias="ME_Dummy_0108" level="10" mastery-level="0"/>
+	<record alias="ME_Dummy_0109" level="10" mastery-level="0"/>
+	<record alias="ME_Dummy_0111" level="10" mastery-level="0"/>
+	<record alias="ME_Dummy_0112" level="10" mastery-level="0"/>
+	<record alias="ME_Dummy_0133" level="10" mastery-level="0"/>
+	<record alias="ME_Dummy_0134" level="10" mastery-level="0"/>
+	<record alias="MH_Yoeukgisan_0001" boss-npc="MH_Yoeukgisan_0001_BossNpc" faction="3" level="20" mastery-level="0"/>
+	<record alias="MH_KwakChil_0001" faction="3" level="20" mastery-level="0"/>
+	<record alias="MH_Chuhwayoeun_0001" faction="3" level="20" mastery-level="0"/>
+	<record alias="MH_HwaJung_0012" level="8" mastery-level="0"/>
+	<record alias="MH_HwaJung_0013" level="8" mastery-level="0"/>
+	<record alias="MH_MokuJin_0052" level="8" mastery-level="0"/>
+	<record alias="MH_ChungGak_0258" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0259" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0260" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0261" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0262" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0263" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0264" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0265" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_ChungGak_0266" faction="4" level="3" mastery-level="0"/>
+	<record alias="MH_Bandit_0030" level="17" mastery-level="0"/>
+	<record alias="MH_Bandit_0031" level="17" mastery-level="0"/>
+	<record alias="MH_Ghost_0019" level="4" mastery-level="0"/>
+	<record alias="MH_Ghost_0020" level="4" mastery-level="0"/>
+	<record alias="ME_Dummy_0195" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0196" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0197" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0198" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0199" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0200" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0201" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0202" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0204" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0205" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0206" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0207" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0208" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0209" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0210" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0211" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0212" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0213" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0214" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0217" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0218" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0219" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0220" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0221" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0222" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0223" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0224" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0225" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0226" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0227" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0228" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0229" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0230" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0231" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0232" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0233" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0234" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0236" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0237" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0238" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0239" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0240" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0241" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0242" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0243" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0245" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0246" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0247" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0248" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0249" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0250" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0271" level="5" mastery-level="0"/>
+	<record alias="MH_Citizen_0005" level="9" mastery-level="0"/>
+	<record alias="MH_Citizen_0006" level="9" mastery-level="0"/>
+	<record alias="MH_Citizen_0007" level="9" mastery-level="0"/>
+	<record alias="MH_JaKyoungDan_0010" level="9" mastery-level="0"/>
+	<record alias="MH_JaKyoungDan_0011" level="9" mastery-level="0"/>
+	<record alias="ME_SoraCrab_0007" level="9" mastery-level="0"/>
+	<record alias="ME_SoraCrab_0008" level="9" mastery-level="0"/>
+	<record alias="ME_SoraCrab_0009" level="9" mastery-level="0"/>
+	<record alias="ME_ZombieA_0049" level="9" mastery-level="0"/>
+	<record alias="ME_ZombieA_0050" level="9" mastery-level="0"/>
+	<record alias="ME_Golem_0071" level="9" mastery-level="0"/>
+	<record alias="ME_Golem_0072" level="9" mastery-level="0"/>
+	<record alias="ME_Golem_0073" level="9" mastery-level="0"/>
+	<record alias="MH_RedMoKuJin_0006" level="1" mastery-level="0"/>
+	<record alias="MH_RedMoKuJin_0007" level="1" mastery-level="0"/>
+	<record alias="MH_BlueMokuJin_0006" level="1" mastery-level="0"/>
+	<record alias="MH_MokuJin_0053" level="1" mastery-level="0"/>
+	<record alias="MH_ChungGak_0276" level="20" mastery-level="0"/>
+	<record alias="MH_ChungGak_0277" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_0278" level="9" mastery-level="0"/>
+	<record alias="ME_Dummy_0330" level="7" mastery-level="0"/>
+	<record alias="ME_Dummy_0331" level="7" mastery-level="0"/>
+	<record alias="MH_JaKyoungDan_0012" level="9" mastery-level="0"/>
+	<record alias="MH_JaKyoungDan_0013" level="9" mastery-level="0"/>
+	<record alias="ME_Dummy_0335" level="10" mastery-level="0"/>
+	<record alias="ME_Dummy_0336" level="10" mastery-level="0"/>
+	<record alias="ME_ZombieA_0053" level="6" mastery-level="0"/>
+	<record alias="ME_ZombieA_0054" level="6" mastery-level="0"/>
+	<record alias="ME_ZombieA_0055" level="6" mastery-level="0"/>
+	<record alias="ME_ZombieA_0056" level="6" mastery-level="0"/>
+	<record alias="ME_KangSiTallScaleDown1_0003" level="6" mastery-level="0"/>
+	<record alias="MH_HwaJung_0014" level="8" mastery-level="0"/>
+	<record alias="MH_MokuJin_0054" level="10" mastery-level="0"/>
+	<record alias="ME_KangSiTallScaleDown1_0004" level="10" mastery-level="0"/>
+	<record alias="ME_BelliedFrog_0057" level="12" mastery-level="0"/>
+	<record alias="ME_BelliedFrog_0058" level="12" mastery-level="0"/>
+	<record alias="ME_BelliedFrog_0059" level="12" mastery-level="0"/>
+	<record alias="ME_BelliedWaterFrog_0020" level="12" mastery-level="0"/>
+	<record alias="ME_BelliedFrog_0060" level="12" mastery-level="0"/>
+	<record alias="MH_MokuJin_0055" level="14" mastery-level="0"/>
+	<record alias="ME_Pest_0037" level="9" mastery-level="0"/>
+	<record alias="ME_ZombieA_0058" level="6" mastery-level="0"/>
+	<record alias="ME_ZombieA_0059" level="6" mastery-level="0"/>
+	<record alias="MH_HwaJung_0015" level="8" mastery-level="0"/>
+	<record alias="MH_HwaJung_0016" level="8" mastery-level="0"/>
+	<record alias="MH_JaKyoungDan_0015" level="20" mastery-level="0"/>
+	<record alias="MH_JaKyoungDan_0016" level="20" mastery-level="0"/>
+	<record alias="MH_Uhun_0001" level="9" mastery-level="0"/>
+	<record alias="MH_SunJun_0001" level="9" mastery-level="0"/>
+	<record alias="MH_GoBong_0001" level="9" mastery-level="0"/>
+	<record alias="MH_JaKyoungDan_0017" level="9" mastery-level="0"/>
+	<record alias="MH_JaKyoungDan_0018" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_0279" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_0280" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_0281" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_0282" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_0283" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_0284" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_0323" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_0324" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_0327" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_0328" level="9" mastery-level="0"/>
+	<record alias="ME_PestSmall_0018" level="9" mastery-level="0"/>
+	<record alias="ME_Golem_0077" level="9" mastery-level="0"/>
+	<record alias="ME_Dummy_0345" level="9" mastery-level="0"/>
+	<record alias="MH_ChungGak_0332" level="4" mastery-level="0"/>
+	<record alias="MH_ChungGak_0333" level="4" mastery-level="0"/>
+	<record alias="ME_CT_Golak_0010" level="12" mastery-level="0"/>
+	<record alias="MH_CT_Bandit_0053" level="17" mastery-level="0"/>
+	<record alias="MH_CT_NokLimDo_0211" level="17" mastery-level="0"/>
+	<record alias="MH_CT_Bandit_0054" level="17" mastery-level="0"/>
+	<record alias="MH_CT_Bandit_0055" level="17" mastery-level="0"/>
+	<record alias="Ctzn_JinF_NokMyeonCtzn_NamSoYu_001" faction="3" level="2" mastery-level="0"/>
+	<record alias="Ctzn_JinF_NokMyeonCtzn_NamSoYu_002" faction="3" level="2" mastery-level="0"/>
+	<record alias="Ctzn_JinM_NokMyeonCtzn_DoDanHa_002" faction="3" level="2" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_DoCheonPung_001" faction="3" level="45" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_DoCheonPung_002" faction="3" level="45" mastery-level="0"/>
+	<record alias="Ctzn_JinM_CheongRyeongCtzn_GwakDeKyu_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_LynM_DokChoGeoSa_Foc_001" faction="3" level="50" mastery-level="0"/>
+	<record alias="Ctzn_LynM_Master_GamMaDeung_Shm_001" faction="3" level="50" mastery-level="0"/>
+	<record alias="Ctzn_JinF_GonMyeong_Foc_001" faction="3" level="50" mastery-level="0"/>
+	<record alias="Ctzn_JinM_SongRimSa_KilDong_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_SeongJinHa_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinF_CheongRyeongCtzn_RyuBekEon_001" faction="3" level="1" mastery-level="0"/>
+	<record alias="Ctzn_JinM_CheongRyeongCtzn_GwanCheolSu_001" faction="3" level="1" mastery-level="0"/>
+	<record alias="Ctzn_JinF_CheongRyeongCtzn_NaYeRin_001" faction="3" level="1" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_-_Swd_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_GonF_JaKyungDan_-_KFF_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_HoEom_001" faction="3" level="15" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_OkKyungWon_001" faction="3" level="15" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_DangMunWi_Foc_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinF_CheongRyeongCtzn_YeomKwangHee_001" faction="3" level="1" mastery-level="0"/>
+	<record alias="Ctzn_JinM_CheongRyeongCtzn_YeomGu_001" faction="3" level="1" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_GwakChil_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinF_JaKyungDan_ChoJeongWon_001" faction="3" level="15" mastery-level="0"/>
+	<record alias="Ctzn_JinF_JaKyungDan_ChangMilAn_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_EumSoJi_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_JinM_MoYongJung_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_SeaVillCtzn_WangBuJa_001" faction="3" level="1" mastery-level="0"/>
+	<record alias="Ctzn_JinF_Ghost_HoSukI_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_JinM_Ghost_MangNanJa_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_JinM_Merchant_BiDongSam_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_JinF_JaKyungDan_BuYoung_KFF_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinF_CheongRyeongCtzn_MilLyeonA_001" faction="3" level="1" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_GoBung_KFF_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_GunTuYang_Shm_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_HoGiEum_Shm_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_NokMyeonCtzn_NoHeKwang_001" faction="3" level="1" mastery-level="0"/>
+	<record alias="Ctzn_JinM_Fisherman_AnNakIn_001" faction="3" level="1" mastery-level="0"/>
+	<record alias="Ctzn_JinF_NokMyeonCtzn_HaJinHwa_001" faction="3" level="1" mastery-level="0"/>
+	<record alias="Ctzn_LynF_BunA_001" faction="3" level="7" mastery-level="0"/>
+	<record alias="Ctzn_LynM_BunYang_001" faction="3" level="8" mastery-level="0"/>
+	<record alias="Ctzn_JinM_NokMyeonCtzn_KeumYoungOk_001" faction="3" level="1" mastery-level="0"/>
+	<record alias="Ctzn_JinM_NokMyeonCtzn_SonPung_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_JinM_Hunter_NakGoYoung_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_SongRimSa_JeongDam_001" faction="3" level="30" mastery-level="0"/>
+	<record alias="Ctzn_JinM_ShimBongSa_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinF_SongRimSa_HeWeolSim_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinF_SongRimSa_NanI_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_GilJun_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_SongRimSa_PengIlGang_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_SeoMunBeom_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_SongRimSa_GoBongSan_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_GeomKwang_Swd_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_Master_GeonMa_Swd_001" faction="3" level="50" mastery-level="0"/>
+	<record alias="Ctzn_JinM_SongRimSa_NoJamBo_Swd_001" faction="3" level="20" mastery-level="0"/>
+	<record alias="Ctzn_JinM_SongRimSa_BoUn_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_GongSamSik_KFF_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_YeokGiSan_KFF_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_TaeWang_KFF_001" faction="3" level="50" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_DangCheolMin_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_WangJinPyeong_Foc_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_GonM_JaKyungDan_PoGeol_Des_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_SoBung_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_GonM_JaKyungDan_MakGe_Des_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_GonM_Master_JinWoong_Des_001" faction="3" level="50" mastery-level="0"/>
+	<record alias="Ctzn_JinM_NokMyeongCtzn_Cook_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_JinF_NokMyeongCtzn_Misc_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_GonM_NokMyeongCtzn_Wepn_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_LynM_SongRimSa_Misc_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_JinM_SongRimSa_Wepn_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_JinM_SongRimSa_Cook_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_LynM_NokMyeongCtzn_Ware_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_JinF_Ilbaekmi_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_JinM_Ohaengsang_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_GonM_Mosoonmo_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="Ctzn_JinM_JaKyungDan_DoCheonPung_004" faction="3" level="45" mastery-level="0"/>
+	<record alias="Ctzn_JinF_JaKyungDan_BuYoung_KFF_002" faction="3" level="10" mastery-level="0"/>
+	<record alias="Ctzn_JinF_NokMyeonCtzn_NamSoYu_003" faction="3" level="2" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_007" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_008" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_009" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_010" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_007" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_008" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_009" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_Dweller_020" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_Dweller_021" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_Shaman_021" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_010" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_011" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_011" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_012" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_013" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_013" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_019" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_020" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_016" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_BuddhistMonk_003" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_FoodMaster_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_CommonCtzn_003" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Wanderer_001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Wanderer_002" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Dweller_022" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_MerchantCostume_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_MerchantCostume_002" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_MerchantCostume_003" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_GwakDeKyu_001" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_NamSoYu_001" faction="3" level="2" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_020" faction="3" level="3" mastery-level="0"/>
+	<record alias="CH_DoCheonPung_002" faction="3" level="45" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_021" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_022" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_023" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_024" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_027" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_DoCheonPung_003" faction="3" level="45" mastery-level="0"/>
+	<record alias="CH_DokChoGeoSa_001" faction="3" level="50" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_024" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_029" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_Dweller_023" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_031" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_025" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_026" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_Shaman_022" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_Dweller_026" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_Dweller_027" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_Wanderer_004" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_Wanderer_005" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_MerchantAccessory_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_MerchantJewel_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_MerchantWeapon_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_MerchantFood_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_Medecine_016" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_MerchantCharm_001" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_Wanderer_006" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_033" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_MerchantAccessory_002" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_MerchantWeapon_002" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_035" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_036" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_Dweller_029" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_Dweller_030" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_Dweller_031" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_037" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_038" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_039" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_040" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_MerchantWeapon_003" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_Herbalist_004" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_Dweller_032" faction="3" level="9" mastery-level="0"/>
+	<record alias="CH_PungSuSa_002" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_Hunter_003" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_Dweller_033" faction="3" level="15" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_043" faction="3" level="15" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_044" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_048" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_027" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_028" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_FoodMaster_002" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_029" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_BeonA_001" faction="3" level="7" mastery-level="0"/>
+	<record alias="CH_BeonYang_001" faction="3" level="8" mastery-level="0"/>
+	<record alias="CH_Shaman_030" level="50" mastery-level="0"/>
+	<record alias="CH_Merchant_0001" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_Merchant_0002" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_Merchant_0003" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_Merchant_0004" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_Merchant_0005" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_HongSukKeun_0001" level="50" mastery-level="0"/>
+	<record alias="CH_MuSung_0001" level="35" mastery-level="0"/>
+	<record alias="CH_JinYoung_0001" level="35" mastery-level="0"/>
+	<record alias="CH_YungMook_0001" level="40" mastery-level="0"/>
+	<record alias="CH_Merchant_0006" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_Merchant_0007" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_Merchant_0008" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_Merchant_0009" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_Merchant_0010" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_AnDuMae_0001" faction="3" level="21" mastery-level="0"/>
+	<record alias="CH_GilHong_0003" level="30" mastery-level="0"/>
+	<record alias="CH_HwaJoong_0002" level="30" mastery-level="0"/>
+	<record alias="CH_HwaJoong_0004" level="30" mastery-level="0"/>
+	<record alias="CH_GilHong_0005" level="30" mastery-level="0"/>
+	<record alias="CH_MuSung_0003" level="35" mastery-level="0"/>
+	<record alias="CH_MuSung_0005" level="35" mastery-level="0"/>
+	<record alias="CH_JinYoung_0003" level="35" mastery-level="0"/>
+	<record alias="CH_MuSung_0004" level="35" mastery-level="0"/>
+	<record alias="CH_YoungMook_0009" level="40" mastery-level="0"/>
+	<record alias="CH_GoSulJun_0001" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_OkkyungWon_0001" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_DoChunPung_0001" faction="3" level="45" mastery-level="0"/>
+	<record alias="CH_Uhun_0001" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_SunJun_0001" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_JaKyungDan_0001" faction="3" level="8" mastery-level="0"/>
+	<record alias="CH_JaKyungDan_0002" faction="3" level="8" mastery-level="0"/>
+	<record alias="CH_JaKyungDan_0004" faction="3" level="3" mastery-level="0"/>
+	<record alias="CH_KwakJun_0001" faction="3" level="3" mastery-level="0"/>
+	<record alias="CH_GoBong_0001" faction="3" level="3" mastery-level="0"/>
+	<record alias="CH_DoChunPung_0002" faction="3" level="45" mastery-level="0"/>
+	<record alias="CH_DoDanHa_0001" faction="3" level="3" mastery-level="0"/>
+	<record alias="CH_KwakChil_0001" faction="3" level="3" mastery-level="0"/>
+	<record alias="CH_WiOneHong_0001" faction="3" level="3" mastery-level="0"/>
+	<record alias="CH_NamSoYu_0001" faction="3" level="3" mastery-level="0"/>
+	<record alias="CH_HongSam_0001" level="15" mastery-level="0"/>
+	<record alias="CH_GanMyoWal_0001" faction="3" level="50" mastery-level="0"/>
+	<record alias="CH_NamSoYu_0002" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_GraveKeeper_0001" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_JaKyungDan_0006" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_JaKyungDan_0007" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_JaKyungDan_0008" faction="3" level="3" mastery-level="0"/>
+	<record alias="CH_JaKyungDan_0009" faction="3" level="3" mastery-level="0"/>
+	<record alias="CH_GoSulJun_0002" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_GoSulJun_0003" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_GoSulJun_0004" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_JaKyungDan_0010" faction="3" level="5" mastery-level="0"/>
+	<record alias="CE_Ship_0001" level="50" mastery-level="0"/>
+	<record alias="CH_JaKyungDan_0011" level="1" mastery-level="0"/>
+	<record alias="CH_SinRyong_0006" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_SinRyong_0007" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_JaKyungDan_0012" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_HaeTalYi_0001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_SinRyong_0008" faction="3" level="19" mastery-level="0"/>
+	<record alias="CH_TaeSangMun_0001" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_SeongGunDang_0001" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_SeongGunDang_0002" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_SeongGunDang_0003" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyungDan_0015" faction="3" level="22" mastery-level="0"/>
+	<record alias="CH_JaKyungDan_0017" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyungDan_0018" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_NamSoYu_0003" faction="3" level="4" mastery-level="0"/>
+	<record alias="CH_DaDanHa_0001" faction="3" level="4" mastery-level="0"/>
+	<record alias="CH_EunGwangSam_0001" faction="4" level="23" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0007" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_MuRimMaeng_0006" level="15" mastery-level="0"/>
+	<record alias="CH_HonChunGyo_0003" level="15" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0008" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_NokMyeongCtzn_0001" faction="3" level="16" mastery-level="0"/>
+	<record alias="CH_Shaman_0001" faction="3" level="16" mastery-level="0"/>
+	<record alias="CH_Shaman_0002" faction="3" level="16" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0009" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_GwakDeKyu_0001" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_0001" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_0002" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_0003" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0010" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0011" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_DoCheonPung_0002" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0012" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_0004" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_0005" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_0006" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_JaKyungDan_0021" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_Faction_0001" faction="3" level="40" mastery-level="0"/>
+	<record alias="CH_Faction_0002" level="40" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0001" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0002" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0003" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0004" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0005" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0006" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0007" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0008" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0009" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0011" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0012" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0013" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0015" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0016" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0017" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0018" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0019" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0021" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0022" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0023" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0024" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0025" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0026" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0027" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0028" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0029" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0030" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_FactionA_Guard_0031" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_0007" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_CheongRyeongCtzn_0008" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_SubFactionTrading_0001" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_SinRyong_0014" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_SinRyong_0015" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_SinRyong_0016" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_Gather_Digger_0001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Gather_Farmer_0001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Gather_Fisherman_0001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Gather_Hunter_0001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Gather_Miner_0001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Gather_Gemcolletor_0001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Gather_Lumberjack_0001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Produce_Blacksmith_0001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Produce_Shaman_0001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Produce_GemMaker_0001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Produce_AccMaker_0001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Produce_PotionMaker_0001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Produce_Cook_0001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Produce_ChinaMaker_0001" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_Distribution_0001" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_Distribution_0002" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_Gather_Digger_0004" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_Gather_Farmer_0004" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_Gather_Hunter_0004" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_Gather_Miner_0004" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_Gather_Gemcolletor_0004" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_Gather_Lumberjack_0004" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_SinRyong_0034" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_DailyQuestShop_0001" faction="3" level="25" mastery-level="0"/>
+	<record alias="CH_SinRyong_0035" faction="3" level="21" mastery-level="0"/>
+	<record alias="CH_SinRyong_0043" faction="3" level="35" mastery-level="0"/>
+	<record alias="CH_DoDanHa_0002" faction="3" level="16" mastery-level="0"/>
+	<record alias="CH_GoBong_0002" faction="3" level="16" mastery-level="0"/>
+	<record alias="CH_Citizen_0001" level="17" mastery-level="0"/>
+	<record alias="CH_Citizen_0002" level="17" mastery-level="0"/>
+	<record alias="CH_DokChoGeoSa_0001" level="1" mastery-level="0"/>
+	<record alias="CH_BeonA_0004" level="1" mastery-level="0"/>
+	<record alias="CH_BeonYang_0003" level="1" mastery-level="0"/>
+	<record alias="CH_BeonYang_0004" level="1" mastery-level="0"/>
+	<record alias="CH_BeonYang_0005" level="1" mastery-level="0"/>
+	<record alias="CH_Doctor_0002" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0019" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0020" faction="3" level="1" mastery-level="0"/>
+	<record alias="CE_BelliedFrog_0004" level="1" mastery-level="0"/>
+	<record alias="CE_BelliedFrog_0005" level="1" mastery-level="0"/>
+	<record alias="CE_BelliedFrog_0006" level="1" mastery-level="0"/>
+	<record alias="CH_Ghost_0001" level="4" mastery-level="0"/>
+	<record alias="CH_HwaJung_0001" level="4" mastery-level="0"/>
+	<record alias="CH_HwaJung_0002" level="6" mastery-level="0"/>
+	<record alias="CH_HwaJung_0003" level="8" mastery-level="0"/>
+	<record alias="CH_HwaJung_0004" level="10" mastery-level="0"/>
+	<record alias="CH_HwaJung_0005" level="12" mastery-level="0"/>
+	<record alias="CH_HwaJung_0006" level="14" mastery-level="0"/>
+	<record alias="CH_TanYeonBang_0001" level="1" mastery-level="0"/>
+	<record alias="CH_TanYeonBang_0002" level="1" mastery-level="0"/>
+	<record alias="CH_TanYeonBang_0003" level="1" mastery-level="0"/>
+	<record alias="CH_Ghost_0002" level="1" mastery-level="0"/>
+	<record alias="CH_HwaJung_0007" level="4" mastery-level="0"/>
+	<record alias="CH_HwaJung_0008" level="6" mastery-level="0"/>
+	<record alias="CH_HwaJung_0009" level="8" mastery-level="0"/>
+	<record alias="CH_HwaJung_0010" level="10" mastery-level="0"/>
+	<record alias="CH_HwaJung_0011" level="12" mastery-level="0"/>
+	<record alias="CH_HwaJung_0012" level="14" mastery-level="0"/>
+	<record alias="CH_HwaJung_0013" level="14" mastery-level="0"/>
+	<record alias="CH_HwaJung_0014" level="14" mastery-level="0"/>
+	<record alias="CH_Scholar_0003" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0021" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0022" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0023" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_HwaJung_0015" level="4" mastery-level="0"/>
+	<record alias="CH_HwaJung_0016" level="4" mastery-level="0"/>
+	<record alias="CH_HwaJung_0017" level="6" mastery-level="0"/>
+	<record alias="CH_HwaJung_0018" level="8" mastery-level="0"/>
+	<record alias="CH_HwaJung_0019" level="8" mastery-level="0"/>
+	<record alias="CH_HwaJung_0020" level="10" mastery-level="0"/>
+	<record alias="CH_HwaJung_0021" level="12" mastery-level="0"/>
+	<record alias="CH_HwaJung_0022" level="14" mastery-level="0"/>
+	<record alias="CH_HwaJung_0023" level="14" mastery-level="0"/>
+	<record alias="CH_HwaJung_0024" level="14" mastery-level="0"/>
+	<record alias="CH_HwaJung_0025" level="14" mastery-level="0"/>
+	<record alias="CH_HwaJung_0027" level="4" mastery-level="0"/>
+	<record alias="CH_HwaJung_0028" level="4" mastery-level="0"/>
+	<record alias="CH_HwaJung_0029" level="4" mastery-level="0"/>
+	<record alias="CH_HwaJung_0030" level="6" mastery-level="0"/>
+	<record alias="CH_HwaJung_0031" level="6" mastery-level="0"/>
+	<record alias="CH_HwaJung_0032" level="8" mastery-level="0"/>
+	<record alias="CH_HwaJung_0033" level="10" mastery-level="0"/>
+	<record alias="CH_HwaJung_0034" level="12" mastery-level="0"/>
+	<record alias="CH_HwaJung_0035" level="14" mastery-level="0"/>
+	<record alias="CH_HwaJung_0036" level="14" mastery-level="0"/>
+	<record alias="CH_HwaJung_0037" level="14" mastery-level="0"/>
+	<record alias="CH_HwaJung_0038" level="14" mastery-level="0"/>
+	<record alias="CH_HwaJung_0039" level="14" mastery-level="0"/>
+	<record alias="CH_Dweller_0014" faction="3" level="12" mastery-level="0"/>
+	<record alias="CH_HwaJung_0041" level="4" mastery-level="0"/>
+	<record alias="CH_HwaJung_0042" level="4" mastery-level="0"/>
+	<record alias="CH_HwaJung_0043" level="6" mastery-level="0"/>
+	<record alias="CH_HwaJung_0044" level="8" mastery-level="0"/>
+	<record alias="CH_HwaJung_0045" level="10" mastery-level="0"/>
+	<record alias="CH_HwaJung_0046" level="12" mastery-level="0"/>
+	<record alias="CH_HwaJung_0047" level="14" mastery-level="0"/>
+	<record alias="CE_Wolf_0001" level="10" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0024" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_ChungGak_0003" level="18" mastery-level="0"/>
+	<record alias="CH_ChungGak_0004" level="18" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0025" faction="3" level="1" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0026" faction="4" level="1" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0027" faction="3" level="1" mastery-level="0"/>
+	<record alias="CE_BelliedFrog_0007" level="38" mastery-level="0"/>
+	<record alias="CE_Summoned_0001" level="1" mastery-level="0"/>
+	<record alias="CE_Summoned_0002" level="1" mastery-level="0"/>
+	<record alias="CE_Summoned_0003" level="1" mastery-level="0"/>
+	<record alias="CE_Summoned_0004" level="1" mastery-level="0"/>
+	<record alias="CH_DaeEoBang_0041" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_DoCheonPung_0004" boss-npc="CH_DoCheonPung_0004_BossNpc" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyeongDan_0001" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyeongDan_0002" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_ChungGak_0007" boss-npc="CH_ChungGak_0007_BossNpc" faction="4" level="20" mastery-level="0"/>
+	<record alias="CH_ChungGak_0008" faction="4" level="20" mastery-level="0"/>
+	<record alias="CH_ChungGak_0009" faction="4" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyeongDan_0003" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_YoungMook_0013" level="40" mastery-level="0"/>
+	<record alias="CE_Dummy_0002" level="10" mastery-level="0"/>
+	<record alias="CH_JaKyeongDan_0004" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyeongDan_0005" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyeongDan_0006" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyeongDan_0007" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyeongDan_0008" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyeongDan_0009" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyeongDan_0010" faction="3" level="20" mastery-level="0"/>
+	<record alias="CE_SummonCat_0001" level="1" mastery-level="0"/>
+	<record alias="CH_SummonHairDesigner_0001" level="1" mastery-level="0"/>
+	<record alias="CH_HwaJung_0049" level="14" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0028" faction="3" level="3" mastery-level="0"/>
+	<record alias="CH_HwaJung_0050" level="8" mastery-level="0"/>
+	<record alias="CH_HwaJung_0051" level="4" mastery-level="0"/>
+	<record alias="CH_HwaJung_0052" level="4" mastery-level="0"/>
+	<record alias="CH_HwaJung_0053" level="4" mastery-level="0"/>
+	<record alias="CH_HwaJung_0054" level="6" mastery-level="0"/>
+	<record alias="CH_HwaJung_0055" level="8" mastery-level="0"/>
+	<record alias="CH_HwaJung_0056" level="10" mastery-level="0"/>
+	<record alias="CH_HwaJung_0057" level="12" mastery-level="0"/>
+	<record alias="CH_HwaJung_0058" level="14" mastery-level="0"/>
+	<record alias="CH_Wanderer_0001" level="1" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0029" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0030" faction="3" level="13" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0031" faction="3" level="13" mastery-level="0"/>
+	<record alias="CE_DokChoGeoSa_0002" level="1" mastery-level="0"/>
+	<record alias="CE_DokChoGeoSa_0003" level="1" mastery-level="0"/>
+	<record alias="CH_Faction_0003" faction="3" level="19" mastery-level="0"/>
+	<record alias="CH_Faction_0004" faction="4" level="19" mastery-level="0"/>
+	<record alias="CE_PestSmall_0001" level="10" mastery-level="0"/>
+	<record alias="CE_Pest_0001" level="10" mastery-level="0"/>
+	<record alias="CH_SinRyong_0071" level="9" mastery-level="0"/>
+	<record alias="CH_SinRyong_0072" level="9" mastery-level="0"/>
+	<record alias="CE_Summoned_0005" level="1" mastery-level="0"/>
+	<record alias="CE_Indura_0001" level="1" mastery-level="0"/>
+	<record alias="CH_Manager_0007" level="10" mastery-level="0"/>
+	<record alias="CH_Manager_0008" level="15" mastery-level="0"/>
+	<record alias="CH_Manager_0009" level="15" mastery-level="0"/>
+	<record alias="CH_SinRyong_0089" level="9" mastery-level="0"/>
+	<record alias="CH_HwaJung_0059" level="12" mastery-level="0"/>
+	<record alias="CH_HwaJung_0060" level="6" mastery-level="0"/>
+	<record alias="CH_EumSoGeo_0001" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_JinSeoYeon_0008" level="50" mastery-level="0"/>
+	<record alias="CH_DoChunPung_0003" faction="3" level="45" mastery-level="0"/>
+	<record alias="CH_DoChunPung_0004" faction="3" level="45" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0032" faction="3" level="15" mastery-level="0"/>
+	<record alias="CH_Citizen_0007" level="9" mastery-level="0"/>
+	<record alias="CH_Citizen_0008" level="9" mastery-level="0"/>
+	<record alias="CH_Citizen_0009" level="9" mastery-level="0"/>
+	<record alias="CH_Citizen_0010" level="9" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0033" faction="3" level="9" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0034" faction="3" level="9" mastery-level="0"/>
+	<record alias="CH_KwakChil_0002" faction="3" level="9" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0035" faction="3" level="9" mastery-level="0"/>
+	<record alias="CH_citizen_0011" level="9" mastery-level="0"/>
+	<record alias="CH_citizen_0012" level="9" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0036" faction="3" level="9" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0037" faction="3" level="9" mastery-level="0"/>
+	<record alias="CE_Paper_0002" level="1" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0038" faction="3" level="6" mastery-level="0"/>
+	<record alias="CH_Citizen_0013" level="9" mastery-level="0"/>
+	<record alias="CH_Citizen_0014" level="9" mastery-level="0"/>
+	<record alias="CH_Citizen_0015" level="9" mastery-level="0"/>
+	<record alias="CH_DoChunPung_0005" faction="3" level="45" mastery-level="0"/>
+	<record alias="CH_Ghost_0003" level="4" mastery-level="0"/>
+	<record alias="CH_HwaJung_0061" level="4" mastery-level="0"/>
+	<record alias="CH_HwaJung_0062" level="6" mastery-level="0"/>
+	<record alias="CH_HwaJung_0063" level="8" mastery-level="0"/>
+	<record alias="CH_HwaJung_0064" level="10" mastery-level="0"/>
+	<record alias="CH_HwaJung_0065" level="12" mastery-level="0"/>
+	<record alias="CH_HwaJung_0066" level="14" mastery-level="0"/>
+	<record alias="CH_MangNanJa_0005" faction="3" level="5" mastery-level="0"/>
+	<record alias="CH_Merchant_0022" faction="3" level="10" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0039" level="9" mastery-level="0"/>
+	<record alias="CH_citizen_0016" level="9" mastery-level="0"/>
+	<record alias="CH_citizen_0017" level="9" mastery-level="0"/>
+	<record alias="CH_citizen_0018" faction="3" level="9" mastery-level="0"/>
+	<record alias="CH_citizen_0019" faction="3" level="9" mastery-level="0"/>
+	<record alias="CH_citizen_0020" faction="3" level="9" mastery-level="0"/>
+	<record alias="CH_citizen_0021" faction="3" level="9" mastery-level="0"/>
+	<record alias="CH_citizen_0022" faction="3" level="9" mastery-level="0"/>
+	<record alias="CH_citizen_0023" faction="3" level="9" mastery-level="0"/>
+	<record alias="CH_citizen_0024" faction="3" level="9" mastery-level="0"/>
+	<record alias="CH_citizen_0026" level="9" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0040" faction="3" level="9" mastery-level="0"/>
+	<record alias="CH_Citizen_0027" level="1" mastery-level="0"/>
+	<record alias="CE_Board_0012" level="15" mastery-level="0"/>
+	<record alias="CE_Board_0014" level="9" mastery-level="0"/>
+	<record alias="CH_Duel_coinshop_003_0001" level="45" mastery-level="0"/>
+	<record alias="CH_CT_JaKyungDan_0023" level="45" mastery-level="0"/>
+	<record alias="CH_CT_JinYoung_0005" level="47" mastery-level="0"/>
+	<record alias="CH_CT_YoungMook_0015" level="47" mastery-level="0"/>
+	<record alias="CH_CT_GilHong_0009" level="47" mastery-level="0"/>
+	<record alias="CH_CT_HwaJung_0067" level="47" mastery-level="0"/>
+	<record alias="CH_CT_HongSeokGun_0001" level="48" mastery-level="0"/>
+	<record alias="CH_CT_DoDanHa_0004" level="48" mastery-level="0"/>
+	<record alias="CH_CT_GoBong_0003" level="48" mastery-level="0"/>
+	<record alias="CH_CT_GunMaYeom_0001" level="48" mastery-level="0"/>
+	<record alias="CH_CT_HyunDam_0001" level="48" mastery-level="0"/>
+	<record alias="CH_CT_SoYangSang_0001" level="48" mastery-level="0"/>
+	<record alias="CH_CT_Dummy_0012" level="48" mastery-level="0"/>
+	<record alias="CE_CT_Board_0018" level="45" mastery-level="0"/>
+	<record alias="CH_CT_Dinos_0001" level="15" mastery-level="0"/>
+	<record alias="CH_CT_Dinos_0002" level="15" mastery-level="0"/>
+	<record alias="CH_CT_Dinos_0003" level="15" mastery-level="0"/>
+	<record alias="CH_CT_Dinos_0004" level="15" mastery-level="0"/>
+	<record alias="CH_CT_Dinos_0005" level="15" mastery-level="0"/>
+	<record alias="CH_CT_Dinos_0006" level="15" mastery-level="0"/>
+	<record alias="CH_CT_Dinos_0007" level="15" mastery-level="0"/>
+	<record alias="CH_CT_Dinos_0008" level="15" mastery-level="0"/>
+	<record alias="CH_CT_JaKyeongDan_0011" faction="3" level="15" mastery-level="0"/>
+	<record alias="CH_CT_Underling_0001" level="20" mastery-level="0"/>
+	<record alias="CH_CT_Underling_0002" level="20" mastery-level="0"/>
+	<record alias="ME_JR_BelliedWaterFrog_0001" level="14" mastery-level="0"/>
+	<record alias="ME_JR_BelliedFrog_0001" level="14" mastery-level="0"/>
+	<record alias="ME_JR_BelliedFrog_0002" level="14" mastery-level="0"/>
+	<record alias="ME_JR_BelliedWaterFrog_0002" level="14" mastery-level="0"/>
+	<record alias="ME_JR_BelliedFrog_0003" level="14" mastery-level="0"/>
+	<record alias="ME_JR_BelliedFrog_0004" level="14" mastery-level="0"/>
+	<record alias="ME_JR_SeaMonster_0001" level="15" mastery-level="0"/>
+	<record alias="ME_JR_SeaMonster_0002" level="15" mastery-level="0"/>
+	<record alias="ME_JR_Bear_0001" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0001" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0002" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0003" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0004" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0005" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0006" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0007" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0008" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0009" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0010" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0011" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0012" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0013" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0014" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0015" level="15" mastery-level="0"/>
+	<record alias="MH_JR_Master_0016" level="15" mastery-level="0"/>
+	<record alias="MH_JR_HonCheonGyo_0001" faction="2" level="15" mastery-level="0"/>
+	<record alias="MH_JR_HonCheonGyo_0002" faction="2" level="15" mastery-level="0"/>
+	<record alias="MH_JR_HonCheonGyo_0003" faction="2" level="15" mastery-level="0"/>
+	<record alias="MH_JR_MuRimMeng_0001" faction="1" level="15" mastery-level="0"/>
+	<record alias="MH_JR_MuRimMeng_0002" faction="1" level="15" mastery-level="0"/>
+	<record alias="MH_JR_MuRimMeng_0003" faction="1" level="15" mastery-level="0"/>
+	<record alias="ME_JR_KingFrog_0001" boss-npc="ME_JR_KingFrog_0001_BossNPC" level="15" mastery-level="0"/>
+	<record alias="CE_JR_DokChoGeoSa_0001" level="15" mastery-level="0"/>
+	<record alias="CE_JR_DokChoGeoSa_0002" level="15" mastery-level="0"/>
+	<record alias="CH_JR_Wanderer_0001" level="15" mastery-level="0"/>
+	<record alias="CH_JR_SinRyong_0001" level="15" mastery-level="0"/>
+	<record alias="CH_JR_Citizen_0001" level="16" mastery-level="0"/>
+	<record alias="CH_JR_Citizen_0002" level="16" mastery-level="0"/>
+	<record alias="CH_JR_Dweller_0001" level="15" mastery-level="0"/>
+	<record alias="CH_JR_BeonA_0001" level="50" mastery-level="0"/>
+	<record alias="CH_JR_BeonYang_0001" level="50" mastery-level="0"/>
+	<record alias="CE_JR_DokChoGeoSa_0003" level="15" mastery-level="0"/>
+	<record alias="CE_JR_FishmanA_0001" level="15" mastery-level="0"/>
+	<record alias="CE_JR_ChungGak_0001" level="15" mastery-level="0"/>
+	<record alias="CE_JR_SoraCrabScaleDown1_0001" level="15" mastery-level="0"/>
+	<record alias="CE_JR_IronTurtleBaby_0001" level="15" mastery-level="0"/>
+	<record alias="CE_JR_BelliedWaterFrog_0001" level="15" mastery-level="0"/>
+	<record alias="CE_JR_PotAxPartyC_0001" level="15" mastery-level="0"/>
+	<record alias="CE_JR_PotAxPartyA_0001" level="15" mastery-level="0"/>
+	<record alias="CE_JR_PotAxPartyB_0001" level="15" mastery-level="0"/>
+	<record alias="CH_JR_MuRimMaeng_0001" faction="1" level="15" mastery-level="0"/>
+	<record alias="CH_JR_HonChunGyo_0001" faction="2" level="15" mastery-level="0"/>
+	<record alias="CE_JR_BelliedWaterFrog_0002" level="15" mastery-level="0"/>
+	<record alias="CH_JR_MuRimMeng_0001" level="15" mastery-level="0"/>
+	<record alias="CH_JR_HonChenoGyo_0001" level="15" mastery-level="0"/>
+	<record alias="CH_JR_MangNanJa_0001" level="18" mastery-level="0"/>
+	<record alias="CH_JR_BeonA_0002" level="18" mastery-level="0"/>
+	<record alias="CH_JR_BeonYang_0002" level="18" mastery-level="0"/>
+	<record alias="ME_JR_Dummy_0001" level="15" mastery-level="0"/>
+	<record alias="MH_JR_MokuJin_0001" level="15" mastery-level="0"/>
+	<record alias="CH_JR_MokuJin_0001" level="15" mastery-level="0"/>
+	<record alias="CH_JR_MokuJin_0002" level="15" mastery-level="0"/>
+	<record alias="CH_JR_MokuJin_0003" level="15" mastery-level="0"/>
+	<record alias="CH_JR_MokuJin_0004" level="15" mastery-level="0"/>
+	<record alias="CH_JR_MokuJin_0005" level="15" mastery-level="0"/>
+	<record alias="CH_JR_MokuJin_0006" level="15" mastery-level="0"/>
+	<record alias="CH_JR_MokuJin_0007" level="15" mastery-level="0"/>
+	<record alias="CH_JR_MokuJin_0008" level="15" mastery-level="0"/>
+	<record alias="ME_JR_Dummy_0002" level="15" mastery-level="0"/>
+	<record alias="CE_JR_BelliedWaterFrog_0003" level="15" mastery-level="0"/>
+	<record alias="CE_JR_BelliedWaterFrog_0004" level="15" mastery-level="0"/>
+	<record alias="ME_JR_Dummy_0003" level="15" mastery-level="0"/>
+	<record alias="CE_JR_BelliedWaterFrog_0005" level="15" mastery-level="0"/>
+	<record alias="CH_JR_SinRyoung_0001" level="15" mastery-level="0"/>
+	<record alias="MH_JR_MuRimMaeng_0001" faction="1" level="60" mastery-level="0"/>
+	<record alias="MH_JR_HonChunGyo_0001" faction="2" level="60" mastery-level="0"/>
+	<record alias="ME_JR_bear_0002" level="14" mastery-level="0"/>
+	<record alias="ME_JR_KingFrog_0002" boss-npc="ME_JR_KingFrog_0002_BossNPC" level="15" mastery-level="0"/>
+	<record alias="ME_JR_Dummy_0004" level="15" mastery-level="0"/>
+	<record alias="ME_JR_Dummy_0005" level="15" mastery-level="0"/>
+	<record alias="ME_JR_Dummy_0006" level="15" mastery-level="0"/>
+	<record alias="ME_JR_ItemBox_0001" level="1" mastery-level="0"/>
+	<record alias="CH_JR_Citizen_0003" level="15" mastery-level="0"/>
+	<record alias="CH_JR_MoonPa_0001" faction="1" level="50" mastery-level="0"/>
+	<record alias="CH_JR_MoonPa_0002" faction="2" level="50" mastery-level="0"/>
+	<record alias="CH_JR_SeRyeoK_0001" level="50" mastery-level="0"/>
+	<record alias="CE_JR_JobBook_0001" level="14" mastery-level="0"/>
+	<record alias="CE_JR_JobBook_0002" level="14" mastery-level="0"/>
+	<record alias="CE_JR_JobBook_0003" level="14" mastery-level="0"/>
+	<record alias="CE_JR_JobBook_0004" level="14" mastery-level="0"/>
+	<record alias="CE_JR_JobBook_0005" level="14" mastery-level="0"/>
+	<record alias="CE_JR_JobBook_0006" level="14" mastery-level="0"/>
+	<record alias="CE_JR_JobBook_0007" level="14" mastery-level="0"/>
+	<record alias="CE_JR_JobBook_0008" level="14" mastery-level="0"/>
+	<record alias="CH_JR_SinRyoung_0002" level="15" mastery-level="0"/>
+	<record alias="CH_JR_event_0001" level="15" mastery-level="0"/>
+	<record alias="CH_JR_SongAm_0001" faction="3" level="10" mastery-level="0"/>
+</table>

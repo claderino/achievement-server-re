@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1579" broadcast-category="field" category="normal" id="1579" max-repeat="1" reset-by-acquire-time="daily" reset-type="daily" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_epic_1516" preceding-quest-check="and">
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:ch_sb_geonwon_0006" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:ch_sb_geonwon_0006" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="12">
+        <case object2="npc:me_sb_anthrocrocodile1_0004" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:me_sb_anthrocrocodile1_0005" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:me_sb_anthrocrocodile1_0008" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:me_sb_anthrocrocodile1_0009" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:me_sb_anthrocrocodile1_0010" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:me_sb_anthrocrocodile2_0001" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:me_sb_anthrocrocodile2_0003" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:me_sb_anthrocrocodile2_0004" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:me_sb_anthrocrocodile2_0007" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:me_sb_anthrocrocodile2_0008" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:me_sb_anthrocrocodile3_0001" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:me_sb_anthrocrocodile3_0002" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1579_final_set1" reward-2="1579_final_set2">
+        <case completion-count="1" completion-count-op="lt" object="npc:ch_sb_geonwon_0006" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="1" object="npc:ch_sb_geonwon_0006" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="0" fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1643" broadcast-category="field" category="epic" completed-list="y" id="1643" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <completion>
+      <next-quest quest="q_epic_1644"/>
+    </completion>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:Zone_6509_HoWoonChon_Phase" party-broadcast="n" progress-mission="y" quest-decision="qd_1643_01" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1643_1" rollback="leave-zone" zone-1="Zone_6509_HoWoonChon_Phase">
+      <mission id="2" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_0281" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6509_HoWoonChon_Phase"/>
+    </mission-step>
+    <mission-step id="3" rollback="leave-zone">
+      <mission id="3" required-register-value="4">
+        <case object="npc:ME_WA_Dummy_0037" party-broadcast="n" progress-mission="y" quest-decision="qd_1643_2" type="approach"/>
+        <case object="npc:ME_WA_Dummy_0038" party-broadcast="n" progress-mission="y" quest-decision="qd_1643_3" type="approach"/>
+        <case object="npc:ME_WA_Dummy_0039" party-broadcast="n" progress-mission="y" quest-decision="qd_1643_4" type="approach"/>
+        <case object="npc:ME_WA_Dummy_0040" party-broadcast="n" progress-mission="y" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6509_HoWoonChon_Phase"/>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1643_5" rollback="leave-zone" zone-1="Zone_6509_HoWoonChon_Phase">
+      <mission id="4" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_0196" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6509_HoWoonChon_Phase"/>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1643_7" rollback="leave-zone" zone-1="Zone_6509_HoWoonChon_Phase">
+      <mission id="5" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_EunGwangIl_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6509_HoWoonChon_Phase"/>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1643_6" rollback="leave-zone" zone-1="Zone_6509_HoWoonChon_Phase">
+      <mission id="6" required-register-value="1">
+        <case gadget="Q_IronHammerA_01" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_6509_bell_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case drop-gadget="y" gadget="Q_IronHammerA_01" gadget-required="not-a" object2="zoneenv2:e_chest_6509_hammerstand_01" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6509_HoWoonChon_Phase"/>
+    </mission-step>
+    <mission-step hide="y" id="7" quest-decision="qd_1643_8" rollback="leave-zone" zone-1="Zone_6509_HoWoonChon_Phase">
+      <mission id="7" required-register-value="1">
+        <case object2="npc:ME_WA_Epic8_Zombie_0026" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0025" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0024" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0023" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0022" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0010" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0009" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0008" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0007" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0006" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0005" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0004" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0003" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WA_Epic8_Zombie_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6509_HoWoonChon_Phase"/>
+    </mission-step>
+    <mission-step id="10" quest-decision="qd_1643_9" rollback="leave-zone" zone-1="Zone_6509_HoWoonChon_Phase">
+      <mission id="10" required-register-value="1">
+        <case object="npc:ME_WA_DarkAura_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1643_11" type="npc-manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6509_HoWoonChon_Phase"/>
+    </mission-step>
+    <mission-step id="11" rollback="leave-zone">
+      <mission id="11" required-register-value="1">
+        <case object2="npc:ME_WA_Epic8_Zombie_0011" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6509_HoWoonChon_Phase"/>
+    </mission-step>
+    <mission-step id="12" quest-decision="qd_1643_12" rollback="leave-zone" zone-1="Zone_6509_HoWoonChon_Phase">
+      <mission id="12" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_EunGwangIl_0010" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_6509_HoWoonChon_Phase" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1643_012" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6509_HoWoonChon_Phase"/>
+    </mission-step>
+    <mission-step id="13" quest-decision="qd_1643_15" zone-1="Zone_6510_HoWoonChon_House1">
+      <mission id="13" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_0314" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_6510_HoWoonChon_House1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1643_013" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="14" quest-decision="qd_1643_13" rollback="leave-zone" zone-1="Zone_6510_HoWoonChon_House1">
+      <mission id="14" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_EunGwangIl_0006" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_6510_HoWoonChon_House1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1643_014" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="13" zone-1="Zone_6510_HoWoonChon_House1"/>
+    </mission-step>
+    <mission-step id="15" quest-decision="qd_1643_14" zone-1="Zone_6511_HoWoonChon_House2">
+      <mission id="15" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1643_final_set1">
+        <case object="npc:MH_WA_Epic8_NamSoYu_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_6511_HoWoonChon_House2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1643_015" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="Zone_6508_HoWoonChon">
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="13" zone-index="1"/>
+      <destination mission-step-id="14" zone-index="1"/>
+    </transit>
+    <mission-step id="9" quest-decision="qd_1643_10" rollback="leave-zone" zone-1="Zone_6509_HoWoonChon_Phase">
+      <mission id="9" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_EunGwangIl_0010" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6509_HoWoonChon_Phase"/>
+    </mission-step>
+    <mission-step id="8" rollback="leave-zone">
+      <mission id="8" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_EunGwangIl_0010" party-broadcast="n" progress-mission="y" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="Zone_6509_HoWoonChon_Phase"/>
+    </mission-step>
+    <transit id="2" zone="Zone_6570_JomBi_HoWoonChon_House1">
+      <destination mission-step-id="13" zone-index="1"/>
+      <destination mission-step-id="14" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_672" broadcast-category="field" category="normal" district-1="deasamak" id="672" max-repeat="1" save-type="all">
+    <acquisition level="32" preceding-quest-1="q_epic_541" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:CH_GangHoIn_0003" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case loot-item="quest_672_1" object2="zoneenv2:e_onoff_dangpigeon_01" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case loot-item="quest_672_2" object2="zoneenv2:e_onoff_pangpigeon_01" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case loot-item="quest_672_3" object2="zoneenv2:e_onoff_nampigeon_01" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1" reward-1="672_final_set1">
+        <case object="npc:ch_dokgomun_0001" party-broadcast="n" progress-mission="y" required-item-1="quest_672_1" required-item-2="quest_672_2" required-item-3="quest_672_3" required-item-depot="bag" required-item-loss="y" type="talk"/>
+        <completion-loss item-1="quest_672_1" item-2="quest_672_2" item-3="quest_672_3"/>
+      </mission>
+    </mission-step>
+    <giveup-loss item-1="quest_672_1" item-2="quest_672_2" item-3="quest_672_3"/>
+  </quest>
+</table>

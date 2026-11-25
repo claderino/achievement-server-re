@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="achievement" type="effect" version="0.237">
+	<record alias="ME_TX_Fatman_None_Dance" id="59063091" type="Modify-Ability-71"/>
+	<record alias="ME_TX_Fatman_None_DanceImmune" id="59063092" type="Modify-ability-28"/>
+	<record alias="ME_TX_Fatman_None_FireShield" id="59063093" type="Modify-Ability-72"/>
+	<record alias="ME_TX_Fatman_None_IceShield" id="59063094" type="Modify-Ability-72"/>
+	<record alias="ME_TX_Fatman_None_DamageShield" id="59063095" type="Modify-ability-28"/>
+	<record alias="ME_TX_Fatman_None_DamageShield_Passive" id="59063096" type="Modify-Ability-136"/>
+	<record alias="ME_TX_Fatman_None_Invincible" id="59063097" type="invincible"/>
+	<record alias="ME_TX_Fatman_None_Power_G_DropGadget" id="59063099" type="hp-damage"/>
+	<record alias="ME_TX_Dummy_None_Playbuff" id="59063200" type="Modify-Ability-140"/>
+	<record alias="ME_TX_Dummy_None_Playbuff1" id="59063201" type="Modify-Ability-70"/>
+	<record alias="ME_TX_Dummy_None_Playbuff2" id="59063202" type="Modify-Ability-70"/>
+	<record alias="ME_TX_Dummy_None_Playbuff3" id="59063203" type="Modify-Ability-70"/>
+	<record alias="ME_TX_Dummy_None_Playbuff4" id="59063204" type="Modify-Ability-70"/>
+	<record alias="ME_TX_Dummy_None_Excitingbuff1" id="59063206" type="Modify-Ability-69"/>
+	<record alias="ME_TX_Dummy_None_Excitingbuff2" id="59063207" type="Modify-Ability-69"/>
+	<record alias="ME_TX_Dummy_None_Excitingbuff3" id="59063208" type="Modify-Ability-69"/>
+	<record alias="ME_TX_Dummy_None_Excitingbuff4" id="59063209" type="Modify-Ability-69"/>
+	<record alias="ME_TX_Fatman_None_Choke_EndKneel" id="59063001" type="kneel"/>
+	<record alias="ME_TX_Fatman_None_Spin_S_knockback" id="59063111" type="knockback"/>
+	<record alias="ME_TX_Fatman_None_Throw_G_SpeedDown_10" id="59063051" type="Modify-Ability-32"/>
+	<record alias="ME_TX_Fatman_None_Throw_G_SpeedDown_Dispel" id="59063052" type="dispel-type"/>
+	<record alias="ME_TX_Fatman_None_Inhalation_link" id="59063041" type="link"/>
+	<record alias="ME_TX_Fatman_None_Inhalation_link_kneel" id="59063042" type="kneel"/>
+	<record alias="ME_TX_Fatman_None_Strike_stun" id="59063070" type="stun"/>
+	<record alias="ME_TX_Fatman_None_NoTarget_Buff" id="59063071" type="Modify-Ability-136"/>
+	<record alias="ME_TX_Fatman_None_NoTarget_Dispel" id="59063072" type="dispel-type"/>
+</table>

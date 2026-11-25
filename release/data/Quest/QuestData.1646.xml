@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1646" broadcast-category="field" category="epic" completed-list="y" id="1646" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:zone_GrayDesert" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_kun_0001" party-broadcast="n" progress-mission="y" remove-grocery="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case loot-item="Quest_Scroll_GonRyun_0003" object2="npc:MH_WA_Epic8_0108" party-broadcast="n" prob="100" progress-mission="y" quest-symbol-drop-prob="50" type="loot"/>
+        <case loot-item="Quest_Scroll_GonRyun_0003" object2="npc:MH_WA_Epic8_0111" party-broadcast="n" prob="100" progress-mission="y" quest-symbol-drop-prob="50" type="loot"/>
+        <case loot-item="Quest_Scroll_GonRyun_0003" object2="npc:MH_WA_Epic8_0110" party-broadcast="n" prob="100" progress-mission="y" quest-symbol-drop-prob="50" type="loot"/>
+        <case loot-item="Quest_Scroll_GonRyun_0003" object2="npc:MH_WA_Epic8_0109" party-broadcast="n" prob="100" progress-mission="y" quest-symbol-drop-prob="50" type="loot"/>
+        <case loot-item="Quest_Scroll_GonRyun_0003" object2="npc:MH_WA_Epic8_0112" party-broadcast="n" prob="100" progress-mission="y" quest-symbol-drop-prob="50" type="loot"/>
+        <case loot-item="Quest_Scroll_GonRyun_0003" object2="npc:MH_WA_Epic8_0113" party-broadcast="n" prob="100" progress-mission="y" quest-symbol-drop-prob="50" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case grocery="Quest_Scroll_GonRyun_0003" item="Quest_Scroll_GonRyun_0003" party-broadcast="n" progress-mission="y" required-item-1="Quest_Scroll_GonRyun_0003" required-item-depot="bag" required-item-loss="y" type="talk-to-item"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="zone:zone_RuinTemple_Epic8_1" party-broadcast="n" progress-mission="y" quest-decision="qd_1646_05" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" rollback="leave-zone">
+      <mission id="6" required-register-value="3">
+        <case object2="zoneenv2:e_gate_6527_03" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_gate_6527_02" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_gate_6527_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="zone:zone_RuinTemple_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1646_06" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="zone_RuinTemple_Epic8_1"/>
+    </mission-step>
+    <mission-step id="7" rollback="leave-zone">
+      <mission id="7" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_RyeoJin_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1646_3" type="talk"/>
+        <case acquire-quest="n" object="zone:zone_RuinTemple_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1646_07" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="zone_RuinTemple_Epic8_1"/>
+    </mission-step>
+    <mission-step id="8" rollback="leave-zone">
+      <mission id="8" required-register-value="1">
+        <case acquire-quest="n" object2="zoneenv2:6527_foot_1" party-broadcast="n" progress-mission="y" type="env-entered"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="zone_RuinTemple_Epic8_1"/>
+    </mission-step>
+    <mission-step id="9" rollback="leave-zone">
+      <mission id="9" required-register-value="2">
+        <case object2="npc:MH_WA_Epic8_0115" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_WA_Epic8_0114" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_WA_Epic8_0112" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:zone_RuinTemple_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1646_09" type="enter-zone"/>
+        <case object2="npc:MH_WA_Epic8_0111" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_WA_Epic8_0113" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_WA_Epic8_0110" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_WA_Epic8_0109" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case drop-gadget="n" object2="npc:MH_WA_Epic8_0108" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="zone_RuinTemple_Epic8_1"/>
+    </mission-step>
+    <mission-step id="10" rollback="leave-zone">
+      <mission id="10" required-register-value="1">
+        <case object2="npc:MH_WA_Epic8_0123" party-broadcast="n" progress-mission="y" quest-decision="qd_1646_8" type="killed"/>
+        <case object="zone:zone_RuinTemple_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1646_010" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="zone_RuinTemple_Epic8_1"/>
+    </mission-step>
+    <mission-step id="11" rollback="leave-zone">
+      <mission id="11" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_HaRyeong_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1646_9" type="talk"/>
+        <case object="zone:zone_RuinTemple_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1646_011" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="zone_RuinTemple_Epic8_1"/>
+    </mission-step>
+    <mission-step id="12" rollback="leave-zone">
+      <mission id="12" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1646_final_set1">
+        <case object="npc:MH_WA_Epic8_NamedKun_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1646_10" type="talk"/>
+        <case object="zone:zone_RuinTemple_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1646_012" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="zone_RuinTemple_Epic8_1"/>
+    </mission-step>
+    <transit id="1" zone="zone_RuinTemple_D">
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_1647"/>
+    </completion>
+  </quest>
+</table>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1544" broadcast-category="field" category="epic" completed-list="y" id="1544" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition job-1="기권사" level="1"/>
+    <mission-step id="1" quest-decision="qd_1544_1" zone-1="Zone_MusinTower_tutorial_45lv_01">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_WC_YuRan3F_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_MusinTower_tutorial_45lv_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1544_11" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1544_2" zone-1="Zone_MusinTower_tutorial_45lv_01">
+      <mission id="2" required-register-value="3">
+        <case object="zone:Zone_MusinTower_tutorial_45lv_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1544_12" type="enter-zone"/>
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1544_19" range-max="1" range-min="1" type="skill-sequence" zone="Zone_MusinTower_tutorial_45lv_01"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1544_18" range-max="0" range-min="0" type="skill-sequence" zone="Zone_MusinTower_tutorial_45lv_01"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_1544_3" zone-1="Zone_MusinTower_tutorial_45lv_01">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_WC_YuRan3F_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_MusinTower_tutorial_45lv_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1544_13" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1544_4" zone-1="Zone_MusinTower_tutorial_45lv_01">
+      <mission id="4" required-register-value="3">
+        <case object="zone:Zone_MusinTower_tutorial_45lv_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1544_14" type="enter-zone"/>
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1544_21" range-max="1" range-min="1" type="skill-sequence" zone="Zone_MusinTower_tutorial_45lv_01"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1544_20" range-max="0" range-min="0" type="skill-sequence" zone="Zone_MusinTower_tutorial_45lv_01"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1544_5" zone-1="Zone_MusinTower_tutorial_45lv_01">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CH_WC_YuRan3F_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_MusinTower_tutorial_45lv_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1544_15" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_1544_6" zone-1="Zone_MusinTower_tutorial_45lv_01">
+      <mission id="7" required-register-value="1">
+        <case idx="3" object="npc:CH_WC_RangSisters_0001" party-broadcast="n" progress-mission="y" type="npc-bleeding-occured"/>
+        <case object="zone:Zone_MusinTower_tutorial_45lv_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1544_16" type="enter-zone"/>
+        <case idx="3" object="npc:CH_WC_RangSisters_0002" party-broadcast="n" progress-mission="y" type="npc-bleeding-occured"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_1544_7" zone-1="Zone_MusinTower_tutorial_45lv_01">
+      <mission id="8" required-register-value="1" reward-1="1544_final_set1">
+        <case object="npc:CH_WC_CheonJinGwon_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_MusinTower_tutorial_45lv_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1544_17" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest job-1="기권사" quest="q_epic_1547"/>
+    </completion>
+    <mission-step id="5" quest-decision="qd_1544_24" zone-1="Zone_MusinTower_tutorial_45lv_01">
+      <mission id="5" required-register-value="3">
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1544_23" range-max="1" range-min="1" type="skill-sequence" zone="Zone_MusinTower_tutorial_45lv_01"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1544_22" range-max="0" range-min="0" type="skill-sequence" zone="Zone_MusinTower_tutorial_45lv_01"/>
+        <case object="zone:Zone_MusinTower_tutorial_45lv_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1544_27" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

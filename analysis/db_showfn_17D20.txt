@@ -1,0 +1,104 @@
+﻿; (unnamed)  sub_17D20  module=AchievementSessionHandler.cpp  (ends before sub_17EF0)
+  17D20   mov      qword ptr [rsp + 8], rbx                      
+  17D25   mov      qword ptr [rsp + 0x10], rbp                   
+  17D2A   mov      qword ptr [rsp + 0x18], rsi                   
+  17D2F   mov      qword ptr [rsp + 0x20], rdi                   
+  17D34   push     r12                                           
+  17D36   sub      rsp, 0x20                                     
+  17D3A   mov      r8, qword ptr [rcx + 0x90]                    
+  17D41   xor      esi, esi                                      
+  17D43   movabs   rax, 0x2aaaaaaaaaaaaaab                       
+  17D4D   sub      r8, qword ptr [rcx + 0x88]                    
+  17D54   movzx    r12d, dx                                      
+  17D58   mov      rbx, rcx                                      
+  17D5B   mov      edi, esi                                      
+  17D5D   imul     r8                                            
+  17D60   mov      rbp, rdx                                      
+  17D63   sar      rbp, 2                                        
+  17D67   mov      rax, rbp                                      
+  17D6A   shr      rax, 0x3f                                     
+  17D6E   add      rbp, rax                                      
+  17D71   je       0x17ed5                                       
+  17D77   mov      rax, qword ptr [rcx + 0x88]                   
+  17D7E   add      rax, 0x10                                     
+  17D82   cmp      word ptr [rax], r12w                          
+  17D86   je       0x17d94                                       
+  17D88   inc      rdi                                           
+  17D8B   add      rax, 0x18                                     
+  17D8F   cmp      rdi, rbp                                      
+  17D92   jb       0x17d82                                       
+  17D94   cmp      rdi, rbp                                      
+  17D97   je       0x17ed5                                       
+  17D9D   mov      rcx, qword ptr [rcx + 0x40]                   
+  17DA1   movzx    edx, r12w                                     
+  17DA5   call     0x51d0                                           ; sub_051D0
+  17DAA   test     al, al                                        
+  17DAC   je       0x17ecd                                       
+  17DB2   mov      r8, qword ptr [rbx + 0x88]                    
+  17DB9   lea      rdx, [rbp + rbp*2]                            
+  17DBE   lea      rcx, [rdi + rdi*2]                            
+  17DC2   mov      rax, qword ptr [r8 + rdx*8 - 0x18]            
+  17DC7   mov      qword ptr [r8 + rcx*8], rax                   
+  17DCB   mov      rax, qword ptr [r8 + rdx*8 - 0x10]            
+  17DD0   mov      qword ptr [r8 + rcx*8 + 8], rax               
+  17DD5   mov      rax, qword ptr [r8 + rdx*8 - 8]               
+  17DDA   mov      qword ptr [r8 + rcx*8 + 0x10], rax            
+  17DDF   mov      rax, qword ptr [rbx + 0x90]                   
+  17DE6   cmp      qword ptr [rbx + 0x88], rax                   
+  17DED   je       0x17dfa                                       
+  17DEF   add      rax, -0x18                                    
+  17DF3   mov      qword ptr [rbx + 0x90], rax                   
+  17DFA   mov      r10, qword ptr [rbx + 0xb0]                   
+  17E01   sub      r10, qword ptr [rbx + 0xa8]                   
+  17E08   sar      r10, 5                                        
+  17E0C   test     r10, r10                                      
+  17E0F   je       0x17e81                                       
+  17E11   mov      rdx, rsi                                      
+  17E14   mov      r9, r10                                       
+  17E17   nop      word ptr [rax + rax]                          
+  17E20   mov      r8, qword ptr [rbx + 0xa8]                    
+  17E27   cmp      word ptr [rdx + r8 + 0x10], r12w              
+  17E2D   jne      0x17e78                                       
+  17E2F   mov      rcx, r10                                      
+  17E32   shl      rcx, 5                                        
+  17E36   mov      rax, qword ptr [rcx + r8 - 0x20]              
+  17E3B   mov      qword ptr [rdx + r8], rax                     
+  17E3F   mov      rax, qword ptr [rcx + r8 - 0x18]              
+  17E44   mov      qword ptr [rdx + r8 + 8], rax                 
+  17E49   mov      rax, qword ptr [rcx + r8 - 0x10]              
+  17E4E   mov      qword ptr [rdx + r8 + 0x10], rax              
+  17E53   mov      rax, qword ptr [rcx + r8 - 8]                 
+  17E58   mov      qword ptr [rdx + r8 + 0x18], rax              
+  17E5D   mov      rax, qword ptr [rbx + 0xb0]                   
+  17E64   cmp      qword ptr [rbx + 0xa8], rax                   
+  17E6B   je       0x17e78                                       
+  17E6D   add      rax, -0x20                                    
+  17E71   mov      qword ptr [rbx + 0xb0], rax                   
+  17E78   add      rdx, 0x20                                     
+  17E7C   dec      r9                                            
+  17E7F   jne      0x17e20                                       
+  17E81   mov      dword ptr [rbx + 0xc8], esi                   
+  17E87   mov      rax, qword ptr [rbx + 0x90]                   
+  17E8E   cmp      qword ptr [rbx + 0x88], rax                   
+  17E95   je       0x17ecd                                       
+  17E97   mov      rax, qword ptr [rbx + 0x88]                   
+  17E9E   mov      rcx, qword ptr [rbx + 0x90]                   
+  17EA5   cmp      rax, rcx                                      
+  17EA8   je       0x17ecd                                       
+  17EAA   nop      word ptr [rax + rax]                          
+  17EB0   mov      rdx, qword ptr [rax]                          
+  17EB3   add      rax, 0x18                                     
+  17EB7   movsx    r8d, word ptr [rdx + 0xae]                    
+  17EBF   add      esi, r8d                                      
+  17EC2   mov      dword ptr [rbx + 0xc8], esi                   
+  17EC8   cmp      rax, rcx                                      
+  17ECB   jne      0x17eb0                                       
+  17ECD   mov      rcx, rbx                                      
+  17ED0   call     0x17120                                          ; sub_17120
+  17ED5   mov      rbx, qword ptr [rsp + 0x30]                   
+  17EDA   mov      rbp, qword ptr [rsp + 0x38]                   
+  17EDF   mov      rsi, qword ptr [rsp + 0x40]                   
+  17EE4   mov      rdi, qword ptr [rsp + 0x48]                   
+  17EE9   add      rsp, 0x20                                     
+  17EED   pop      r12                                           
+  17EEF   ret                                                    

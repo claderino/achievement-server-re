@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1507" broadcast-category="always" category="normal" district-1="deasamak" district-2="suwal" id="1507" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" level="50" preceding-quest-1="q_epic_538" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ch_graverobber_0001" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" object="npc:ch_taesangmun_0005" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" object="npc:CE_CT_Board_0023" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:mh_bokgonpe_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="npc:mh_bokgonpe_0025" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_mayeongganggun_0056" party-broadcast="n" progress-mission="y" type="talk" visible-object="y"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object2="npc:me_firegorilla_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:ch_mayeongganggun_0056" party-broadcast="n" type="approach" visible-object="y"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1" reward-1="1507_final_set1" reward-2="1507_final_set2">
+        <case object="npc:ch_graverobber_0001" party-broadcast="n" prob="100" progress-mission="y" type="talk"/>
+        <case object="npc:ch_taesangmun_0005" party-broadcast="n" prob="100" progress-mission="y" type="talk"/>
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

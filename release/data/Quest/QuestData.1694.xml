@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1694" category="normal" id="1694" max-repeat="1" save-type="all">
+    <acquisition level="55" preceding-quest-1="q_epic_1657" preceding-quest-check="and">
+      <case acquire-quest="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:mh_wc_gigantoad_0001" party-broadcast="n" progress-mission="y" team-broadcast="y" type="killed"/>
+      </mission>
+      <mission id="2" required-register-value="1">
+        <case object2="npc:me_wc_infinitychamberboss_0001" party-broadcast="n" progress-mission="y" team-broadcast="y" type="killed"/>
+      </mission>
+      <mission id="3" required-register-value="1">
+        <case object2="npc:me_wc_secretroomboss_0001" party-broadcast="n" progress-mission="y" team-broadcast="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="4" required-register-value="1" reward-1="1694_final_set1">
+        <case party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

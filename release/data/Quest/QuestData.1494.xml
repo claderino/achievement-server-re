@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1494" broadcast-category="field" category="epic" completed-list="n" id="1494" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <tutorial-case progress-mission="y" type="window-open"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1420"/>
+    </completion>
+  </quest>
+</table>

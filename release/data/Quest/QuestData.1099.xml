@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1099" broadcast-category="field" category="normal" district-1="suwal" id="1099" max-repeat="1" save-type="all">
+    <acquisition level="37" preceding-quest-1="q_epic_909" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ch_hanmanun_0001" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="10">
+        <case object="npc:me_pigtribea_0008" object2="npc:me_pigtribea_0008" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:me_pigtribea_0001" object2="npc:me_pigtribea_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1099_final_set1">
+        <case object="npc:ch_pungjeohoe_0013" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

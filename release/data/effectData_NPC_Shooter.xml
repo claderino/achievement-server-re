@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="achievement" type="effect" version="0.237">
+	<record alias="MH_Shooter_DualPistol_Gun-Kata" id="55140010" type="detection"/>
+	<record alias="MH_Shooter_DualPistol_reload" id="55140020" type="sp-heal"/>
+	<record alias="MH_Shooter_DualPistol_fire_damage" id="55140030" type="range-physical-attack"/>
+	<record alias="MH_Shooter_DualPistol_stun_shot_damage" id="55140040" type="range-physical-attack"/>
+	<record alias="MH_Shooter_DualPistol_Rapid_fire_damage" id="55140050" type="range-physical-attack"/>
+	<record alias="MH_Shooter_Rifle_Curtain_Fire_damage" id="55140060" type="range-physical-attack"/>
+	<record alias="MH_Shooter_Rifle_reload" id="55140070" type="sp-heal"/>
+	<record alias="MH_Shooter_Rifle_Suppressing_Fire_damage" id="55140080" type="range-physical-attack"/>
+	<record alias="MH_Shooter_Rifle_Suppressing_Fire_speeddown" id="55140081" type="stagger"/>
+	<record alias="MH_Shooter_Rifle_Piercing_shot_damage" id="55140090" type="range-physical-attack"/>
+	<record alias="MH_Shooter_Rifle_Piercing_shot_knockback" id="55145010" type="knockback"/>
+	<record alias="MH_Shooter_Rifle_Suppressing_Fire_damage_lv2" id="55140100" type="range-physical-attack"/>
+	<record alias="MH_Shooter_Rifle_Suppressing_Fire_speeddown_lv2" id="55140101" type="stagger"/>
+	<record alias="MH_Shooter_Rifle_Suppressing_Fire_damage_lv3" id="55140110" type="range-physical-attack"/>
+	<record alias="MH_Shooter_Rifle_Suppressing_Fire_speeddown_lv3" id="55140111" type="stagger"/>
+	<record alias="MH_Shooter_Rifle_sharpshooting_RangeDamage" id="55140120" type="range-physical-attack"/>
+	<record alias="MH_Shooter_Rifle_sharpshooting_LV2_RangeDamage" id="55140130" type="range-physical-attack"/>
+	<record alias="MH_Shooter_Rifle_sharpshooting_LV3_RangeDamage" id="55140140" type="range-physical-attack"/>
+	<record alias="MH_Shooter_Rifle_sharpshooting_Q_Damage" id="55145030" type="hp-damage"/>
+	<record alias="MH_Shooter_Rifle_Sliding_damage" id="55145050" type="melee-physical-attack"/>
+</table>

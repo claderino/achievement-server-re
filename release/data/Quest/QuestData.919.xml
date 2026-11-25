@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_919" broadcast-category="field" category="epic" completed-list="y" district-1="suwal" id="919" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1" quest-decision="qd_919_1" zone-1="zone_youngheulmun_2">
+      <mission id="1" required-register-value="1">
+        <case convoy="epic_919_con" object="npc:ce_crocodilesharktribeaelder_0011" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ce_crocodilesharktribeaelder_0012" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="zone:zone_youngheulmun_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_919_7" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_919_2" rollback="leave-zone" zone-1="zone_youngheulmun_2">
+      <mission id="2" required-register-value="1">
+        <case convoy="epic_919_con" object="zone:zone_youngheulmun_2" party-broadcast="n" progress-mission="y" type="convoy-arrived"/>
+        <case object="npc:ce_crocodilesharktribeaelder_0012" party-broadcast="n" type="approach"/>
+        <case object="npc:ce_crocodilesharktribeaelder_0011" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1">
+        <case convoy="epic_919_con" object="zone:zone_youngheulmun_2" party-broadcast="n" progress-mission="reaction-only" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ce_crocodilesharktribeaelder_0011" party-broadcast="n" progress-mission="y" quest-decision="qd_919_4" type="talk"/>
+        <case object="zone:zone_youngheulmun_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_919_3" type="enter-zone"/>
+        <case object="npc:ce_crocodilesharktribeaelder_0012" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_hongsukkeun_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_919_6" type="talk"/>
+        <case object="zone:zone_youngheulmun_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_919_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" rollback="none">
+      <mission id="5" required-register-value="1" reward-1="919_final_set1">
+        <case object="npc:ce_akgyojok_0011" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_921"/>
+    </completion>
+    <transit id="2" zone="zone_youngheulmun">
+      <destination mission-step-id="4" zone-index="2"/>
+      <destination mission-step-id="3" zone-index="2"/>
+      <destination mission-step-id="2" zone-index="2"/>
+      <destination mission-step-id="1" zone-index="2"/>
+    </transit>
+    <transit id="1" zone="zone_guidosi">
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

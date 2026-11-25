@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1278" broadcast-category="field" category="normal" district-1="suwal" id="1278" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" level="41" preceding-quest-1="q_epic_928" preceding-quest-check="and">
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:ch_gyeongchunmaeng_0017" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:CE_Board_0005" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:ch_gyeongchunmaeng_0017" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="10">
+        <case object="npc:mh_jegukgun_0376" object2="npc:mh_jegukgun_0376" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_jegukgun_0375" object2="npc:mh_jegukgun_0375" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_jegukgun_0374" object2="npc:mh_jegukgun_0374" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_jegukgun_0373" object2="npc:mh_jegukgun_0373" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_jegukgun_0372" object2="npc:mh_jegukgun_0372" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_jegukgun_0371" object2="npc:mh_jegukgun_0371" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:me_cannonfighter_0011" object2="npc:me_cannonfighter_0011" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1278_final_set1" reward-2="1278_final_set2">
+        <case completion-count="1" completion-count-op="lt" object="npc:ch_gyeongchunmaeng_0017" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case acquire-quest="n" completion-count="0" fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+        <case completion-count="1" object="npc:ch_gyeongchunmaeng_0017" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

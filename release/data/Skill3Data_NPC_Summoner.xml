@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="achievement" type="skill3" version="3.232">
+	<record alias="MH_Summoned_Summon_Tackle_Lv1" id="5516200" type="active-skill" variation-id="1"/>
+	<record alias="MH_Summoned_Summon_NormalAttack1_Lv1" id="5516201" type="active-skill" variation-id="1"/>
+	<record alias="MH_Summoned_Summon_TurningSlash_Lv1" id="5516202" type="active-skill" variation-id="1"/>
+	<record alias="MH_Summoned_Summon_NormalAttack2_Lv1" id="5516204" type="active-skill" variation-id="1"/>
+	<record alias="MH_Summoned_Summon_NormalAttack3_Lv1" id="5516205" type="active-skill" variation-id="1"/>
+	<record alias="MH_Summoned_Summon_HammerImpact_Lv1" id="5516211" type="active-skill" variation-id="1"/>
+	<record alias="MH_Summoned_Summon_BurningFist_Lv1" id="5516214" type="active-skill" variation-id="1"/>
+	<record alias="MH_Summoned_Summon_HammerSmack_Lv1" id="5516218" type="active-skill" variation-id="1"/>
+</table>

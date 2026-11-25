@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_918" category="epic" completed-list="y" district-1="suwal" id="918" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="5">
+        <case object2="npc:mh_unkuk_0008" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_unkuk_0007" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_unkuk_0006" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_unkuk_0005" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_unkuk_0004" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_unkuk_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_unkuk_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="zone:zone_dogabigul_godosi" party-broadcast="n" progress-mission="y" quest-decision="qd_918_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_918_11" zone-1="zone_dogabigul_godosi">
+      <mission id="3" required-register-value="1">
+        <case convoy="epic_918_con" object="npc:ch_doyung_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_dogabigul_godosi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_918_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_918_12" rollback="leave-zone" zone-1="zone_dogabigul_godosi">
+      <mission id="4" required-register-value="1">
+        <case convoy="epic_918_con" object="zone:zone_dogabigul_godosi" party-broadcast="n" progress-mission="y" type="convoy-arrived"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_918_3" rollback-step-id="3" zone-1="zone_dogabigul_godosi">
+        <case convoy="epic_918_con" object="zone:zone_dogabigul_godosi" party-broadcast="n" progress-mission="reaction-only" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_918_14" zone-1="zone_dogabigul_godosi">
+      <mission id="5" required-register-value="1">
+        <case object="npc:ce_akgyojok_0012" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_dogabigul_godosi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_918_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" rollback="leave-zone">
+      <mission id="6" required-register-value="1">
+        <case object="npc:ch_doyung_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_dogabigul_godosi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_918_13" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_918_5" rollback="none" zone-1="zone_dogabigul_godosi">
+      <mission id="7" required-register-value="1">
+        <case object="npc:ch_doyung_0003" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object2="zoneenv2:4307_foot_2" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="zone:zone_dogabigul_godosi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_918_13" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" rollback="leave-zone">
+      <mission id="8" required-register-value="1">
+        <case object="npc:ch_supgwang_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_918_7" type="talk"/>
+        <case object="zone:zone_dogabigul_godosi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_918_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" rollback="leave-zone">
+      <mission id="9" required-register-value="1">
+        <case object2="npc:ch_supgwang_0001" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8" zone-1="zone_dogabigul_godosi"/>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case object="npc:ch_supsul_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_918_9" type="talk"/>
+        <case object="zone:zone_dogabigul_godosi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_918_8" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1" reset-teleport-recycle-time="n" reward-1="918_final_set1">
+        <case object="npc:ce_akgyojok_0012" party-broadcast="n" progress-mission="y" quest-decision="qd_918_15" type="talk"/>
+        <case object="zone:zone_dogabigul_godosi" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_918_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_919"/>
+    </completion>
+    <transit id="1" zone="zone_dogabigul">
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_guidosi">
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+    </transit>
+    <transit id="3" zone="zone_youngheulmun">
+      <destination mission-step-id="11" zone-index="2"/>
+      <destination mission-step-id="10" zone-index="2"/>
+      <destination mission-step-id="9" zone-index="2"/>
+      <destination mission-step-id="8" zone-index="2"/>
+      <destination mission-step-id="7" zone-index="2"/>
+      <destination mission-step-id="6" zone-index="2"/>
+      <destination mission-step-id="5" zone-index="2"/>
+      <destination mission-step-id="4" zone-index="2"/>
+      <destination mission-step-id="3" zone-index="2"/>
+      <destination mission-step-id="2" zone-index="2"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

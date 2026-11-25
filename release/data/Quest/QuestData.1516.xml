@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1516" category="epic" completed-list="y" id="1516" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <completion>
+      <next-quest quest="q_epic_1517"/>
+    </completion>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_sb_geonwon_0225" party-broadcast="n" progress-mission="y" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_sb_geonwon_0225" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_sb_geonwon_0225" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="12">
+        <case object2="npc:me_sb_pirateghosta_0009" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_pirateghosta_0008" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_pirateghosta_0007" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_pirateghosta_0006" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_pirateghosta_0005" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_pirateghosta_0004" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_pirateghosta_0012" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_pirateghosta_0011" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_pirateghosta_0010" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_pirateghostabig_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_pirateghostabig_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_pirateghosta_0014" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_pirateghosta_0013" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_sb_geonwon_0170" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="zone:zone_geonwon_sanhohaean_donggul_1" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:ch_sb_geonwon_0171" party-broadcast="n" progress-mission="y" quest-decision="qd_1516_9" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case idx="3" object="npc:ch_sb_geonwon_0171" party-broadcast="n" progress-mission="y" quest-decision="qd_1516_1" type="npc-bleeding-occured"/>
+        <case object="zone:zone_geonwon_sanhohaean_donggul_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1516_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case object="npc:ch_sb_geonwon_0172" party-broadcast="n" progress-mission="y" quest-decision="qd_1516_2" type="npc-manipulate"/>
+        <case object="zone:zone_geonwon_sanhohaean_donggul_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1516_11" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="9" required-register-value="1">
+        <case object="npc:ch_sb_geonwon_0173" party-broadcast="n" progress-mission="y" quest-decision="qd_1516_3" type="talk"/>
+        <case object="zone:zone_geonwon_sanhohaean_donggul_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1516_12" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case object2="zoneenv2:6152_foot_2" party-broadcast="n" progress-mission="y" quest-decision="qd_1516_4" type="env-entered"/>
+        <case object="zone:zone_geonwon_sanhohaean_donggul_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1516_13" type="enter-zone"/>
+        <case object2="zoneenv2:6152_foot_3" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1516_17" type="env-entered"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case object2="zoneenv2:e_chest_6152_controlpad_02" party-broadcast="n" progress-mission="y" quest-decision="qd_1516_8" type="manipulate"/>
+        <case object="zone:zone_geonwon_sanhohaean_donggul_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1516_14" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13">
+      <mission id="13" required-register-value="1">
+        <case idx="1" object="npc:ch_sb_dongjina_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_1516_5" type="npc-bleeding-occured"/>
+        <case object="zone:zone_GeonWon_BuYuHamDae_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1516_15" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="14">
+      <mission id="14" required-register-value="1" reward-1="1516_final_set1">
+        <case object="npc:ch_sb_cheolmugoe_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1516_6" type="talk"/>
+        <case object="zone:zone_GeonWon_BuYuHamDae_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1516_16" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_GeonWon_SanhoHaean_DongGul_D">
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_GeonWon_BuYuHamDae">
+      <destination mission-step-id="14" zone-index="1"/>
+      <destination mission-step-id="13" zone-index="1"/>
+      <destination mission-step-id="12" zone-index="1"/>
+    </transit>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1">
+        <case object="npc:CH_SB_BunYang_0012" party-broadcast="n" progress-mission="y" quest-decision="qd_1516_7" type="approach"/>
+        <case object="npc:ch_sb_chunggak_0004" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ch_sb_chunggak_0005" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ch_sb_chunggak_0006" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ch_sb_chunggak_0007" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ch_sb_chunggak_0008" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ch_sb_chunggak_0009" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ch_sb_chunggak_0010" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ch_sb_chunggak_0011" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ch_sb_chunggak_0012" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ch_sb_chunggak_0013" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ch_sb_chunggak_0014" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

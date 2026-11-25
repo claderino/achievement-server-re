@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_320" category="epic" completed-list="y" district-1="jeryoungrim" district-2="deasamak" id="320" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="zoneenv2:2626_footswich_1" party-broadcast="n" progress-mission="y" quest-decision="qd_320_31" type="env-entered"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_gwakdekyu_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_jakyoungdan_043" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object2="zoneenv2:2626_footswich_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_320_32" type="env-entered"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="4">
+      <mission id="4" required-register-value="8">
+        <case object2="npc:MH_ChungGak_050" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mob_jinm_chunggak_plunder_sht_003" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_ChungGak_045" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_ChungGak_046" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_ChungGak_047" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_ChungGak_048" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_ChungGak_049" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_ChungGak_0050" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission id="5" required-register-value="1">
+        <case object2="zoneenv2:e_door_chungcannon_01" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="zoneenv2:e_door_chungcannon_02" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="zoneenv2:e_door_chungcannon_03" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="zoneenv2:e_door_chungcannon_04" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="zoneenv2:e_door_chungcannon_05" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="zoneenv2:e_door_chungcannon_06" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="zoneenv2:e_door_chungcannon_07" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="zoneenv2:e_door_chungcannon_08" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="5">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CH_JaKyoungDan_043" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="6">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_CheongRyeongCtzn_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CheongRyeongCtzn_0002" party-broadcast="n" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="7">
+      <mission id="8" required-register-value="1">
+        <case gadget="Q_BabyA" gadget-required="carry-and-remove" object="npc:ch_cheongryeongctzn_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_320_34" type="talk"/>
+        <case drop-gadget="y" gadget-required="empty" object2="zoneenv2:e_onoff_baby_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="8">
+      <mission id="9" required-register-value="1">
+        <case object="npc:CH_JaKyoungDan_0010" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CheongRyeongCtzn_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_501"/>
+    </completion>
+    <mission-step id="9">
+      <mission id="10" required-register-value="1">
+        <case object="zone:zone_ChRyoungCHN2_DoChun" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="11" required-register-value="1">
+        <case object="npc:ch_docheonpung_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="12" required-register-value="1">
+        <case object="zone:zone_ChRyoungCHN2_DeungDe" party-broadcast="n" progress-mission="y" quest-decision="qd_320_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12" quest-decision="qd_320_5" zone-1="zone_ChRyoungCHN2_DeungDe">
+      <mission id="13" required-register-value="1">
+        <case object2="npc:mob_jinm_chunggak_eungwangil_001" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zone:zone_ChRyoungCHN2_DeungDe" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_320_14" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13">
+      <mission id="14" required-register-value="1" reward-1="320_final_set1">
+        <case object="npc:ch_jakyoungdan_0012" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_ChRyoungCHN_Doctor_SP">
+      <destination mission-step-id="1" zone-index="2"/>
+      <destination mission-step-id="2" zone-index="2"/>
+      <destination mission-step-id="3" zone-index="2"/>
+    </transit>
+    <transit id="2" zone="zone_chryoungchn">
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="12" zone-index="1"/>
+    </transit>
+    <transit id="3" zone="zone_ChRyoungCHN2_JuJum_SP">
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+    </transit>
+    <transit id="4" zone="zone_ChRyoungCHN2_DoChun_SP">
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+    </transit>
+    <transit id="5" zone="zone_ChRyoungCHN2_DeungDe_SP">
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="12" zone-index="1"/>
+    </transit>
+    <transit id="6" zone="zone_ChRyoungCHN_DoChunPung_1_sp">
+      <destination mission-step-id="13" zone-index="2"/>
+    </transit>
+  </quest>
+</table>

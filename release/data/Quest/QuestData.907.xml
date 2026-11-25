@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_907" category="epic" completed-list="y" district-1="suwal" id="907" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:me_tiger_0015" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:me_deer_0003" party-broadcast="y" progress-mission="reaction-only" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="zoneenv2:4531_Foot1" party-broadcast="n" progress-mission="y" quest-decision="qd_907_2" type="env-entered"/>
+        <case object="zone:zone_angsijokbon_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_907_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" rollback="leave-zone">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_yangsijok_0002" progress-mission="y" quest-decision="qd_907_18" type="talk"/>
+        <case idx="3" object="npc:mh_barbarianspear_0003" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_907_3" type="npc-bleeding-occured"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="zone_angsijokbon_epic"/>
+    </mission-step>
+    <mission-step id="4" rollback="leave-zone">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_yangsijok_0002" progress-mission="y" quest-decision="qd_907_4" type="talk"/>
+        <case object="zone:zone_angsijokbon_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_907_17" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="zone:zone_angsijokenter_1" progress-mission="y" quest-decision="qd_907_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:ch_baekmoon_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_907_6" type="talk"/>
+        <case object="zone:zone_angsijokenter_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_907_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case convoy="epic_907_con" object="npc:ch_angsi_0003" progress-mission="y" type="talk"/>
+        <case object="zone:zone_shinshiattack" progress-mission="reaction-only" quest-decision="qd_907_7" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" rollback="leave-zone">
+      <mission id="8" required-register-value="1">
+        <case convoy="epic_907_con" object="zone:zone_shinshiattack" progress-mission="y" quest-decision="qd_907_8" type="convoy-arrived"/>
+      </mission>
+      <mission-step-fail rollback-step-id="7" zone-1="zone_shinshiattack">
+        <case convoy="epic_907_con" object="zone:zone_shinshiattack" progress-mission="reaction-only" quest-decision="qd_907_9" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_907_14" zone-1="zone_shinshiattack">
+      <mission id="9" required-register-value="1">
+        <case drop-gadget="y" gadget="q_marblea_blue" gadget-required="not-a" object2="npc:me_wolfb_0008" party-broadcast="n" progress-mission="reaction-only" type="killed"/>
+        <case gadget="q_marblea_blue" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_sinsibonginsek_02" progress-mission="y" type="manipulate"/>
+        <case object="zone:zone_shinshiattack" progress-mission="reaction-only" quest-decision="qd_907_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10" quest-decision="qd_907_15" zone-1="zone_shinshiattack">
+      <mission id="10" required-register-value="1">
+        <case drop-gadget="y" gadget="q_marblea_green" gadget-required="not-a" object2="npc:me_wolfb_0009" party-broadcast="n" progress-mission="reaction-only" type="killed"/>
+        <case gadget="q_marblea_green" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_sinsibonginsek_01" progress-mission="y" type="manipulate"/>
+        <case object="zone:zone_shinshiattack" progress-mission="reaction-only" quest-decision="qd_907_11" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case drop-gadget="y" gadget="q_marblea" gadget-required="not-a" object2="npc:me_wolfb_0006" party-broadcast="n" progress-mission="reaction-only" type="killed"/>
+        <case gadget="q_marblea" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_sinsibonginsek_03" progress-mission="y" quest-decision="qd_907_13" type="manipulate"/>
+        <case object="zone:zone_shinshiattack" progress-mission="reaction-only" quest-decision="qd_907_12" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_908"/>
+    </completion>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1">
+        <case object="npc:ch_angsi_0005" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13">
+      <mission id="13" required-register-value="1">
+        <case object2="zoneenv2:e_chest_sinsienergy_01" progress-mission="y" quest-decision="qd_907_16" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="14">
+      <mission id="14" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:ch_angsi_0012" progress-mission="y" quest-decision="qd_907_20" type="talk"/>
+        <case object="zone:zone_angsijokenter_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_907_19" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="3" zone="zone_neukdaegurung">
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_angsijokenter_3">
+      <destination mission-step-id="14" zone-index="2"/>
+      <destination mission-step-id="13" zone-index="2"/>
+      <destination mission-step-id="12" zone-index="2"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+    </transit>
+    <transit id="1" zone="zone_angsijokbon">
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+    </transit>
+    <mission-step id="15">
+      <mission id="15" required-register-value="1" reward-1="907_final_set1">
+        <case object="npc:ch_sinryong_0085" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

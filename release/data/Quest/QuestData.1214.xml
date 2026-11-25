@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1214" broadcast-category="field" category="epic" completed-list="y" id="1214" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition level="1"/>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="1214_middle_set1">
+        <case object="npc:CH_WA_JinYoung_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1214_1" type="talk"/>
+        <case object="zone:StartZone_Simple_Deafult" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1214_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1214_2" zone-1="StartZone_Simple_Deafult">
+      <mission id="4" required-register-value="1">
+        <case object2="zoneenv2:1150_footswitch_3" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="zone:StartZone_Simple_Deafult" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1214_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1" reward-1="1214_final_set1">
+        <case object="npc:CH_WA_MuSung_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1214_4" type="talk"/>
+        <case object="zone:StartZone_Simple_Deafult" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1214_5" type="enter-zone"/>
+        <case object="npc:CH_WA_JinYoung_0001" party-broadcast="n" type="talk"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1215"/>
+    </completion>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_WA_JinYoung_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <fixed-reward slot-1="item:quest_costum_dress_1010"/>
+        <case object="zone:StartZone_Simple_Deafult" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1214_6" type="enter-zone"/>
+        <case object="npc:CH_WA_JinYoung_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_WA_JinYoung_0001" party-broadcast="n" type="talk"/>
+        <tutorial-case progress-mission="y" type="equip-item"/>
+        <case object="zone:StartZone_Simple_Deafult" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1214_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_388" broadcast-category="field" category="normal" district-1="jeryoungrim" id="388" max-repeat="1" save-type="all">
+    <acquisition level="11" preceding-quest-1="q_epic_311" preceding-quest-check="and" preceding-quest-mission-step-1="6">
+      <case acquire-quest="y" object="npc:Ctzn_GonM_JaKyungDan_MakGe_Des_001" type="talk"/>
+    </acquisition>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="15">
+        <case object="npc:mob_jinm_practitioner_crazy_kff_001" object2="npc:mob_jinm_practitioner_crazy_kff_001" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_madman_0002" object2="npc:mh_madman_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_madman_0003" object2="npc:mh_madman_0003" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mob_jinm_practitioner_crazy_des_001" object2="npc:mob_jinm_practitioner_crazy_des_001" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_madman_0005" object2="npc:mh_madman_0005" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_madman_0004" object2="npc:mh_madman_0004" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission id="2" required-register-value="1">
+        <case object="npc:mob_jinm_practitioner_crazy_foc_001" object2="npc:mob_jinm_practitioner_crazy_foc_001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="2">
+      <mission id="3" required-register-value="1" reward-1="388_final_set1">
+        <case object="npc:Ctzn_GonM_JaKyungDan_MakGe_Des_001" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

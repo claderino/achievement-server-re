@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_757" broadcast-category="field" category="normal" district-1="deasamak" id="757" max-repeat="1" save-type="all">
+    <acquisition level="29" preceding-quest-1="q_epic_523" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ch_potfactory_0001" party-broadcast="n" type="talk" visible-object="n"/>
+    </acquisition>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case loot-item="Quest_757" object2="npc:mh_bokgonpe_0009" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case item="Quest_757" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_mayeongganggun_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1" reward-1="757_final_set1">
+        <case grocery="Quest_757" object="npc:ch_mayeongganggun_0020" party-broadcast="n" progress-mission="y" required-item-1="Quest_757" required-item-depot="bag" required-item-loss="y" type="talk"/>
+        <case object="zone:zone_SunJinhan" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_757_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_mayeongganggun_0053" party-broadcast="n" progress-mission="y" type="talk" visible-object="y"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_SunJinhan_SP">
+      <destination mission-step-id="5" zone-index="1"/>
+    </transit>
+    <giveup-loss item-1="Quest_757"/>
+  </quest>
+</table>

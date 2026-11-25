@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1617" broadcast-category="field" category="normal" completed-list="n" id="1617" max-repeat="1" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_epic_1611" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ch_sb_jeonghado_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+      <case acquire-quest="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:ch_sb_jeonghado_0005" party-broadcast="n" progress-mission="y" quest-decision="qd_1617_1" type="talk"/>
+        <case object="npc:ch_sb_gunmahye_0002" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_sb_gunhyang_0016" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object2="zoneenv2:5629_foot_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1617_11" type="env-entered"/>
+        <case object="npc:ch_sb_jeonghado_0005" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_SB_EnAnk_0007" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:ch_sb_gunhyang_0016" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="zone:zone_gw_chaeunhang_heukryong_juria_sub1" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CH_SB_BlackDragon_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1617_3" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_1617_5" rollback="leave-zone" zone-1="zone_gw_chaeunhang_heukryong_juria_sub1">
+      <mission id="7" required-register-value="7">
+        <case object2="npc:ch_sb_blackdragon_0005" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:ch_sb_blackdragon_0004" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:ch_sb_blackdragon_0003" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:ch_sb_blackdragon_0002" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:ch_sb_blackdragon_0001" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:zone_GW_ChaeUnHang_HeukRyong_Juria_sub1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1617_51" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="7" zone-1="zone_GW_ChaeUnHang_HeukRyong_Juria_sub1"/>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case object="npc:ch_sb_jinsoa_0005" party-broadcast="n" progress-mission="y" quest-decision="qd_1617_6" type="talk"/>
+        <case object="zone:zone_GW_ChaeUnHang_HeukRyong_Juria_sub1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1617_52" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1617_8" rollback="leave-zone" zone-1="zone_GW_ChaeUnHang_HeukRyong_Juria_sub1">
+      <mission id="9" required-register-value="20">
+        <case object2="npc:mh_sb_blackdragon_0131" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_sb_blackdragon_0130" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_sb_blackdragon_0129" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_sb_blackdragon_0128" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_sb_blackdragon_0127" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_sb_blackdragon_0126" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_sb_blackdragon_0125" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_sb_blackdragon_0124" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="zoneenv2:6136_foot_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1617_7" type="env-entered"/>
+        <case object="zone:zone_gw_chaeunhang_heukryong_juria_sub1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1617_53" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="9" zone-1="zone_GW_ChaeUnHang_HeukRyong_Juria_sub1"/>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case loot-item="quest_scroll_gonryun_0002" object2="npc:me_sb_blackdragon_0139" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object="zone:zone_GW_ChaeUnHang_HeukRyong_Juria_sub1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1617_54" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case grocery="quest_scroll_gonryun_0002" item="quest_scroll_gonryun_0002" party-broadcast="n" progress-mission="y" required-item-1="quest_scroll_gonryun_0002" required-item-depot="bag" required-item-loss="y" type="talk-to-item"/>
+        <case object="zone:zone_GW_ChaeUnHang_HeukRyong_Juria_sub1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1617_55" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1" reward-1="1617_final_set1">
+        <case object="npc:ch_sb_jinsoa_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_GW_ChaeUnHang_HeukRyong_Juria_sub1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1617_55" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="Zone_Backre">
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_GW_ChaeUnHang_HeukRyong_D">
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

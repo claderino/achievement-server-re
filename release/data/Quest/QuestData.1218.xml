@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1218" broadcast-category="field" category="epic" completed-list="y" id="1218" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="zoneenv2:1152_footswitch_1" party-broadcast="n" progress-mission="y" quest-decision="qd_1218_1" type="env-entered"/>
+        <case object="zone:StartZone_Simple_Cinema1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1218_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="zoneenv2:1153_footswitch_4" party-broadcast="n" progress-mission="y" quest-decision="qd_1218_8" type="env-entered"/>
+        <case object2="zoneenv2:1153_footswitch_3" party-broadcast="n" progress-mission="y" quest-decision="qd_1218_7" type="env-entered"/>
+        <case object2="zoneenv2:1153_footswitch_2" party-broadcast="n" progress-mission="y" quest-decision="qd_1218_6" type="env-entered"/>
+        <case object2="zoneenv2:1153_footswitch_1" party-broadcast="n" progress-mission="y" quest-decision="qd_1218_5" type="env-entered"/>
+        <case object="zone:StartZone_Simple_Cinema2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1218_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_301"/>
+    </completion>
+    <transit id="1" zone="StartZone_Simple_Deafult">
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

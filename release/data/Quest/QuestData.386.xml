@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_386" broadcast-category="field" category="normal" district-1="jeryoungrim" id="386" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:CH_JR_Wanderer_0001" party-broadcast="n" type="talk"/>
+      <fixed-reward slot-1="item:quest_scroll_soowolpyungwon_0038"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1" reward-1="386_final_set1">
+        <case grocery="quest_scroll_soowolpyungwon_0038" object="npc:ch_faction_0002" party-broadcast="n" progress-mission="y" required-item-1="quest_scroll_soowolpyungwon_0038" required-item-depot="bag" required-item-loss="y" type="talk"/>
+        <case object="npc:CH_CT_JaKyeongDan_0011" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <giveup-loss item-1="quest_scroll_soowolpyungwon_0038"/>
+    <transit id="1" zone="zone_ChungGakFaction_Default">
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

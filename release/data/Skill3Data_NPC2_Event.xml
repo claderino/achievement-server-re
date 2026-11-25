@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="achievement" type="skill3" version="3.232">
+	<record alias="ME_TX_Fatman_None_Choke" id="5906300" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_Swing_G" id="5906301" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_Area360_G" id="5906302" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_Stab_G" id="5906303" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_Inhalation_G" id="5906304" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_Throw_G" id="5906305" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_MultiChop_G" id="5906306" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_Strike_G" id="5906307" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_JumpAttack_G" id="5906308" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_Throw_S" id="5906310" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_Spin_S" id="5906311" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_Social1" id="5906312" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_Social2" id="5906313" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_Area360_S" id="5906314" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_Stab_S" id="5906315" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_JumpAttack_Show" id="5906316" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Dummy_None_LinkedLaser_BossRush" id="5906317" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Dummy_None_RedBeam" id="5906318" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Dummy_None_LinkedLaser" id="5906319" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Dummy_None_Playbuff" id="5906320" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_Power_G" id="5906309" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Fatman_None_PlayDispel" id="5906321" type="active-skill" variation-id="1"/>
+	<record alias="MH_TX_ForceMaster_Deal_energy_cyclone_instant" id="5906325" type="active-skill" variation-id="1"/>
+	<record alias="MH_TX_ForceMaster_Deal_cold_missile" id="5906326" type="active-skill" variation-id="1"/>
+	<record alias="ME_TX_Toad_None_spawn_NotKnockback" id="5905820" type="active-skill" variation-id="1"/>
+</table>

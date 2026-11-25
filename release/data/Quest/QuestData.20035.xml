@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_20035" broadcast-category="field" category="normal" id="20035" max-repeat="-1" retired="y" save-type="except-completion">
+  </quest>
+  <!--<acquisition level="45" reward-1="20035_final_set1"><case party-broadcast="n" type="talk" grocery="Quest_Scroll_BackChung_0039" object="npc:CH_CT_MerChant_0100" acquire-quest="y" /></acquisition>-->
+</table>

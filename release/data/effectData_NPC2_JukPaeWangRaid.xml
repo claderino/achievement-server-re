@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="achievement" type="effect" version="0.237">
+	<record alias="RDC_B1_ElectricBall_Appearance" id="59051001" type="Modify-Ability-69"/>
+	<record alias="RDC_B1_SteelMarble_Burrow_barrier" id="59051002" type="Modify-Ability-72"/>
+	<record alias="RDC_B1_JukPaeWang_Debuff" id="59051003" type="Modify-Ability-173"/>
+	<record alias="RDC_B1_JukPaeWang_Debuff_TimeCheck" id="59051004" type="Modify-Ability-69"/>
+	<record alias="RDC_B1_AncientAdamantineMan_Summon2_Berserk" id="59051005" type="Modify-Ability-136"/>
+	<record alias="RDC_B1_AncientAdamantineMan_PunchRecord_Debuff" id="59051006" type="Modify-Ability-138"/>
+	<record alias="RDC_B1_AncientAdamantineMan_LightningField_Decal" id="59051007" type="Modify-Ability-139"/>
+	<record alias="RDC_B1_JukPaeWang_DefenseExplosion_Buff" id="59051008" type="Modify-Ability-140"/>
+	<record alias="RDC_B1_JukPaeWang_DefenseExplosion_AtkUp" id="59051009" type="Modify-Ability-172"/>
+	<record alias="RDC_B1_ElectricBall_ChainLightning_Check" id="59051010" type="Modify-Ability-132"/>
+	<record alias="RDC_B1_ElectricBall_ChainLightning_Stun" id="59051011" type="Modify-Ability-133"/>
+	<record alias="RDC_B1_ElectricBall_EnergyTrans_HP_Heal" id="59051012" type="hp-heal"/>
+	<record alias="RDC_B1_SteelMarble_mark_attribute" id="59051013" type="Modify-Ability-69"/>
+	<record alias="RDC_B1_JukPaeWang_mark_attribute" id="59051014" type="Modify-Ability-135"/>
+	<record alias="RDC_B1_ElectricBall_ChainLightning_Decal" id="59051015" type="Modify-Ability-72"/>
+	<record alias="RDC_B1_ElectricBall_PC_Check" id="59051016" type="Modify-Ability-172"/>
+	<record alias="RDC_B1_ElectricBall_PC_Check_Damage_Diff_1" id="59051017" type="hp-damage"/>
+	<record alias="RDC_B1_SteelMarble_CountShow" id="59051018" type="Modify-Ability-138"/>
+	<record alias="RDC_B1_AncientAdamantineMan_SilverLight" id="59051019" type="Modify-Ability-69"/>
+	<record alias="RDC_B1_AncientAdamantineMan_OrangeLight" id="59051020" type="Modify-Ability-70"/>
+	<record alias="RDC_B1_SteelMarble_Target_Silver" id="59051021" type="Modify-Ability-70"/>
+	<record alias="RDC_B1_SteelMarble_Target_Orange" id="59051022" type="Modify-Ability-71"/>
+	<record alias="RDC_B1_JukPaeWang_MoveSlash_Move" id="59051023" type="tumbling"/>
+	<record alias="RDC_B1_JukPaeWang_LinkLaser_1_Damage" id="59051024" type="hp-damage"/>
+	<record alias="RDC_B1_JukPaeWang_BulletSword_Debuff" id="59051025" type="Modify-Ability-72"/>
+	<record alias="RDC_R1_Common_Inhalation_RecalltoCaster" id="59051026" type="recall-to-caster"/>
+	<record alias="RDC_B1_JukPaeWang_TargetTanker_shelter" id="59051027" type="Modify-Ability-132"/>
+	<record alias="RDC_B1_JukPaeWang_TargetTanker_event" id="59051028" type="Modify-Ability-133"/>
+	<record alias="RDC_B1_JukPaeWang_TargetTanker_Provoke" id="59051029" type="provocation"/>
+	<record alias="RDC_B1_ElectricBall_PC_Chain_Check" id="59051030" type="Modify-Ability-139"/>
+</table>

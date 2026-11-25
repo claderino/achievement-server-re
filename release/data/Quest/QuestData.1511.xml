@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1511" category="epic" completed-list="y" id="1511" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ce_wa_heajuk_a2_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1511_1" type="talk"/>
+        <case object="zone:zone_GeonWon_SaetBaRam_YeoGwan_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1511_01" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="9" required-register-value="1">
+        <case object="zone:zone_GeonWon_ChaeUnHang_budu_Epic7" party-broadcast="n" progress-mission="y" quest-decision="qd_1511_02" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10" rollback="leave-zone" zone-1="null">
+      <mission id="10" required-register-value="2">
+        <case object="npc:ch_wa_chawoonhang_0003" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object="zone:zone_GeonWon_ChaeUnHang_budu_Epic7" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1511_03" type="enter-zone"/>
+        <case object="npc:ch_wa_chawoonhang_0002" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="9" zone-1="zone_GeonWon_ChaeUnHang_budu_Epic7"/>
+    </mission-step>
+    <mission-step id="11" rollback="leave-zone">
+      <mission id="11" required-register-value="1">
+        <case object="npc:CH_WA_Chawoonhang_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1511_4" type="talk"/>
+        <case object="zone:zone_GeonWon_ChaeUnHang_budu_Epic7" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1511_04" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="9" zone-1="zone_GeonWon_ChaeUnHang_budu_Epic7"/>
+    </mission-step>
+    <mission-step id="12" zone-1="zone_GeonWon_NoiOk_Epic7">
+      <mission id="12" required-register-value="1">
+        <case object="npc:CH_WA_Chawoonhang_0011" party-broadcast="n" progress-mission="y" type="approach"/>
+        <case object="zone:zone_GeonWon_NoiOk_Epic7" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1511_05" type="enter-zone"/>
+        <case object="npc:ch_wa_chawoonhang_0144" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_1511_21" rollback-step-id="12" zone-1="zone_GeonWon_NoiOk_Epic7"/>
+    </mission-step>
+    <mission-step id="13" rollback="leave-zone" zone-1="zone_GeonWon_NoiOk_Epic7">
+      <mission id="13" required-register-value="1">
+        <case convoy="epic_1511_con" object="npc:CH_WA_Chawoonhang_0011" party-broadcast="n" progress-mission="y" quest-decision="qd_1511_6" type="talk"/>
+        <case object="zone:zone_GeonWon_NoiOk_Epic7" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_1511_21" rollback-step-id="12" zone-1="zone_GeonWon_NoiOk_Epic7"/>
+    </mission-step>
+    <mission-step id="14" rollback="leave-zone" zone-1="zone_GeonWon_NoiOk_Epic7">
+      <mission id="14" required-register-value="1">
+        <case convoy="epic_1511_con" object="npc:CH_WA_Chawoonhang_0011" party-broadcast="n" progress-mission="y" quest-decision="qd_1511_7" type="convoy-arrived"/>
+        <case drop-gadget="y" object2="npc:me_wa_chawoonhang_heukok_0025" party-broadcast="y" progress-mission="reaction-only" type="killed"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_1511_21" rollback-step-id="12" zone-1="zone_GeonWon_NoiOk_Epic7"/>
+    </mission-step>
+    <mission-step id="15" zone-1="zone_GeonWon_NoiOk_Epic7">
+      <mission id="15" required-register-value="1">
+        <case object="npc:CH_WA_Chawoonhang_0011" party-broadcast="n" progress-mission="y" quest-decision="qd_1511_8" type="talk"/>
+        <case object="zone:zone_GeonWon_NoiOk_Epic7" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1511_08" type="enter-zone"/>
+        <case object="npc:CH_WA_Chawoonhang_0028" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1512"/>
+    </completion>
+    <transit id="2" zone="zone_GeonWon_ChaeUnHang_budu_D">
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+    </transit>
+    <transit id="1" zone="zone_GeonWon_SaetBaRam_YeoGwan_D">
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+    </transit>
+    <mission-step id="16">
+      <mission id="16" required-register-value="1" reward-1="1511_final_set1">
+        <case object="npc:CH_WA_Chawoonhang_0020" party-broadcast="n" progress-mission="y" quest-decision="qd_1511_9" type="talk"/>
+        <case object="zone:zone_GeonWon_NoiOk_Epic7" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1511_09" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="3" zone="zone_GeonWon_NoiOk_D">
+      <destination mission-step-id="15" zone-index="1"/>
+      <destination mission-step-id="14" zone-index="1"/>
+      <destination mission-step-id="13" zone-index="1"/>
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="16" zone-index="1"/>
+    </transit>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_WA_Chawoonhang_0021" party-broadcast="n" progress-mission="y" quest-decision="qd_1511_10" type="talk"/>
+        <case object="zone:zone_GeonWon_SaetBaRam_YeoGwan_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1511_010" type="enter-zone"/>
+        <case object="npc:CH_WA_Chawoonhang_0017" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_WA_Chawoonhang_0017" party-broadcast="n" progress-mission="y" quest-decision="qd_1511_11" type="talk"/>
+        <case object="zone:zone_GeonWon_SaetBaRam_YeoGwan_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1511_011" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_WA_Chawoonhang_0015" party-broadcast="n" progress-mission="y" quest-decision="qd_1511_12" type="talk"/>
+        <case object="zone:zone_GeonWon_BarStreet_Epic7" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1511_012" type="enter-zone"/>
+        <case object="npc:CH_WA_Chawoonhang_0018" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="4" zone-1="zone_GeonWon_BarStreet_Epic7"/>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="zone:zone_GeonWon_PortOffice_Epic7" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1511_013" type="enter-zone"/>
+        <case object="npc:CH_WA_Chawoonhang_0016" party-broadcast="n" progress-mission="y" quest-decision="qd_1511_13" type="talk"/>
+        <case object="npc:CH_WA_Chawoonhang_0018" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1511_17" rollback="leave-zone" zone-1="zone_GeonWon_PortOffice_Epic7">
+      <mission id="6" required-register-value="2">
+        <case object="npc:CH_WA_Chawoonhang_0031" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object="zone:zone_GeonWon_PortOffice_Epic7" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1511_014" type="enter-zone"/>
+        <case object="npc:CH_WA_Chawoonhang_0032" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_1511_20" rollback-step-id="5" zone-1="zone_GeonWon_PortOffice_Epic7"/>
+    </mission-step>
+    <mission-step id="7" zone-1="zone_GeonWon_PortOffice_Epic7">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_WA_Chawoonhang_0016" party-broadcast="n" progress-mission="y" quest-decision="qd_1511_18" type="talk"/>
+        <case object="zone:zone_GeonWon_PortOffice_Epic7" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1511_015" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" zone-1="zone_GeonWon_PortOffice_Epic7">
+      <mission id="8" required-register-value="1">
+        <case object="zone:zone_GeonWon_PortOffice_Epic7" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1511_016" type="enter-zone"/>
+        <case object="npc:CH_WA_Chawoonhang_0019" party-broadcast="n" progress-mission="y" quest-decision="qd_1511_19" type="talk"/>
+      </mission>
+    </mission-step>
+    <transit id="4" zone="zone_GeonWon_BarStreet_D">
+      <destination mission-step-id="4" zone-index="1"/>
+    </transit>
+    <transit id="5" zone="zone_GeonWon_PortOffice_D">
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

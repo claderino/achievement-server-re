@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest activated-faction="factionmain2" alias="q_sub_20044" broadcast-category="field" category="normal" id="20044" main-faction="factionmain2" max-repeat="-1" reset-type="none" save-type="except-completion">
+    <acquisition faction="factionmain2" level="43" preceding-quest-check="and">
+      <case acquire-quest="y" fielditem="Q_HoncheonInjured_0001" party-broadcast="n" type="pick-up-fielditem"/>
+    </acquisition>
+    <mission-step id="1" rollback="remove-fielditem">
+      <mission id="1" required-register-value="1" reward-1="20044_final_set1">
+        <case drop-gadget="n" gadget="q_honcheoninjured_0001" gadget-required="carry-and-remove" object="npc:ch_sa_bff_honcheonmedic_0001_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission-step-fail dispose-quest="y"/>
+    </mission-step>
+  </quest>
+</table>

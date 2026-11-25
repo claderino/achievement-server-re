@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_671" broadcast-category="field" category="normal" district-1="deasamak" id="671" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" level="32" preceding-quest-1="q_epic_541" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ch_tomun_011" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:CE_Board_0015" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_ToMun_013" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case convoy="sun_671_con" object="npc:ch_tomungaekjan_0001" party-broadcast="y" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" rollback="leave-world" zone-1="zone_toemunkegjan_2">
+      <mission id="3" required-register-value="1">
+        <case convoy="sun_671_con" object="zone:zone_ToeMunKegJan_2" party-broadcast="y" progress-mission="y" type="convoy-arrived"/>
+      </mission>
+      <mission-step-fail dispose-quest="n" rollback-step-id="1" zone-1="zone_ToeMunKegJan_2">
+        <case convoy="sun_671_con" object="zone:zone_ToeMunKegJan_2" party-broadcast="n" progress-mission="reaction-only" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1" reward-1="671_final_set1" reward-2="671_final_set2">
+        <case object="npc:CH_ToMun_013" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="0" fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_toemunkegjan">
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

@@ -1,0 +1,59 @@
+// Compile-time checks for the concrete event sizes recovered from sub_127F0 and RTTI.
+#include "AchievementEvents.h"
+
+namespace achievement {
+
+#define ACHIEVEMENT_CHECK_SIZE(ClassName) static_assert(sizeof(ClassName) == ClassName::kObjectSize, #ClassName " size")
+ACHIEVEMENT_CHECK_SIZE(AchievementKillBossNpcEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementKillNpcEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementKillPcEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementEquipItemEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementUseGroceryEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementExpandInventoryEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementQuestAcquireEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementQuestProgressEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementQuestCompleteEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementQuestDisposeEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementUseSkillToNpcEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementDefendNpcSkillEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementIncrementRegisterFromClientEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementCompleteRequestFromClientEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementPcLevelUpEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementPcExhaustionEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementPcDeadEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementExchangeFactionScoreEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementDetachPostAttachmentEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementTeleportEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementManipulateEnv2Event);
+ACHIEVEMENT_CHECK_SIZE(AchievementDuelResultEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementHelpRestorationEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementHelpResurrectEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementGetContributionScoreEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementGiveFactionScoreToRefinerEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementPartyBattleResultEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementDuelBotChallengeAttractionResultEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementGetFieldPlayPointEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementSkillTraningSubjectCompleteEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementGrowthItemEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementAwakeningItemEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementAttachEquipGemPieceEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementDecomposeItemEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementAttachGemToWeaponEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementTransformItemEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementZeroDurabilityEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementRepairItemEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementCompleteTakeRewardEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementPcLoginEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementPcLogoutEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementClusterConnectedEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementClusterDisconnectedEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementDaemonStartEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementDaemonStopEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementPcIsLoginedEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementDebugCommandAddRegisterEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementDebugCommandSetRegisterEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementDebugCommandDeleteAchievementEvent);
+ACHIEVEMENT_CHECK_SIZE(AchievementDebugCommandDeleteAllEvent);
+#undef ACHIEVEMENT_CHECK_SIZE
+
+} // namespace achievement

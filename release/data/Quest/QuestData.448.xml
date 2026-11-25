@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_448" broadcast-category="field" category="normal" id="448" max-repeat="1" retired="y" save-type="all">
+    <acquisition level="43" preceding-quest-1="q_epic_928" preceding-quest-check="and">
+      <case acquire-quest="y" party-broadcast="n" type="talk-to-self"/>
+    </acquisition>
+    <mission-step completion-type="or" id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ME_HongUn_0001" object2="npc:ME_HongUn_0001" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zone:zone_AckyoBattle_phase" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_448_5" type="enter-zone"/>
+      </mission>
+      <mission id="2" required-register-value="5">
+        <case object="npc:me_pest_0010" object2="npc:me_pest_0010" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:me_scorpion_0003" object2="npc:me_scorpion_0003" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CE_CT_CrocodileSharkTribeAElder_0018" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:CE_CT_SuWaJok_0035" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:CE_CT_BelliedWaterFrog_0002" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:CH_CT_AngSi_0020" party-broadcast="n" progress-mission="y" quest-decision="qd_448_1" type="talk"/>
+        <case object="zone:zone_AckyoBattle_phase" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_448_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CE_CT_CrocodileSharkTribeAElder_0018" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CE_CT_BelliedWaterFrog_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CE_CT_NakWonJok_0002" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:CE_CT_CrocodileSharkTribeAElder_0017" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:CE_CT_CrocodileSharkTribeAElder_0018" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:CE_CT_SuWaJok_0035" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:CH_CT_AngSi_0020" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:CH_AnDuMae_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_448_2" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_CT_JaKyungDan_0023" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_AnDuMae_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_448_2" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="8" required-register-value="3">
+        <case gadget-required="dont-care" object="zoneenv:e_chest_fishbox_01" object2="zoneenv2:e_chest_fishbox_01" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_chest_fishbox_02" object2="zoneenv2:e_chest_fishbox_02" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_chest_fishbox_03" object2="zoneenv2:e_chest_fishbox_03" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_chest_fishbox_04" object2="zoneenv2:e_chest_fishbox_04" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_chest_fishbox_05" object2="zoneenv2:e_chest_fishbox_05" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_chest_fishbox_06" object2="zoneenv2:e_chest_fishbox_06" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+      <mission id="9" required-register-value="10">
+        <case object="npc:ME_PotAxParty_0011" object2="npc:ME_PotAxParty_0011" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_PotAxParty_0012" object2="npc:ME_PotAxParty_0012" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_PotAxPartyC_0006" object2="npc:ME_PotAxPartyC_0006" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_PotAxPartyA_0006" object2="npc:ME_PotAxPartyA_0006" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_PotAxPartyB_0007" object2="npc:ME_PotAxPartyB_0007" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_PotAxPartyC_0007" object2="npc:ME_PotAxPartyC_0007" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_PotAxPartyA2_0002" object2="npc:ME_PotAxPartyA2_0002" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_PotAxPartyB2_0003" object2="npc:ME_PotAxPartyB2_0003" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_PotAxPartyC2_0003" object2="npc:ME_PotAxPartyC2_0003" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_PotAxParty_0026" object2="npc:ME_PotAxParty_0026" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_PotAxParty_0027" object2="npc:ME_PotAxParty_0027" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_PotAxParty_0028" object2="npc:ME_PotAxParty_0028" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+      <mission id="10" required-register-value="6">
+        <case object="npc:ME_StrangeMonkeyTribeA_0001" object2="npc:ME_StrangeMonkeyTribeA_0001" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_StrangeMonkeyTribeA_0002" object2="npc:ME_StrangeMonkeyTribeA_0002" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_StrangeMonkeyTribeA_0003" object2="npc:ME_StrangeMonkeyTribeA_0003" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_StrangeMonkeyTribeB_0001" object2="npc:ME_StrangeMonkeyTribeB_0001" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_StrangeMonkeyTribeB_0003" object2="npc:ME_StrangeMonkeyTribeB_0003" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_StrangeMonkeyTribeA_0007" object2="npc:ME_StrangeMonkeyTribeA_0007" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="npc:ME_StrangeMonkeyTribeA_0008" object2="npc:ME_StrangeMonkeyTribeA_0008" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="11" required-register-value="1">
+        <case object="npc:CH_CT_JaKyungDan_0023" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="12" required-register-value="1">
+        <case object="zoneenv:e_chest_foodtable1_01" object2="zoneenv2:e_chest_foodtable1_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="13" required-register-value="1">
+        <case object="npc:CH_CT_Dummy_0012" object2="npc:CH_CT_Dummy_0012" party-broadcast="n" progress-mission="y" quest-decision="qd_448_3" type="pc-social"/>
+        <case object="npc:CH_CT_Dummy_0012" object2="npc:CH_CT_Dummy_0012" party-broadcast="n" progress-mission="y" quest-decision="qd_448_3" type="pc-social"/>
+        <case object="zone:StartZone_Event_Hong" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_448_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="14" required-register-value="1" reward-1="448_final_set1">
+        <case object="npc:CH_CT_JaKyungDan_0023" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:StartZone_Event_Hong" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_448_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1300" broadcast-category="field" category="normal" id="1300" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_sub_1294" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:CH_WC_HoBeopoe_0028" party-broadcast="n" progress-mission="y" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:Zone_PaCheon_Single_1_p1" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="npc:MH_WC_HockRyuGo_0006" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:ME_WC_GateKeeper_0003" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:Zone_PaCheon_Single_1_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1300_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1300_1" rollback="leave-zone" zone-1="Zone_PaCheon_Single_1_p1">
+      <mission id="4" required-register-value="4">
+        <case object="npc:CH_WC_Citizen_0032" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_WC_Citizen_0033" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_WC_Citizen_0034" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_WC_Citizen_0035" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+      <mission id="5" required-register-value="1">
+        <case object2="npc:MH_WC_BulDoJang_0003" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3"/>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="6" required-register-value="1">
+        <case object2="zoneenv2:4458_foot_03" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="zone:Zone_PaCheon_Single_1_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1300_6" type="enter-zone"/>
+        <case object="npc:CH_WC_HoBeopoe_0071" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1300_2" zone-1="Zone_PaCheon_Single_1_p1">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_WC_HoBeopoe_0015" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_PaCheon_Single_1_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1300_7" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_1300_3" rollback="leave-zone" zone-1="Zone_PaCheon_Single_1_p1">
+      <mission id="8" required-register-value="1">
+        <case object2="npc:MH_WC_HockRyuGo_0016" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6"/>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_1300_4" zone-1="Zone_PaCheon_Single_1_p1">
+      <mission id="9" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1300_final_set1" reward-2="1300_final_set2">
+        <case object="npc:CH_WC_HoBeopoe_0015" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_PaCheon_Single_1_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1300_8" type="enter-zone"/>
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="Zone_PaCheon_Single_1">
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

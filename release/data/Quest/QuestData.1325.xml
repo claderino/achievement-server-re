@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1325" broadcast-category="field" category="job" district-1="jeryoungrim" id="1325" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition job-1="기공사" level="8" preceding-quest-1="q_epic_310" preceding-quest-2="q_sub_1324" preceding-quest-check="and">
+      <case acquire-quest="y" party-broadcast="n" type="talk-to-self"/>
+    </acquisition>
+    <mission-step id="1" quest-decision="qd_1325_14" zone-1="zone_HuekUmmRim_ClassQ_4_C4">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_hwajung_0045" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_HuekUmmRim_ClassQ_4_C4" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1325_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1325_3" zone-1="zone_HuekUmmRim_ClassQ_4_C4">
+      <mission id="2" required-register-value="3">
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1325_15" range-max="1" range-min="1" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1325_15" range-max="1" range-min="1" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1325_5" range-max="1" range-min="1" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1325_5" range-max="1" range-min="1" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1325_4" range-max="0" range-min="0" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1325_4" range-max="0" range-min="0" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <case object="zone:zone_HuekUmmRim_ClassQ_4_C4" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1325_2" type="enter-zone"/>
+        <case object="npc:ch_hwajung_0045" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1325_13" zone-1="zone_HuekUmmRim_ClassQ_4_C4">
+      <mission id="5" required-register-value="1" reward-1="1325_final_set1">
+        <case object="npc:ch_hwajung_0045" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_HuekUmmRim_ClassQ_4_C4" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1325_12" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1325_9" zone-1="zone_HuekUmmRim_ClassQ_4_C4">
+      <mission id="4" required-register-value="3">
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1325_16" range-max="1" range-min="1" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1325_16" range-max="1" range-min="1" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1325_11" range-max="1" range-min="1" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1325_11" range-max="1" range-min="1" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1325_10" range-max="0" range-min="0" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1325_10" range-max="0" range-min="0" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_4_C4"/>
+        <case object="zone:zone_HuekUmmRim_ClassQ_4_C4" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1325_8" type="enter-zone"/>
+        <case object="npc:ch_hwajung_0045" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_1325_7" zone-1="zone_HuekUmmRim_ClassQ_4_C4">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_hwajung_0045" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_HuekUmmRim_ClassQ_4_C4" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1325_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_HuekUmmRim_ClassQ_4_SP">
+      <destination mission-step-id="5" zone-index="3"/>
+      <destination mission-step-id="4" zone-index="3"/>
+      <destination mission-step-id="3" zone-index="3"/>
+      <destination mission-step-id="2" zone-index="3"/>
+      <destination mission-step-id="1" zone-index="3"/>
+    </transit>
+  </quest>
+</table>

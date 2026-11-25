@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_502" category="epic" completed-list="y" district-1="deasamak" id="502" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="3">
+        <case object2="npc:mh_criminal_003" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_movebrush_06" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_502_6" type="manipulate"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_movebrush_05" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_502_5" type="manipulate"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_movebrush_04" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_502_4" type="manipulate"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_movebrush_03" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_502_3" type="manipulate"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_movebrush_02" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_502_2" type="manipulate"/>
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_movebrush_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_502_1" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_unguksoldier_005" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="502_final_set1">
+        <case object="npc:ch_ildong_001" party-broadcast="n" progress-mission="y" type="talk" visible-object="y"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_503"/>
+    </completion>
+  </quest>
+</table>

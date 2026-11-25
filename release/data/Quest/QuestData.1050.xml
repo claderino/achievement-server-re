@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1050" attraction-1="classic-field-zone:SnakeScalesVally_Classic" attraction-2="Dungeon:Dungeon_SnakeScalesVally" broadcast-category="field" category="normal" id="1050" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" level="45" preceding-quest-1="q_sub_1044" preceding-quest-check="and">
+      <case acquire-quest="y" completion-count="1" object="npc:CE_CT_Board_0037" type="talk"/>
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:CH_CT_Slave_0024" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:CH_CT_Slave_0024" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="8">
+        <case drop-gadget="y" gadget-required="empty" object2="zoneenv2:e_chest_brazierABaBa_01" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object2="zoneenv2:e_chest_brazierABaBa_02" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object2="zoneenv2:e_chest_brazierABaBa_03" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object2="zoneenv2:e_chest_brazierABaBa_04" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object2="zoneenv2:e_chest_brazierABaBa_05" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object2="zoneenv2:e_chest_brazierABaBa_06" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object2="zoneenv2:e_chest_brazierABaBa_07" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object2="zoneenv2:e_chest_brazierABaBa_08" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object2="zoneenv2:e_chest_brazierABaBa_09" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget="Q_Torchlight_0011" gadget-required="empty" object2="zoneenv2:e_chest_brazierABaBa_10" progress-mission="reaction-only" type="manipulate"/>
+        <case gadget="Q_Torchlight_0011" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_sealstone_ice_04" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case gadget="Q_Torchlight_0011" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_sealstone_ice_05" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case gadget="Q_Torchlight_0011" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_sealstone_ice_06" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case gadget="Q_Torchlight_0011" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_sealstone_ice_07" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case gadget="Q_Torchlight_0011" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_sealstone_ice_08" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case gadget="Q_Torchlight_0011" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_sealstone_ice_09" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case gadget="Q_Torchlight_0011" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_sealstone_ice_10" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object="npc:CH_CT_Sacrifice_0001" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_CT_Sacrifice_0002" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_CT_Sacrifice_0003" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_CT_Sacrifice_0004" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_CT_Sacrifice_0005" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_CT_Sacrifice_0006" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1050_final_set1" reward-2="1050_final_set2">
+        <case fee="y" progress-mission="y" type="talk-to-self"/>
+        <case completion-count="0" completion-count-op="ge" object="npc:CH_CT_Slave_0024" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

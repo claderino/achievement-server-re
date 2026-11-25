@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1451" broadcast-category="field" category="epic" completed-list="y" id="1451" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1" reset-teleport-recycle-time="y">
+        <case party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1451_12" zone-1="zone_SnowCabin_room_P2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_WC_PungEmpire_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_SnowCabin_room_P2" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object2="zoneenv2:e_button_torch_01" party-broadcast="n" progress-mission="y" quest-decision="qd_1451_1" type="manipulate"/>
+        <case object="npc:CH_WC_JeGukGun_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeGukGun_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeGukGun_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeGukGun_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeGukGun_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeongHaDo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_PungEmpire_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_WC_JeGukGun_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeongHaDo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_PungEmpire_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_WC_JeGukGun_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeGukGun_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeGukGun_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeGukGun_0008" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CH_WC_JeGukGun_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeongHaDo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_PungEmpire_0002" party-broadcast="n" type="approach"/>
+        <case object="zone:zone_bc_youngrinchon_epic_4" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+        <case object="npc:CH_WC_JeGukGun_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeGukGun_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeGukGun_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeGukGun_0008" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_WC_AngSiLeader_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_bc_youngrinchon_epic_4" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <case object="npc:CH_WC_BarbarianSpear_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0012" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0007" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_1451_3" zone-1="zone_BC_YoungRinBong_epic_4">
+      <mission id="8" required-register-value="1">
+        <case object="npc:CE_WC_CrocodileSharkTribeAElder_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_BC_YoungRinBong_epic_4" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1451_2" type="enter-zone"/>
+        <case object="npc:CH_WC_AngSiLeader_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_BarbarianSpear_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0012" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0007" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" zone-1="zone_BC_YoungRinBong_epic_4">
+      <mission id="9" required-register-value="1">
+        <case object="zone:Zone_ChunMyungJiWii_p1" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+        <case object="npc:CH_WC_AngSiLeader_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_BarbarianSpear_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0004" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0012" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSi_0007" party-broadcast="n" type="approach"/>
+        <case object="zone:zone_BC_YoungRinBong_epic_4" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1451_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10" rollback="none">
+      <mission id="10" required-register-value="1">
+        <case object2="zoneenv2:5161_footswitch_01" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="zone:Zone_ChunMyungJiWii_p1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1451_13" type="enter-zone"/>
+        <case object="zone:zone_BC_YoungRinBong_epic_4" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1451_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12" quest-decision="qd_1451_8" zone-1="zone_BC_YoungRinBong_epic_4_2">
+      <mission id="12" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CE_WC_CrocodileSharkTribeAElder_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_bc_youngrinbong_epic_4_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1451_7" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13" quest-decision="qd_1451_10" zone-1="zone_BC_YoungRinBong_epic_4_2">
+      <mission id="13" required-register-value="1">
+        <case object="zone:zone_bc_youngrinbong_epic_4_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1451_9" type="enter-zone"/>
+        <case object2="zoneenv2:e_Button_yongmakG_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1452"/>
+    </completion>
+    <transit id="1" zone="zone_YoungRinCHN">
+      <destination mission-step-id="13" zone-index="3"/>
+      <destination mission-step-id="12" zone-index="3"/>
+      <destination mission-step-id="11" zone-index="3"/>
+      <destination mission-step-id="10" zone-index="3"/>
+      <destination mission-step-id="9" zone-index="3"/>
+      <destination mission-step-id="8" zone-index="3"/>
+      <destination mission-step-id="7" zone-index="3"/>
+      <destination mission-step-id="6" zone-index="3"/>
+    </transit>
+    <transit id="2" zone="Zone_ChunMyungJiWii">
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+    </transit>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object2="zoneenv2:5225_footswitch_01" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="npc:CH_WC_JeGukGun_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeGukGun_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeGukGun_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeGukGun_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeGukGun_0007" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_JeongHaDo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_PungEmpire_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="14">
+      <mission id="14" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1451_final_set1">
+        <case object="npc:CE_WC_CrocodileSharkTribeAElder_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Teasang_Room_P1" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="3" zone="Zone_Teasang_Room_D">
+      <destination mission-step-id="14" zone-index="1"/>
+    </transit>
+    <mission-step id="11" quest-decision="qd_1451_11" rollback="leave-zone" zone-1="Zone_ChunMyungJiWii_p1">
+      <mission id="11" required-register-value="1">
+        <case object="npc:CE_WC_Dummy_0002" party-broadcast="n" progress-mission="y" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="10" zone-1="Zone_ChunMyungJiWii_p1"/>
+    </mission-step>
+    <transit id="4" zone="zone_SnowCabin_room_D">
+      <destination mission-step-id="2" zone-index="2"/>
+    </transit>
+    <transit id="5" zone="zone_BC_YoungRinBong_epic_4">
+      <destination mission-step-id="13" zone-index="1"/>
+      <destination mission-step-id="12" zone-index="1"/>
+    </transit>
+    <transit id="6" zone="zone_YoungRinCHN">
+      <destination mission-step-id="14" zone-index="4"/>
+    </transit>
+    <transit id="7" zone="StartZone_Default">
+      <destination mission-step-id="1" zone-index="9"/>
+      <destination mission-step-id="2" zone-index="9"/>
+      <destination mission-step-id="3" zone-index="9"/>
+      <destination mission-step-id="4" zone-index="9"/>
+      <destination mission-step-id="5" zone-index="9"/>
+      <destination mission-step-id="6" zone-index="9"/>
+      <destination mission-step-id="7" zone-index="9"/>
+      <destination mission-step-id="8" zone-index="9"/>
+      <destination mission-step-id="9" zone-index="9"/>
+      <destination mission-step-id="10" zone-index="9"/>
+      <destination mission-step-id="11" zone-index="9"/>
+      <destination mission-step-id="12" zone-index="9"/>
+      <destination mission-step-id="13" zone-index="9"/>
+      <destination mission-step-id="14" zone-index="9"/>
+    </transit>
+  </quest>
+</table>

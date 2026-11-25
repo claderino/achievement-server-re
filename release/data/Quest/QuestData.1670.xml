@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1670" category="epic" extra-quest-complete-achievement="q_epic_1455" id="1670" max-repeat="1" save-type="all">
+    <acquisition job-1="검사" job-2="권사" job-3="기공사" job-4="역사" job-5="암살자" job-6="귀검사" job-7="주술사" job-8="기권사"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case faction="factionmain1" party-broadcast="n" progress-mission="y" type="join-faction"/>
+        <case faction="factionmain2" party-broadcast="n" progress-mission="y" type="join-faction"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1670_final_set1">
+        <case party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_932"/>
+    </completion>
+  </quest>
+</table>

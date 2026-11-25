@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1655" category="epic" completed-list="y" id="1655" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:zone_Wind_Cliff_Epic8_1" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" rollback="none">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_sb_woodfighter_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" rollback="leave-zone">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_sb_jeyeon_0007" party-broadcast="n" progress-mission="y" quest-decision="qd_1655_11" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="zone_Wind_Cliff_Epic8_1"/>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1655_13" rollback="leave-zone" zone-1="zone_Wind_Cliff_Epic8_1">
+      <mission id="4" required-register-value="5">
+        <case object2="npc:me_sb_birdman_0003" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_birdman_0002" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_birdman_0001" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:zone_wind_cliff_epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1655_55" type="enter-zone"/>
+      </mission>
+      <mission id="5" required-register-value="4">
+        <case drop-gadget="n" object="npc:ch_sb_woodman_0023" party-broadcast="n" progress-mission="y" quest-decision="qd_1655_4" type="npc-manipulate"/>
+        <case drop-gadget="n" object="npc:ch_sb_woodman_0022" party-broadcast="n" progress-mission="y" quest-decision="qd_1655_3" type="npc-manipulate"/>
+        <case drop-gadget="n" object="npc:ch_sb_woodman_0021" party-broadcast="n" progress-mission="y" quest-decision="qd_1655_2" type="npc-manipulate"/>
+        <case drop-gadget="n" object="npc:ch_sb_woodman_0020" party-broadcast="n" progress-mission="y" quest-decision="qd_1655_1" type="npc-manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="4" zone-1="zone_Wind_Cliff_Epic8_1"/>
+    </mission-step>
+    <mission-step id="5" rollback="none">
+      <mission id="6" required-register-value="1">
+        <case object="npc:ch_sb_jeyeon_0007" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_wind_cliff_epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1655_50" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" rollback="leave-zone">
+      <mission id="7" required-register-value="1">
+        <case object="npc:ch_sb_woodfighter_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1655_5" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_Wind_Cliff_Epic8_1"/>
+    </mission-step>
+    <mission-step id="7" rollback="leave-zone">
+      <mission id="8" required-register-value="12">
+        <case object2="npc:me_sb_birdman_0006" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_birdman_0005" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:me_sb_birdman_0004" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+      <mission id="9" required-register-value="2">
+        <case object2="zoneenv2:e_chest_6558_AirdashStone_02" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_6558_AirdashStone_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:6558_foot_3" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1655_12" type="env-entered"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_Wind_Cliff_Epic8_1"/>
+    </mission-step>
+    <mission-step id="8" rollback="none">
+      <mission id="10" required-register-value="1">
+        <case object2="zoneenv2:6558_foot_2" party-broadcast="n" progress-mission="y" quest-decision="qd_1655_9" type="env-entered"/>
+        <case object="zone:zone_wind_cliff_epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1655_51" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" rollback="leave-zone">
+      <mission id="11" required-register-value="1">
+        <case object2="npc:me_sb_birdmanleader_0001" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8" zone-1="zone_Wind_Cliff_Epic8_1"/>
+    </mission-step>
+    <mission-step id="10" rollback="none">
+      <mission id="12" required-register-value="1">
+        <case object2="zoneenv2:e_chest_6558_AirdashBigStone_01" party-broadcast="n" progress-mission="y" quest-decision="qd_1655_6" type="manipulate"/>
+        <case object="zone:zone_wind_cliff_epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1655_52" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11" rollback="none">
+      <mission id="13" required-register-value="1">
+        <case object="npc:ch_sb_woodfighter_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_wind_cliff_epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1655_53" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12" rollback="none">
+      <mission id="14" required-register-value="1">
+        <case object="npc:ch_sb_jeyeon_0007" party-broadcast="n" progress-mission="y" quest-decision="qd_1655_7" type="talk"/>
+        <case object="zone:zone_wind_cliff_epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1655_53" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13" rollback="leave-zone">
+      <mission id="15" required-register-value="1">
+        <case object2="zoneenv2:6558_foot_1" party-broadcast="n" progress-mission="y" quest-decision="qd_1655_8" type="env-entered"/>
+        <case object2="zoneenv2:e_airdash_6558_skyaltar_01_a" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="12" zone-1="zone_Wind_Cliff_Epic8_1"/>
+    </mission-step>
+    <mission-step id="14" rollback="none">
+      <mission id="16" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1655_final_set1">
+        <case object="npc:ch_sb_jeyeon_0008" party-broadcast="n" progress-mission="y" quest-decision="qd_1655_10" type="talk"/>
+        <case object="zone:zone_wind_cliff_epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1655_54" type="enter-zone"/>
+        <case object2="zoneenv2:e_airdash_6558_skyaltar_01_a" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1656"/>
+    </completion>
+    <transit id="1" zone="zone_Wind_Cliff_D">
+      <destination mission-step-id="14" zone-index="1"/>
+      <destination mission-step-id="13" zone-index="1"/>
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_SuchunVillage">
+      <destination mission-step-id="14" zone-index="3"/>
+      <destination mission-step-id="13" zone-index="3"/>
+      <destination mission-step-id="12" zone-index="3"/>
+      <destination mission-step-id="11" zone-index="3"/>
+      <destination mission-step-id="10" zone-index="3"/>
+      <destination mission-step-id="9" zone-index="3"/>
+      <destination mission-step-id="8" zone-index="3"/>
+      <destination mission-step-id="7" zone-index="3"/>
+      <destination mission-step-id="6" zone-index="3"/>
+      <destination mission-step-id="5" zone-index="3"/>
+      <destination mission-step-id="4" zone-index="3"/>
+      <destination mission-step-id="3" zone-index="3"/>
+      <destination mission-step-id="2" zone-index="3"/>
+      <destination mission-step-id="1" zone-index="3"/>
+    </transit>
+    <transit id="3" zone="zone_chunguntree_d">
+      <destination mission-step-id="14" zone-index="6"/>
+      <destination mission-step-id="13" zone-index="6"/>
+      <destination mission-step-id="12" zone-index="6"/>
+      <destination mission-step-id="11" zone-index="6"/>
+      <destination mission-step-id="10" zone-index="6"/>
+      <destination mission-step-id="9" zone-index="6"/>
+      <destination mission-step-id="8" zone-index="6"/>
+      <destination mission-step-id="7" zone-index="6"/>
+      <destination mission-step-id="6" zone-index="6"/>
+      <destination mission-step-id="5" zone-index="6"/>
+      <destination mission-step-id="4" zone-index="6"/>
+      <destination mission-step-id="3" zone-index="6"/>
+      <destination mission-step-id="2" zone-index="6"/>
+      <destination mission-step-id="1" zone-index="6"/>
+    </transit>
+  </quest>
+</table>

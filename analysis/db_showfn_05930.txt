@@ -1,0 +1,144 @@
+﻿; (unnamed)  sub_05930  module=AchievementDB.cpp  (ends before sub_05BC0)
+  05930   mov      qword ptr [rsp + 8], rcx                      
+  05935   push     rbx                                           
+  05936   push     rsi                                           
+  05937   push     rdi                                           
+  05938   sub      rsp, 0x70                                     
+  0593C   mov      qword ptr [rsp + 0x50], 0xfffffffffffffffe    
+  05945   mov      ecx, 1                                        
+  0594A   call     0x1fc40                                          ; sub_1FC40
+  0594F   mov      rbx, rax                                      
+  05952   mov      qword ptr [rsp + 0x58], rax                   
+  05957   mov      dword ptr [rsp + 0x60], 0xa                   
+  0595F   lea      rdi, [rip + 0x6f71a]                             ; L"{? = CALL dbo.usp_DeleteRegisterAll(?)}"
+  05966   test     rax, rax                                      
+  05969   jne      0x59a0                                        
+  0596B   mov      rax, qword ptr [rsp + 0x90]                   
+  05973   mov      qword ptr [rsp + 0x28], rax                   
+  05978   mov      qword ptr [rsp + 0x20], rdi                   
+  0597D   lea      r9, [rip + 0x6fa1c]                              ; L"[achievement-db], get transaction failed, query:%s, pcdbid:0x%I64x"
+  05984   mov      r8d, 0x3e8                                    
+  0598A   lea      rdx, [rip + 0x6fa97]                             ; L"AchievementDB.cpp"
+  05991   xor      ecx, ecx                                      
+  05993   call     0x1cee0                                          ; LogWrite
+  05998   nop                                                    
+  05999   xor      al, al                                        
+  0599B   jmp      0x5ba9                                        
+  059A0   mov      rdx, rdi                                      
+  059A3   mov      rcx, rax                                      
+  059A6   call     0x200e0                                          ; sub_200E0
+  059AB   test     al, al                                        
+  059AD   jne      0x59ec                                        
+  059AF   mov      rax, qword ptr [rsp + 0x90]                   
+  059B7   mov      qword ptr [rsp + 0x28], rax                   
+  059BC   mov      qword ptr [rsp + 0x20], rdi                   
+  059C1   lea      r9, [rip + 0x6fa88]                              ; L"[achievement-db], failed to prepare sql, query:%s, pcdbid:0x%I64x"
+  059C8   mov      r8d, 0x3ee                                    
+  059CE   lea      rdx, [rip + 0x6fa53]                             ; L"AchievementDB.cpp"
+  059D5   xor      ecx, ecx                                      
+  059D7   call     0x1cee0                                          ; LogWrite
+  059DC   nop                                                    
+  059DD   mov      rcx, rbx                                      
+  059E0   call     0x1fd80                                          ; sub_1FD80
+  059E5   xor      al, al                                        
+  059E7   jmp      0x5ba9                                        
+  059EC   xor      esi, esi                                      
+  059EE   mov      dword ptr [rsp + 0x98], esi                   
+  059F5   mov      qword ptr [rsp + 0xa0], rsi                   
+  059FD   mov      qword ptr [rsp + 0xa8], rsi                   
+  05A05   lea      rax, [rsp + 0xa0]                             
+  05A0D   mov      qword ptr [rsp + 0x40], rax                   
+  05A12   mov      dword ptr [rsp + 0x38], 4                     
+  05A1A   mov      dword ptr [rsp + 0x30], 4                     
+  05A22   mov      qword ptr [rsp + 0x28], rsi                   
+  05A27   mov      qword ptr [rsp + 0x20], rsi                   
+  05A2C   lea      r9, [rsp + 0x98]                              
+  05A34   lea      edx, [rsi + 1]                                
+  05A37   lea      r8d, [rsi + 4]                                
+  05A3B   mov      rcx, rbx                                      
+  05A3E   call     0x20190                                          ; sub_20190
+  05A43   test     al, al                                        
+  05A45   jne      0x5a84                                        
+  05A47   mov      rax, qword ptr [rsp + 0x90]                   
+  05A4F   mov      qword ptr [rsp + 0x28], rax                   
+  05A54   mov      qword ptr [rsp + 0x20], rdi                   
+  05A59   lea      r9, [rip + 0x70620]                              ; L"[achievement-db], bind failed(retValue), query:%s, pcdbid:0x%I64x"
+  05A60   mov      r8d, 0x3f9                                    
+  05A66   lea      rdx, [rip + 0x6f9bb]                             ; L"AchievementDB.cpp"
+  05A6D   xor      ecx, ecx                                      
+  05A6F   call     0x1cee0                                          ; LogWrite
+  05A74   nop                                                    
+  05A75   mov      rcx, rbx                                      
+  05A78   call     0x1fd80                                          ; sub_1FD80
+  05A7D   xor      al, al                                        
+  05A7F   jmp      0x5ba9                                        
+  05A84   lea      rax, [rsp + 0xa8]                             
+  05A8C   mov      qword ptr [rsp + 0x40], rax                   
+  05A91   mov      dword ptr [rsp + 0x38], 0xffffffe7            
+  05A99   mov      dword ptr [rsp + 0x30], 0xfffffffb            
+  05AA1   mov      qword ptr [rsp + 0x28], rsi                   
+  05AA6   mov      qword ptr [rsp + 0x20], rsi                   
+  05AAB   lea      r9, [rsp + 0x90]                              
+  05AB3   mov      edx, 2                                        
+  05AB8   lea      r8d, [rdx - 1]                                
+  05ABC   mov      rcx, rbx                                      
+  05ABF   call     0x20190                                          ; sub_20190
+  05AC4   test     al, al                                        
+  05AC6   jne      0x5b05                                        
+  05AC8   mov      rax, qword ptr [rsp + 0x90]                   
+  05AD0   mov      qword ptr [rsp + 0x28], rax                   
+  05AD5   mov      qword ptr [rsp + 0x20], rdi                   
+  05ADA   lea      r9, [rip + 0x7062f]                              ; L"[achievement-db], bind failed(pcdbid), query:%s, pcdbid:0x%I64x"
+  05AE1   mov      r8d, 0x3fe                                    
+  05AE7   lea      rdx, [rip + 0x6f93a]                             ; L"AchievementDB.cpp"
+  05AEE   xor      ecx, ecx                                      
+  05AF0   call     0x1cee0                                          ; LogWrite
+  05AF5   nop                                                    
+  05AF6   mov      rcx, rbx                                      
+  05AF9   call     0x1fd80                                          ; sub_1FD80
+  05AFE   xor      al, al                                        
+  05B00   jmp      0x5ba9                                        
+  05B05   mov      rcx, rbx                                      
+  05B08   call     0x202d0                                          ; sub_202D0
+  05B0D   test     al, al                                        
+  05B0F   jne      0x5b56                                        
+  05B11   mov      rax, qword ptr [rsp + 0x90]                   
+  05B19   mov      qword ptr [rsp + 0x30], rax                   
+  05B1E   mov      eax, dword ptr [rsp + 0x98]                   
+  05B25   mov      dword ptr [rsp + 0x28], eax                   
+  05B29   mov      qword ptr [rsp + 0x20], rdi                   
+  05B2E   lea      r9, [rip + 0x714ab]                              ; L"[achievement-db], execute transaction fail, query:%s, pcdbid:0x%I64x"
+  05B35   mov      r8d, 0x403                                    
+  05B3B   lea      rdx, [rip + 0x6f8e6]                             ; L"AchievementDB.cpp"
+  05B42   xor      ecx, ecx                                      
+  05B44   call     0x1cee0                                          ; LogWrite
+  05B49   nop                                                    
+  05B4A   mov      rcx, rbx                                      
+  05B4D   call     0x1fd80                                          ; sub_1FD80
+  05B52   xor      al, al                                        
+  05B54   jmp      0x5ba9                                        
+  05B56   mov      ecx, dword ptr [rsp + 0x98]                   
+  05B5D   test     ecx, ecx                                      
+  05B5F   je       0x5b9f                                        
+  05B61   mov      rax, qword ptr [rsp + 0x90]                   
+  05B69   mov      qword ptr [rsp + 0x30], rax                   
+  05B6E   mov      dword ptr [rsp + 0x28], ecx                   
+  05B72   mov      qword ptr [rsp + 0x20], rdi                   
+  05B77   lea      r9, [rip + 0x714f2]                              ; L"[achievement-db], db error, query:%s, pcdbid:0x%I64x"
+  05B7E   mov      r8d, 0x408                                    
+  05B84   lea      rdx, [rip + 0x6f89d]                             ; L"AchievementDB.cpp"
+  05B8B   xor      ecx, ecx                                      
+  05B8D   call     0x1cee0                                          ; LogWrite
+  05B92   nop                                                    
+  05B93   mov      rcx, rbx                                      
+  05B96   call     0x1fd80                                          ; sub_1FD80
+  05B9B   xor      al, al                                        
+  05B9D   jmp      0x5ba9                                        
+  05B9F   mov      rcx, rbx                                      
+  05BA2   call     0x1fd80                                          ; sub_1FD80
+  05BA7   mov      al, 1                                         
+  05BA9   add      rsp, 0x70                                     
+  05BAD   pop      rdi                                           
+  05BAE   pop      rsi                                           
+  05BAF   pop      rbx                                           
+  05BB0   ret                                                    

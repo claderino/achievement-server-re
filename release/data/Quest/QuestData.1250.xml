@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1250" broadcast-category="field" category="normal" district-1="suwal" id="1250" max-repeat="1" save-type="all">
+    <acquisition level="40" preceding-quest-1="q_epic_926" preceding-quest-check="and" preceding-quest-mission-step-1="1">
+      <case acquire-quest="y" object="npc:CH_KyeongChunMaeng_0032" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="5">
+        <case object="npc:mh_jegukgun_0367" object2="npc:mh_jegukgun_0367" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="50" type="loot"/>
+        <case object="npc:mh_jegukgun_0366" object2="npc:mh_jegukgun_0366" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="50" type="loot"/>
+        <case object="npc:mh_jegukgun_0365" object2="npc:mh_jegukgun_0365" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="50" type="loot"/>
+        <case object="npc:mh_jegukgun_0364" object2="npc:mh_jegukgun_0364" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="50" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1250_final_set1">
+        <case object="npc:CH_KyeongChunMaeng_0032" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

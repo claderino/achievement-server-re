@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1295" category="normal" completed-list="n" id="1295" max-repeat="1" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_sub_1294" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:CH_WC_YooJung_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+      <case acquire-quest="y" object="npc:CH_WC_YooJung_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      <case acquire-quest="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+    </acquisition>
+    <mission-step id="1" quest-decision="qd_1295_1" zone-1="Zone_PaCheon_R2_4_Setup">
+      <mission id="1" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object2="npc:ME_WC_PaCheonBoss_0004" party-broadcast="y" progress-mission="y" team-broadcast="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_WC_YooJung_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_1295_2" type="talk"/>
+        <case object="zone:Zone_PaCheon_Single_2_p2" party-broadcast="n" progress-mission="y" quest-decision="qd_1295_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" rollback="leave-zone">
+      <mission id="3" required-register-value="1">
+        <case object2="zoneenv2:4463_foot_01" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="npc:CH_WC_YooJung_0002" party-broadcast="n" type="approach"/>
+        <case object="zone:Zone_PaCheon_Single_2_p2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1295_4" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2"/>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1295_3" rollback="leave-zone" zone-1="Zone_PaCheon_Single_2_p2">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_WC_MooSung_0003" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2"/>
+    </mission-step>
+    <mission-step id="5" rollback="leave-zone">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CH_WC_YooJung_0004" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_WC_MooSung_0006" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2"/>
+    </mission-step>
+    <mission-step id="6" rollback="leave-zone">
+      <mission id="6" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1295_final_set1">
+        <case object="npc:CH_WC_MooSung_0006" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_WC_YooJung_0004" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2"/>
+    </mission-step>
+  </quest>
+</table>

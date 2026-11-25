@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1343" broadcast-category="field" category="normal" id="1343" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_sub_1294" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:CH_WC_HoBeopoe_0028" party-broadcast="n" progress-mission="y" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:Zone_PaCheon_Single_2_p3" party-broadcast="n" progress-mission="y" quest-decision="qd_1343_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" rollback="leave-zone">
+      <mission id="2" required-register-value="4">
+        <case object2="npc:mh_wc_hockryugo_0029" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wc_hockryugo_0030" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wc_hockryugo_0031" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wc_hockryugo_0032" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1"/>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:ME_WC_PileBunkerEmpire_0004" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:Zone_PaCheon_Single_2_p3" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1343_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object2="zoneenv2:4464_foot_01" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="zone:Zone_PaCheon_Single_2_p3" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1343_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1343_5" zone-1="Zone_PaCheon_Single_2_p3">
+      <mission id="5" required-register-value="1">
+        <case object2="npc:ME_WC_SnowmanCBig_0002" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:Zone_PaCheon_Single_2_p3" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1343_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1343_final_set1" reward-2="1343_final_set2">
+        <case object="npc:CH_WC_HoBeopoe_0028" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="Zone_PaCheon_Single_2   ">
+      <destination mission-step-id="6" zone-index="3"/>
+      <destination mission-step-id="5" zone-index="3"/>
+      <destination mission-step-id="4" zone-index="3"/>
+      <destination mission-step-id="3" zone-index="3"/>
+      <destination mission-step-id="2" zone-index="3"/>
+      <destination mission-step-id="1" zone-index="3"/>
+    </transit>
+  </quest>
+</table>

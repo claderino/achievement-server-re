@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_759" broadcast-category="field" category="normal" district-1="deasamak" id="759" max-repeat="1" save-type="all">
+    <acquisition level="30" preceding-quest-1="q_epic_523" preceding-quest-2="q_sub_758" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ch_poyeon_0001" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_limjirong_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="zoneenv:e_onoff_strongpot_01" object2="zoneenv2:e_onoff_strongpot_01" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zoneenv:e_onoff_strongpot_02" object2="zoneenv2:e_onoff_strongpot_02" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zoneenv:e_onoff_strongpot_03" object2="zoneenv2:e_onoff_strongpot_03" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zoneenv:e_onoff_strongpot_04" object2="zoneenv2:e_onoff_strongpot_04" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zoneenv:e_onoff_strongpot_05" object2="zoneenv2:e_onoff_strongpot_05" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_limjirong_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_pottery_013" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_baekpot_01" object2="zoneenv2:e_onoff_baekpot_01" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_baekpot_02" object2="zoneenv2:e_onoff_baekpot_02" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_baekpot_03" object2="zoneenv2:e_onoff_baekpot_03" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:ch_gudogong_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case drop-gadget="y" object="npc:ch_poyeon_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case drop-gadget="y" gadget="q_poyeon_pota" gadget-required="carry-and-remove" object="zoneenv:e_onoff_ceramicklin_01" object2="zoneenv2:e_onoff_ceramicklin_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case gadget="q_poyeon_potb" gadget-required="carry-and-remove" object="npc:ch_pottery_011" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case drop-gadget="y" gadget-required="empty" object="npc:ch_poyeon_0001" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="9" required-register-value="1" reward-1="759_final_set1">
+        <case object="npc:ch_poyeon_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest activated-faction="factionmain1" alias="q_sub_1172" attraction-1="faction-battle-field-zone:BuYuDo" attraction-2="dungeon:Dungeon_Buyudo" broadcast-category="field" category="normal" district-1="suwal" id="1172" main-faction="factionmain1" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" faction="factionmain1" level="48" preceding-quest-1="q_sub_1169" preceding-quest-check="and">
+      <case acquire-quest="y" completion-count="0" object="npc:CE_CT_Board_0035" party-broadcast="n" type="talk">
+        <filter-set>
+          <filter subject2="case:talked:pc" type="active-faction" value="factionmain1"/>
+        </filter-set>
+      </case>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:ch_honchungyo_0042" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission id="2" required-register-value="1">
+        <case object2="npc:ch_honchungyo_0038" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission id="3" required-register-value="1">
+        <case object2="npc:ch_honchungyo_0041" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="4" required-register-value="1" reward-1="1172_final_set1" reward-2="1172_final_set2">
+        <case completion-count="0" object="npc:ch_murimmaeng_0042" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

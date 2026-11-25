@@ -1,0 +1,5 @@
+﻿tbl|idx|is_pk|is_unique|key_ordinal|col
+Completed|PK_Completed|True|True|1|PcId
+Completed|PK_Completed|True|True|2|AchievementId
+Register|PK_Register|True|True|1|PcId
+Register|PK_Register|True|True|2|RegisterId

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_119" category="normal" id="119" max-repeat="1" retired="y" save-type="all">
+  </quest>
+  <!--<acquisition level="50" job-1="귀검사"><case party-broadcast="n" type="talk-to-item" item="Quest_Scroll_EliteSkill_0015" grocery="Quest_Scroll_EliteSkill_0015" acquire-quest="y" required-item-depot="bag" required-item-1="Quest_Scroll_EliteSkill_0015" required-item-loss="y" /></acquisition><mission-step id="1"><mission id="1" required-register-value="1"><case party-broadcast="n" type="talk" object="npc:ch_ct_hyundam_0008" progress-mission="y" grocery="General_Grocery_Coin_0140" required-item-depot="bag" required-item-1="General_Grocery_Coin_0140" required-item-loss="y" /><case party-broadcast="n" type="enter-zone" object="zone:zone_baekrimsa_bondang" quest-decision="qd_277_8" progress-mission="reaction-only" /></mission></mission-step>-->
+</table>

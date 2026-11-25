@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_266" broadcast-category="field" category="epic" completed-list="n" id="266" max-repeat="1" retired="y" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_CT_ORakDang_0019" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_JeGukGun_0124" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_CT_JeGukGun_0124" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="zone:Zone_NokRim_YunHwa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_266_3" type="enter-zone"/>
+        <case object2="npc:MH_CT_MokuJin_0098" party-broadcast="n" type="killed"/>
+        <case object2="npc:MH_CT_MokuJin_0099" party-broadcast="n" type="killed"/>
+        <case drop-gadget="n" object2="npc:MH_CT_MokuJin_0100" party-broadcast="n" type="killed"/>
+        <case drop-gadget="y" object2="npc:MH_CT_MokuJin_0101" party-broadcast="n" progress-mission="reaction-only" type="killed"/>
+        <case drop-gadget="y" object2="npc:MH_CT_MokuJin_0102" party-broadcast="n" progress-mission="reaction-only" type="killed"/>
+        <case gadget="Q_Mokujin_0002" gadget-required="carry-and-remove" object="npc:CE_CT_MoKuJin_0007" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_266_1" type="npc-manipulate"/>
+        <case gadget="Q_Mokujin_0003" gadget-required="carry-and-remove" object="npc:CE_CT_MoKuJin_0008" party-broadcast="n" progress-mission="y" quest-decision="qd_266_2" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="zone:Zone_NokRim_YunHwa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_266_5" type="enter-zone"/>
+        <case object="npc:CH_CT_MoKuJin_0009" party-broadcast="n" progress-mission="y" quest-decision="qd_266_4" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" rollback="none">
+      <mission id="6" required-register-value="1">
+        <case object="zone:Zone_NokRim_YunHwa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_266_7" type="enter-zone"/>
+        <case object="npc:CH_CT_MoKuJin_0011" party-broadcast="n" progress-mission="y" quest-decision="qd_266_6" type="talk"/>
+        <case object2="zoneenv2:e_Chest_secretroom_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object="zone:Zone_NokRim_YunHwa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_266_9" type="enter-zone"/>
+        <case object2="zoneenv2:e_Chest_soyeonhwabox_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_266_10" zone-1="zone_nokrim_yunhwa_epic">
+      <mission id="8" required-register-value="1">
+        <case object="zone:Zone_NokRim_YunHwa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_266_11" type="enter-zone"/>
+        <case object2="npc:MH_CT_Mokujin_0087" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="npc:MH_CT_MokuJin_0093" party-broadcast="n" type="killed"/>
+        <case object2="npc:MH_CT_MokuJin_0094" party-broadcast="n" type="killed"/>
+        <case object2="npc:MH_CT_MokuJin_0095" party-broadcast="n" type="killed"/>
+        <case object2="npc:MH_CT_MokuJin_0096" party-broadcast="n" type="killed"/>
+        <case object2="npc:MH_CT_MokuJin_0097" party-broadcast="n" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="9" required-register-value="1">
+        <case object="zone:Zone_NokRim_YunHwa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_266_13" type="enter-zone"/>
+        <case object="npc:CH_CT_ORakDang_0024" party-broadcast="n" progress-mission="y" quest-decision="qd_266_12" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case object="zone:Zone_NokRim_YunHwa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_266_16" type="enter-zone"/>
+        <case idx="2" object="npc:CH_CT_ORakDang_0024" party-broadcast="n" progress-mission="y" quest-decision="qd_266_14" type="npc-bleeding-occured"/>
+        <case idx="2" object="npc:CH_CT_ORakDang_0023" party-broadcast="n" progress-mission="y" quest-decision="qd_266_15" type="npc-bleeding-occured"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case object="zone:Zone_NokRim_YunHwa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_266_18" type="enter-zone"/>
+        <case object="npc:CH_CT_ORakDang_0021" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1">
+        <case object="zone:Zone_NokRim_YunHwa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_266_19" type="enter-zone"/>
+        <case object2="zoneenv2:e_Chest_soyeonhwagate_04" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_soyeonhwagate_06" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13">
+      <mission id="13" required-register-value="1">
+        <case object="zone:Zone_NokRim_YunHwa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_266_21" type="enter-zone"/>
+        <case idx="2" object="npc:CH_CT_NokLimDo_0011" party-broadcast="n" progress-mission="y" quest-decision="qd_266_20" type="npc-bleeding-occured"/>
+        <case object2="zoneenv2:e_Chest_soyeonhwagate_06" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_267"/>
+    </completion>
+    <mission-step id="14">
+      <mission id="14" required-register-value="1">
+        <case object="zone:Zone_NokRim_YunHwa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_266_23" type="enter-zone"/>
+        <case object="npc:CH_CT_NokLimDo_0012" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="15">
+      <mission id="15" required-register-value="1" reward-1="266_final_set1">
+        <case object="npc:CH_CT_JeGukGun_0270" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_NokRim_YunHwa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_266_24" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_yumsek_zekuk_na">
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="zone:Zone_NokRim_YunHwa_Epic" party-broadcast="n" progress-mission="y" quest-decision="qd_266_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

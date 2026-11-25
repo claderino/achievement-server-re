@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1402" broadcast-category="field" category="normal" id="1402" max-repeat="1" reset-type="daily" retired="y" save-type="all">
+  </quest>
+  <!--<acquisition level="45" preceding-quest-check="and" preceding-quest-1="q_epic_1420"><case party-broadcast="n" type="talk-to-item" acquire-quest="y" item="Quest_Scroll_BackChung_0083" /><case party-broadcast="n" type="loot" loot-item="Quest_Scroll_BackChung_0083" /><acquisition-loss item-1="Quest_Scroll_BackChung_0083" /></acquisition><mission-step id="1"><mission id="1" required-register-value="8"><case party-broadcast="y" type="killed" object2="npc:ME_CT_Uryong_0003" progress-mission="y" /></mission></mission-step><mission-step id="2"><mission id="2" required-register-value="1"><case party-broadcast="n" type="talk-to-self" progress-mission="y" fee="y" /><case party-broadcast="n" type="talk" object="npc:CH_SA_BaramContents_0010" progress-mission="y" /></mission></mission-step>-->
+</table>

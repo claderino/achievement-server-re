@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_261" broadcast-category="field" category="epic" completed-list="n" id="261" max-repeat="1" retired="y" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:Zone_FarmTower_ChonZang" party-broadcast="n" progress-mission="y" quest-decision="qd_261_1" type="enter-zone"/>
+        <case object="npc:CH_CT_JeGukGun_0308" party-broadcast="n" progress-mission="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_CT_Citizen_0604" party-broadcast="n" progress-mission="y" quest-decision="qd_261_2" type="talk"/>
+        <case object="zone:Zone_FarmTower_ChonZang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_261_1" type="enter-zone"/>
+        <case object="npc:CH_CT_JeGukGun_0308" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0083" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0084" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_CT_Citizen_0406" party-broadcast="n" type="approach"/>
+        <case object="zone:Zone_FarmTower_ChonZang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_261_6" type="enter-zone"/>
+        <case object="npc:CH_CT_JeGukGun_0089" party-broadcast="n" progress-mission="y" quest-decision="qd_261_5" type="talk"/>
+        <case object="npc:CH_CT_JeGukGun_0308" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_Citizen_0203" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" rollback="none">
+      <mission id="5" required-register-value="1">
+        <case object="zone:Zone_FarmTower_ChonZang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_261_6" type="enter-zone"/>
+        <case drop-gadget="y" object="npc:CH_CT_JeGukGun_0087" party-broadcast="n" progress-mission="y" quest-decision="qd_261_7" type="talk"/>
+        <case object="npc:CH_CT_Citizen_0406" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" rollback="none">
+      <mission id="6" required-register-value="1">
+        <case object="zone:Zone_BuNongChon_L_Phase" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_261_8" type="enter-zone"/>
+        <case object="npc:CH_CT_Citizen_0398" party-broadcast="n" progress-mission="y" quest-decision="qd_261_9" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_261_4" zone-1="Zone_FarmTower_ChonZang">
+      <mission id="3" required-register-value="5">
+        <case drop-gadget="y" gadget="Q_FireWood_0003" gadget-required="empty" object2="zoneenv2:e_Chest_firewood_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object="zone:Zone_FarmTower_ChonZang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_261_3" type="enter-zone"/>
+        <case gadget="Q_FireWood_0003" gadget-required="carry" object2-1="npc:CH_CT_Citizen_0406" object2-2="npc:CH_CT_Citizen_0203" party-broadcast="n" progress-mission="y" range-max="-1" range-min="-1" skill="Gadget_Q_FireWood_0003" skill3="Gadget_Q_FireWood_0003" type="skill"/>
+        <case object="npc:CH_CT_JeGukGun_0308" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_261_10" rollback="none" zone-1="zone_bunongchon_l_phase">
+      <mission id="7" required-register-value="3">
+        <case object="zone:Zone_BuNongChon_L_Phase" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_261_11" type="enter-zone"/>
+        <case object2="npc:CH_CT_Citizen_0586" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:CH_CT_Citizen_0204" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:CH_CT_Citizen_0399" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case drop-gadget="y" gadget="Q_Rifle_0008" gadget-required="empty" object="npc:CH_CT_Citizen_0605" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+        <case object="npc:CH_CT_Citizen_0398" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" rollback="none">
+      <mission id="8" required-register-value="1">
+        <case object="npc:CH_CT_Citizen_0398" party-broadcast="n" progress-mission="y" quest-decision="qd_261_12" type="talk"/>
+        <case object="zone:Zone_BuNongChon_L_Phase" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_261_13" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="Zone_FarmTower_ChonZang_NA">
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="13" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_262"/>
+    </completion>
+    <mission-step id="9">
+      <mission id="9" required-register-value="1">
+        <case object2="zoneenv2:5009_foot_1" party-broadcast="n" progress-mission="y" quest-decision="qd_261_14" type="env-entered"/>
+        <case object2="zoneenv2:e_Chest_secretgate_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object="npc:CH_CT_JeGukGun_0334" party-broadcast="n" type="approach"/>
+        <case object="zone:Zone_BuNongChon_L_Phase" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_261_18" type="enter-zone"/>
+        <case object="zone:Zone_FarmTower_ChonZang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_261_17" type="enter-zone"/>
+        <case object="npc:CH_CT_JeGukGun_0087" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case object="zone:Zone_FarmTower_ChonZang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_261_15" type="enter-zone"/>
+        <case object="npc:CH_CT_JeGukGun_0088" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case object="zone:Zone_FarmTower_ChonZang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_261_15" type="enter-zone"/>
+        <case drop-gadget="y" object="npc:CH_CT_Citizen_0607" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_JeGukGun_0081" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1">
+        <case object="zone:Zone_FarmTower_ChonZang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_261_15" type="enter-zone"/>
+        <case object="npc:CH_CT_JeGukGun_0081" party-broadcast="n" type="approach"/>
+        <case gadget="Q_StoneA_3" object2-1="npc:CH_CT_Citizen_0603" party-broadcast="n" progress-mission="y" type="skill"/>
+        <case drop-gadget="y" gadget="Q_StoneA_3" gadget-required="dont-care" object="npc:CH_CT_Citizen_0607" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13">
+      <mission id="13" required-register-value="1" reward-1="261_final_set1">
+        <case object="npc:CH_CT_JeGukGun_0081" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_FarmTower_ChonZang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_261_15" type="enter-zone"/>
+        <case object="npc:CH_CT_Citizen_0607" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <transit id="2" zone="zone_bunongchon_l">
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_315" category="epic" completed-list="y" district-1="jeryoungrim" id="315" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ctzn_jinf_jakyungdan_buyoung_kff_002" party-broadcast="n" progress-mission="y" quest-decision="qd_315_8" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_gobong_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_315_5" type="talk"/>
+        <case object="npc:ch_jr_songam_0001" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object="npc:ch_jakyoungdan_035" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case gadget-required="dont-care" object2="zoneenv2:e_door_byjaildoor01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="5">
+      <mission id="5" required-register-value="1">
+        <case convoy="epic_315_con" object="npc:CH_DoDanHa_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_SongAmDo_Dun_1_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_315_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" rollback="leave-world">
+      <mission id="6" required-register-value="1">
+        <case convoy="epic_315_con" object="zone:zone_songamdo_dun_1_1" party-broadcast="n" progress-mission="y" type="convoy-arrived"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_315_4" rollback-step-id="5" zone-1="zone_SongAmDo_Dun_1_1">
+        <case convoy="epic_315_con" object="zone:zone_songamdo_dun_1_1" party-broadcast="n" progress-mission="reaction-only" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step completion-type="and" id="7">
+      <mission id="7" required-register-value="1">
+        <case object2="npc:mh_nokrimdo_0055" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object="zone:zone_SongAmDo_Dun_1_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_315_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="9">
+      <mission id="9" required-register-value="1" reward-1="315_final_set1">
+        <case acquire-quest="n" object="npc:ch_jr_songam_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_316"/>
+    </completion>
+    <mission-step id="3" quest-decision="qd_315_1" zone-1="zone_songamdo_dun_1_1">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:mh_bandit_0031" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_bandit_0030" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_songamdo_dun_1_2">
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+    </transit>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case object="npc:CH_DoDanHa_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_315_6" type="talk"/>
+        <case object="zone:zone_SongAmDo_Dun_1_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_315_7" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

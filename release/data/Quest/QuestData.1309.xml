@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1309" broadcast-category="field" category="job" district-1="jeryoungrim" id="1309" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition faction-reputation="0" job-1="권사" level="5" preceding-quest-1="q_epic_306" preceding-quest-2="q_sub_1308" preceding-quest-check="and" preceding-quest-mission-step-1="1">
+      <case acquire-quest="y" party-broadcast="n" type="talk-to-self"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_HwaJung_0017" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_MangJa_ClassQ_2_C2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1309_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case gadget-required="dont-care" object="zoneenv:e_chest_brush_01" object2="zoneenv2:e_chest_brush_01" party-broadcast="n" progress-mission="y" quest-decision="qd_1309_3" type="manipulate"/>
+        <case object="zone:zone_MangJa_ClassQ_2_C2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1309_1" type="enter-zone"/>
+        <case object="npc:CH_HwaJung_0017" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1309_5" zone-1="zone_MangJa_ClassQ_2_C2">
+      <mission id="4" required-register-value="3">
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence" zone="zone_MangJa_ClassQ_2_C2"/>
+        <case object="npc:CH_HwaJung_0017" party-broadcast="n" type="approach"/>
+        <case object="zone:zone_MangJa_ClassQ_2_C2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1309_4" type="enter-zone"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1309_10" range-max="1" range-min="1" type="skill-sequence" zone="zone_MangJa_ClassQ_2_C2"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1309_9" range-max="0" range-min="0" type="skill-sequence" zone="zone_MangJa_ClassQ_2_C2"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1" reward-1="1309_final_set1">
+        <case object="npc:CH_HwaJung_0017" party-broadcast="n" progress-mission="y" quest-decision="qd_1309_7" type="talk"/>
+        <case object="zone:zone_MangJa_ClassQ_2_C2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1309_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_MangJa_ClassQ_2_SP">
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+    </transit>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_HwaJung_0017" party-broadcast="n" progress-mission="y" quest-decision="qd_1309_8" type="talk"/>
+        <case object="zone:zone_MangJa_ClassQ_2_C2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1309_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

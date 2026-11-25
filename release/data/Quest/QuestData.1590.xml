@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1590" broadcast-category="field" category="normal" id="1590" max-repeat="1" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_epic_1511" preceding-quest-mission-step-1="11">
+      <case acquire-quest="y" object="npc:ch_wa_chawoonhang_0215" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="15">
+        <case object2="npc:mh_wa_chawoonhang_heukok_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0006" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0007" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0009" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0010" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0012" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0013" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0015" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0016" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0018" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0019" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0020" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0008" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0014" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0011" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0017" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_001" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:mh_wa_chawoonhang_heukok_0020" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1590_final_set1">
+        <case object="npc:ch_wa_chawoonhang_0216" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

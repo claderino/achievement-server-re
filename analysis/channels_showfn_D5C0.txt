@@ -1,0 +1,36 @@
+﻿; (unnamed)  sub_0D5C0  module=AchievementSessionHandler.cpp  (ends before sub_0D650)
+  0D5C0   push     rbx                                           
+  0D5C2   sub      rsp, 0x40                                     
+  0D5C6   mov      rbx, rcx                                      
+  0D5C9   mov      rax, rdx                                      
+  0D5CC   lea      rcx, [rsp + 0x68]                             
+  0D5D1   mov      qword ptr [rsp + 0x20], rcx                   
+  0D5D6   lea      r9, [rsp + 0x30]                              
+  0D5DB   lea      r8, [rsp + 0x60]                              
+  0D5E0   lea      rdx, [rip + 0x6d959]                             ; "hqq"
+  0D5E7   mov      rcx, rax                                      
+  0D5EA   call     0x1d660                                          ; Packet_Decompose
+  0D5EF   xor      ecx, ecx                                      
+  0D5F1   cmp      cx, ax                                        
+  0D5F4   jb       0xd620                                        
+  0D5F6   mov      rax, qword ptr [rbx + 0x68]                   
+  0D5FA   lea      r9, [rip + 0x6d94f]                              ; L"[achievement-manage], ping failed; decompose failed, session:0x%I64x"
+  0D601   lea      rdx, [rip + 0x6be78]                             ; L"AchievementSessionHandler.cpp"
+  0D608   mov      r8d, 0x3c1                                    
+  0D60E   mov      qword ptr [rsp + 0x20], rax                   
+  0D613   call     0x1cee0                                          ; LogWrite
+  0D618   mov      al, 1                                         
+  0D61A   add      rsp, 0x40                                     
+  0D61E   pop      rbx                                           
+  0D61F   ret                                                    
+  0D620   mov      rax, qword ptr [rsp + 0x68]                   
+  0D625   mov      r9, qword ptr [rsp + 0x30]                    
+  0D62A   lea      rdx, [rip + 0x6d90f]                             ; "hqq"
+  0D631   mov      r8d, 5                                        
+  0D637   mov      rcx, rbx                                      
+  0D63A   mov      qword ptr [rsp + 0x20], rax                   
+  0D63F   call     0x2a5d0                                          ; sub_2A5D0
+  0D644   mov      al, 1                                         
+  0D646   add      rsp, 0x40                                     
+  0D64A   pop      rbx                                           
+  0D64B   ret                                                    

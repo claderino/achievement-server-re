@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_52" broadcast-category="solo-quartet" category="dungeon" dungeon="dungeon_donghae_chungkak_b" id="52" max-repeat="1" reset-by-acquire-time="daily" retired="y" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_sub_1122" preceding-quest-2="q_sub_1508" preceding-quest-check="or">
+      <case acquire-quest="y" object="zoneenv:4110_portal_4708" object2="zoneenv2:4110_portal_4708" party-broadcast="n" type="enter-portal"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1"/>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1"/>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1"/>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1"/>
+    </mission-step>
+  </quest>
+</table>

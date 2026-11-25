@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_25028" broadcast-category="field" category="dungeon" dungeon="Dungeon_JunOBoMul" id="25028" max-repeat="1" progress-difficulty-type-1="n" progress-difficulty-type-3="n" reset-type="none" save-type="nothing">
+    <acquisition level="1" mastery-level="50" preceding-quest-check="and">
+      <case acquire-quest="y" object="zoneenv:3030_JunOBoMul" object2="zoneenv2:3030_JunOBoMul" party-broadcast="n" type="enter-portal"/>
+      <case acquire-quest="y" object="zoneenv:911_Potal_3076" object2="zoneenv2:911_Potal_3076" party-broadcast="n" type="enter-portal"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:me_junoboss_001" object2="npc:me_junoboss_001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_JunOBoMul_1_Default">
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

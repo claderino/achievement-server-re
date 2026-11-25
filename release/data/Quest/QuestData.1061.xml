@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1061" attraction-1="classic-field-zone:HuekChang_Classic" broadcast-category="field" category="normal" id="1061" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_epic_1449" preceding-quest-2="q_epic_293" preceding-quest-check="or">
+      <case acquire-quest="y" object="npc:CE_WB_AkGyoJok_0010" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="10">
+        <case object2="npc:ME_WB_DarkCrazyTribeBigA_0004" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WB_DarkCrazyTribeBigB_0003" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WB_DarkCrazyTribeBigA_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WB_DarkCrazyTribeBigB_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WB_DarkCrazyTribeCLeader_0005" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WB_DarkCrazyTribeC_0004" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WB_DarkCrazyTribeCLeader_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_WB_DarkCrazyTribeC_0003" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1061_final_set1" reward-2="1061_final_set2">
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+        <case object="npc:CE_WB_AkGyoJok_0010" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

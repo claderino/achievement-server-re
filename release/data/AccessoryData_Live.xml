@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="ItemData" release-side="achievement" type="item" version="1.316">
+	<record alias="Cash_Accessory_Ring_0001" equip-type="ring" id="80002" item-grade="4" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Earring_0001" equip-type="earring" id="80003" item-grade="4" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Ring_0002" equip-type="ring" id="80005" item-grade="3" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Ring_0003" equip-type="ring" id="80006" item-grade="3" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Necklace_0001" equip-type="necklace" id="80007" item-grade="4" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Ring_0004" equip-type="ring" id="80008" item-grade="3" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Ring_0005" equip-type="ring" id="80009" item-grade="4" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Earring_0002" equip-type="earring" id="80010" item-grade="3" level="1" type="accessory"/>
+	<record alias="Cash_Accessory_Earring_0003" equip-type="earring" id="80011" item-grade="3" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0001" equip-type="earring" id="80151" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0002" equip-type="earring" id="80152" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0003" equip-type="earring" id="80153" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0004" equip-type="earring" id="80154" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0005" equip-type="earring" id="80155" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0006" equip-type="earring" id="80156" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0007" equip-type="earring" id="80157" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0008" equip-type="earring" id="80158" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0009" equip-type="earring" id="80159" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Bracelet_0001" equip-type="bracelet" id="80558" item-grade="4" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Bracelet_0002" equip-type="bracelet" id="80559" item-grade="4" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Bracelet_0003" equip-type="bracelet" id="80560" item-grade="4" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_101" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80561" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_102" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80561" item-grade="5" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_103" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80561" item-grade="5" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_104" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80561" item-grade="5" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_105" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80561" item-grade="5" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_106" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80561" item-grade="5" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_107" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80561" item-grade="5" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_108" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80561" item-grade="5" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_109" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80561" item-grade="5" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_110" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80561" item-grade="5" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_201" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80562" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_202" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80562" item-grade="5" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_203" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80562" item-grade="5" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_204" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80562" item-grade="5" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_205" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80562" item-grade="5" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_206" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80562" item-grade="5" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_207" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80562" item-grade="5" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_208" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80562" item-grade="5" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_209" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80562" item-grade="5" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_210" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80562" item-grade="5" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_301" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80563" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_302" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80563" item-grade="5" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_303" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80563" item-grade="5" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_304" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80563" item-grade="5" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_305" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80563" item-grade="5" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_306" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80563" item-grade="5" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_307" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80563" item-grade="5" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_308" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80563" item-grade="5" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_309" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80563" item-grade="5" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_310" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80563" item-grade="5" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_401" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80564" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_402" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80564" item-grade="5" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_403" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80564" item-grade="5" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_404" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80564" item-grade="5" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_405" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80564" item-grade="5" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_406" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80564" item-grade="5" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_407" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80564" item-grade="5" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_408" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80564" item-grade="5" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_409" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80564" item-grade="5" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_410" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80564" item-grade="5" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_501" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80565" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_502" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80565" item-grade="5" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_503" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80565" item-grade="5" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_504" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80565" item-grade="5" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_505" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80565" item-grade="5" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_506" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80565" item-grade="5" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_507" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80565" item-grade="5" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_508" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80565" item-grade="5" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_509" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80565" item-grade="5" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0001_510" brand="ItemBrand_Event_Belt_0001" equip-type="belt" id="80565" item-grade="5" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_101" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80566" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_102" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80566" item-grade="5" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_103" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80566" item-grade="5" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_104" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80566" item-grade="5" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_105" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80566" item-grade="5" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_106" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80566" item-grade="5" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_107" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80566" item-grade="5" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_108" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80566" item-grade="5" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_109" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80566" item-grade="5" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_110" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80566" item-grade="5" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_201" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80567" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_202" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80567" item-grade="5" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_203" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80567" item-grade="5" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_204" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80567" item-grade="5" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_205" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80567" item-grade="5" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_206" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80567" item-grade="5" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_207" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80567" item-grade="5" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_208" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80567" item-grade="5" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_209" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80567" item-grade="5" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_210" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80567" item-grade="5" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_301" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80568" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_302" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80568" item-grade="5" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_303" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80568" item-grade="5" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_304" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80568" item-grade="5" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_305" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80568" item-grade="5" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_306" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80568" item-grade="5" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_307" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80568" item-grade="5" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_308" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80568" item-grade="5" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_309" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80568" item-grade="5" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_310" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80568" item-grade="5" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_401" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80569" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_402" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80569" item-grade="5" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_403" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80569" item-grade="5" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_404" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80569" item-grade="5" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_405" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80569" item-grade="5" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_406" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80569" item-grade="5" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_407" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80569" item-grade="5" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_408" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80569" item-grade="5" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_409" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80569" item-grade="5" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_410" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80569" item-grade="5" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_501" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80570" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_502" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80570" item-grade="5" level="2" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_503" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80570" item-grade="5" level="3" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_504" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80570" item-grade="5" level="4" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_505" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80570" item-grade="5" level="5" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_506" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80570" item-grade="5" level="6" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_507" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80570" item-grade="5" level="7" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_508" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80570" item-grade="5" level="8" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_509" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80570" item-grade="5" level="9" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0001_510" brand="ItemBrand_Event_Bracelet_0001" equip-type="bracelet" id="80570" item-grade="5" level="10" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0002_101" equip-type="belt" id="80571" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0002_101" equip-type="bracelet" id="80572" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Necklace_0001_110" equip-type="necklace" id="80639" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Necklace_0002_110" equip-type="necklace" id="80640" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Necklace_0003_110" equip-type="necklace" id="80641" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Necklace_0004_110" equip-type="necklace" id="80642" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Necklace_0005_110" equip-type="necklace" id="80643" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Ring_0001_110" equip-type="ring" id="80644" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Ring_0002_110" equip-type="ring" id="80645" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Ring_0003_105" equip-type="ring" id="80646" item-grade="4" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Ring_0004_105" equip-type="ring" id="80647" item-grade="4" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0001_110" equip-type="earring" id="80648" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0002_110" equip-type="earring" id="80649" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0003_110" equip-type="earring" id="80650" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0002_110" equip-type="bracelet" id="80651" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Bracelet_0003_110" equip-type="bracelet" id="80652" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0002_110" equip-type="belt" id="80653" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Belt_0003_110" equip-type="belt" id="80654" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Earring_0001_001" equip-type="earring" id="80828" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Ring_0001_001" equip-type="ring" id="80829" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Earring_0002_001" equip-type="earring" id="80892" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Ring_0002_001" equip-type="ring" id="80893" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0001_301" equip-type="soul" id="80952" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Ring_0004_110" equip-type="ring" id="85000" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Earring_0004_110" equip-type="earring" id="85001" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Necklace_0004_110" equip-type="necklace" id="85002" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Bracelet_0004_110" equip-type="bracelet" id="85003" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Belt_0004_110" equip-type="belt" id="85004" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Ring_0005" brand="ItemBrand_Event_Ring_0005" equip-type="ring" id="85005" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0010" brand="ItemBrand_Event_Earring_0010" equip-type="earring" id="85006" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0002_101" brand="ItemBrand_Promotion_Soul_0002" equip-type="soul" id="85007" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0002_201" brand="ItemBrand_Promotion_Soul_0002" equip-type="soul" id="85008" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0002_301" brand="ItemBrand_Promotion_Soul_0002" equip-type="soul" id="85009" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Ring_0006" equip-type="ring" id="85010" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Earring_0011" equip-type="earring" id="85011" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Necklace_0006" equip-type="necklace" id="85012" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Earring_0003" equip-type="earring" id="85013" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Ring_0003" equip-type="ring" id="85014" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0003" equip-type="soul" id="85015" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Ring_0005" equip-type="ring" id="85016" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Earring_0005" equip-type="earring" id="85017" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Necklace_0005" equip-type="necklace" id="85018" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Bracelet_0005" equip-type="bracelet" id="85019" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Belt_0005" equip-type="belt" id="85020" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0004" equip-type="soul" id="85021" item-grade="4" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Ring_0006" equip-type="ring" id="85022" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Earring_0006" equip-type="earring" id="85023" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Necklace_0006" equip-type="necklace" id="85024" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Bracelet_0006" equip-type="bracelet" id="85025" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Belt_0006" equip-type="belt" id="85026" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Necklace_0007" equip-type="necklace" id="85027" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Belt_0007" equip-type="belt" id="85028" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0005" equip-type="soul" id="85029" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0006" equip-type="soul" id="85030" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0001" equip-type="rune-2" id="85031" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0002" equip-type="rune-2" id="85032" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0003" equip-type="rune-2" id="85033" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0004" equip-type="rune-2" id="85034" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0005" equip-type="rune-2" id="85035" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0006" equip-type="rune-2" id="85036" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0007" equip-type="rune-2" id="85037" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0008" equip-type="rune-2" id="85038" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0009" equip-type="rune-2" id="85039" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0010" equip-type="rune-2" id="85040" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0011" equip-type="rune-2" id="85041" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0012" equip-type="rune-2" id="85042" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0013" equip-type="rune-2" id="85043" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0014" equip-type="rune-2" id="85044" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0015" equip-type="rune-2" id="85045" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0016" equip-type="rune-2" id="85046" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0017" equip-type="rune-2" id="85047" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0018" equip-type="rune-2" id="85048" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0007" equip-type="soul" id="85049" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0008" equip-type="soul" id="85050" item-grade="7" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0001" equip-type="rune-1" id="85051" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0002" equip-type="rune-1" id="85052" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0003" equip-type="rune-1" id="85053" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0004" equip-type="rune-1" id="85054" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0005" equip-type="rune-1" id="85055" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0006" equip-type="rune-1" id="85056" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0007" equip-type="rune-1" id="85057" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0008" equip-type="rune-1" id="85058" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0009" equip-type="rune-1" id="85059" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0010" equip-type="rune-1" id="85060" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0011" equip-type="rune-1" id="85061" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0012" equip-type="rune-1" id="85062" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0013" equip-type="rune-1" id="85063" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0014" equip-type="rune-1" id="85064" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0015" equip-type="rune-1" id="85065" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0016" equip-type="rune-1" id="85066" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0017" equip-type="rune-1" id="85067" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0018" equip-type="rune-1" id="85068" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0019" equip-type="rune-1" id="85069" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0020" equip-type="rune-1" id="85070" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0021" equip-type="rune-1" id="85071" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0022" equip-type="rune-1" id="85072" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0023" equip-type="rune-1" id="85073" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0024" equip-type="rune-1" id="85074" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0025" equip-type="rune-1" id="85075" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0026" equip-type="rune-1" id="85076" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0027" equip-type="rune-1" id="85077" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0028" equip-type="rune-1" id="85078" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0029" equip-type="rune-1" id="85079" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0030" equip-type="rune-1" id="85080" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0031" equip-type="rune-1" id="85081" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0032" equip-type="rune-1" id="85082" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0033" equip-type="rune-1" id="85083" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0034" equip-type="rune-1" id="85084" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0035" equip-type="rune-1" id="85085" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0036" equip-type="rune-1" id="85086" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0037" equip-type="rune-1" id="85087" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0038" equip-type="rune-1" id="85088" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0039" equip-type="rune-1" id="85089" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0040" equip-type="rune-1" id="85090" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0041" equip-type="rune-1" id="85091" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0042" equip-type="rune-1" id="85092" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0043" equip-type="rune-1" id="85093" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0044" equip-type="rune-1" id="85094" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0045" equip-type="rune-1" id="85095" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0046" equip-type="rune-1" id="85096" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0047" equip-type="rune-1" id="85097" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0048" equip-type="rune-1" id="85098" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0049" equip-type="rune-1" id="85099" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0050" equip-type="rune-1" id="85100" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0051" equip-type="rune-1" id="85101" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0052" equip-type="rune-1" id="85102" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0053" equip-type="rune-1" id="85103" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0054" equip-type="rune-1" id="85104" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_101" equip-type="soul" id="85105" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_102" equip-type="soul" id="85106" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_103" equip-type="soul" id="85107" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_104" equip-type="soul" id="85108" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_105" equip-type="soul" id="85109" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_106" equip-type="soul" id="85110" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_107" equip-type="soul" id="85111" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_108" equip-type="soul" id="85112" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_109" equip-type="soul" id="85113" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_Soul_0001_110" equip-type="soul" id="85114" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0019" equip-type="rune-2" id="85115" item-grade="7" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Emblem_0020" equip-type="rune-2" id="85116" item-grade="7" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0055" equip-type="rune-1" id="85117" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0056" equip-type="rune-1" id="85118" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0057" equip-type="rune-1" id="85119" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0058" equip-type="rune-1" id="85120" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0059" equip-type="rune-1" id="85121" item-grade="5" level="1" type="accessory"/>
+	<record alias="Event_Accessory_rune_0060" equip-type="rune-1" id="85122" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0009_101" equip-type="soul" id="85123" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0009_201" equip-type="soul" id="85124" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0009_301" equip-type="soul" id="85125" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0009_401" equip-type="soul" id="85126" item-grade="5" level="1" type="accessory"/>
+	<record alias="Promotion_Accessory_Soul_0009_501" equip-type="soul" id="85127" item-grade="5" level="1" type="accessory"/>
+</table>

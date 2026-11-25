@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1063" broadcast-category="field" category="normal" id="1063" max-repeat="1" retired="y" save-type="all">
+  </quest>
+  <!--<acquisition level="50" preceding-quest-check="and" reward-1="1063_final_set1"><case party-broadcast="n" type="talk" object="npc:CH_WB_TreasureHunter_0004" acquire-quest="y" grocery-count="1" remove-grocery="n" grocery="quest_grocery_backchung_0015" progress-mission="y"></case></acquisition>-->
+</table>

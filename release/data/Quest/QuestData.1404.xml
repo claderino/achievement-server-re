@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest activated-faction="factionmain1" alias="q_sub_1404" category="normal" id="1404" main-faction="factionmain1" max-repeat="1" reset-type="daily">
+    <acquisition faction="factionmain1" level="45" preceding-quest-check="and">
+      <case acquire-quest="y" grocery="Quest_Scroll_BackChung_0068" item="Quest_Scroll_BackChung_0068" required-item-1="Quest_Scroll_BackChung_0068" required-item-depot="bag" required-item-loss="y" type="talk-to-item"/>
+      <case loot-item="Quest_Scroll_BackChung_0068" object2="npc:ME_SA_BFF_HoncheonPigTribeC_0006" quest-symbol-drop-prob="5" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0068" object2="npc:ME_SA_bff_HoncheonPigTribeC_0004" quest-symbol-drop-prob="5" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0068" object2="npc:ME_SA_BFF_HoncheonPigTribeC_0002" quest-symbol-drop-prob="5" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0068" object2="npc:ME_SA_BFF_HoncheonPileBunkerEmpire_0002" quest-symbol-drop-prob="5" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0068" object2="npc:ME_SA_BFF_HonCheonPigTribeC_0005" quest-symbol-drop-prob="5" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0068" object2="npc:ME_SA_BFF_HoncheonPigTribeC_0006" quest-symbol-drop-prob="5" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0068" object2="npc:ME_SA_bff_HoncheonPigTribeC_0003" quest-symbol-drop-prob="5" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0068" object2="npc:ME_SA_BFF_HoncheonPileBunkerEmpire_0003" quest-symbol-drop-prob="5" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0068" object2="npc:ME_SA_BFF_HoncheonPileBunkerEmpire_0001" quest-symbol-drop-prob="5" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0068" object2="npc:ME_SA_BFF_HoncheonPigTribeC_0001" quest-symbol-drop-prob="5" type="loot"/>
+      <case loot-item="Quest_Scroll_BackChung_0068" object2="npc:MH_SA_BFF_HonCheonBunTaJu_0001" quest-symbol-drop-prob="5" type="loot"/>
+      <acquisition-loss item-1="Quest_Scroll_BackChung_0068"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="zoneenv2:e_chest_5500book_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_5500book_02" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_5500book_03" party-broadcast="y" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1404_final_set1" reward-2="1404_final_set2">
+        <case object="npc:ch_sa_bff_murimmedic_0001_0001" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,925 @@
+﻿== desc 6BE10 alias=achievement ids=1/E elems=7FF6CE76BDA0 n=2 recsize=2AF8 flags=0 ==
+ element 0 6BDA0 name=table flags=0
+  base: ColumnSet=6B6D0 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 6BDD8 name=record flags=1
+  base: ColumnSet=6BD78 columns=7FF6CE76B6F0 n=19 childn=0 aux1=0 buf=7FF6CE7B7B10 hdr=B0/8
+      0 06B6F0 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=AEBC0
+      1 06B748 id                                 type=02 req=01 cnt=01 mincnt=01 min=1 max=11000 off=0008 sz=0002 aux=AEBD0
+      2 06B7A0 step                               type=02 req=01 cnt=01 mincnt=01 min=1 max=8 off=000A sz=0002 aux=AEBE0
+      3 06B7F8 job                                type=17 req=01 cnt=01 mincnt=01 min=0 max=0 off=000C sz=0001 aux=AEBF0
+      4 06B850 deprecated                         type=06 req=00 cnt=01 mincnt=00 min=0 max=0 off=0018 sz=0001 aux=AEC00
+      5 06B8A8 complete-from-client               type=06 req=00 cnt=01 mincnt=00 min=0 max=0 off=0019 sz=0001 aux=AEC10
+      6 06B900 register-ref                       type=0A req=00 cnt=05 mincnt=00 min=0 max=0 off=0020 sz=0008 aux=AEC20
+      7 06B958 register-type                      type=08 req=00 cnt=05 mincnt=00 min=0 max=0 off=0048 sz=0001 aux=AEC70
+      8 06B9B0 register-value                     type=03 req=00 cnt=05 mincnt=00 min=-2147483647 max=2147483647 off=0050 sz=0004 aux=AECC0
+      9 06BA08 progress-show                      type=06 req=00 cnt=01 mincnt=00 min=0 max=0 off=0064 sz=0001 aux=AED10
+     10 06BA60 progress-step-register-clear       type=06 req=00 cnt=05 mincnt=00 min=0 max=0 off=0065 sz=0001 aux=AED20
+     11 06BAB8 step-complete-reward-item          type=0A req=00 cnt=02 mincnt=00 min=0 max=0 off=0070 sz=0008 aux=AED70
+     12 06BB10 step-complete-reward-item-count    type=02 req=00 cnt=02 mincnt=00 min=-32768 max=32767 off=0080 sz=0002 aux=AED90
+     13 06BB68 step-complete-reward-game-cash     type=04 req=00 cnt=01 mincnt=00 min=-9223372036854775807 max=9223372036854775807 off=0088 sz=0008 aux=AEDB0
+     14 06BBC0 step-complete-reward-type          type=08 req=00 cnt=01 mincnt=00 min=0 max=0 off=0090 sz=0001 aux=AEDC0
+     15 06BC18 step-complete-reward-final-item    type=0A req=00 cnt=02 mincnt=00 min=0 max=0 off=0098 sz=0008 aux=AEDD0
+     16 06BC70 step-complete-reward-final-item-count type=02 req=00 cnt=02 mincnt=00 min=-32768 max=32767 off=00A8 sz=0002 aux=AEDF0
+     17 06BCC8 current-step-score                 type=02 req=00 cnt=01 mincnt=00 min=-32768 max=32767 off=00AC sz=0002 aux=AEE10
+     18 06BD20 score-sum                          type=02 req=00 cnt=01 mincnt=00 min=-32768 max=32767 off=00AE sz=0002 aux=AEE20
+== desc 6B6A0 alias=achievement-register ids=2/1F elems=7FF6CE76B630 n=2 recsize=44C flags=0 ==
+ element 0 6B630 name=table flags=0
+  base: ColumnSet=68380 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 6B668 name=record flags=1
+  base: ColumnSet=6B610 columns=7FF6CE7683A0 n=10 childn=56 aux1=7FF6CE76AF10 buf=7FF6CE7B8720 hdr=68/8
+      0 0683A0 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=AEE30
+      1 0683F8 id                                 type=02 req=01 cnt=01 mincnt=01 min=1 max=1100 off=0008 sz=0002 aux=AEE40
+      2 068450 job                                type=17 req=01 cnt=01 mincnt=01 min=0 max=0 off=000A sz=0001 aux=AEE50
+      3 0684A8 version                            type=02 req=00 cnt=01 mincnt=01 min=1 max=100 off=0018 sz=0002 aux=AEE60
+      4 068500 max-value                          type=03 req=00 cnt=01 mincnt=00 min=-2147483647 max=2147483647 off=001C sz=0004 aux=AEE70
+      5 068558 for-newbie-care                    type=06 req=00 cnt=01 mincnt=00 min=0 max=0 off=0020 sz=0001 aux=AEE80
+      6 0685B0 persistant                         type=06 req=00 cnt=01 mincnt=00 min=0 max=0 off=0021 sz=0001 aux=AEE90
+      7 068608 increment-from-client              type=06 req=00 cnt=01 mincnt=00 min=0 max=0 off=0022 sz=0001 aux=AEEA0
+      8 068660 progress-show                      type=06 req=00 cnt=01 mincnt=00 min=0 max=0 off=0023 sz=0001 aux=AEEB0
+      9 0686B8 achievement                        type=0A req=00 cnt=08 mincnt=00 min=0 max=0 off=0028 sz=0008 aux=AEEC0
+   child 0 6AF10 name=null aux=0 n=0 size=68 buf=7FF6CE7B9370
+   child 1 6AF30 name=kill-boss-npc aux=7FF6CE768710 n=10 size=80 buf=7FF6CE7B8BD0
+   child 2 6AF50 name=kill-npc aux=7FF6CE768A80 n=2 size=B0 buf=7FF6CE7B8490
+   child 3 6AF70 name=kill-pc aux=7FF6CE768B30 n=6 size=88 buf=7FF6CE7B8FA0
+   child 4 6AF90 name=equip-item-brand-n aux=7FF6CE768D40 n=3 size=B8 buf=7FF6CE7B8EE0
+   child 5 6AFB0 name=equip-item-n aux=7FF6CE768E50 n=1 size=A8 buf=7FF6CE7B91B0
+   child 6 6AFD0 name=use-grocery aux=7FF6CE768EB0 n=1 size=A8 buf=7FF6CE7B93E0
+   child 7 6AFF0 name=use-grocery-n aux=7FF6CE768F10 n=1 size=A8 buf=7FF6CE7B8370
+   child 8 6B010 name=use-grocery-brand-n aux=7FF6CE768F70 n=1 size=A8 buf=7FF6CE7B9930
+   child 9 6B030 name=time aux=0 n=0 size=68 buf=7FF6CE7B7CC0
+   child 10 6B050 name=use-skill-to-npc aux=7FF6CE768FD0 n=7 size=C0 buf=7FF6CE7B81D0
+   child 11 6B070 name=defend-npc-skill aux=7FF6CE769240 n=6 size=A0 buf=7FF6CE7B9260
+   child 12 6B090 name=pc-exhaustion aux=0 n=0 size=68 buf=7FF6CE7B7C50
+   child 13 6B0B0 name=pc-dead aux=7FF6CE769450 n=2 size=70 buf=7FF6CE7B8160
+   child 14 6B0D0 name=use-gadget-to-npc aux=7FF6CE769500 n=2 size=78 buf=7FF6CE7B8CD0
+   child 15 6B0F0 name=quest-complete aux=7FF6CE7695B0 n=1 size=70 buf=7FF6CE7B8420
+   child 16 6B110 name=quest-complete-count aux=7FF6CE769610 n=2 size=70 buf=7FF6CE7B9620
+   child 17 6B130 name=tendency-quest-complete-count aux=7FF6CE7696C0 n=2 size=80 buf=7FF6CE7B7FF0
+   child 18 6B150 name=duel-win-count aux=7FF6CE769770 n=1 size=70 buf=7FF6CE7B8630
+   child 19 6B170 name=duel-grade aux=7FF6CE7697D0 n=1 size=70 buf=7FF6CE7B85C0
+   child 20 6B190 name=manipulate-env aux=7FF6CE769830 n=2 size=B0 buf=7FF6CE7B8AA0
+   child 21 6B1B0 name=exchange-faction-score-count aux=7FF6CE7698E0 n=2 size=78 buf=7FF6CE7B8930
+   child 22 6B1D0 name=teleport-count aux=7FF6CE769990 n=1 size=70 buf=7FF6CE7B8A30
+   child 23 6B1F0 name=help-restoration aux=7FF6CE7699F0 n=1 size=78 buf=7FF6CE7B9030
+   child 24 6B210 name=help-resurrect aux=7FF6CE769A50 n=1 size=78 buf=7FF6CE7B80E0
+   child 25 6B230 name=get-contribution-count aux=7FF6CE769AB0 n=1 size=A8 buf=7FF6CE7B8880
+   child 26 6B250 name=get-contribution-score aux=7FF6CE769B10 n=1 size=A8 buf=7FF6CE7B8E30
+   child 27 6B270 name=give-faction-score-to-refiner aux=7FF6CE769B70 n=1 size=A8 buf=7FF6CE7B9740
+   child 28 6B290 name=duel-bot-challenge-finished-floor aux=0 n=0 size=68 buf=7FF6CE7B7DA0
+   child 29 6B2B0 name=accumulate-field-play-point aux=0 n=0 size=68 buf=7FF6CE7B8290
+   child 30 6B2D0 name=growth-item aux=7FF6CE769BD0 n=5 size=80 buf=7FF6CE7B8800
+   child 31 6B2F0 name=attach-equip-gem-piece aux=7FF6CE769D90 n=5 size=80 buf=7FF6CE7B8540
+   child 32 6B310 name=decompose-item aux=7FF6CE769F50 n=6 size=78 buf=7FF6CE7B98B0
+   child 33 6B330 name=decompose-item-n aux=7FF6CE76A160 n=1 size=A8 buf=7FF6CE7B9490
+   child 34 6B350 name=decompose-item-equip-type-n aux=7FF6CE76A1C0 n=4 size=80 buf=7FF6CE7B9130
+   child 35 6B370 name=decompose-item-weapon-gem-level-n aux=7FF6CE76A320 n=3 size=80 buf=7FF6CE7B89B0
+   child 36 6B390 name=attach-gem-to-weapon aux=7FF6CE76A430 n=5 size=88 buf=7FF6CE7B7BC0
+   child 37 6B3B0 name=attach-gem-to-weapon-n aux=7FF6CE76A5F0 n=3 size=B8 buf=7FF6CE7B97F0
+   child 38 6B3D0 name=awakening-item aux=7FF6CE76A700 n=3 size=78 buf=7FF6CE7B8B50
+   child 39 6B3F0 name=transform-item-brand aux=7FF6CE76A810 n=4 size=78 buf=7FF6CE7B8C50
+   child 40 6B410 name=transform-item aux=7FF6CE76A970 n=2 size=78 buf=7FF6CE7B7F70
+   child 41 6B430 name=zero-durability aux=7FF6CE76AA20 n=2 size=78 buf=7FF6CE7B7EF0
+   child 42 6B450 name=repair-item aux=7FF6CE76AAD0 n=2 size=78 buf=7FF6CE7B86A0
+   child 43 6B470 name=detach-post-attachment-count aux=7FF6CE76AB80 n=2 size=70 buf=7FF6CE7B9300
+   child 44 6B490 name=detach-post-attachment-money aux=7FF6CE76AC30 n=1 size=70 buf=7FF6CE7B8DC0
+   child 45 6B4B0 name=detach-post-attachment-item aux=7FF6CE76AC90 n=2 size=78 buf=7FF6CE7B90B0
+   child 46 6B4D0 name=detach-post-attachment-item-n aux=7FF6CE76AD40 n=2 size=B0 buf=7FF6CE7B9690
+   child 47 6B4F0 name=inventory-size aux=0 n=0 size=68 buf=7FF6CE7B8D50
+   child 48 6B510 name=wardrobe-size aux=0 n=0 size=68 buf=7FF6CE7B7D30
+   child 49 6B530 name=depot-size aux=0 n=0 size=68 buf=7FF6CE7B95B0
+   child 50 6B550 name=pc-level aux=0 n=0 size=68 buf=7FF6CE7B8300
+   child 51 6B570 name=pc-mastery-level aux=0 n=0 size=68 buf=7FF6CE7B9540
+   child 52 6B590 name=client-only aux=0 n=0 size=68 buf=7FF6CE7B7E10
+   child 53 6B5B0 name=party-battle-win-count aux=7FF6CE76ADF0 n=1 size=70 buf=7FF6CE7B8790
+   child 54 6B5D0 name=party-battle-challenge-count aux=7FF6CE76AE50 n=1 size=70 buf=7FF6CE7B7E80
+   child 55 6B5F0 name=skill-training-subject-complete aux=7FF6CE76AEB0 n=1 size=70 buf=7FF6CE7B8070
+== desc 68350 alias=bossnpc ids=3/10 elems=7FF6CE7682E0 n=2 recsize=0 flags=0 ==
+ element 0 682E0 name=table flags=0
+  base: ColumnSet=68240 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 68318 name=record flags=1
+  base: ColumnSet=682B8 columns=7FF6CE768260 n=1 childn=0 aux1=0 buf=7FF6CE7B6D80 hdr=18/8
+      0 068260 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B00C0
+== desc 67F70 alias=effect ids=5/ED elems=7FF6CE767F00 n=2 recsize=C200 flags=0 ==
+ element 0 67F00 name=table flags=0
+  base: ColumnSet=64390 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 67F38 name=record flags=1
+  base: ColumnSet=67EE0 columns=7FF6CE7643B0 n=2 childn=468 aux1=7FF6CE764460 buf=7FF6CE7BBC48 hdr=18/8
+      0 0643B0 id                                 type=03 req=01 cnt=01 mincnt=01 min=1 max=200000000 off=0008 sz=0004 aux=B0130
+      1 064408 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B0140
+   child 0 64460 name=melee-physical-attack aux=0 n=0 size=18 buf=7FF6CE7B9AD0
+   child 1 64480 name=melee-physical-attack-hate aux=0 n=0 size=18 buf=7FF6CE7BA328
+   child 2 644A0 name=melee-physical-attack-drain aux=0 n=0 size=18 buf=7FF6CE7BC0C8
+   child 3 644C0 name=force-attack-hp-drain aux=0 n=0 size=18 buf=7FF6CE7BC308
+   child 4 644E0 name=force-attack-sp-drain aux=0 n=0 size=18 buf=7FF6CE7B9DB8
+   child 5 64500 name=melee-physical-attack-sp-drain aux=0 n=0 size=18 buf=7FF6CE7BAC58
+   child 6 64520 name=melee-physical-attack-hp-sp-drain aux=0 n=0 size=18 buf=7FF6CE7BB288
+   child 7 64540 name=force-attack-hp-sp-drain aux=0 n=0 size=18 buf=7FF6CE7BC368
+   child 8 64560 name=range-physical-attack aux=0 n=0 size=18 buf=7FF6CE7BBE58
+   child 9 64580 name=force-attack aux=0 n=0 size=18 buf=7FF6CE7BA718
+   child 10 645A0 name=force-attack-hate aux=0 n=0 size=18 buf=7FF6CE7BA4D8
+   child 11 645C0 name=speed-physical-attack aux=0 n=0 size=18 buf=7FF6CE7BB9C0
+   child 12 645E0 name=part-attack aux=0 n=0 size=18 buf=7FF6CE7BB630
+   child 13 64600 name=stance aux=0 n=0 size=18 buf=7FF6CE7B9FF8
+   child 14 64620 name=hp-heal aux=0 n=0 size=18 buf=7FF6CE7BC5C0
+   child 15 64640 name=hp-heal-attack-power aux=0 n=0 size=18 buf=7FF6CE7BBEB8
+   child 16 64660 name=hp-damage aux=0 n=0 size=18 buf=7FF6CE7BAF40
+   child 17 64680 name=food-interval-hp-heal aux=0 n=0 size=18 buf=7FF6CE7BC080
+   child 18 646A0 name=set-immune-breaker aux=0 n=0 size=18 buf=7FF6CE7B9F68
+   child 19 646C0 name=sp-heal aux=0 n=0 size=18 buf=7FF6CE7BB210
+   child 20 646E0 name=sp-damage aux=0 n=0 size=18 buf=7FF6CE7BA1D8
+   child 21 64700 name=desire-increase aux=0 n=0 size=18 buf=7FF6CE7BB6F0
+   child 22 64720 name=set-min-hate aux=0 n=0 size=18 buf=7FF6CE7BB318
+   child 23 64740 name=set-max-hate aux=0 n=0 size=18 buf=7FF6CE7BB0C0
+   child 24 64760 name=ruin-phantom aux=0 n=0 size=18 buf=7FF6CE7BA298
+   child 25 64780 name=shout-physical-attack aux=0 n=0 size=18 buf=7FF6CE7BB168
+   child 26 647A0 name=resurrection aux=0 n=0 size=18 buf=7FF6CE7BC500
+   child 27 647C0 name=hp-drain aux=0 n=0 size=18 buf=7FF6CE7BA850
+   child 28 647E0 name=hp-transfer aux=0 n=0 size=18 buf=7FF6CE7B9EA8
+   child 29 64800 name=cast-cancel aux=0 n=0 size=18 buf=7FF6CE7B9D58
+   child 30 64820 name=unlink aux=0 n=0 size=18 buf=7FF6CE7BB120
+   child 31 64840 name=extend-link aux=0 n=0 size=18 buf=7FF6CE7BB330
+   child 32 64860 name=extend-effect aux=0 n=0 size=18 buf=7FF6CE7BA160
+   child 33 64880 name=dispel-type aux=0 n=0 size=18 buf=7FF6CE7BBCD8
+   child 34 648A0 name=dispel-attribute aux=0 n=0 size=18 buf=7FF6CE7BC290
+   child 35 648C0 name=dispel-buff aux=0 n=0 size=18 buf=7FF6CE7BABE0
+   child 36 648E0 name=dispel-debuff aux=0 n=0 size=18 buf=7FF6CE7BBED0
+   child 37 64900 name=transit aux=0 n=0 size=18 buf=7FF6CE7BBF90
+   child 38 64920 name=return aux=0 n=0 size=18 buf=7FF6CE7BA388
+   child 39 64940 name=return-to-basecamp aux=0 n=0 size=18 buf=7FF6CE7BA9B8
+   child 40 64960 name=return-sim-skill aux=0 n=0 size=18 buf=7FF6CE7BBE10
+   child 41 64980 name=instantaneous-death aux=0 n=0 size=18 buf=7FF6CE7BAB08
+   child 42 649A0 name=internal-force-attack aux=0 n=0 size=18 buf=7FF6CE7BA3D0
+   child 43 649C0 name=refill-vitality aux=0 n=0 size=18 buf=7FF6CE7BC158
+   child 44 649E0 name=dispel-soul-mask aux=0 n=0 size=18 buf=7FF6CE7BB840
+   child 45 64A00 name=increase-special-skill-gauge aux=0 n=0 size=18 buf=7FF6CE7BAF70
+   child 46 64A20 name=increase-caster-special-skill-gauge aux=0 n=0 size=18 buf=7FF6CE7BA670
+   child 47 64A40 name=bound aux=0 n=0 size=18 buf=7FF6CE7BAA78
+   child 48 64A60 name=link aux=0 n=0 size=18 buf=7FF6CE7BB798
+   child 49 64A80 name=knockback aux=0 n=0 size=18 buf=7FF6CE7B9BC0
+   child 50 64AA0 name=tumbling aux=0 n=0 size=18 buf=7FF6CE7BB0A8
+   child 51 64AC0 name=detection aux=0 n=0 size=18 buf=7FF6CE7BA460
+   child 52 64AE0 name=put-in-sword aux=0 n=0 size=18 buf=7FF6CE7BBB10
+   child 53 64B00 name=bind-phantom aux=0 n=0 size=18 buf=7FF6CE7BB4C8
+   child 54 64B20 name=bleeding aux=0 n=0 size=18 buf=7FF6CE7BA310
+   child 55 64B40 name=buff-max-hp aux=0 n=0 size=18 buf=7FF6CE7BAC70
+   child 56 64B60 name=buff-max-sp aux=0 n=0 size=18 buf=7FF6CE7BADA8
+   child 57 64B80 name=additional-hp aux=0 n=0 size=18 buf=7FF6CE7BBD50
+   child 58 64BA0 name=stun aux=0 n=0 size=18 buf=7FF6CE7B9D28
+   child 59 64BC0 name=immune-attribute aux=0 n=0 size=18 buf=7FF6CE7BBEE8
+   child 60 64BE0 name=immune-debuff aux=0 n=0 size=18 buf=7FF6CE7BB4B0
+   child 61 64C00 name=invincible aux=0 n=0 size=18 buf=7FF6CE7B9AE8
+   child 62 64C20 name=silent aux=0 n=0 size=18 buf=7FF6CE7BC2F0
+   child 63 64C40 name=seal-military-arts aux=0 n=0 size=18 buf=7FF6CE7BA730
+   child 64 64C60 name=provocation aux=0 n=0 size=18 buf=7FF6CE7B9AA0
+   child 65 64C80 name=increase-defence-power aux=0 n=0 size=18 buf=7FF6CE7BA0E8
+   child 66 64CA0 name=interval-hp-heal aux=0 n=0 size=18 buf=7FF6CE7BB828
+   child 67 64CC0 name=interval-hp-heal-2 aux=0 n=0 size=18 buf=7FF6CE7BA0D0
+   child 68 64CE0 name=interval-hp-heal-3 aux=0 n=0 size=18 buf=7FF6CE7BC0B0
+   child 69 64D00 name=item-interval-hp-heal aux=0 n=0 size=18 buf=7FF6CE7BAF58
+   child 70 64D20 name=item-interval-hp-heal-2 aux=0 n=0 size=18 buf=7FF6CE7BA580
+   child 71 64D40 name=item-interval-hp-heal-3 aux=0 n=0 size=18 buf=7FF6CE7BC2C0
+   child 72 64D60 name=interval-hp-damage aux=0 n=0 size=18 buf=7FF6CE7BAD00
+   child 73 64D80 name=interval-sp-heal aux=0 n=0 size=18 buf=7FF6CE7BC380
+   child 74 64DA0 name=interval-sp-heal-2 aux=0 n=0 size=18 buf=7FF6CE7BA2B0
+   child 75 64DC0 name=interval-sp-heal-3 aux=0 n=0 size=18 buf=7FF6CE7B9C38
+   child 76 64DE0 name=interval-sp-heal-4 aux=0 n=0 size=18 buf=7FF6CE7BB9D8
+   child 77 64E00 name=item-interval-sp-heal-1 aux=0 n=0 size=18 buf=7FF6CE7BB078
+   child 78 64E20 name=item-interval-sp-heal-2 aux=0 n=0 size=18 buf=7FF6CE7BA3A0
+   child 79 64E40 name=item-interval-sp-heal-3 aux=0 n=0 size=18 buf=7FF6CE7BC3C8
+   child 80 64E60 name=item-interval-sp-heal-4 aux=0 n=0 size=18 buf=7FF6CE7B99F8
+   child 81 64E80 name=interval-sp-damage aux=0 n=0 size=18 buf=7FF6CE7BC0E0
+   child 82 64EA0 name=stagger aux=0 n=0 size=18 buf=7FF6CE7BC1A0
+   child 83 64EC0 name=flash aux=0 n=0 size=18 buf=7FF6CE7BB138
+   child 84 64EE0 name=internal-injury aux=0 n=0 size=18 buf=7FF6CE7BB8A0
+   child 85 64F00 name=midair-1 aux=0 n=0 size=18 buf=7FF6CE7BB390
+   child 86 64F20 name=midair-2 aux=0 n=0 size=18 buf=7FF6CE7BBD80
+   child 87 64F40 name=midair-3 aux=0 n=0 size=18 buf=7FF6CE7BA550
+   child 88 64F60 name=down aux=0 n=0 size=18 buf=7FF6CE7BBA50
+   child 89 64F80 name=swoon aux=0 n=0 size=18 buf=7FF6CE7BC590
+   child 90 64FA0 name=kneel aux=0 n=0 size=18 buf=7FF6CE7BC038
+   child 91 64FC0 name=knob-attack aux=0 n=0 size=18 buf=7FF6CE7BC098
+   child 92 64FE0 name=buff-parry aux=0 n=0 size=18 buf=7FF6CE7BBFA8
+   child 93 65000 name=buff-bounce aux=0 n=0 size=18 buf=7FF6CE7BA358
+   child 94 65020 name=opening-eyes aux=0 n=0 size=18 buf=7FF6CE7B9E90
+   child 95 65040 name=immediately-exec aux=0 n=0 size=18 buf=7FF6CE7BAA90
+   child 96 65060 name=increase-force-damage aux=0 n=0 size=18 buf=7FF6CE7B9B30
+   child 97 65080 name=increase-heal aux=0 n=0 size=18 buf=7FF6CE7BB9A8
+   child 98 650A0 name=force-amplification aux=0 n=0 size=18 buf=7FF6CE7BB240
+   child 99 650C0 name=concentration aux=0 n=0 size=18 buf=7FF6CE7BA3E8
+   child 100 650E0 name=special-deification aux=0 n=0 size=18 buf=7FF6CE7BAE38
+   child 101 65100 name=marking aux=0 n=0 size=18 buf=7FF6CE7BC248
+   child 102 65120 name=vital-attacked aux=0 n=0 size=18 buf=7FF6CE7BC488
+   child 103 65140 name=infinity-shot aux=0 n=0 size=18 buf=7FF6CE7BA5C8
+   child 104 65160 name=external-injury aux=0 n=0 size=18 buf=7FF6CE7BA400
+   child 105 65180 name=external-injury-damage aux=0 n=0 size=18 buf=7FF6CE7B9E00
+   child 106 651A0 name=embers aux=0 n=0 size=18 buf=7FF6CE7BB4E0
+   child 107 651C0 name=embers-explosion aux=0 n=0 size=18 buf=7FF6CE7BAC40
+   child 108 651E0 name=force-seed aux=0 n=0 size=18 buf=7FF6CE7BC410
+   child 109 65200 name=frostbite aux=0 n=0 size=18 buf=7FF6CE7BB720
+   child 110 65220 name=frostbite-drain aux=0 n=0 size=18 buf=7FF6CE7BAC88
+   child 111 65240 name=magnetic-seal aux=0 n=0 size=18 buf=7FF6CE7BA1F0
+   child 112 65260 name=fast-freezing aux=0 n=0 size=18 buf=7FF6CE7BAD18
+   child 113 65280 name=rupture aux=0 n=0 size=18 buf=7FF6CE7BB450
+   child 114 652A0 name=impregnability aux=0 n=0 size=18 buf=7FF6CE7BA418
+   child 115 652C0 name=prickblood aux=0 n=0 size=18 buf=7FF6CE7BA688
+   child 116 652E0 name=defence aux=0 n=0 size=18 buf=7FF6CE7BBCA8
+   child 117 65300 name=wildfire-1 aux=0 n=0 size=18 buf=7FF6CE7BAFA0
+   child 118 65320 name=wildfire-2 aux=0 n=0 size=18 buf=7FF6CE7BA010
+   child 119 65340 name=wildfire-3 aux=0 n=0 size=18 buf=7FF6CE7BAD30
+   child 120 65360 name=wildfire-1-explosion aux=0 n=0 size=18 buf=7FF6CE7BC1E8
+   child 121 65380 name=wildfire-2-explosion aux=0 n=0 size=18 buf=7FF6CE7BB498
+   child 122 653A0 name=wildfire-3-explosion aux=0 n=0 size=18 buf=7FF6CE7BAE50
+   child 123 653C0 name=hide aux=0 n=0 size=18 buf=7FF6CE7BC338
+   child 124 653E0 name=burrow aux=0 n=0 size=18 buf=7FF6CE7B9CC8
+   child 125 65400 name=burrow-scan aux=0 n=0 size=18 buf=7FF6CE7BAB98
+   child 126 65420 name=smokescreen aux=0 n=0 size=18 buf=7FF6CE7BB768
+   child 127 65440 name=detect-hiding aux=0 n=0 size=18 buf=7FF6CE7B9F20
+   child 128 65460 name=poison-fog aux=0 n=0 size=18 buf=7FF6CE7BA658
+   child 129 65480 name=modify-ability-1 aux=0 n=0 size=18 buf=7FF6CE7BBAB0
+   child 130 654A0 name=modify-ability-2 aux=0 n=0 size=18 buf=7FF6CE7B9A88
+   child 131 654C0 name=modify-ability-3 aux=0 n=0 size=18 buf=7FF6CE7BB678
+   child 132 654E0 name=modify-ability-4 aux=0 n=0 size=18 buf=7FF6CE7BA028
+   child 133 65500 name=modify-ability-5 aux=0 n=0 size=18 buf=7FF6CE7BAE98
+   child 134 65520 name=modify-ability-6 aux=0 n=0 size=18 buf=7FF6CE7BACD0
+   child 135 65540 name=modify-ability-7 aux=0 n=0 size=18 buf=7FF6CE7BA790
+   child 136 65560 name=modify-ability-8 aux=0 n=0 size=18 buf=7FF6CE7BAAA8
+   child 137 65580 name=modify-ability-9 aux=0 n=0 size=18 buf=7FF6CE7BADD8
+   child 138 655A0 name=modify-ability-10 aux=0 n=0 size=18 buf=7FF6CE7B9F80
+   child 139 655C0 name=modify-ability-11 aux=0 n=0 size=18 buf=7FF6CE7BC4E8
+   child 140 655E0 name=modify-ability-12 aux=0 n=0 size=18 buf=7FF6CE7BA040
+   child 141 65600 name=modify-ability-13 aux=0 n=0 size=18 buf=7FF6CE7BB2A0
+   child 142 65620 name=modify-ability-14 aux=0 n=0 size=18 buf=7FF6CE7BA2C8
+   child 143 65640 name=modify-ability-15 aux=0 n=0 size=18 buf=7FF6CE7BA7A8
+   child 144 65660 name=modify-ability-16 aux=0 n=0 size=18 buf=7FF6CE7BC398
+   child 145 65680 name=modify-ability-17 aux=0 n=0 size=18 buf=7FF6CE7BA988
+   child 146 656A0 name=modify-ability-18 aux=0 n=0 size=18 buf=7FF6CE7BB558
+   child 147 656C0 name=modify-ability-19 aux=0 n=0 size=18 buf=7FF6CE7BBC60
+   child 148 656E0 name=modify-ability-20 aux=0 n=0 size=18 buf=7FF6CE7BB5E8
+   child 149 65700 name=modify-ability-21 aux=0 n=0 size=18 buf=7FF6CE7B9C20
+   child 150 65720 name=modify-ability-22 aux=0 n=0 size=18 buf=7FF6CE7B9DD0
+   child 151 65740 name=modify-ability-23 aux=0 n=0 size=18 buf=7FF6CE7BC470
+   child 152 65760 name=modify-ability-24 aux=0 n=0 size=18 buf=7FF6CE7BBB58
+   child 153 65780 name=modify-ability-25 aux=0 n=0 size=18 buf=7FF6CE7BC518
+   child 154 657A0 name=modify-ability-26 aux=0 n=0 size=18 buf=7FF6CE7BB7B0
+   child 155 657C0 name=modify-ability-27 aux=0 n=0 size=18 buf=7FF6CE7BADF0
+   child 156 657E0 name=modify-ability-28 aux=0 n=0 size=18 buf=7FF6CE7BBDF8
+   child 157 65800 name=modify-ability-29 aux=0 n=0 size=18 buf=7FF6CE7BA148
+   child 158 65820 name=modify-ability-30 aux=0 n=0 size=18 buf=7FF6CE7BB810
+   child 159 65840 name=modify-ability-31 aux=0 n=0 size=18 buf=7FF6CE7BB978
+   child 160 65860 name=modify-ability-32 aux=0 n=0 size=18 buf=7FF6CE7B9C68
+   child 161 65880 name=modify-ability-33 aux=0 n=0 size=18 buf=7FF6CE7B9CE0
+   child 162 658A0 name=modify-ability-34 aux=0 n=0 size=18 buf=7FF6CE7BA7C0
+   child 163 658C0 name=modify-ability-35 aux=0 n=0 size=18 buf=7FF6CE7BB438
+   child 164 658E0 name=modify-ability-36 aux=0 n=0 size=18 buf=7FF6CE7BB870
+   child 165 65900 name=modify-ability-37 aux=0 n=0 size=18 buf=7FF6CE7BA958
+   child 166 65920 name=modify-ability-38 aux=0 n=0 size=18 buf=7FF6CE7BAA18
+   child 167 65940 name=modify-ability-39 aux=0 n=0 size=18 buf=7FF6CE7BB3A8
+   child 168 65960 name=modify-ability-40 aux=0 n=0 size=18 buf=7FF6CE7BAEE0
+   child 169 65980 name=modify-ability-41 aux=0 n=0 size=18 buf=7FF6CE7BAF88
+   child 170 659A0 name=modify-ability-42 aux=0 n=0 size=18 buf=7FF6CE7BAA00
+   child 171 659C0 name=modify-ability-43 aux=0 n=0 size=18 buf=7FF6CE7BB2E8
+   child 172 659E0 name=modify-ability-44 aux=0 n=0 size=18 buf=7FF6CE7B9D70
+   child 173 65A00 name=modify-ability-45 aux=0 n=0 size=18 buf=7FF6CE7BB468
+   child 174 65A20 name=modify-ability-46 aux=0 n=0 size=18 buf=7FF6CE7BACA0
+   child 175 65A40 name=modify-ability-47 aux=0 n=0 size=18 buf=7FF6CE7B9B78
+   child 176 65A60 name=modify-ability-48 aux=0 n=0 size=18 buf=7FF6CE7BBA68
+   child 177 65A80 name=modify-ability-49 aux=0 n=0 size=18 buf=7FF6CE7BA6D0
+   child 178 65AA0 name=modify-ability-50 aux=0 n=0 size=18 buf=7FF6CE7BB6A8
+   child 179 65AC0 name=modify-ability-51 aux=0 n=0 size=18 buf=7FF6CE7B9B90
+   child 180 65AE0 name=modify-ability-52 aux=0 n=0 size=18 buf=7FF6CE7BA940
+   child 181 65B00 name=modify-ability-53 aux=0 n=0 size=18 buf=7FF6CE7BABC8
+   child 182 65B20 name=modify-ability-54 aux=0 n=0 size=18 buf=7FF6CE7BB648
+   child 183 65B40 name=modify-ability-55 aux=0 n=0 size=18 buf=7FF6CE7BB348
+   child 184 65B60 name=modify-ability-56 aux=0 n=0 size=18 buf=7FF6CE7BC020
+   child 185 65B80 name=modify-ability-57 aux=0 n=0 size=18 buf=7FF6CE7BBE88
+   child 186 65BA0 name=modify-ability-58 aux=0 n=0 size=18 buf=7FF6CE7BBD98
+   child 187 65BC0 name=modify-ability-59 aux=0 n=0 size=18 buf=7FF6CE7BA340
+   child 188 65BE0 name=modify-ability-60 aux=0 n=0 size=18 buf=7FF6CE7B9CF8
+   child 189 65C00 name=modify-ability-61 aux=0 n=0 size=18 buf=7FF6CE7BC350
+   child 190 65C20 name=modify-ability-62 aux=0 n=0 size=18 buf=7FF6CE7BBAE0
+   child 191 65C40 name=modify-ability-63 aux=0 n=0 size=18 buf=7FF6CE7BB300
+   child 192 65C60 name=modify-ability-64 aux=0 n=0 size=18 buf=7FF6CE7BBBD0
+   child 193 65C80 name=modify-ability-65 aux=0 n=0 size=18 buf=7FF6CE7BC110
+   child 194 65CA0 name=modify-ability-66 aux=0 n=0 size=18 buf=7FF6CE7BA6E8
+   child 195 65CC0 name=modify-ability-67 aux=0 n=0 size=18 buf=7FF6CE7BB000
+   child 196 65CE0 name=modify-ability-68 aux=0 n=0 size=18 buf=7FF6CE7BC548
+   child 197 65D00 name=modify-ability-69 aux=0 n=0 size=18 buf=7FF6CE7BA520
+   child 198 65D20 name=modify-ability-70 aux=0 n=0 size=18 buf=7FF6CE7BA7D8
+   child 199 65D40 name=modify-ability-71 aux=0 n=0 size=18 buf=7FF6CE7BA280
+   child 200 65D60 name=modify-ability-72 aux=0 n=0 size=18 buf=7FF6CE7B9F38
+   child 201 65D80 name=modify-ability-73 aux=0 n=0 size=18 buf=7FF6CE7BBF18
+   child 202 65DA0 name=modify-ability-74 aux=0 n=0 size=18 buf=7FF6CE7B9E18
+   child 203 65DC0 name=modify-ability-75 aux=0 n=0 size=18 buf=7FF6CE7BB6C0
+   child 204 65DE0 name=modify-ability-76 aux=0 n=0 size=18 buf=7FF6CE7BBFF0
+   child 205 65E00 name=modify-ability-77 aux=0 n=0 size=18 buf=7FF6CE7BC170
+   child 206 65E20 name=modify-ability-78 aux=0 n=0 size=18 buf=7FF6CE7BAD78
+   child 207 65E40 name=modify-ability-79 aux=0 n=0 size=18 buf=7FF6CE7BB8B8
+   child 208 65E60 name=modify-ability-80 aux=0 n=0 size=18 buf=7FF6CE7BB1B0
+   child 209 65E80 name=modify-ability-81 aux=0 n=0 size=18 buf=7FF6CE7BB780
+   child 210 65EA0 name=modify-ability-82 aux=0 n=0 size=18 buf=7FF6CE7BB918
+   child 211 65EC0 name=modify-ability-83 aux=0 n=0 size=18 buf=7FF6CE7BBE70
+   child 212 65EE0 name=modify-ability-84 aux=0 n=0 size=18 buf=7FF6CE7BA910
+   child 213 65F00 name=modify-ability-85 aux=0 n=0 size=18 buf=7FF6CE7B9C80
+   child 214 65F20 name=modify-ability-86 aux=0 n=0 size=18 buf=7FF6CE7BA820
+   child 215 65F40 name=modify-ability-87 aux=0 n=0 size=18 buf=7FF6CE7BA838
+   child 216 65F60 name=modify-ability-88 aux=0 n=0 size=18 buf=7FF6CE7BA208
+   child 217 65F80 name=modify-ability-89 aux=0 n=0 size=18 buf=7FF6CE7B9BD8
+   child 218 65FA0 name=modify-ability-90 aux=0 n=0 size=18 buf=7FF6CE7BB9F0
+   child 219 65FC0 name=modify-ability-91 aux=0 n=0 size=18 buf=7FF6CE7BAE68
+   child 220 65FE0 name=modify-ability-92 aux=0 n=0 size=18 buf=7FF6CE7BBF30
+   child 221 66000 name=modify-ability-93 aux=0 n=0 size=18 buf=7FF6CE7BA1C0
+   child 222 66020 name=modify-ability-94 aux=0 n=0 size=18 buf=7FF6CE7BA490
+   child 223 66040 name=modify-ability-95 aux=0 n=0 size=18 buf=7FF6CE7BBB28
+   child 224 66060 name=modify-ability-96 aux=0 n=0 size=18 buf=7FF6CE7BA970
+   child 225 66080 name=modify-ability-97 aux=0 n=0 size=18 buf=7FF6CE7BC188
+   child 226 660A0 name=modify-ability-98 aux=0 n=0 size=18 buf=7FF6CE7BB0D8
+   child 227 660C0 name=modify-ability-99 aux=0 n=0 size=18 buf=7FF6CE7BA9D0
+   child 228 660E0 name=modify-ability-100 aux=0 n=0 size=18 buf=7FF6CE7BAAD8
+   child 229 66100 name=modify-ability-101 aux=0 n=0 size=18 buf=7FF6CE7BB060
+   child 230 66120 name=modify-ability-102 aux=0 n=0 size=18 buf=7FF6CE7BBAC8
+   child 231 66140 name=modify-ability-103 aux=0 n=0 size=18 buf=7FF6CE7BC218
+   child 232 66160 name=modify-ability-104 aux=0 n=0 size=18 buf=7FF6CE7BA058
+   child 233 66180 name=modify-ability-105 aux=0 n=0 size=18 buf=7FF6CE7BA700
+   child 234 661A0 name=modify-ability-106 aux=0 n=0 size=18 buf=7FF6CE7B9F98
+   child 235 661C0 name=modify-ability-107 aux=0 n=0 size=18 buf=7FF6CE7BB0F0
+   child 236 661E0 name=modify-ability-108 aux=0 n=0 size=18 buf=7FF6CE7BAEB0
+   child 237 66200 name=modify-ability-109 aux=0 n=0 size=18 buf=7FF6CE7BC230
+   child 238 66220 name=modify-ability-110 aux=0 n=0 size=18 buf=7FF6CE7BADC0
+   child 239 66240 name=modify-ability-111 aux=0 n=0 size=18 buf=7FF6CE7BA430
+   child 240 66260 name=modify-ability-112 aux=0 n=0 size=18 buf=7FF6CE7BAE08
+   child 241 66280 name=modify-ability-113 aux=0 n=0 size=18 buf=7FF6CE7BC068
+   child 242 662A0 name=modify-ability-114 aux=0 n=0 size=18 buf=7FF6CE7BC3F8
+   child 243 662C0 name=modify-ability-115 aux=0 n=0 size=18 buf=7FF6CE7BB7F8
+   child 244 662E0 name=modify-ability-116 aux=0 n=0 size=18 buf=7FF6CE7BA070
+   child 245 66300 name=modify-ability-117 aux=0 n=0 size=18 buf=7FF6CE7BBD38
+   child 246 66320 name=modify-ability-118 aux=0 n=0 size=18 buf=7FF6CE7B9A10
+   child 247 66340 name=modify-ability-119 aux=0 n=0 size=18 buf=7FF6CE7B9C50
+   child 248 66360 name=modify-ability-120 aux=0 n=0 size=18 buf=7FF6CE7BAAC0
+   child 249 66380 name=modify-ability-121 aux=0 n=0 size=18 buf=7FF6CE7BBCF0
+   child 250 663A0 name=modify-ability-122 aux=0 n=0 size=18 buf=7FF6CE7BB8D0
+   child 251 663C0 name=modify-ability-123 aux=0 n=0 size=18 buf=7FF6CE7B9D88
+   child 252 663E0 name=modify-ability-124 aux=0 n=0 size=18 buf=7FF6CE7BACB8
+   child 253 66400 name=modify-ability-125 aux=0 n=0 size=18 buf=7FF6CE7BB8E8
+   child 254 66420 name=modify-ability-126 aux=0 n=0 size=18 buf=7FF6CE7BBA08
+   child 255 66440 name=modify-ability-127 aux=0 n=0 size=18 buf=7FF6CE7BA760
+   child 256 66460 name=modify-ability-128 aux=0 n=0 size=18 buf=7FF6CE7BB708
+   child 257 66480 name=modify-ability-129 aux=0 n=0 size=18 buf=7FF6CE7BAE20
+   child 258 664A0 name=modify-ability-130 aux=0 n=0 size=18 buf=7FF6CE7BBBE8
+   child 259 664C0 name=modify-ability-131 aux=0 n=0 size=18 buf=7FF6CE7BC3B0
+   child 260 664E0 name=modify-ability-132 aux=0 n=0 size=18 buf=7FF6CE7BBFD8
+   child 261 66500 name=modify-ability-133 aux=0 n=0 size=18 buf=7FF6CE7BA748
+   child 262 66520 name=modify-ability-134 aux=0 n=0 size=18 buf=7FF6CE7BA3B8
+   child 263 66540 name=modify-ability-135 aux=0 n=0 size=18 buf=7FF6CE7BBA80
+   child 264 66560 name=modify-ability-136 aux=0 n=0 size=18 buf=7FF6CE7BB990
+   child 265 66580 name=modify-ability-137 aux=0 n=0 size=18 buf=7FF6CE7BB150
+   child 266 665A0 name=modify-ability-138 aux=0 n=0 size=18 buf=7FF6CE7BC428
+   child 267 665C0 name=modify-ability-139 aux=0 n=0 size=18 buf=7FF6CE7BB528
+   child 268 665E0 name=modify-ability-140 aux=0 n=0 size=18 buf=7FF6CE7B9FE0
+   child 269 66600 name=modify-ability-141 aux=0 n=0 size=18 buf=7FF6CE7BAB80
+   child 270 66620 name=modify-ability-142 aux=0 n=0 size=18 buf=7FF6CE7BBA20
+   child 271 66640 name=modify-ability-143 aux=0 n=0 size=18 buf=7FF6CE7BBC90
+   child 272 66660 name=modify-ability-144 aux=0 n=0 size=18 buf=7FF6CE7BA628
+   child 273 66680 name=modify-ability-145 aux=0 n=0 size=18 buf=7FF6CE7BA4F0
+   child 274 666A0 name=modify-ability-146 aux=0 n=0 size=18 buf=7FF6CE7B9FC8
+   child 275 666C0 name=modify-ability-147 aux=0 n=0 size=18 buf=7FF6CE7BA448
+   child 276 666E0 name=modify-ability-148 aux=0 n=0 size=18 buf=7FF6CE7BBB70
+   child 277 66700 name=modify-ability-149 aux=0 n=0 size=18 buf=7FF6CE7BA370
+   child 278 66720 name=modify-ability-150 aux=0 n=0 size=18 buf=7FF6CE7BAAF0
+   child 279 66740 name=modify-ability-151 aux=0 n=0 size=18 buf=7FF6CE7BAE80
+   child 280 66760 name=modify-ability-152 aux=0 n=0 size=18 buf=7FF6CE7BC440
+   child 281 66780 name=modify-ability-153 aux=0 n=0 size=18 buf=7FF6CE7BA8C8
+   child 282 667A0 name=modify-ability-154 aux=0 n=0 size=18 buf=7FF6CE7BA9E8
+   child 283 667C0 name=modify-ability-155 aux=0 n=0 size=18 buf=7FF6CE7BBB88
+   child 284 667E0 name=modify-ability-156 aux=0 n=0 size=18 buf=7FF6CE7BC1B8
+   child 285 66800 name=modify-ability-157 aux=0 n=0 size=18 buf=7FF6CE7BC4A0
+   child 286 66820 name=modify-ability-158 aux=0 n=0 size=18 buf=7FF6CE7BB570
+   child 287 66840 name=modify-ability-159 aux=0 n=0 size=18 buf=7FF6CE7BC5D8
+   child 288 66860 name=modify-ability-160 aux=0 n=0 size=18 buf=7FF6CE7BC008
+   child 289 66880 name=modify-ability-161 aux=0 n=0 size=18 buf=7FF6CE7BA118
+   child 290 668A0 name=modify-ability-162 aux=0 n=0 size=18 buf=7FF6CE7BA088
+   child 291 668C0 name=modify-ability-163 aux=0 n=0 size=18 buf=7FF6CE7BAB20
+   child 292 668E0 name=modify-ability-164 aux=0 n=0 size=18 buf=7FF6CE7B9B18
+   child 293 66900 name=modify-ability-165 aux=0 n=0 size=18 buf=7FF6CE7BB180
+   child 294 66920 name=modify-ability-166 aux=0 n=0 size=18 buf=7FF6CE7BBC00
+   child 295 66940 name=modify-ability-167 aux=0 n=0 size=18 buf=7FF6CE7BA178
+   child 296 66960 name=modify-ability-168 aux=0 n=0 size=18 buf=7FF6CE7BB4F8
+   child 297 66980 name=modify-ability-169 aux=0 n=0 size=18 buf=7FF6CE7BAEF8
+   child 298 669A0 name=modify-ability-170 aux=0 n=0 size=18 buf=7FF6CE7BAD90
+   child 299 669C0 name=modify-ability-171 aux=0 n=0 size=18 buf=7FF6CE7B9B48
+   child 300 669E0 name=modify-ability-172 aux=0 n=0 size=18 buf=7FF6CE7BB858
+   child 301 66A00 name=modify-ability-173 aux=0 n=0 size=18 buf=7FF6CE7BBE28
+   child 302 66A20 name=modify-ability-174 aux=0 n=0 size=18 buf=7FF6CE7BB1C8
+   child 303 66A40 name=modify-ability-175 aux=0 n=0 size=18 buf=7FF6CE7BB1E0
+   child 304 66A60 name=modify-ability-176 aux=0 n=0 size=18 buf=7FF6CE7BABF8
+   child 305 66A80 name=modify-ability-177 aux=0 n=0 size=18 buf=7FF6CE7BB198
+   child 306 66AA0 name=modify-ability-178 aux=0 n=0 size=18 buf=7FF6CE7BBAF8
+   child 307 66AC0 name=modify-ability-179 aux=0 n=0 size=18 buf=7FF6CE7BC2A8
+   child 308 66AE0 name=modify-ability-180 aux=0 n=0 size=18 buf=7FF6CE7B9A28
+   child 309 66B00 name=modify-ability-181 aux=0 n=0 size=18 buf=7FF6CE7BC578
+   child 310 66B20 name=modify-ability-182 aux=0 n=0 size=18 buf=7FF6CE7BA598
+   child 311 66B40 name=modify-ability-183 aux=0 n=0 size=18 buf=7FF6CE7BA5B0
+   child 312 66B60 name=modify-ability-184 aux=0 n=0 size=18 buf=7FF6CE7BC560
+   child 313 66B80 name=modify-ability-185 aux=0 n=0 size=18 buf=7FF6CE7BA4A8
+   child 314 66BA0 name=modify-ability-186 aux=0 n=0 size=18 buf=7FF6CE7B9EC0
+   child 315 66BC0 name=modify-ability-187 aux=0 n=0 size=18 buf=7FF6CE7BA868
+   child 316 66BE0 name=modify-ability-188 aux=0 n=0 size=18 buf=7FF6CE7BA478
+   child 317 66C00 name=modify-ability-189 aux=0 n=0 size=18 buf=7FF6CE7BBD20
+   child 318 66C20 name=modify-ability-190 aux=0 n=0 size=18 buf=7FF6CE7BB360
+   child 319 66C40 name=modify-ability-191 aux=0 n=0 size=18 buf=7FF6CE7BBEA0
+   child 320 66C60 name=modify-ability-192 aux=0 n=0 size=18 buf=7FF6CE7BC140
+   child 321 66C80 name=modify-ability-193 aux=0 n=0 size=18 buf=7FF6CE7BACE8
+   child 322 66CA0 name=modify-ability-194 aux=0 n=0 size=18 buf=7FF6CE7BB378
+   child 323 66CC0 name=modify-ability-195 aux=0 n=0 size=18 buf=7FF6CE7BA568
+   child 324 66CE0 name=modify-ability-196 aux=0 n=0 size=18 buf=7FF6CE7BB2B8
+   child 325 66D00 name=modify-ability-197 aux=0 n=0 size=18 buf=7FF6CE7BC530
+   child 326 66D20 name=modify-ability-198 aux=0 n=0 size=18 buf=7FF6CE7BA808
+   child 327 66D40 name=modify-ability-199 aux=0 n=0 size=18 buf=7FF6CE7B9A58
+   child 328 66D60 name=modify-ability-200 aux=0 n=0 size=18 buf=7FF6CE7B9DA0
+   child 329 66D80 name=modify-ability-201 aux=0 n=0 size=18 buf=7FF6CE7BB5A0
+   child 330 66DA0 name=modify-ability-202 aux=0 n=0 size=18 buf=7FF6CE7BAA30
+   child 331 66DC0 name=modify-ability-203 aux=0 n=0 size=18 buf=7FF6CE7BB960
+   child 332 66DE0 name=modify-ability-204 aux=0 n=0 size=18 buf=7FF6CE7BC2D8
+   child 333 66E00 name=modify-ability-205 aux=0 n=0 size=18 buf=7FF6CE7BA100
+   child 334 66E20 name=modify-ability-206 aux=0 n=0 size=18 buf=7FF6CE7BA8F8
+   child 335 66E40 name=modify-ability-207 aux=0 n=0 size=18 buf=7FF6CE7BAFD0
+   child 336 66E60 name=modify-ability-208 aux=0 n=0 size=18 buf=7FF6CE7BB7C8
+   child 337 66E80 name=modify-ability-209 aux=0 n=0 size=18 buf=7FF6CE7BAEC8
+   child 338 66EA0 name=modify-ability-210 aux=0 n=0 size=18 buf=7FF6CE7BA508
+   child 339 66EC0 name=modify-ability-211 aux=0 n=0 size=18 buf=7FF6CE7BA5E0
+   child 340 66EE0 name=modify-ability-212 aux=0 n=0 size=18 buf=7FF6CE7BC320
+   child 341 66F00 name=modify-ability-213 aux=0 n=0 size=18 buf=7FF6CE7BA2E0
+   child 342 66F20 name=modify-ability-214 aux=0 n=0 size=18 buf=7FF6CE7BA4C0
+   child 343 66F40 name=modify-ability-215 aux=0 n=0 size=18 buf=7FF6CE7BA898
+   child 344 66F60 name=modify-ability-216 aux=0 n=0 size=18 buf=7FF6CE7BA130
+   child 345 66F80 name=modify-ability-217 aux=0 n=0 size=18 buf=7FF6CE7B9E78
+   child 346 66FA0 name=modify-ability-218 aux=0 n=0 size=18 buf=7FF6CE7BB6D8
+   child 347 66FC0 name=modify-ability-219 aux=0 n=0 size=18 buf=7FF6CE7BB420
+   child 348 66FE0 name=modify-ability-220 aux=0 n=0 size=18 buf=7FF6CE7BBC18
+   child 349 67000 name=modify-ability-221 aux=0 n=0 size=18 buf=7FF6CE7BA778
+   child 350 67020 name=modify-ability-222 aux=0 n=0 size=18 buf=7FF6CE7BBA38
+   child 351 67040 name=modify-ability-223 aux=0 n=0 size=18 buf=7FF6CE7BAFE8
+   child 352 67060 name=modify-ability-224 aux=0 n=0 size=18 buf=7FF6CE7B9C98
+   child 353 67080 name=modify-ability-225 aux=0 n=0 size=18 buf=7FF6CE7BC050
+   child 354 670A0 name=modify-ability-226 aux=0 n=0 size=18 buf=7FF6CE7BB048
+   child 355 670C0 name=modify-ability-227 aux=0 n=0 size=18 buf=7FF6CE7BA640
+   child 356 670E0 name=modify-ability-228 aux=0 n=0 size=18 buf=7FF6CE7B9BA8
+   child 357 67100 name=modify-ability-229 aux=0 n=0 size=18 buf=7FF6CE7BBC30
+   child 358 67120 name=modify-ability-230 aux=0 n=0 size=18 buf=7FF6CE7BA5F8
+   child 359 67140 name=modify-ability-231 aux=0 n=0 size=18 buf=7FF6CE7B9B60
+   child 360 67160 name=modify-ability-232 aux=0 n=0 size=18 buf=7FF6CE7B9AB8
+   child 361 67180 name=modify-ability-233 aux=0 n=0 size=18 buf=7FF6CE7BC4D0
+   child 362 671A0 name=modify-ability-234 aux=0 n=0 size=18 buf=7FF6CE7B9D40
+   child 363 671C0 name=modify-ability-235 aux=0 n=0 size=18 buf=7FF6CE7BB258
+   child 364 671E0 name=modify-ability-236 aux=0 n=0 size=18 buf=7FF6CE7BB900
+   child 365 67200 name=modify-ability-237 aux=0 n=0 size=18 buf=7FF6CE7BA1A8
+   child 366 67220 name=modify-ability-238 aux=0 n=0 size=18 buf=7FF6CE7BAFB8
+   child 367 67240 name=modify-ability-239 aux=0 n=0 size=18 buf=7FF6CE7BA6B8
+   child 368 67260 name=modify-ability-240 aux=0 n=0 size=18 buf=7FF6CE7BB018
+   child 369 67280 name=modify-ability-241 aux=0 n=0 size=18 buf=7FF6CE7BA6A0
+   child 370 672A0 name=modify-ability-242 aux=0 n=0 size=18 buf=7FF6CE7BB228
+   child 371 672C0 name=modify-ability-243 aux=0 n=0 size=18 buf=7FF6CE7BAF10
+   child 372 672E0 name=modify-ability-244 aux=0 n=0 size=18 buf=7FF6CE7BA2F8
+   child 373 67300 name=modify-ability-245 aux=0 n=0 size=18 buf=7FF6CE7BBA98
+   child 374 67320 name=modify-ability-246 aux=0 n=0 size=18 buf=7FF6CE7BBDC8
+   child 375 67340 name=modify-ability-247 aux=0 n=0 size=18 buf=7FF6CE7BB690
+   child 376 67360 name=modify-ability-248 aux=0 n=0 size=18 buf=7FF6CE7BA8B0
+   child 377 67380 name=modify-ability-249 aux=0 n=0 size=18 buf=7FF6CE7BBBA0
+   child 378 673A0 name=modify-ability-250 aux=0 n=0 size=18 buf=7FF6CE7BB510
+   child 379 673C0 name=modify-ability-251 aux=0 n=0 size=18 buf=7FF6CE7B9E30
+   child 380 673E0 name=modify-ability-252 aux=0 n=0 size=18 buf=7FF6CE7BAB38
+   child 381 67400 name=modify-ability-253 aux=0 n=0 size=18 buf=7FF6CE7B9BF0
+   child 382 67420 name=modify-ability-254 aux=0 n=0 size=18 buf=7FF6CE7BB3C0
+   child 383 67440 name=modify-ability-255 aux=0 n=0 size=18 buf=7FF6CE7BB1F8
+   child 384 67460 name=modify-ability-256 aux=0 n=0 size=18 buf=7FF6CE7BC3E0
+   child 385 67480 name=modify-ability-257 aux=0 n=0 size=18 buf=7FF6CE7B9A70
+   child 386 674A0 name=modify-ability-258 aux=0 n=0 size=18 buf=7FF6CE7BAC10
+   child 387 674C0 name=modify-ability-259 aux=0 n=0 size=18 buf=7FF6CE7BA190
+   child 388 674E0 name=modify-ability-260 aux=0 n=0 size=18 buf=7FF6CE7B9FB0
+   child 389 67500 name=modify-ability-261 aux=0 n=0 size=18 buf=7FF6CE7BBBB8
+   child 390 67520 name=modify-ability-262 aux=0 n=0 size=18 buf=7FF6CE7BC278
+   child 391 67540 name=modify-ability-263 aux=0 n=0 size=18 buf=7FF6CE7BBE40
+   child 392 67560 name=modify-ability-264 aux=0 n=0 size=18 buf=7FF6CE7BC260
+   child 393 67580 name=modify-ability-265 aux=0 n=0 size=18 buf=7FF6CE7BBDE0
+   child 394 675A0 name=modify-ability-266 aux=0 n=0 size=18 buf=7FF6CE7BB108
+   child 395 675C0 name=modify-ability-267 aux=0 n=0 size=18 buf=7FF6CE7B9E48
+   child 396 675E0 name=modify-ability-268 aux=0 n=0 size=18 buf=7FF6CE7BBC78
+   child 397 67600 name=modify-ability-269 aux=0 n=0 size=18 buf=7FF6CE7BBF60
+   child 398 67620 name=modify-ability-270 aux=0 n=0 size=18 buf=7FF6CE7BBDB0
+   child 399 67640 name=modify-ability-271 aux=0 n=0 size=18 buf=7FF6CE7BBD08
+   child 400 67660 name=modify-ability-272 aux=0 n=0 size=18 buf=7FF6CE7BB270
+   child 401 67680 name=modify-ability-273 aux=0 n=0 size=18 buf=7FF6CE7BA538
+   child 402 676A0 name=modify-ability-274 aux=0 n=0 size=18 buf=7FF6CE7BA928
+   child 403 676C0 name=modify-ability-275 aux=0 n=0 size=18 buf=7FF6CE7B9B00
+   child 404 676E0 name=modify-ability-276 aux=0 n=0 size=18 buf=7FF6CE7BC200
+   child 405 67700 name=modify-ability-277 aux=0 n=0 size=18 buf=7FF6CE7BA238
+   child 406 67720 name=modify-ability-278 aux=0 n=0 size=18 buf=7FF6CE7BA610
+   child 407 67740 name=modify-ability-279 aux=0 n=0 size=18 buf=7FF6CE7BA9A0
+   child 408 67760 name=modify-ability-280 aux=0 n=0 size=18 buf=7FF6CE7BB2D0
+   child 409 67780 name=modify-ability-281 aux=0 n=0 size=18 buf=7FF6CE7BB660
+   child 410 677A0 name=modify-ability-282 aux=0 n=0 size=18 buf=7FF6CE7BB540
+   child 411 677C0 name=modify-ability-283 aux=0 n=0 size=18 buf=7FF6CE7BB738
+   child 412 677E0 name=modify-ability-284 aux=0 n=0 size=18 buf=7FF6CE7B9F50
+   child 413 67800 name=modify-ability-285 aux=0 n=0 size=18 buf=7FF6CE7B9ED8
+   child 414 67820 name=modify-ability-286 aux=0 n=0 size=18 buf=7FF6CE7BB750
+   child 415 67840 name=modify-ability-287 aux=0 n=0 size=18 buf=7FF6CE7BA250
+   child 416 67860 name=modify-ability-288 aux=0 n=0 size=18 buf=7FF6CE7BA220
+   child 417 67880 name=modify-ability-289 aux=0 n=0 size=18 buf=7FF6CE7BB3D8
+   child 418 678A0 name=modify-ability-290 aux=0 n=0 size=18 buf=7FF6CE7BA268
+   child 419 678C0 name=equip aux=0 n=0 size=18 buf=7FF6CE7BBD68
+   child 420 678E0 name=modify-move-speed aux=0 n=0 size=18 buf=7FF6CE7BBF78
+   child 421 67900 name=modify-cast-speed aux=0 n=0 size=18 buf=7FF6CE7BB5B8
+   child 422 67920 name=dull aux=0 n=0 size=18 buf=7FF6CE7BB930
+   child 423 67940 name=initialize-recycle-group aux=0 n=0 size=18 buf=7FF6CE7BAC28
+   child 424 67960 name=modify-recycle-time aux=0 n=0 size=18 buf=7FF6CE7B9CB0
+   child 425 67980 name=interval-melee-physical-damage aux=0 n=0 size=18 buf=7FF6CE7BAD48
+   child 426 679A0 name=interval-range-physical-damage aux=0 n=0 size=18 buf=7FF6CE7BB030
+   child 427 679C0 name=interval-force-damage aux=0 n=0 size=18 buf=7FF6CE7BB5D0
+   child 428 679E0 name=burn aux=0 n=0 size=18 buf=7FF6CE7BAA48
+   child 429 67A00 name=binding-skill-step aux=0 n=0 size=18 buf=7FF6CE7BAA60
+   child 430 67A20 name=recall-to-caster aux=0 n=0 size=18 buf=7FF6CE7BAF28
+   child 431 67A40 name=recall-to-position aux=0 n=0 size=18 buf=7FF6CE7BB090
+   child 432 67A60 name=embers-explosion-timer aux=0 n=0 size=18 buf=7FF6CE7B9DE8
+   child 433 67A80 name=replace-position aux=0 n=0 size=18 buf=7FF6CE7BC5A8
+   child 434 67AA0 name=poison aux=0 n=0 size=18 buf=7FF6CE7BA880
+   child 435 67AC0 name=poison2 aux=0 n=0 size=18 buf=7FF6CE7B9C08
+   child 436 67AE0 name=poison-explosion aux=0 n=0 size=18 buf=7FF6CE7BB588
+   child 437 67B00 name=poison2-explosion aux=0 n=0 size=18 buf=7FF6CE7BABB0
+   child 438 67B20 name=applied-poison aux=0 n=0 size=18 buf=7FF6CE7BC458
+   child 439 67B40 name=spider-web aux=0 n=0 size=18 buf=7FF6CE7BB600
+   child 440 67B60 name=time-bomb aux=0 n=0 size=18 buf=7FF6CE7BBF00
+   child 441 67B80 name=defence-block aux=0 n=0 size=18 buf=7FF6CE7BC0F8
+   child 442 67BA0 name=dash-block aux=0 n=0 size=18 buf=7FF6CE7BB618
+   child 443 67BC0 name=dexterity aux=0 n=0 size=18 buf=7FF6CE7BAD60
+   child 444 67BE0 name=help-restoration aux=0 n=0 size=18 buf=7FF6CE7BA0A0
+   child 445 67C00 name=grade aux=0 n=0 size=18 buf=7FF6CE7BBFC0
+   child 446 67C20 name=recharge-heart-count aux=0 n=0 size=18 buf=7FF6CE7BB7E0
+   child 447 67C40 name=safety-area aux=0 n=0 size=18 buf=7FF6CE7B9A40
+   child 448 67C60 name=recharge-guild-battle-field aux=0 n=0 size=18 buf=7FF6CE7BC128
+   child 449 67C80 name=enable-guild-battle-field aux=0 n=0 size=18 buf=7FF6CE7BC1D0
+   child 450 67CA0 name=debuff-guild-battle-field aux=0 n=0 size=18 buf=7FF6CE7BBF48
+   child 451 67CC0 name=duel-interference aux=0 n=0 size=18 buf=7FF6CE7BBB40
+   child 452 67CE0 name=dash aux=0 n=0 size=18 buf=7FF6CE7B9E60
+   child 453 67D00 name=fall-damage aux=0 n=0 size=18 buf=7FF6CE7BB888
+   child 454 67D20 name=airdash aux=0 n=0 size=18 buf=7FF6CE7BAB50
+   child 455 67D40 name=exhaustion aux=0 n=0 size=18 buf=7FF6CE7BB480
+   child 456 67D60 name=revive-except-rule aux=0 n=0 size=18 buf=7FF6CE7BA0B8
+   child 457 67D80 name=use-heart-count aux=0 n=0 size=18 buf=7FF6CE7BB3F0
+   child 458 67DA0 name=item-ability aux=0 n=0 size=18 buf=7FF6CE7BA8E0
+   child 459 67DC0 name=achievement-ability aux=0 n=0 size=18 buf=7FF6CE7BBCC0
+   child 460 67DE0 name=changed-property aux=0 n=0 size=18 buf=7FF6CE7BB408
+   child 461 67E00 name=oceanic aux=0 n=0 size=18 buf=7FF6CE7BC4B8
+   child 462 67E20 name=fall-death aux=0 n=0 size=18 buf=7FF6CE7BB948
+   child 463 67E40 name=air-knockback aux=0 n=0 size=18 buf=7FF6CE7BAB68
+   child 464 67E60 name=ghost aux=0 n=0 size=18 buf=7FF6CE7B9D10
+   child 465 67E80 name=duel-fighter-change aux=0 n=0 size=18 buf=7FF6CE7B9EF0
+   child 466 67EA0 name=duel-fighter-time-limit aux=0 n=0 size=18 buf=7FF6CE7BA7F0
+   child 467 67EC0 name=mastery-stat-equip aux=0 n=0 size=18 buf=7FF6CE7B9F08
+== desc 64360 alias=faction ids=6/13 elems=7FF6CE7642F0 n=2 recsize=64 flags=0 ==
+ element 0 642F0 name=table flags=0
+  base: ColumnSet=64150 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 64328 name=record flags=1
+  base: ColumnSet=642D0 columns=7FF6CE764170 n=4 childn=0 aux1=0 buf=7FF6CE7BC5F0 hdr=20/8
+      0 064170 id                                 type=01 req=01 cnt=01 mincnt=01 min=0 max=100 off=0008 sz=0001 aux=B0150
+      1 0641C8 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B0160
+      2 064220 main-faction                       type=06 req=00 cnt=01 mincnt=00 min=0 max=0 off=0000 sz=0000 aux=B0170
+      3 064278 category                           type=08 req=00 cnt=01 mincnt=00 min=0 max=0 off=0018 sz=0001 aux=B0180
+== desc 64120 alias=fielditem ids=7/38 elems=7FF6CE7640B0 n=2 recsize=FFFF flags=0 ==
+ element 0 640B0 name=table flags=0
+  base: ColumnSet=63F60 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 640E8 name=record flags=1
+  base: ColumnSet=64088 columns=7FF6CE763F80 n=3 childn=0 aux1=0 buf=7FF6CE7BC610 hdr=38/8
+      0 063F80 id                                 type=03 req=01 cnt=01 mincnt=01 min=-2147483647 max=65535 off=0008 sz=0004 aux=B0190
+      1 063FD8 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B01A0
+      2 064030 use-skill3                         type=0A req=00 cnt=04 mincnt=04 min=0 max=0 off=0018 sz=0008 aux=B01B0
+== desc 63F30 alias=filter ids=8/3A elems=7FF6CE763EC0 n=2 recsize=0 flags=0 ==
+ element 0 63EC0 name=table flags=0
+  base: ColumnSet=63850 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 63EF8 name=record flags=1
+  base: ColumnSet=63EA0 columns=7FF6CE763870 n=2 childn=44 aux1=7FF6CE763920 buf=7FF6CE7BCA38 hdr=18/8
+      0 063870 id                                 type=04 req=01 cnt=01 mincnt=01 min=-9223372036854775807 max=9223372036854775807 off=0008 sz=0008 aux=B01F0
+      1 0638C8 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B0200
+   child 0 63920 name=number aux=0 n=0 size=18 buf=7FF6CE7BC7B0
+   child 1 63940 name=race aux=0 n=0 size=18 buf=7FF6CE7BC810
+   child 2 63960 name=sex aux=0 n=0 size=18 buf=7FF6CE7BC6D8
+   child 3 63980 name=job aux=0 n=0 size=18 buf=7FF6CE7BC900
+   child 4 639A0 name=stance aux=0 n=0 size=18 buf=7FF6CE7BC768
+   child 5 639C0 name=prop aux=0 n=0 size=18 buf=7FF6CE7BC840
+   child 6 639E0 name=prop-percent aux=0 n=0 size=18 buf=7FF6CE7BC888
+   child 7 63A00 name=prop-flag aux=0 n=0 size=18 buf=7FF6CE7BC9D8
+   child 8 63A20 name=effect-flag aux=0 n=0 size=18 buf=7FF6CE7BC690
+   child 9 63A40 name=faction aux=0 n=0 size=18 buf=7FF6CE7BC8B8
+   child 10 63A60 name=active-faction aux=0 n=0 size=18 buf=7FF6CE7BC9C0
+   child 11 63A80 name=deactivated-faction aux=0 n=0 size=18 buf=7FF6CE7BC8A0
+   child 12 63AA0 name=faction-reputation aux=0 n=0 size=18 buf=7FF6CE7BC8D0
+   child 13 63AC0 name=faction-level aux=0 n=0 size=18 buf=7FF6CE7BC660
+   child 14 63AE0 name=effect-attribute aux=0 n=0 size=18 buf=7FF6CE7BCA20
+   child 15 63B00 name=pc aux=0 n=0 size=18 buf=7FF6CE7BC6A8
+   child 16 63B20 name=weapon-type aux=0 n=0 size=18 buf=7FF6CE7BC9A8
+   child 17 63B40 name=party-leader aux=0 n=0 size=18 buf=7FF6CE7BC648
+   child 18 63B60 name=party-member aux=0 n=0 size=18 buf=7FF6CE7BC708
+   child 19 63B80 name=inventory aux=0 n=0 size=18 buf=7FF6CE7BC6F0
+   child 20 63BA0 name=field-item aux=0 n=0 size=18 buf=7FF6CE7BC858
+   child 21 63BC0 name=production aux=0 n=0 size=18 buf=7FF6CE7BC918
+   child 22 63BE0 name=production-exp aux=0 n=0 size=18 buf=7FF6CE7BC7E0
+   child 23 63C00 name=npc aux=0 n=0 size=18 buf=7FF6CE7BC960
+   child 24 63C20 name=npc-id aux=0 n=0 size=18 buf=7FF6CE7BC9F0
+   child 25 63C40 name=npc-convoy aux=0 n=0 size=18 buf=7FF6CE7BC798
+   child 26 63C60 name=npc-combat aux=0 n=0 size=18 buf=7FF6CE7BC978
+   child 27 63C80 name=npc-party aux=0 n=0 size=18 buf=7FF6CE7BC990
+   child 28 63CA0 name=npc-spawn aux=0 n=0 size=18 buf=7FF6CE7BC738
+   child 29 63CC0 name=npc-brain aux=0 n=0 size=18 buf=7FF6CE7BC6C0
+   child 30 63CE0 name=event-broadcasted aux=0 n=0 size=18 buf=7FF6CE7BC720
+   child 31 63D00 name=env aux=0 n=0 size=18 buf=7FF6CE7BC7C8
+   child 32 63D20 name=env-id aux=0 n=0 size=18 buf=7FF6CE7BC870
+   child 33 63D40 name=env-state aux=0 n=0 size=18 buf=7FF6CE7BC828
+   child 34 63D60 name=env-hp-percent aux=0 n=0 size=18 buf=7FF6CE7BCA68
+   child 35 63D80 name=skill aux=0 n=0 size=18 buf=7FF6CE7BC7F8
+   child 36 63DA0 name=skill-id aux=0 n=0 size=18 buf=7FF6CE7BCA08
+   child 37 63DC0 name=skill3 aux=0 n=0 size=18 buf=7FF6CE7BC750
+   child 38 63DE0 name=skill3-id aux=0 n=0 size=18 buf=7FF6CE7BC678
+   child 39 63E00 name=effect-id aux=0 n=0 size=18 buf=7FF6CE7BC780
+   child 40 63E20 name=quest-complete aux=0 n=0 size=18 buf=7FF6CE7BC948
+   child 41 63E40 name=quest-not-complete aux=0 n=0 size=18 buf=7FF6CE7BC8E8
+   child 42 63E60 name=act-sequence aux=0 n=0 size=18 buf=7FF6CE7BCA50
+   child 43 63E80 name=summoned aux=0 n=0 size=18 buf=7FF6CE7BC930
+== desc 63690 alias=item ids=1000A/136 elems=7FF6CE763620 n=2 recsize=0 flags=0 ==
+ element 0 63620 name=table flags=0
+  base: ColumnSet=630A0 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 63658 name=record flags=1
+  base: ColumnSet=63600 columns=7FF6CE7630C0 n=6 childn=6 aux1=7FF6CE763540 buf=7FF6CE7BCAE8 hdr=28/8
+      0 0630C0 id                                 type=03 req=01 cnt=01 mincnt=01 min=-2147483647 max=2147483647 off=0008 sz=0004 aux=B0230
+      1 063118 level                              type=01 req=01 cnt=01 mincnt=01 min=1 max=20 off=000C sz=0001 aux=B0240
+      2 063170 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B0250
+      3 0631C8 brand                              type=0A req=00 cnt=01 mincnt=00 min=0 max=0 off=0018 sz=0008 aux=B0260
+      4 063220 equip-type                         type=08 req=00 cnt=01 mincnt=00 min=0 max=0 off=0020 sz=0001 aux=B0270
+      5 063278 item-grade                         type=01 req=00 cnt=01 mincnt=00 min=1 max=8 off=0021 sz=0001 aux=B0280
+   child 0 63540 name=weapon aux=0 n=0 size=28 buf=7FF6CE7BCB10
+   child 1 63560 name=costume aux=0 n=0 size=28 buf=7FF6CE7BCBB8
+   child 2 63580 name=grocery aux=0 n=0 size=28 buf=7FF6CE7BCAC0
+   child 3 635A0 name=gem aux=7FF6CE7632D0 n=7 size=58 buf=7FF6CE7BCB60
+   child 4 635C0 name=accessory aux=0 n=0 size=28 buf=7FF6CE7BCB38
+   child 5 635E0 name=enchant aux=0 n=0 size=28 buf=7FF6CE7BCA98
+== desc 63820 alias=item-brand ids=9/3 elems=7FF6CE7637B0 n=2 recsize=0 flags=0 ==
+ element 0 637B0 name=table flags=0
+  base: ColumnSet=636C0 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 637E8 name=record flags=1
+  base: ColumnSet=63790 columns=7FF6CE7636E0 n=2 childn=0 aux1=0 buf=7FF6CE7BCA80 hdr=18/8
+      0 0636E0 id                                 type=03 req=01 cnt=01 mincnt=01 min=-2147483647 max=2147483647 off=0008 sz=0004 aux=B0210
+      1 063738 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B0220
+== desc 63070 alias=itemtransformrecipe ids=B/1A elems=7FF6CE763000 n=2 recsize=0 flags=0 ==
+ element 0 63000 name=table flags=0
+  base: ColumnSet=62F60 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 63038 name=record flags=1
+  base: ColumnSet=62FD8 columns=7FF6CE762F80 n=1 childn=0 aux1=0 buf=7FF6CE7B6DC0 hdr=18/8
+      0 062F80 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B0320
+== desc 62F30 alias=npc ids=C/E8 elems=7FF6CE762EC0 n=2 recsize=0 flags=0 ==
+ element 0 62EC0 name=table flags=0
+  base: ColumnSet=62CC0 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 62EF8 name=record flags=1
+  base: ColumnSet=62E98 columns=7FF6CE762CE0 n=5 childn=0 aux1=0 buf=7FF6CE7B6DD8 hdr=30/8
+      0 062CE0 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B0330
+      1 062D38 boss-npc                           type=0A req=00 cnt=01 mincnt=00 min=0 max=0 off=0018 sz=0008 aux=B0340
+      2 062D90 level                              type=01 req=00 cnt=01 mincnt=01 min=1 max=60 off=0020 sz=0001 aux=B0350
+      3 062DE8 mastery-level                      type=01 req=00 cnt=01 mincnt=01 min=0 max=50 off=0021 sz=0001 aux=B0360
+      4 062E40 faction                            type=0A req=00 cnt=01 mincnt=00 min=0 max=0 off=0028 sz=0008 aux=B0370
+== desc 62C90 alias=quest ids=1000D/100 elems=7FF6CE762750 n=24 recsize=7D00 flags=0 ==
+ element 0 62750 name=table flags=0
+  base: ColumnSet=61900 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 62788 name=quest flags=1
+  base: ColumnSet=61AD8 columns=7FF6CE761920 n=5 childn=0 aux1=0 buf=7FF6CE7BCBE0 hdr=20/8
+      0 061920 id                                 type=02 req=01 cnt=01 mincnt=01 min=1 max=32000 off=0008 sz=0002 aux=B0380
+      1 061978 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B0390
+      2 0619D0 category                           type=08 req=00 cnt=01 mincnt=01 min=0 max=0 off=0018 sz=0001 aux=B03A0
+      3 061A28 reset-type                         type=08 req=00 cnt=01 mincnt=00 min=0 max=0 off=0019 sz=0001 aux=B03B0
+      4 061A80 reset-by-acquire-time              type=08 req=00 cnt=01 mincnt=00 min=0 max=0 off=001A sz=0001 aux=B03C0
+ element 2 627C0 name=filter flags=2
+  base: ColumnSet=63EA0 columns=7FF6CE763870 n=2 childn=44 aux1=7FF6CE763920 buf=7FF6CE7BCA38 hdr=18/8
+      0 063870 id                                 type=04 req=01 cnt=01 mincnt=01 min=-9223372036854775807 max=9223372036854775807 off=0008 sz=0008 aux=B01F0
+      1 0638C8 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B0200
+   child 0 63920 name=number aux=0 n=0 size=18 buf=7FF6CE7BC7B0
+   child 1 63940 name=race aux=0 n=0 size=18 buf=7FF6CE7BC810
+   child 2 63960 name=sex aux=0 n=0 size=18 buf=7FF6CE7BC6D8
+   child 3 63980 name=job aux=0 n=0 size=18 buf=7FF6CE7BC900
+   child 4 639A0 name=stance aux=0 n=0 size=18 buf=7FF6CE7BC768
+   child 5 639C0 name=prop aux=0 n=0 size=18 buf=7FF6CE7BC840
+   child 6 639E0 name=prop-percent aux=0 n=0 size=18 buf=7FF6CE7BC888
+   child 7 63A00 name=prop-flag aux=0 n=0 size=18 buf=7FF6CE7BC9D8
+   child 8 63A20 name=effect-flag aux=0 n=0 size=18 buf=7FF6CE7BC690
+   child 9 63A40 name=faction aux=0 n=0 size=18 buf=7FF6CE7BC8B8
+   child 10 63A60 name=active-faction aux=0 n=0 size=18 buf=7FF6CE7BC9C0
+   child 11 63A80 name=deactivated-faction aux=0 n=0 size=18 buf=7FF6CE7BC8A0
+   child 12 63AA0 name=faction-reputation aux=0 n=0 size=18 buf=7FF6CE7BC8D0
+   child 13 63AC0 name=faction-level aux=0 n=0 size=18 buf=7FF6CE7BC660
+   child 14 63AE0 name=effect-attribute aux=0 n=0 size=18 buf=7FF6CE7BCA20
+   child 15 63B00 name=pc aux=0 n=0 size=18 buf=7FF6CE7BC6A8
+   child 16 63B20 name=weapon-type aux=0 n=0 size=18 buf=7FF6CE7BC9A8
+   child 17 63B40 name=party-leader aux=0 n=0 size=18 buf=7FF6CE7BC648
+   child 18 63B60 name=party-member aux=0 n=0 size=18 buf=7FF6CE7BC708
+   child 19 63B80 name=inventory aux=0 n=0 size=18 buf=7FF6CE7BC6F0
+   child 20 63BA0 name=field-item aux=0 n=0 size=18 buf=7FF6CE7BC858
+   child 21 63BC0 name=production aux=0 n=0 size=18 buf=7FF6CE7BC918
+   child 22 63BE0 name=production-exp aux=0 n=0 size=18 buf=7FF6CE7BC7E0
+   child 23 63C00 name=npc aux=0 n=0 size=18 buf=7FF6CE7BC960
+   child 24 63C20 name=npc-id aux=0 n=0 size=18 buf=7FF6CE7BC9F0
+   child 25 63C40 name=npc-convoy aux=0 n=0 size=18 buf=7FF6CE7BC798
+   child 26 63C60 name=npc-combat aux=0 n=0 size=18 buf=7FF6CE7BC978
+   child 27 63C80 name=npc-party aux=0 n=0 size=18 buf=7FF6CE7BC990
+   child 28 63CA0 name=npc-spawn aux=0 n=0 size=18 buf=7FF6CE7BC738
+   child 29 63CC0 name=npc-brain aux=0 n=0 size=18 buf=7FF6CE7BC6C0
+   child 30 63CE0 name=event-broadcasted aux=0 n=0 size=18 buf=7FF6CE7BC720
+   child 31 63D00 name=env aux=0 n=0 size=18 buf=7FF6CE7BC7C8
+   child 32 63D20 name=env-id aux=0 n=0 size=18 buf=7FF6CE7BC870
+   child 33 63D40 name=env-state aux=0 n=0 size=18 buf=7FF6CE7BC828
+   child 34 63D60 name=env-hp-percent aux=0 n=0 size=18 buf=7FF6CE7BCA68
+   child 35 63D80 name=skill aux=0 n=0 size=18 buf=7FF6CE7BC7F8
+   child 36 63DA0 name=skill-id aux=0 n=0 size=18 buf=7FF6CE7BCA08
+   child 37 63DC0 name=skill3 aux=0 n=0 size=18 buf=7FF6CE7BC750
+   child 38 63DE0 name=skill3-id aux=0 n=0 size=18 buf=7FF6CE7BC678
+   child 39 63E00 name=effect-id aux=0 n=0 size=18 buf=7FF6CE7BC780
+   child 40 63E20 name=quest-complete aux=0 n=0 size=18 buf=7FF6CE7BC948
+   child 41 63E40 name=quest-not-complete aux=0 n=0 size=18 buf=7FF6CE7BC8E8
+   child 42 63E60 name=act-sequence aux=0 n=0 size=18 buf=7FF6CE7BCA50
+   child 43 63E80 name=summoned aux=0 n=0 size=18 buf=7FF6CE7BC930
+ element 3 627F8 name=filter-set flags=3
+  base: ColumnSet=61AF8 columns=0 n=0 childn=0 aux1=0 buf=7FF6CE7B6EE8 hdr=6/0
+ element 4 62830 name=reaction-set flags=4
+  base: ColumnSet=61B18 columns=0 n=0 childn=0 aux1=0 buf=7FF6CE7B6E48 hdr=6/0
+ element 5 62868 name=acquisition-loss flags=5
+  base: ColumnSet=61B38 columns=0 n=0 childn=0 aux1=0 buf=7FF6CE7B6FE8 hdr=6/0
+ element 6 628A0 name=acquisition flags=6
+  base: ColumnSet=61B58 columns=0 n=0 childn=0 aux1=0 buf=7FF6CE7B6FA0 hdr=6/0
+ element 7 628D8 name=mission-step flags=7
+  base: ColumnSet=61BD8 columns=7FF6CE761B80 n=1 childn=0 aux1=0 buf=7FF6CE7B6F90 hdr=8/0
+      0 061B80 id                                 type=01 req=00 cnt=01 mincnt=01 min=1 max=16 off=0006 sz=0001 aux=B03D0
+ element 8 62910 name=case flags=8
+  base: ColumnSet=61F40 columns=0 n=0 childn=23 aux1=7FF6CE761C60 buf=7FF6CE7B6FF0 hdr=6/0
+   child 0 61C60 name=talk aux=0 n=0 size=6 buf=7FF6CE7B6E50
+   child 1 61C80 name=talk-to-item aux=0 n=0 size=6 buf=7FF6CE7B6F70
+   child 2 61CA0 name=talk-to-self aux=0 n=0 size=6 buf=7FF6CE7B6EB0
+   child 3 61CC0 name=manipulate aux=0 n=0 size=6 buf=7FF6CE7B6EC0
+   child 4 61CE0 name=npc-manipulate aux=0 n=0 size=6 buf=7FF6CE7B6E18
+   child 5 61D00 name=approach aux=7FF6CE761C00 n=1 size=18 buf=7FF6CE7B7058
+   child 6 61D20 name=skill aux=0 n=0 size=6 buf=7FF6CE7B6FF8
+   child 7 61D40 name=loot aux=0 n=0 size=6 buf=7FF6CE7B6F28
+   child 8 61D60 name=killed aux=0 n=0 size=6 buf=7FF6CE7B6F18
+   child 9 61D80 name=finish-blow aux=0 n=0 size=6 buf=7FF6CE7B7048
+   child 10 61DA0 name=env-entered aux=0 n=0 size=6 buf=7FF6CE7B6F68
+   child 11 61DC0 name=enter-zone aux=0 n=0 size=6 buf=7FF6CE7B7028
+   child 12 61DE0 name=convoy-arrived aux=0 n=0 size=6 buf=7FF6CE7B6EF0
+   child 13 61E00 name=convoy-failed aux=0 n=0 size=6 buf=7FF6CE7B6E28
+   child 14 61E20 name=npc-bleeding-occured aux=0 n=0 size=6 buf=7FF6CE7B6ED0
+   child 15 61E40 name=enter-portal aux=0 n=0 size=6 buf=7FF6CE7B7008
+   child 16 61E60 name=acquire-summoned aux=0 n=0 size=6 buf=7FF6CE7B7078
+   child 17 61E80 name=pc-social aux=0 n=0 size=6 buf=7FF6CE7B6F60
+   child 18 61EA0 name=join-faction aux=0 n=0 size=6 buf=7FF6CE7B6F78
+   child 19 61EC0 name=duel-finish aux=0 n=0 size=6 buf=7FF6CE7B6E10
+   child 20 61EE0 name=party-battle aux=0 n=0 size=6 buf=7FF6CE7B7020
+   child 21 61F00 name=complete-quest aux=0 n=0 size=6 buf=7FF6CE7B7080
+   child 22 61F20 name=pick-up-fielditem aux=0 n=0 size=6 buf=7FF6CE7B6F58
+ element 9 62948 name=tutorial-case flags=9
+  base: ColumnSet=623A0 columns=0 n=0 childn=34 aux1=7FF6CE761F60 buf=7FF6CE7B6EE0 hdr=6/0
+   child 0 61F60 name=acquire-item aux=0 n=0 size=6 buf=7FF6CE7B6F50
+   child 1 61F80 name=equip-item aux=0 n=0 size=6 buf=7FF6CE7B6F48
+   child 2 61FA0 name=use-item aux=0 n=0 size=6 buf=7FF6CE7B6E80
+   child 3 61FC0 name=grow-item aux=0 n=0 size=6 buf=7FF6CE7B6FB0
+   child 4 61FE0 name=transform-item aux=0 n=0 size=6 buf=7FF6CE7B6F30
+   child 5 62000 name=pick-up-fielditem aux=0 n=0 size=6 buf=7FF6CE7B6E98
+   child 6 62020 name=put-down-fielditem aux=0 n=0 size=6 buf=7FF6CE7B6EA8
+   child 7 62040 name=targeting aux=0 n=0 size=6 buf=7FF6CE7B7010
+   child 8 62060 name=talk-start aux=0 n=0 size=6 buf=7FF6CE7B6F40
+   child 9 62080 name=window-open aux=0 n=0 size=6 buf=7FF6CE7B6FD8
+   child 10 620A0 name=complete-self-revival aux=0 n=0 size=6 buf=7FF6CE7B7000
+   child 11 620C0 name=npc-bleeding aux=0 n=0 size=6 buf=7FF6CE7B6FD0
+   child 12 620E0 name=pc-bleeding aux=0 n=0 size=6 buf=7FF6CE7B6EB8
+   child 13 62100 name=exhausted aux=0 n=0 size=6 buf=7FF6CE7B6EA0
+   child 14 62120 name=attacked aux=0 n=0 size=6 buf=7FF6CE7B7050
+   child 15 62140 name=acquire-sp aux=0 n=0 size=6 buf=7FF6CE7B6ED8
+   child 16 62160 name=skill aux=0 n=0 size=6 buf=7FF6CE7B6FC0
+   child 17 62180 name=skill-sequence aux=0 n=0 size=6 buf=7FF6CE7B6FE0
+   child 18 621A0 name=skill-training aux=0 n=0 size=6 buf=7FF6CE7B7040
+   child 19 621C0 name=quest-tracking-position aux=0 n=0 size=6 buf=7FF6CE7B6F80
+   child 20 621E0 name=repair-with-campfire aux=0 n=0 size=6 buf=7FF6CE7B7070
+   child 21 62200 name=teleport aux=0 n=0 size=6 buf=7FF6CE7B6E08
+   child 22 62220 name=expand-inventory aux=0 n=0 size=6 buf=7FF6CE7B6F20
+   child 23 62240 name=gem-compose aux=0 n=0 size=6 buf=7FF6CE7B7088
+   child 24 62260 name=gem-decompose aux=0 n=0 size=6 buf=7FF6CE7B7090
+   child 25 62280 name=weapon-gem aux=0 n=0 size=6 buf=7FF6CE7B6E20
+   child 26 622A0 name=detach-weapon-gem aux=0 n=0 size=6 buf=7FF6CE7B6FA8
+   child 27 622C0 name=airdash aux=0 n=0 size=6 buf=7FF6CE7B6E70
+   child 28 622E0 name=enlarge-mini-map aux=0 n=0 size=6 buf=7FF6CE7B6F88
+   child 29 62300 name=transparent-mini-map aux=0 n=0 size=6 buf=7FF6CE7B7018
+   child 30 62320 name=resurrecting-summoned aux=0 n=0 size=6 buf=7FF6CE7B7038
+   child 31 62340 name=move-to-position aux=0 n=0 size=6 buf=7FF6CE7B6E88
+   child 32 62360 name=use-heart-count aux=0 n=0 size=6 buf=7FF6CE7B6E68
+   child 33 62380 name=charge-heart-count aux=0 n=0 size=6 buf=7FF6CE7B6F38
+ element 10 62980 name=completion-loss flags=A
+  base: ColumnSet=623C0 columns=0 n=0 childn=0 aux1=0 buf=7FF6CE7B6FB8 hdr=6/0
+ element 11 629B8 name=giveup-loss flags=B
+  base: ColumnSet=623E0 columns=0 n=0 childn=0 aux1=0 buf=7FF6CE7B6E40 hdr=6/0
+ element 12 629F0 name=basic-reward flags=C
+  base: ColumnSet=62400 columns=0 n=0 childn=0 aux1=0 buf=7FF6CE7B6E30 hdr=6/0
+ element 13 62A28 name=fixed-reward flags=D
+  base: ColumnSet=62420 columns=0 n=0 childn=0 aux1=0 buf=7FF6CE7B6FC8 hdr=6/0
+ element 14 62A60 name=optional-reward flags=E
+  base: ColumnSet=62440 columns=0 n=0 childn=0 aux1=0 buf=7FF6CE7B6E78 hdr=6/0
+ element 15 62A98 name=mission flags=F
+  base: ColumnSet=62568 columns=7FF6CE762460 n=3 childn=0 aux1=0 buf=7FF6CE7B6EF8 hdr=20/0
+      0 062460 id                                 type=01 req=00 cnt=01 mincnt=01 min=1 max=16 off=0006 sz=0001 aux=B03F0
+      1 0624B8 required-attraction                type=0B req=00 cnt=01 mincnt=00 min=0 max=0 off=0008 sz=0010 aux=B0400
+      2 062510 tendency-id                        type=01 req=00 cnt=01 mincnt=00 min=0 max=3 off=0018 sz=0001 aux=B0410
+ element 16 62AD0 name=mission-step-success flags=10
+  base: ColumnSet=62588 columns=0 n=0 childn=0 aux1=0 buf=7FF6CE7B6F98 hdr=6/0
+ element 17 62B08 name=mission-step-fail flags=11
+  base: ColumnSet=625A8 columns=0 n=0 childn=0 aux1=0 buf=7FF6CE7B6EC8 hdr=6/0
+ element 18 62B40 name=completion flags=12
+  base: ColumnSet=625C8 columns=0 n=0 childn=0 aux1=0 buf=7FF6CE7B7098 hdr=6/0
+ element 19 62B78 name=next-quest flags=13
+  base: ColumnSet=625E8 columns=0 n=0 childn=0 aux1=0 buf=7FF6CE7B6E60 hdr=6/0
+ element 20 62BB0 name=transit flags=14
+  base: ColumnSet=62668 columns=7FF6CE762610 n=1 childn=0 aux1=0 buf=7FF6CE7B6E90 hdr=8/0
+      0 062610 id                                 type=01 req=00 cnt=01 mincnt=01 min=1 max=9 off=0006 sz=0001 aux=B0420
+ element 21 62BE8 name=destination flags=15
+  base: ColumnSet=626E8 columns=7FF6CE762690 n=1 childn=0 aux1=0 buf=7FF6CE7B6E38 hdr=8/0
+      0 062690 mission-step-id                    type=01 req=00 cnt=01 mincnt=01 min=1 max=16 off=0006 sz=0001 aux=B0430
+ element 22 62C20 name=complete flags=16
+  base: ColumnSet=62708 columns=0 n=0 childn=0 aux1=0 buf=7FF6CE7B7030 hdr=6/0
+ element 23 62C58 name=not-acquire flags=17
+  base: ColumnSet=62728 columns=0 n=0 childn=0 aux1=0 buf=7FF6CE7B6E58 hdr=6/0
+== desc 618D0 alias=skill3 ids=3000E/E1 elems=7FF6CE761860 n=2 recsize=C200 flags=0 ==
+ element 0 61860 name=table flags=0
+  base: ColumnSet=616B0 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 61898 name=record flags=1
+  base: ColumnSet=61840 columns=7FF6CE7616D0 n=3 childn=3 aux1=7FF6CE7617E0 buf=7FF6CE7BCC30 hdr=18/8
+      0 0616D0 id                                 type=03 req=01 cnt=01 mincnt=01 min=1 max=200000000 off=0008 sz=0004 aux=B0440
+      1 061728 variation-id                       type=01 req=01 cnt=01 mincnt=01 min=-128 max=127 off=000C sz=0001 aux=B0450
+      2 061780 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B0460
+   child 0 617E0 name=active-skill aux=0 n=0 size=18 buf=7FF6CE7BCC18
+   child 1 61800 name=passive-skill aux=0 n=0 size=18 buf=7FF6CE7BCC48
+   child 2 61820 name=action aux=0 n=0 size=18 buf=7FF6CE7BCC00
+== desc 61680 alias=skill-inheritance ids=F/3 elems=7FF6CE761610 n=2 recsize=0 flags=0 ==
+ element 0 61610 name=table flags=0
+  base: ColumnSet=61520 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 61648 name=record flags=1
+  base: ColumnSet=615F0 columns=7FF6CE761540 n=2 childn=0 aux1=0 buf=7FF6CE7BCC60 hdr=18/8
+      0 061540 skill-id                           type=03 req=01 cnt=01 mincnt=01 min=-2147483647 max=2147483647 off=0008 sz=0004 aux=B0470
+      1 061598 parent-skill-id                    type=03 req=00 cnt=01 mincnt=01 min=-2147483647 max=2147483647 off=0010 sz=0004 aux=B0480
+== desc 614F0 alias=skill-training-room-group ids=10/6 elems=7FF6CE761480 n=2 recsize=0 flags=0 ==
+ element 0 61480 name=table flags=0
+  base: ColumnSet=61330 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 614B8 name=record flags=1
+  base: ColumnSet=61458 columns=7FF6CE761350 n=3 childn=0 aux1=0 buf=7FF6CE7BCC80 hdr=58/8
+      0 061350 id                                 type=03 req=01 cnt=01 mincnt=01 min=1 max=2147483647 off=0008 sz=0004 aux=B0490
+      1 0613A8 subject-id                         type=0A req=00 cnt=08 mincnt=00 min=0 max=0 off=0010 sz=0008 aux=B04A0
+      2 061400 achievement                        type=0A req=00 cnt=01 mincnt=00 min=0 max=0 off=0050 sz=0008 aux=B0520
+== desc 61300 alias=skill-training-room-subject ids=11/5 elems=7FF6CE761290 n=2 recsize=0 flags=0 ==
+ element 0 61290 name=table flags=0
+  base: ColumnSet=611B0 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 612C8 name=record flags=1
+  base: ColumnSet=61270 columns=7FF6CE7611D0 n=1 childn=2 aux1=7FF6CE761230 buf=7FF6CE7BCCE8 hdr=10/8
+      0 0611D0 id                                 type=03 req=01 cnt=01 mincnt=01 min=1 max=2147483647 off=0008 sz=0004 aux=B0530
+   child 0 61230 name=class-training aux=0 n=0 size=10 buf=7FF6CE7BCCD8
+   child 1 61250 name=boss-training aux=0 n=0 size=10 buf=7FF6CE7BCCF8
+== desc 61180 alias=skillvariation3 ids=10012/4 elems=7FF6CE761110 n=2 recsize=0 flags=0 ==
+ element 0 61110 name=table flags=0
+  base: ColumnSet=60FC0 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 61148 name=record flags=1
+  base: ColumnSet=610E8 columns=7FF6CE760FE0 n=3 childn=0 aux1=0 buf=7FF6CE7BCD08 hdr=20/8
+      0 060FE0 skill-id                           type=03 req=01 cnt=01 mincnt=01 min=1 max=200000000 off=0008 sz=0004 aux=B0540
+      1 061038 variation-id                       type=01 req=01 cnt=01 mincnt=01 min=1 max=100 off=000C sz=0001 aux=B0550
+      2 061090 variation-level                    type=01 req=00 cnt=10 mincnt=00 min=0 max=100 off=0010 sz=0001 aux=B0560
+== desc 60F90 alias=teleport ids=13/14 elems=7FF6CE760F20 n=2 recsize=2710 flags=0 ==
+ element 0 60F20 name=table flags=0
+  base: ColumnSet=60D80 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 60F58 name=record flags=1
+  base: ColumnSet=60F00 columns=7FF6CE760DA0 n=4 childn=0 aux1=0 buf=7FF6CE7BCD28 hdr=20/8
+      0 060DA0 id                                 type=02 req=01 cnt=01 mincnt=01 min=1 max=10000 off=0008 sz=0002 aux=B0660
+      1 060DF8 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B0670
+      2 060E50 required-pc-level                  type=01 req=00 cnt=01 mincnt=00 min=0 max=127 off=0018 sz=0001 aux=B0680
+      3 060EA8 required-faction-level             type=01 req=00 cnt=01 mincnt=00 min=0 max=127 off=0019 sz=0001 aux=B0690
+== desc 60D50 alias=tendency-field ids=14/7 elems=7FF6CE760CE0 n=2 recsize=0 flags=0 ==
+ element 0 60CE0 name=table flags=0
+  base: ColumnSet=60BF0 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 60D18 name=record flags=1
+  base: ColumnSet=60CC0 columns=7FF6CE760C10 n=2 childn=0 aux1=0 buf=7FF6CE7BCD48 hdr=18/8
+      0 060C10 id                                 type=03 req=01 cnt=01 mincnt=01 min=1 max=2147483647 off=0008 sz=0004 aux=B06A0
+      1 060C68 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B06B0
+== desc 60BC0 alias=zoneenv2 ids=15/22 elems=7FF6CE760B50 n=2 recsize=0 flags=0 ==
+ element 0 60B50 name=table flags=0
+  base: ColumnSet=608F0 columns=0 n=0 childn=0 aux1=0 buf=0 hdr=30/0
+ element 1 60B88 name=record flags=1
+  base: ColumnSet=60B30 columns=7FF6CE760910 n=1 childn=14 aux1=7FF6CE760970 buf=7FF6CE7B7178 hdr=18/8
+      0 060910 alias                              type=07 req=00 cnt=01 mincnt=01 min=0 max=70 off=0010 sz=0008 aux=B06C0
+   child 0 60970 name=button aux=0 n=0 size=18 buf=7FF6CE7B70E8
+   child 1 60990 name=chest aux=0 n=0 size=18 buf=7FF6CE7B71D8
+   child 2 609B0 name=pot aux=0 n=0 size=18 buf=7FF6CE7B71A8
+   child 3 609D0 name=gate aux=0 n=0 size=18 buf=7FF6CE7B7148
+   child 4 609F0 name=wall aux=0 n=0 size=18 buf=7FF6CE7B7130
+   child 5 60A10 name=refiner aux=0 n=0 size=18 buf=7FF6CE7B7100
+   child 6 60A30 name=control-point aux=0 n=0 size=18 buf=7FF6CE7B70A0
+   child 7 60A50 name=portal aux=0 n=0 size=18 buf=7FF6CE7B71F0
+   child 8 60A70 name=foot-switch aux=0 n=0 size=18 buf=7FF6CE7B7160
+   child 9 60A90 name=effect-region aux=0 n=0 size=18 buf=7FF6CE7B7118
+   child 10 60AB0 name=airdash aux=0 n=0 size=18 buf=7FF6CE7B70B8
+   child 11 60AD0 name=airdash-leave aux=0 n=0 size=18 buf=7FF6CE7B70D0
+   child 12 60AF0 name=oceanic-region aux=0 n=0 size=18 buf=7FF6CE7B71C0
+   child 13 60B10 name=fall-death aux=0 n=0 size=18 buf=7FF6CE7B7190

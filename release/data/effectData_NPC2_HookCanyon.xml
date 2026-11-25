@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="CombatData" release-side="achievement" type="effect" version="0.237">
+	<record alias="SRB_B1_BerserkWolfBoss_PC_fastfreezing" id="59068001" type="Modify-Ability-72"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_embers" id="59068002" type="Modify-Ability-70"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_ashes" id="59068003" type="Modify-Ability-69"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_fastfreezing_Buff" id="59068004" type="Modify-Ability-136"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Bite_Takedown_mount" id="59068005" type="link"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Bite_Takedown_Flag" id="59068006" type="binding-skill-step"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Bite_Takedown_extend-link" id="59068007" type="extend-link"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Ice_Ball_FireShow" id="59068008" type="Modify-Ability-173"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_embers_FireShow" id="59068009" type="Modify-Ability-172"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_3near_check" id="59068010" type="Modify-Ability-140"/>
+	<record alias="SRB_B1_BerserkWolfBoss_ColdWave_damage100" id="59068011" type="hp-damage"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_Door_open" id="59068012" type="Modify-Ability-135"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_Door_open2" id="59068013" type="Modify-Ability-135"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Embers_Explosion" id="59068014" type="interval-hp-damage"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Embers_DOT" id="59068015" type="interval-hp-damage"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_embers_FireAfter" id="59068016" type="Modify-Ability-135"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_Ice_Ball_RecallShow" id="59068017" type="Modify-Ability-138"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Freezing" id="59068018" type="frostbite"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Defense_Buff" id="59068019" type="Modify-Ability-71"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_fastfreezing_flyShow" id="59068020" type="Modify-Ability-138"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Absorb_Heal" id="59068021" type="hp-heal"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Absorb_Heal_Easy" id="59068022" type="hp-heal"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Absorb_Heal_Show" id="59068023" type="Modify-Ability-72"/>
+	<record alias="SRB_B1_BerserkWolfBoss_Absorb_Heal_Easy_Show" id="59068024" type="Modify-Ability-72"/>
+	<record alias="SRB_B1_BerserkWolfBoss_PC_3near_check_Icon" id="59068025" type="Modify-Ability-71"/>
+</table>

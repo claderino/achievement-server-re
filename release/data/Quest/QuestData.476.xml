@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_476" broadcast-category="field" category="normal" district-1="jeryoungrim" id="476" max-repeat="1" save-type="all">
+    <acquisition level="17" preceding-quest-1="q_epic_317" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:CH_JaKyoungDan_0021" type="talk"/>
+    </acquisition>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="9">
+        <case object="npc:mh_chunggak_0100" object2="npc:mh_chunggak_0100" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_chunggak_0101" object2="npc:mh_chunggak_0101" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_chunggak_0102" object2="npc:mh_chunggak_0102" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission id="2" required-register-value="3">
+        <case object="npc:mh_chunggak_0105" object2="npc:mh_chunggak_0105" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_chunggak_0104" object2="npc:mh_chunggak_0104" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_chunggak_0103" object2="npc:mh_chunggak_0103" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_shakebrush_01" object2="zoneenv2:e_onoff_shakebrush_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_476_1" type="manipulate"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_shakebrush_02" object2="zoneenv2:e_onoff_shakebrush_02" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_476_2" type="manipulate"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_shakebrush_03" object2="zoneenv2:e_onoff_shakebrush_03" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_476_3" type="manipulate"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_shakebrush_04" object2="zoneenv2:e_onoff_shakebrush_04" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_476_4" type="manipulate"/>
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_shakebrush_05" object2="zoneenv2:e_onoff_shakebrush_05" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_476_5" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="2">
+      <mission id="3" required-register-value="1" reward-1="476_final_set1">
+        <case object="npc:CH_JaKyoungDan_0021" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

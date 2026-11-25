@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_25165" category="dungeon" dungeon="Dungeon_DesperadosIsland" id="25165" max-repeat="1" reset-type="none" save-type="nothing">
+    <acquisition level="50" preceding-quest-1="q_sub_1660">
+      <case acquire-quest="y" object2="zoneenv2:4900_portal_6426" party-broadcast="n" type="enter-portal"/>
+      <case acquire-quest="y" object2="zoneenv2:4939_Portal_6426" party-broadcast="n" type="enter-portal"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:mh_wc_desperadoisland_0001" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="npc:me_wc_desperadoisland_0002" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:me_wc_desperadoisland_0005" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object2="npc:mh_wc_desperadoisland_0003" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object2="npc:mh_wc_desperadoisland_0004" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <transit id="5" zone="zone_DesperadosIsland_D5">
+      <destination mission-step-id="5" zone-index="1"/>
+    </transit>
+    <transit id="4" zone="zone_DesperadosIsland_D4">
+      <destination mission-step-id="4" zone-index="1"/>
+    </transit>
+    <transit id="3" zone="zone_DesperadosIsland_D3">
+      <destination mission-step-id="3" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_DesperadosIsland_D2">
+      <destination mission-step-id="2" zone-index="1"/>
+    </transit>
+    <transit id="1" zone="zone_DesperadosIsland_D1">
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

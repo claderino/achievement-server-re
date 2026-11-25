@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_47" broadcast-category="always" category="normal" district-1="deasamak" id="47" max-repeat="1" retired="y" save-type="all" tutorial="y">
+    <acquisition level="11" production-exp="0" production-id="gathering-type-3" reward-1="47_final_set1">
+      <case acquire-quest="y" object="zoneenv:e_onoff_3030shelldebris_01" object2="zoneenv2:e_onoff_3030shelldebris_01" progress-mission="y" type="manipulate"/>
+    </acquisition>
+  </quest>
+</table>

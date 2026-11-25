@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1160" broadcast-category="always" category="normal" district-1="suwal" id="1160" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" level="43" preceding-quest-1="q_sub_1121" preceding-quest-check="and">
+      <case acquire-quest="y" completion-count="1" object="npc:ch_donghae_b_0002" party-broadcast="n" type="talk">
+        <filter-set>
+          <filter field="level" op="le" subject2="case:talked:pc" type="prop" value="49"/>
+        </filter-set>
+      </case>
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:ch_donghae_b_0002" party-broadcast="n" type="talk">
+        <filter-set>
+          <filter field="level" op="le" subject2="case:talked:pc" type="prop" value="49"/>
+        </filter-set>
+      </case>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:ME_ChungGakBBoss_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="npc:ME_ChungGakBBoss_0007" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:me_chunggakbboss_0004" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission id="4" required-register-value="1">
+        <case object2="npc:me_chunggakbboss_0005" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="5" required-register-value="1">
+        <case object2="npc:ME_ChungGakBBoss_0006" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="6" required-register-value="1" reward-1="1160_final_set1" reward-2="1160_final_set2">
+        <case completion-count="1" object="npc:ch_donghae_b_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="1" completion-count-op="lt" object="npc:ch_donghae_b_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="0" fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,112 @@
+﻿; (unnamed)  sub_0D650  module=AchievementSessionHandler.cpp  (ends before sub_0D850)
+  0D650   mov      r11, rsp                                      
+  0D653   push     rbx                                           
+  0D654   push     rbp                                           
+  0D655   sub      rsp, 0x58                                     
+  0D659   mov      rbx, rcx                                      
+  0D65C   lea      rcx, [r11 - 0x28]                             
+  0D660   mov      rax, rdx                                      
+  0D663   mov      qword ptr [r11 - 0x48], rcx                   
+  0D667   lea      r9, [r11 + 0x20]                              
+  0D66B   lea      r8, [r11 + 0x18]                              
+  0D66F   lea      rdx, [rip + 0x6d8ca]                             ; "hqq"
+  0D676   mov      rcx, rax                                      
+  0D679   call     0x1d660                                          ; Packet_Decompose
+  0D67E   xor      ebp, ebp                                      
+  0D680   cmp      bp, ax                                        
+  0D683   jb       0xd6b2                                        
+  0D685   mov      rax, qword ptr [rbx + 0x68]                   
+  0D689   lea      r9, [rip + 0x6d950]                              ; L"[achievement-manage], check failed; decompose failed, session:0x%I64x"
+  0D690   lea      rdx, [rip + 0x6bde9]                             ; L"AchievementSessionHandler.cpp"
+  0D697   mov      r8d, 0x3d2                                    
+  0D69D   xor      ecx, ecx                                      
+  0D69F   mov      qword ptr [rsp + 0x20], rax                   
+  0D6A4   call     0x1cee0                                          ; LogWrite
+  0D6A9   mov      al, 1                                         
+  0D6AB   add      rsp, 0x58                                     
+  0D6AF   pop      rbp                                           
+  0D6B0   pop      rbx                                           
+  0D6B1   ret                                                    
+  0D6B2   mov      rax, qword ptr [rip + 0xaa0ef]                   ; data_000B77A8 = 14087056
+  0D6B9   mov      rdx, qword ptr [rsp + 0x88]                   
+  0D6C1   mov      qword ptr [rsp + 0x70], rsi                   
+  0D6C6   mov      rcx, qword ptr [rax + 0x740]                  
+  0D6CD   mov      qword ptr [rsp + 0x50], rdi                   
+  0D6D2   call     0x8c90                                           ; sub_08C90
+  0D6D7   mov      rcx, qword ptr [rip + 0xaa0ca]                   ; data_000B77A8 = 14087056
+  0D6DE   mov      r9, qword ptr [rsp + 0x88]                    
+  0D6E6   mov      rcx, qword ptr [rcx + 0x768]                  
+  0D6ED   test     al, al                                        
+  0D6EF   lea      rdx, [rip + 0x6d976]                             ; "hqqc"
+  0D6F6   setne    al                                            
+  0D6F9   mov      r8d, 7                                        
+  0D6FF   movsx    esi, al                                       
+  0D702   mov      rax, qword ptr [rsp + 0x40]                   
+  0D707   mov      dword ptr [rsp + 0x28], esi                   
+  0D70B   mov      qword ptr [rsp + 0x20], rax                   
+  0D710   call     0xd310                                           ; sub_0D310
+  0D715   mov      rcx, qword ptr [rip + 0xa9d0c]                   ; data_000B7428 = 50399360
+  0D71C   lea      r8, [rip + 0x6bd5d]                              ; L"AchievementSessionHandler.cpp"
+  0D723   mov      r9d, 0x3da                                    
+  0D729   mov      rax, qword ptr [rcx]                          
+  0D72C   mov      edx, 0x70                                     
+  0D731   call     qword ptr [rax + 0x18]                        
+  0D734   mov      rdi, rax                                      
+  0D737   test     rax, rax                                      
+  0D73A   je       0xd7fa                                        
+  0D740   xor      ecx, ecx                                      
+  0D742   call     qword ptr [rip + 0x44c28]                        ; __imp_MSVCR100.dll!_time64 = 1625271204
+  0D748   mov      rcx, qword ptr [rsp + 0x88]                   
+  0D750   mov      dword ptr [rdi + 0xc], 1                      
+  0D757   mov      dword ptr [rdi + 8], 0xa                      
+  0D75E   mov      qword ptr [rdi + 0x10], rbp                   
+  0D762   mov      qword ptr [rdi + 0x18], rbp                   
+  0D766   mov      qword ptr [rdi + 0x28], rbp                   
+  0D76A   mov      qword ptr [rdi + 0x30], rbp                   
+  0D76E   mov      dword ptr [rdi + 0x38], ebp                   
+  0D771   mov      qword ptr [rdi + 0x40], rbp                   
+  0D775   lea      rdx, [rip + 0x6a3dc]                             ; rdata_00077B58 -> sub_06580
+  0D77C   mov      qword ptr [rdi], rdx                          
+  0D77F   mov      qword ptr [rdi + 0x48], rbp                   
+  0D783   mov      qword ptr [rdi + 0x50], rbp                   
+  0D787   mov      qword ptr [rdi + 0x58], rbp                   
+  0D78B   mov      qword ptr [rdi + 0x60], rbp                   
+  0D78F   lock inc qword ptr [rip + 0xaa029]                        ; data_000B77C0
+  0D797   lock inc qword ptr [rip + 0xaa061]                        ; data_000B7800 = 18
+  0D79F   mov      qword ptr [rdi + 0x28], rcx                   
+  0D7A3   mov      rcx, qword ptr [rip + 0xa9ffe]                   ; data_000B77A8 = 14087056
+  0D7AA   mov      qword ptr [rdi + 0x18], rax                   
+  0D7AE   lea      rdx, [rip + 0x7e5f3]                             ; rdata_0008BDA8 -> sub_06580
+  0D7B5   lea      rax, [rip + 0xc0ffc]                             ; data_000CE7B8
+  0D7BC   mov      qword ptr [rdi + 0x20], rbp                   
+  0D7C0   mov      qword ptr [rdi], rdx                          
+  0D7C3   mov      qword ptr [rdi + 0x30], rbp                   
+  0D7C7   mov      dword ptr [rdi + 0x38], 0x70f                 
+  0D7CE   mov      qword ptr [rdi + 0x40], rax                   
+  0D7D2   mov      word ptr [rdi + 0x68], bp                     
+  0D7D6   mov      rcx, qword ptr [rcx + 0x738]                  
+  0D7DD   mov      rdx, rdi                                      
+  0D7E0   call     0x9e10                                           ; sub_09E10
+  0D7E5   lea      rdx, [rip + 0x6bc94]                             ; L"AchievementSessionHandler.cpp"
+  0D7EC   mov      r8d, 0x3de                                    
+  0D7F2   mov      rcx, rdi                                      
+  0D7F5   call     0x14c0                                           ; RefCnt_Release
+  0D7FA   mov      rax, qword ptr [rsp + 0x40]                   
+  0D7FF   mov      dword ptr [rsp + 0x38], esi                   
+  0D803   lea      r9, [rip + 0x6d876]                              ; L"[achievement-manage], pc login check, session:0x%I64x, pcdbid:0x%I64x, tid:%I64d, result:%d"
+  0D80A   mov      qword ptr [rsp + 0x30], rax                   
+  0D80F   mov      rax, qword ptr [rsp + 0x88]                   
+  0D817   lea      rdx, [rip + 0x6bc62]                             ; L"AchievementSessionHandler.cpp"
+  0D81E   mov      qword ptr [rsp + 0x28], rax                   
+  0D823   mov      rax, qword ptr [rbx + 0x68]                   
+  0D827   mov      r8d, 0x3e1                                    
+  0D82D   mov      ecx, 1                                        
+  0D832   mov      qword ptr [rsp + 0x20], rax                   
+  0D837   call     0x1cee0                                          ; LogWrite
+  0D83C   mov      rdi, qword ptr [rsp + 0x50]                   
+  0D841   mov      rsi, qword ptr [rsp + 0x70]                   
+  0D846   mov      al, 1                                         
+  0D848   add      rsp, 0x58                                     
+  0D84C   pop      rbp                                           
+  0D84D   pop      rbx                                           
+  0D84E   ret                                                    

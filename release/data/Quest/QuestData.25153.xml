@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_25153" broadcast-category="field" category="dungeon" dungeon="Dungeon_MusinTower_extend" id="25153" max-repeat="1" reset-type="none" save-type="nothing">
+    <acquisition level="50" preceding-quest-1="q_sub_1550" preceding-quest-check="and">
+      <case acquire-quest="y" object2="zoneenv2:4900_portal_4970" party-broadcast="n" type="enter-portal"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:ME_WA_Dummy_0024" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="npc:ME_WA_Dummy_0025" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:ME_WA_Dummy_0026" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object2="npc:ME_WA_Dummy_0027" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object2="npc:MH_WA_Musin_extend_0006" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <transit id="5" zone="Zone_MusinTower_20_Default">
+      <destination mission-step-id="5" zone-index="1"/>
+    </transit>
+    <transit id="4" zone="Zone_MusinTower_19_Default">
+      <destination mission-step-id="4" zone-index="1"/>
+    </transit>
+    <transit id="3" zone="Zone_MusinTower_18_Default">
+      <destination mission-step-id="3" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="Zone_MusinTower_17_Default">
+      <destination mission-step-id="2" zone-index="1"/>
+    </transit>
+    <transit id="1" zone="Zone_MusinTower_16_Default">
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

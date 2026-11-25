@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1497" broadcast-category="field" category="normal" id="1497" max-repeat="1" reset-type="daily" retired="n" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_epic_1454" preceding-quest-2="q_epic_293" preceding-quest-check="or">
+      <case acquire-quest="y" object="npc:CH_WC_UnGuk_0002" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" object="npc:CH_WC_UnGuk_0001" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:ME_CT_JinSeoYeonM_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1497_final_set1" reward-2="1497_final_set2">
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+        <case object="npc:CH_WC_Smuggler_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_WC_Smuggler_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+  <!--<acquisition level="50" recommended-level="50" preceding-quest-1="q_epic_1454"><case party-broadcast="n" type="talk" npc-response="게시판(보류)" object="게시판(보류)" /><case party-broadcast="n" type="talk" object="npc:CH_CT_TaeSanKwan_0018" npc-response="qrsp_961_1" acquire-quest="y" /></acquisition><mission-step id="1"><mission id="1" name2="Mission.Name2.1497_1" required-register-value="1"><case party-broadcast="y" type="killed" object2="npc:ME_CT_JinSeoYeonM_0001" progress-mission="y" /></mission></mission-step><mission-step id="2"><mission id="2" name2="Mission.Name2.1497_2" required-register-value="1" reward-1="1497_final_set1" reward-2="1497_final_set2"><case party-broadcast="n" type="talk" object="npc:CH_CT_TaeSanKwan_0018" npc-response="qrsp_961_2" progress-mission="y" /><case party-broadcast="n" type="talk-to-self" msg="q_1497_3" item="q_1497_1_icon" progress-mission="y" fee="y" /></mission></mission-step>-->
+</table>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1423" broadcast-category="field" category="epic" completed-list="y" id="1423" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_SA_Citizen_0254" party-broadcast="n" progress-mission="y" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0046" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0055" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_SA_Citizen_0254" party-broadcast="n" progress-mission="y" quest-decision="qd_1423_1" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1423_4" rollback="leave-zone" zone-1="Zone_Grainstore_p">
+      <mission id="5" required-register-value="2">
+        <case object="npc:CH_SA_Citizen_0247" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_SA_Citizen_0246" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+        <case object="zone:Zone_Grainstore_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1423_5" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Grainstore_p"/>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="zone:Zone_Grainstore_p" party-broadcast="n" progress-mission="y" quest-decision="qd_1423_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1423_3" rollback="leave-zone" time-limit-type="none" zone-1="Zone_Grainstore_p">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_SA_Citizen_0255" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Grainstore_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1423_2" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Grainstore_p"/>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1423_6" rollback="leave-zone" zone-1="Zone_Grainstore_p">
+      <mission id="6" required-register-value="1">
+        <case object2="zoneenv2:5521_foot_1" party-broadcast="y" progress-mission="y" type="env-entered"/>
+        <case object="zone:Zone_Grainstore_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1423_7" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Grainstore_p"/>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_1423_21" rollback="leave-zone" zone-1="Zone_Grainstore_p">
+      <mission id="7" required-register-value="3">
+        <case drop-gadget="y" gadget="Q_WaterPotA_3" gadget-required="not-a" object2="zoneenv2:e_chest_5521baramwater_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" object2="zoneenv2:e_chest_5521baramwater_02" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" object2="zoneenv2:e_chest_5521baramwater_03" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object="zone:Zone_Grainstore_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1423_9" type="enter-zone"/>
+        <case gadget="Q_WaterPotA_3" gadget-required="carry" object2="zoneenv2:e_chest_5521baramfire_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Grainstore_p"/>
+    </mission-step>
+    <mission-step id="9" rollback="leave-zone">
+      <mission id="9" required-register-value="1">
+        <case object2="zoneenv2:5521_foot_2" party-broadcast="y" progress-mission="y" type="env-entered"/>
+        <case object="zone:Zone_Grainstore_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1423_12" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Grainstore_p"/>
+    </mission-step>
+    <transit id="1" zone="Zone_Grainstore">
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="13" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_1424"/>
+    </completion>
+    <mission-step id="8" quest-decision="qd_1423_10" rollback="leave-zone" zone-1="Zone_Grainstore_p">
+      <mission id="8" required-register-value="2">
+        <case object="npc:CH_SA_Citizen_0256" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+        <case object="zone:Zone_Grainstore_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1423_11" type="enter-zone"/>
+        <case object="npc:CH_SA_Citizen_0257" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_SA_Citizen_0255" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Grainstore_p"/>
+    </mission-step>
+    <mission-step id="10" quest-decision="qd_1423_14" rollback="leave-zone" zone-1="Zone_Grainstore_p">
+      <mission id="10" required-register-value="1">
+        <case gadget="Q_Bomb_0011" gadget-required="carry-and-remove" object2="zoneenv2:e_pot_5521barambomb_01" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zone:Zone_Grainstore_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1423_13" type="enter-zone"/>
+        <case drop-gadget="y" gadget="Q_Bomb_0011" gadget-required="not-a" object2="zoneenv2:e_chest_barambomb_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object="npc:CH_SA_Citizen_0255" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Grainstore_p"/>
+    </mission-step>
+    <mission-step id="11" quest-decision="qd_1423_15" rollback="leave-zone" zone-1="Zone_Grainstore_p">
+      <mission id="11" required-register-value="1">
+        <case object="npc:CH_SA_Citizen_0255" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Grainstore_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1423_14" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Grainstore_p"/>
+    </mission-step>
+    <mission-step id="13" quest-decision="qd_1423_17" rollback="leave-zone" zone-1="Zone_Grainstore_p">
+      <mission id="13" required-register-value="1">
+        <case idx="3" object="npc:MH_SA_NokLimDo_0001" party-broadcast="y" progress-mission="y" type="npc-bleeding-occured"/>
+        <case object="zone:Zone_Grainstore_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1423_16" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Grainstore_p"/>
+    </mission-step>
+    <mission-step id="14" quest-decision="qd_1423_23" rollback="leave-zone" zone-1="zone_grainstore_p">
+      <mission id="14" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1423_final_set1">
+        <case object="npc:CH_SA_Citizen_0255" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Grainstore_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1423_18" type="enter-zone"/>
+        <fixed-reward slot-1="item:Quest_Scroll_BackChung_0080"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Grainstore_p"/>
+    </mission-step>
+    <mission-step id="12" quest-decision="qd_1423_19" rollback="leave-zone" zone-1="Zone_Grainstore_p">
+      <mission id="12" required-register-value="1">
+        <case gadget="Q_Bomb_0013" gadget-required="carry-and-remove" object2="zoneenv2:e_pot_5521barambomb_02" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="zoneenv2:e_pot_5521barambomb_03" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="zoneenv2:e_pot_5521barambomb_04" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zone:Zone_Grainstore_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1423_20" type="enter-zone"/>
+        <case drop-gadget="y" gadget="Q_Bomb_0013" gadget-required="not-a" object2="zoneenv2:e_chest_barambomb_02" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Grainstore_p"/>
+    </mission-step>
+  </quest>
+</table>

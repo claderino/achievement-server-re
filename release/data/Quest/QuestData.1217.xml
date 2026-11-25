@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1217" broadcast-category="field" category="epic" completed-list="y" id="1217" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition job-1="소환사" level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1" reward-1="1217_middle_set1">
+        <case object="npc:CH_WA_YungMook_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:StartZone_Simple_Deafult" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1216_1" type="enter-zone"/>
+        <case object="npc:CH_WA_HongSukKeun_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_MuSung_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_JinYoung_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_GilHong_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_HwaJoong_0001" party-broadcast="n" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1217_final_set1">
+        <case object="npc:CH_WA_MuSung_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1216_2" type="talk"/>
+        <case object="zone:StartZone_Simple_Deafult" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1216_1" type="enter-zone"/>
+        <case object="npc:CH_WA_YungMook_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_HongSukKeun_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_JinYoung_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_GilHong_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_HwaJoong_0001" party-broadcast="n" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="zone:StartZone_Simple_Deafult" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1216_1" type="enter-zone"/>
+        <case object="zone:StartZone_Simple_Cave" party-broadcast="n" progress-mission="y" quest-decision="qd_1217_2" type="enter-zone"/>
+        <case object="npc:CH_WA_JinYoung_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_YungMook_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_HongSukKeun_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_GilHong_0001" party-broadcast="n" type="talk"/>
+        <case object="npc:CH_WA_HwaJoong_0001" party-broadcast="n" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1" reward-1="1217_summon1_set1">
+        <case object="npc:CH_WA_MuSung_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1217_1" type="talk"/>
+        <case object="zone:StartZone_Simple_Cave" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1217_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1" reward-1="1217_summon2_set1">
+        <case object="zone:StartZone_Simple_Cave" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1217_9" type="enter-zone"/>
+        <case object="npc:ce_summoned_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1217_4" summoned-preset="Summoned_Cat_Preset_0001" type="acquire-summoned"/>
+        <case object="npc:ce_summoned_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_1217_5" summoned-preset="Summoned_Cat_Preset_0002" type="acquire-summoned"/>
+        <case object="npc:ce_summoned_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_1217_6" summoned-preset="Summoned_Cat_Preset_0003" type="acquire-summoned"/>
+        <case object="npc:ce_summoned_0004" party-broadcast="n" progress-mission="y" quest-decision="qd_1217_7" summoned-preset="Summoned_Cat_Preset_0004" type="acquire-summoned"/>
+        <case object="npc:ce_summoned_0005" party-broadcast="n" progress-mission="y" quest-decision="qd_1217_8" summoned-preset="Summoned_Cat_Preset_0005" type="acquire-summoned"/>
+        <case object="npc:CH_WA_MuSung_0001" party-broadcast="n" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CH_WA_MuSung_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1217_10" type="talk"/>
+        <case object="zone:StartZone_Simple_Cave" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1217_11" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_WA_MuSung_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1217_12" type="talk"/>
+        <case object="zone:StartZone_Simple_Cave" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1217_11" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1218"/>
+    </completion>
+  </quest>
+</table>

@@ -1,0 +1,18 @@
+{
+ "014C0": "RefCnt_Release",
+ "066C0": "RefCnt_AddRef",
+ "1C330": "Assert_FailW",
+ "1CD60": "LogWriteA",
+ "1CEE0": "LogWrite",
+ "1D1D0": "Packet_Release",
+ "1D660": "Packet_Decompose",
+ "1D850": "PacketUtil_SkipRepeatBlock",
+ "1D950": "PacketUtil_BeginRepeat",
+ "1DC20": "PacketUtil_EndRepeat",
+ "1DDF0": "PacketUtil_CurrentFormat",
+ "1DF20": "PacketUtil_SkipRepeatBlockAt",
+ "24BD0": "IpToWideString",
+ "26990": "Packet_ComposeFields",
+ "26D20": "Packet_DecomposeFields",
+ "2A600": "Session_SendPacket"
+}

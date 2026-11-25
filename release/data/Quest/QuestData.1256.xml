@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest activated-faction="factionmain2" alias="q_sub_1256" broadcast-category="field" category="normal" district-1="suwal" id="1256" main-faction="factionmain2" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" faction="factionmain2" faction-level="2" level="41" preceding-quest-1="q_epic_928" preceding-quest-check="and">
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:CH_HonChunGyo_0022" party-broadcast="n" type="talk">
+        <filter-set>
+          <filter subject2="case:talked:pc" type="active-faction" value="factionmain2"/>
+        </filter-set>
+      </case>
+      <case acquire-quest="y" completion-count="1" object="npc:CH_HonChunGyo_0022" party-broadcast="n" type="talk">
+        <filter-set>
+          <filter subject2="case:talked:pc" type="active-faction" value="factionmain2"/>
+        </filter-set>
+      </case>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="10">
+        <case object2="faction:factionmain1" party-broadcast="y" progress-mission="y" type="killed" valid-zone-1="zone_angaesup">
+          <filter-set>
+            <filter subject2="case:killed:pc" type="active-faction" value="factionmain2"/>
+            <filter op="ge" subject2="case:killed:victim" type="faction-level" value="2"/>
+          </filter-set>
+        </case>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1256_final_set1" reward-2="1256_final_set2">
+        <case completion-count="1" completion-count-op="lt" object="npc:CH_HonChunGyo_0022" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set>
+            <filter subject2="case:talked:pc" type="active-faction" value="factionmain2"/>
+          </filter-set>
+        </case>
+        <case completion-count="1" object="npc:CH_HonChunGyo_0022" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set>
+            <filter subject2="case:talked:pc" type="active-faction" value="factionmain2"/>
+          </filter-set>
+        </case>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

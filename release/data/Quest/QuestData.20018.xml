@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_20018" broadcast-category="field" category="normal" district-1="suwal" id="20018" max-repeat="-1" save-type="except-completion">
+    <acquisition level="43" preceding-quest-1="q_sub_1035" preceding-quest-check="and" preceding-quest-retired-1="q_sub_1127">
+      <case acquire-quest="y" object="npc:ch_chunggak_0010" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_chunggak_0010" party-broadcast="n" progress-mission="y" quest-decision="qd_20018_1" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="zone:zone_donghae_chungkak_b_ps" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+        <case object="npc:ch_chunggak_0010" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_20018_1" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

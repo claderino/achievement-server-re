@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1427" broadcast-category="field" category="epic" completed-list="y" id="1427" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="zoneenv2:5510_foot_2" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="npc:CH_SA_Citizen_0094" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case drop-gadget="y" object="npc:CH_SA_Citizen_0094" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case drop-gadget="y" gadget="Q_FoodDish_0002" gadget-required="not-a" object="npc:CH_SA_Citizen_0094" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+        <case object="npc:CH_SA_Citizen_0097" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0098" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0099" party-broadcast="n" type="approach"/>
+        <case gadget="Q_FoodDish_0002" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_baramdesk_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1427_8" zone-1="Zone_Richtown">
+      <mission id="4" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_SA_Citizen_0100" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_Citizen_0097" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0098" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0099" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1427_6" zone-1="Zone_DyeingFactory_Orak">
+      <mission id="5" required-register-value="1">
+        <case object="zone:Zone_DyeingFactory_Orak" party-broadcast="n" progress-mission="y" quest-decision="qd_1427_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1427_9" zone-1="Zone_DyeingFactory_Orak">
+      <mission id="6" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:MH_SA_ORakDang_0029" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_DyeingFactory_Orak" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1427_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object2="zoneenv2:5503_foot_3" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="npc:CH_SA_Citizen_0101" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0103" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0102" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="9" required-register-value="1">
+        <case object="npc:CH_SA_ORakDang_0014" party-broadcast="n" progress-mission="y" type="approach"/>
+        <case object="npc:CH_SA_NokLimDo_0012" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case object="npc:CH_SA_ORakDang_0014" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="or" id="11">
+      <mission id="11" required-register-value="1">
+        <case object2="npc:ME_SA_InsectTribeStagBeetle_0002" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+      <mission id="12" required-register-value="4">
+        <case object2="npc:ME_SA_NokLimDo_0092" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object2="npc:ME_SA_NokLimDo_0093" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object2="npc:ME_SA_NokLimDo_0094" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object2="npc:ME_SA_NokLimDo_0095" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object2="npc:ME_SA_NokLimDo_0096" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object2="npc:ME_SA_NokLimDo_0097" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_SA_Citizen_0101" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_Citizen_0103" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0102" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12" quest-decision="qd_1427_7" zone-1="Zone_DyeingFactory_Orak">
+      <mission id="13" required-register-value="1">
+        <case object="zone:Zone_DyeingFactory_Orak" party-broadcast="n" progress-mission="y" quest-decision="qd_1427_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13" quest-decision="qd_1427_4" rollback="remove-fielditem" zone-1="Zone_DyeingFactory_Orak">
+      <mission id="14" required-register-value="1">
+        <case drop-gadget="y" gadget="Q_Herbal_0001" gadget-required="not-a" object2="zoneenv2:e_Chest_5532herbaldecoction_01" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+        <case gadget="Q_Herbal_0001" gadget-required="carry-and-remove" object="npc:CH_SA_ORakDang_0017" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object="zone:Zone_DyeingFactory_Orak" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1427_3" type="enter-zone"/>
+        <case object="npc:CH_SA_ORakDang_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_ORakDang_0016" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="14">
+      <mission id="15" required-register-value="1" reward-1="1427_final_set1">
+        <case object="npc:CH_SA_ORakDang_0018" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_DyeingFactory_Orak" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1427_5" type="enter-zone"/>
+        <case object="npc:CH_SA_ORakDang_0015" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1428"/>
+    </completion>
+  </quest>
+</table>

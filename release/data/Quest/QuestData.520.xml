@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_520" broadcast-category="field" category="epic" completed-list="y" district-1="deasamak" id="520" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_jinsoa_0004" party-broadcast="n" type="approach" visible-object="y"/>
+        <case object="npc:mh_muyeongdan_0019" object2="npc:mh_muyeongdan_0019" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zone:zone_SeaSideDg" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_520_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="520_final_set1">
+        <case object="npc:CH_JinSoA_0015" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zoneenv:e_door_jinsoadoor_01" object2="zoneenv2:e_door_jinsoadoor_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object="zone:zone_SYHBang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_520_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_521"/>
+    </completion>
+  </quest>
+</table>

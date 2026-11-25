@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1455" broadcast-category="field" category="epic" completed-list="y" id="1455" max-repeat="1" save-type="all">
+    <mission-step id="1" quest-decision="qd_1455_2" zone-1="StartZone_Ending">
+      <mission id="1" required-register-value="1">
+        <case object2="zoneenv2:1250_footswitch_01" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="zone:StartZone_Ending" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1455_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="zoneenv2:1250_footswitch_02" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="zone:StartZone_Ending" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1455_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_1455_4" zone-1="StartZone_Ending">
+      <mission id="3" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_CT_HongSeokGun_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:StartZone_Ending" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1455_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_CT_DoDanHa_0004" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_ChRyoungCHN_DoChunPung_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1455_5" type="enter-zone"/>
+        <case object="npc:CH_CT_GoBong_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CH_CT_YeHaRang_0004" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_SoYeonHwa_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_GoBong_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CH_CT_SoYeonHwa_0009" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_YeHaRang_0004" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object="npc:CH_CT_DangYeoWeol_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_syhbang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1455_6" type="enter-zone"/>
+        <case object2="zoneenv2:e_door_jinsoadoor_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object="npc:CH_CT_SoYeonHwa_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_YeHaRang_0004" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_CT_JinSoA_0018" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_syhbang" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1455_6" type="enter-zone"/>
+        <case object2="zoneenv2:e_door_jinsoadoor_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="9" required-register-value="1">
+        <case object="npc:CH_CT_GunMaYeom_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_SoYangSang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_HyunDam_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_CT_SoYangSang_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_GunMaYeom_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_HyunDam_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case object2="npc:CE_WC_Dummy_0035" party-broadcast="n" progress-mission="y" type="pc-social"/>
+        <case object="npc:CH_CT_GunMaYeom_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_SoYangSang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_HyunDam_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0055" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuCheon_0005" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0064" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0065" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0066" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0067" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0068" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0069" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0072" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0073" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0033" party-broadcast="n" type="approach"/>
+        <case object2="npc:CE_WC_Dummy_0035" party-broadcast="n" progress-mission="y" type="pc-social"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1">
+        <case object="npc:CH_CT_PungEmpire_0033" party-broadcast="n" progress-mission="y" quest-decision="qd_1455_7" type="talk"/>
+        <case object="npc:CH_CT_JeGukGun_0055" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuCheon_0005" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0064" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0065" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0066" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0067" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="14">
+      <mission id="14" required-register-value="1">
+        <case object="npc:CH_CT_JeGukGun_0055" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_PungEmpire_0033" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuCheon_0005" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0064" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0065" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0066" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0067" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="15" quest-decision="qd_1455_8" zone-1="Zone_Gunre2">
+      <mission id="15" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1455_final_set1">
+        <case object="npc:CH_CT_DoCheonPung_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_Yeokgisan_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_HaJunKwang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_Chuhwayeon_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_Trainee_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_DokCho_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BaekWoon_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_ChungWoon_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JukWoon_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_MuRimMaeng_0079" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_HonChunGyo_0078" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_AnDuMae_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_MaBulPa_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_Hwigo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_BelliedWaterFrog_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_CrocodileSharkTribeAElder_0019" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_CrocodileSharkTribeAElder_0020" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_PaDol_0005" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_JinDol_0005" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_DolJin_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_MangNanJa_0006" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_TreasureHunter_0019" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_UnGuk_0018" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_Smuggler_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_HaeTalYi_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_SuWaJok_0036" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_AkGyoJok_0021" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_CT_NakWonJok_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0033" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0055" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_YuCheon_0005" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0064" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0065" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0066" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0067" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_Citizen_0019" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_Citizen_0020" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_Citizen_0021" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_Citizen_0022" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_Citizen_0023" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_Shaman_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_Shaman_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_Inspector_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_KyeongChunMaeng_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_DaeEoBang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_AngSiLeader_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_WC_AkGyoJok_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_Citizen_0024" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_Citizen_0025" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_Citizen_0026" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_Jwajanggun_0008" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_CuteVoice_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_WC_ManBokI_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <acquisition level="1"/>
+    <completion>
+      <next-quest quest="q_epic_695"/>
+    </completion>
+    <transit id="2" zone="zone_ChRyoungCHN_DoChunPung_1_sp">
+      <destination mission-step-id="4" zone-index="3"/>
+    </transit>
+    <transit id="1" zone="StartZone_Default">
+      <destination mission-step-id="14" zone-index="2"/>
+      <destination mission-step-id="13" zone-index="2"/>
+      <destination mission-step-id="12" zone-index="2"/>
+      <destination mission-step-id="11" zone-index="2"/>
+      <destination mission-step-id="10" zone-index="2"/>
+      <destination mission-step-id="9" zone-index="2"/>
+      <destination mission-step-id="8" zone-index="2"/>
+      <destination mission-step-id="7" zone-index="2"/>
+      <destination mission-step-id="6" zone-index="2"/>
+      <destination mission-step-id="5" zone-index="2"/>
+      <destination mission-step-id="4" zone-index="2"/>
+      <destination mission-step-id="3" zone-index="2"/>
+      <destination mission-step-id="2" zone-index="2"/>
+      <destination mission-step-id="1" zone-index="2"/>
+      <destination mission-step-id="15" zone-index="2"/>
+    </transit>
+    <mission-step id="13">
+      <mission id="13" required-register-value="1">
+        <case object="npc:CH_WC_YuCheon_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_PungEmpire_0033" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_JeGukGun_0055" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0064" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0065" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0066" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_PungEmpire_0067" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

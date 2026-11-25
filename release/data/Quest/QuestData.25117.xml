@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest activated-faction="factionmain2" alias="q_sub_25117" attraction-1="jackpot-boss-zone: BloodWindPlain" broadcast-category="field" category="attraction" completed-list="n" id="25117" main-faction="factionmain2" max-repeat="-1" save-type="nothing">
+    <acquisition faction="factionmain2" level="45"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:me_sa_bff_murimchainknucklebandit_0001" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="25117_final_set1">
+        <case party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest faction="factionmain2" quest="q_sub_25117"/>
+    </completion>
+  </quest>
+</table>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1183" broadcast-category="field" category="normal" district-1="suwal" id="1183" max-repeat="1" save-type="all">
+    <acquisition level="39" preceding-quest-1="q_epic_915" preceding-quest-check="and" preceding-quest-mission-step-1="5">
+      <case acquire-quest="y" object="npc:ch_godosi_0009" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case gadget-required="dont-care" object="zoneenv:e_chest_deadbody_01" object2="zoneenv2:e_chest_deadbody_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1183_final_set1">
+        <case object="npc:ch_taesangmun_0006" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

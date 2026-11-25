@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="ItemData" release-side="achievement" type="faction" version="0.19">
+	<record alias="FactionMain1" category="main" id="1" main-faction="y"/>
+	<record alias="FactionMain2" category="main" id="2" main-faction="y"/>
+	<record alias="Gang1_jakyngdan" category="gang" id="3"/>
+	<record alias="Gang2_chungkak" category="gang" id="4"/>
+	<record alias="Gang3_unkuk" category="gang" id="5"/>
+	<record alias="Gang4_samakyo" category="gang" id="6"/>
+	<record alias="Gang5_Gyungchun" category="gang" id="7"/>
+	<record alias="Gang6_jekuk" category="gang" id="8"/>
+	<record alias="SecondFaction1" category="second" id="9"/>
+	<record alias="SecondFaction2" category="second" id="10"/>
+	<record alias="Gang7_Hongmoon" category="gang" id="11"/>
+	<record alias="Gang8_Mado" category="gang" id="12"/>
+	<record alias="Event_Side_Red" category="gang" id="50"/>
+	<record alias="Event_Side_White" category="gang" id="51"/>
+</table>

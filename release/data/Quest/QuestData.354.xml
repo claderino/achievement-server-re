@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_354" category="normal" district-1="jeryoungrim" id="354" max-repeat="1" save-type="all">
+    <acquisition level="6" preceding-quest-1="q_epic_308" preceding-quest-2="q_sub_346" preceding-quest-check="and" preceding-quest-mission-step-1="3">
+      <case acquire-quest="y" object="npc:ch_gravekeeper_0001" type="talk"/>
+    </acquisition>
+    <mission-step completion-type="and" id="2" quest-decision="qd_354_1" zone-1="zone_mangjasup_dun_2">
+      <mission id="2" required-register-value="1">
+        <case gadget-required="dont-care" object2="zoneenv2:e_onoff_minam_01" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ctzn_jinm_jakyungdan_wangjinpyeong_foc_001" progress-mission="y" type="talk"/>
+        <fixed-reward slot-1="item:quest_scroll_soowolpyungwon_0050"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ctzn_jinm_jakyungdan_wangjinpyeong_foc_001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" retired="y">
+      <mission id="4" required-register-value="1">
+        <case item="Quest_Scroll_SoowolPyungwon_0050" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object2="zoneenv2:e_onoff_tomb_01" party-broadcast="y" progress-mission="y" required-item-depot="none" required-item-loss="n" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1" reward-1="354_final_set1">
+        <case grocery="Quest_Scroll_SoowolPyungwon_0050" object="npc:ctzn_jinf_ghost_hosuki_001" party-broadcast="n" progress-mission="y" required-item-1="Quest_Scroll_SoowolPyungwon_0050" required-item-depot="bag" required-item-loss="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <giveup-loss item-1="Quest_Scroll_SoowolPyungwon_0050"/>
+  </quest>
+</table>

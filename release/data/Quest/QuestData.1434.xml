@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1434" broadcast-category="field" category="epic" completed-list="y" id="1434" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_SA_JinSoA_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Iorak_0002" party-broadcast="n" type="approach"/>
+        <case object="zone:Zone_Pungre_epic" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+        <case object="npc:ch_sa_yeharang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0012" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1434_2" zone-1="Zone_Pungre_epic">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_SA_JinSoA_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Iorak_0002" party-broadcast="n" type="approach"/>
+        <case drop-gadget="n" object="npc:ch_sa_yeharang_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Pungre_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1434_12" type="enter-zone"/>
+        <case object="npc:CH_CT_BiMoo_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0012" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" rollback="leave-zone">
+      <mission id="3" required-register-value="3">
+        <case object="npc:CH_SA_JinSoA_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Iorak_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:ch_sa_yeharang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_PungWeol_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_SA_Dummy_0047" party-broadcast="n" progress-mission="y" quest-decision="qd_1434_5" type="approach"/>
+        <case object="npc:CH_SA_PungWeol_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_SA_Dummy_0046" party-broadcast="n" progress-mission="y" quest-decision="qd_1434_4" type="approach"/>
+        <case object="npc:CH_SA_PungWeol_0005" party-broadcast="n" type="approach"/>
+        <case object="npc:CE_SA_Dummy_0045" party-broadcast="n" progress-mission="y" quest-decision="qd_1434_3" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0012" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="2" zone-1="Zone_Pungre_epic"/>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_sa_yeharang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JinSoA_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Iorak_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_PungWeol_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_PungWeol_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_PungWeol_0005" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0012" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" rollback="none">
+      <mission id="5" required-register-value="1">
+        <case object="zone:zone_pungre_2f" party-broadcast="n" progress-mission="y" quest-decision="qd_1434_6" type="enter-zone"/>
+        <case object="npc:ch_sa_yeharang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JinSoA_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Iorak_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_PungWeol_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_PungWeol_0003" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_PungWeol_0005" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0012" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" rollback="leave-zone">
+      <mission id="6" required-register-value="2">
+        <case object2="npc:MH_SA_JeGukGun_0067" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_SA_JeGukGun_0066" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="npc:CH_CT_BiMoo_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0012" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_pungre_2f"/>
+    </mission-step>
+    <mission-step id="7" rollback="leave-zone">
+      <mission id="7" required-register-value="1">
+        <case object2="npc:CH_SA_HaOBang_0031" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="npc:CH_CT_BiMoo_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0012" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_pungre_2f"/>
+    </mission-step>
+    <mission-step id="8" rollback="leave-zone">
+      <mission id="8" required-register-value="2">
+        <case object2="npc:CH_SA_KwangRyeol_0002" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:CH_SA_GwangJik_0002" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="npc:CH_CT_BiMoo_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0012" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_pungre_2f"/>
+    </mission-step>
+    <mission-step id="9" rollback="leave-zone">
+      <mission id="9" required-register-value="1">
+        <case object2="npc:CH_SA_TreasureHunter_0001" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="npc:CH_CT_BiMoo_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0012" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_pungre_2f"/>
+    </mission-step>
+    <mission-step id="10" rollback="leave-zone">
+      <mission id="10" required-register-value="1">
+        <case object2="npc:mh_sa_jegukgun_0062" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="npc:CH_CT_BiMoo_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0012" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_pungre_2f"/>
+    </mission-step>
+    <mission-step id="11" quest-decision="qd_1434_16" rollback="leave-zone" zone-1="zone_pungre_2f">
+      <mission id="11" required-register-value="1">
+        <case gadget-required="dont-care" object="npc:CE_SA_Book_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_BiMoo_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0012" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_pungre_2f"/>
+    </mission-step>
+    <mission-step id="12" quest-decision="qd_1434_15" rollback="leave-zone" zone-1="zone_pungre_2f">
+      <mission id="12" required-register-value="1" reward-1="1434_final_set1">
+        <case object="npc:CH_SA_Iorak_0004" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_pungre_2f" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <case object="npc:CH_SA_Citizen_0289" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0011" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0012" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_pungre_2f"/>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1435"/>
+    </completion>
+    <transit id="1" zone="Zone_Pungre_2f_D">
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="Zone_Pungre">
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

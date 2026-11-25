@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_639" broadcast-category="field" category="normal" district-1="deasamak" id="639" max-repeat="1" save-type="all">
+    <acquisition level="23" preceding-quest-1="q_sub_419" preceding-quest-2="q_epic_509" preceding-quest-check="and">
+      <case acquire-quest="y" party-broadcast="n" type="talk-to-self"/>
+    </acquisition>
+    <mission-step id="3">
+      <mission id="4" required-register-value="1" reward-1="639_final_set1">
+        <case grocery="General_Grocery_Quest_0012" object="npc:ce_dokchogeosa_0004" party-broadcast="n" progress-mission="y" required-item-1="General_Grocery_Quest_0012" required-item-depot="bag" required-item-loss="y" type="talk"/>
+        <case object="npc:CH_DS_BeonYang_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_DS_BeonYang_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_639_1" remove-grocery="n" type="approach"/>
+        <case object="npc:CH_DS_BeonA_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="or" id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_MuRimMeng_0001" party-broadcast="n" progress-mission="y" type="approach">
+          <filter-set name="무림맹">
+            <filter subject2="case:approached:pc" type="faction" value="factionmain1"/>
+          </filter-set>
+        </case>
+      </mission>
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_HonChunGyo_0007" party-broadcast="n" progress-mission="y" type="approach">
+          <filter-set name="혼천교">
+            <filter subject2="case:approached:pc" type="faction" value="factionmain2"/>
+          </filter-set>
+        </case>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

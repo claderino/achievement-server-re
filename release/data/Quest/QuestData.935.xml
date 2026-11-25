@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_935" broadcast-category="field" category="epic" completed-list="y" id="935" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1" reward-1="935_middle_set1">
+        <case object="npc:CH_SA_JungHaDo_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_NamGung_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_TaeGwang_0001" party-broadcast="n" type="approach"/>
+        <case object2="zoneenv2:e_button_buntayongmak" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+        <case object="zone:zone_SamaBunta_Epic5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_934_22" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_SA_TaeGwang_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_NamGung_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JungHaDo_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" rollback="leave-zone" zone-1="Zone_Jokjere_epic5">
+      <mission id="7" required-register-value="8">
+        <case object="npc:CH_SA_JungHaDo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_TaeGwang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_NamGung_0001" party-broadcast="n" type="approach"/>
+        <case object2="npc:MH_SA_HaOBanng_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_SA_HaOBanng_0003" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_SA_HaOBanng_0004" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zone:Zone_Jokjere_epic5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_935_12" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="Zone_Jokjere_epic5"/>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case object="npc:CH_SA_YoMaMa_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_935_1" type="talk"/>
+        <case object2="zoneenv2:e_gate_desertedhouse_01_1" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+        <case object="zone:Zone_Jokjere_epic5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_935_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_935_11" rollback="leave-zone" zone-1="Zone_Jokjere_epic5">
+      <mission id="9" required-register-value="1">
+        <case object2="zoneenv2:5686_footswitch_01" party-broadcast="n" progress-mission="y" type="env-entered"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8" zone-1="Zone_Jokjere_epic5"/>
+    </mission-step>
+    <mission-step id="10" quest-decision="qd_935_3" rollback="leave-zone" zone-1="Zone_Jokjere_epic5">
+      <mission id="10" required-register-value="8">
+        <case object2="npc:ME_SA_ZombieA_0004" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_SA_ZombieA_0003" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_SA_ZombieA_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8" zone-1="Zone_Jokjere_epic5"/>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case grocery="Quest_Scroll_BackChung_0058" object="npc:CH_SA_YoMaMa_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_935_5" required-item-1="Quest_Scroll_BackChung_0058" required-item-depot="bag" required-item-loss="y" type="talk"/>
+        <case object="zone:Zone_Jokjere_epic5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_935_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12" quest-decision="qd_935_14" zone-1="Zone_Jokjere_epic5">
+      <mission id="12" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_SA_YoMaMa_0004" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+        <case object2="npc:MH_SA_BlackDragon_0004" party-broadcast="y" type="killed"/>
+        <case object="zone:Zone_Jokjere_epic5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_935_7" type="enter-zone"/>
+        <fixed-reward slot-1="item:Quest_Scroll_BackChung_0052"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13">
+      <mission id="13" required-register-value="1">
+        <case object="npc:CH_SA_NamGung_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_935_8" type="talk"/>
+        <case object="zone:Zone_Mupungre_epic5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_935_9" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="14">
+      <mission id="14" required-register-value="1" reset-teleport-recycle-time="y" reward-1="935_final_set1">
+        <case grocery="Quest_Scroll_BackChung_0052" object="npc:CH_SA_TaeGwang_0002" party-broadcast="n" progress-mission="y" required-item-1="Quest_Scroll_BackChung_0052" required-item-depot="bag" required-item-loss="y" type="talk"/>
+        <case object="zone:Zone_Mupungre_epic5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_935_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_936"/>
+    </completion>
+    <transit id="1" zone="Zone_Jokjere_p0">
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="Zone_Mupungre_p0">
+      <destination mission-step-id="14" zone-index="1"/>
+      <destination mission-step-id="13" zone-index="1"/>
+    </transit>
+    <transit id="3" zone="StartZone_Default">
+      <destination mission-step-id="11" zone-index="2"/>
+      <destination mission-step-id="10" zone-index="2"/>
+      <destination mission-step-id="9" zone-index="2"/>
+      <destination mission-step-id="8" zone-index="2"/>
+      <destination mission-step-id="7" zone-index="2"/>
+      <destination mission-step-id="6" zone-index="2"/>
+      <destination mission-step-id="5" zone-index="2"/>
+      <destination mission-step-id="4" zone-index="2"/>
+      <destination mission-step-id="3" zone-index="2"/>
+      <destination mission-step-id="2" zone-index="2"/>
+      <destination mission-step-id="1" zone-index="2"/>
+      <destination mission-step-id="12" zone-index="2"/>
+      <destination mission-step-id="13" zone-index="2"/>
+      <destination mission-step-id="14" zone-index="2"/>
+    </transit>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="zone:Zone_Jokjere_epic5" party-broadcast="n" progress-mission="y" quest-decision="qd_935_12" type="enter-zone"/>
+        <case object="npc:CH_SA_JungHaDo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_TaeGwang_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_NamGung_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_935_13" zone-1="Zone_Hasire">
+      <mission id="3" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_CT_HaoDong_0009" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_NamGung_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_JungHaDo_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_TaeGwang_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case loot-item="Quest_Scroll_BackChung_0058" object2="npc:MH_CT_HaOBanng_0064" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="30" type="loot"/>
+        <case loot-item="Quest_Scroll_BackChung_0058" object2="npc:MH_CT_HaOBanng_0065" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="30" type="loot"/>
+        <case loot-item="Quest_Scroll_BackChung_0058" object2="npc:MH_CT_HaOBanng_0066" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="30" type="loot"/>
+        <case loot-item="Quest_Scroll_BackChung_0058" object2="npc:MH_CT_HaOBanng_0067" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="30" type="loot"/>
+        <case loot-item="Quest_Scroll_BackChung_0058" object2="npc:MH_CT_HaOBanng_0068" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="30" type="loot"/>
+        <case loot-item="Quest_Scroll_BackChung_0058" object2="npc:MH_CT_HaOBanng_0069" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="30" type="loot"/>
+        <case loot-item="Quest_Scroll_BackChung_0058" object2="npc:MH_CT_HaOBanng_0070" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="30" type="loot"/>
+        <case loot-item="Quest_Scroll_BackChung_0058" object2="npc:MH_CT_HaOBanng_0071" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="30" type="loot"/>
+        <case loot-item="Quest_Scroll_BackChung_0058" object2="npc:MH_CT_HaOBanng_0072" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="30" type="loot"/>
+        <case loot-item="Quest_Scroll_BackChung_0058" object2="npc:MH_CT_HaOBanng_0073" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="30" type="loot"/>
+        <case loot-item="Quest_Scroll_BackChung_0058" object2="npc:MH_CT_HaOBanng_0099" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="30" type="loot"/>
+        <case loot-item="Quest_Scroll_BackChung_0058" object2="npc:MH_CT_HaOBanng_0112" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="30" type="loot"/>
+        <case loot-item="Quest_Scroll_BackChung_0058" object2="npc:MH_CT_HaOBanng_0113" party-broadcast="n" progress-mission="y" quest-symbol-drop-prob="30" type="loot"/>
+        <case object="npc:CH_CT_HaoDong_0009" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case item="Quest_Scroll_BackChung_0058" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+      </mission>
+    </mission-step>
+    <transit id="4" zone="zone_samabunta">
+      <destination mission-step-id="1" zone-index="2"/>
+    </transit>
+  </quest>
+</table>

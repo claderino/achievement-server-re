@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1444" category="epic" completed-list="y" id="1444" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_SA_PungEmpire_0019" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="3">
+        <case object2="zoneenv2:e_chest_snowgrass_07" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_snowgrass_06" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_snowgrass_05" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_snowgrass_04" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_snowgrass_03" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_snowgrass_02" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_chest_snowgrass_01" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_1444_3_2" zone-1="zone_yakchoguild_epic">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_SA_PungEmpire_0020" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_YakChoGuild_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1444_3_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1444_1" rollback="leave-zone" zone-1="zone_yakchoguild_epic">
+      <mission id="4" required-register-value="1">
+        <case object="npc:MH_SA_JeGukGun_0085" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_Citizen_0240" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0242" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0244" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="zone_yakchoguild_epic"/>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1444_7" rollback="leave-zone" zone-1="zone_yakchoguild_epic">
+      <mission id="5" required-register-value="1">
+        <case object2="npc:MH_SA_JeGukGun_0085" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:CH_SA_Citizen_0240" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0242" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0244" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="zone_yakchoguild_epic"/>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1444_2" rollback="leave-zone" zone-1="zone_yakchoguild_epic">
+      <mission id="6" required-register-value="4">
+        <case object2="npc:MH_SA_JeGukGun_0019" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_SA_JeGukGun_0025" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_SA_JeGukGun_0024" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_SA_JeGukGun_0023" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:CH_SA_Citizen_0240" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0242" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0244" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="zone_yakchoguild_epic"/>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_1444_6" rollback="none" zone-1="zone_yakchoguild_epic">
+      <mission id="8" required-register-value="1">
+        <case grocery="Quest_Grocery_BackChung_0028" item="Quest_Grocery_BackChung_0028" party-broadcast="n" progress-mission="y" required-item-1="Quest_Grocery_BackChung_0028" required-item-depot="bag" required-item-loss="y" type="talk-to-item"/>
+        <case object="npc:CH_SA_Citizen_0241" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0243" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0245" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0239" party-broadcast="n" type="approach"/>
+        <case object="zone:Zone_YakChoGuild_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1444_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" rollback="none" zone-1="zone_yakchoguild_epic">
+      <mission id="9" required-register-value="1">
+        <case object="npc:CH_SA_PungEmpire_0021" party-broadcast="n" progress-mission="y" quest-decision="qd_1444_8" type="talk"/>
+        <case object="npc:CH_SA_Citizen_0241" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0243" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0245" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0239" party-broadcast="n" type="approach"/>
+        <case object="zone:Zone_YakChoGuild_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1444_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case object2="zoneenv2:5220_Foot_1" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="npc:CH_SA_ORakDang_0023" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_YeHaRang_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_SoYangSang_0004" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case object="npc:CH_SA_YeHaRang_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_ORakDang_0023" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_SoYangSang_0004" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1445"/>
+    </completion>
+    <transit id="1" zone="Zone_YakChoGuild">
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+    </transit>
+    <mission-step id="12">
+      <mission id="12" required-register-value="1" reward-1="1444_final_set1">
+        <case object="npc:CH_SA_ORakDang_0023" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_YeHaRang_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_SoYangSang_0004" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_1444_6" rollback="leave-zone" zone-1="zone_yakchoguild_epic">
+      <mission id="7" required-register-value="1">
+        <case loot-item="Quest_Grocery_BackChung_0028" object2="npc:MH_SA_JeGukGun_0083" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object="zone:Zone_YakChoGuild_epic" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <case object="npc:CH_SA_Citizen_0240" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0242" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0244" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0239" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="zone_yakchoguild_epic"/>
+    </mission-step>
+  </quest>
+</table>

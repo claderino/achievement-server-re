@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1449" broadcast-category="field" category="epic" completed-list="y" id="1449" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1" quest-decision="qd_1449_11" rollback="leave-zone" zone-1="zone_biwalbong_phase">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:CH_SA_CheongRyeongCtzn_0001" party-broadcast="n" progress-mission="y" type="pc-social"/>
+        <case object2="npc:CH_SA_CheongRyeongCtzn_0001" party-broadcast="n" progress-mission="y" type="pc-social"/>
+        <case object="zone:zone_biwalbong_phase" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1449_1" type="enter-zone"/>
+        <case object="zone:zone_BaekCheongPa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1448_5" type="enter-zone"/>
+        <case object="zone:zone_biwalbong" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1449_3_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1449_12" rollback="leave-zone" zone-1="zone_biwalbong_phase">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_SA_BeakMuGi_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_biwalbong_phase" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <case object="zone:zone_BaekCheongPa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1448_5" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="zone_biwalbong_phase"/>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_1449_4" rollback="leave-zone" zone-1="zone_biwalbong_phase">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:CH_SA_BeakMuGi_0001" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object="zone:zone_biwalbong_phase" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <case object="zone:zone_BaekCheongPa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1448_5" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1" zone-1="zone_biwalbong_phase"/>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="zone:zone_BaekCheongPa_Epic" party-broadcast="n" progress-mission="y" quest-decision="qd_1449_6" type="enter-zone"/>
+        <case object="zone:zone_BiWalBong" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1449_3_1" type="enter-zone"/>
+        <case object="zone:zone_BiWalBong_Phase" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1449_5_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1449_8" zone-1="zone_baekcheongpa_epic">
+      <mission id="5" required-register-value="1" reward-1="1449_final_set1">
+        <case object="npc:CH_SA_PungEmpire_0035" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object="zone:zone_BaekCheongPa_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1449_6" type="enter-zone"/>
+        <case object="npc:CH_SA_PungEmpire_0023" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1450"/>
+    </completion>
+    <transit id="1" zone="zone_BaekCheongPa_Party">
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_hukchang_classic_default">
+      <complete zone-index="1"/>
+    </transit>
+  </quest>
+</table>

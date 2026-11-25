@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+	<quest alias="tq_28160" category="tendency-tendency" id="28160" max-repeat="-1" save-type="except-completion-and-logout-save">
+		<mission-step id="1">
+			<mission id="1" required-attraction="tendency-field:CheonSangBunJi" tendency-id="2" variation-required-field-play-point-1="0" variation-required-register-value-1="5" variation-reward-field-play-point-1="64" variation-reward-tendency-score-1="64">
+				<case multi-object-1="npc:ME_WC_AnthroElephantC_0009" multi-object-2="npc:ME_WC_AnthroElephantB_0011" party-broadcast="y" progress-mission="y" type="killed"/>
+			</mission>
+		</mission-step>
+	</quest>
+</table>

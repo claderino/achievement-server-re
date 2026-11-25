@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_536" category="epic" completed-list="y" district-1="deasamak" id="536" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="2" quest-decision="qd_536_2" zone-1="zone_HakJaDg">
+      <mission id="2" required-register-value="1">
+        <case object2="npc:mh_muyeongdan_0022" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zone:zone_HakJaDg" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_536_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_536_3" zone-1="zone_HakJaDg">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_chungun_0002" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object="zone:zone_HakJaDg" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_536_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="zone:zone_MuShinBeaCha_Epic" party-broadcast="n" progress-mission="y" quest-decision="qd_536_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1" reward-1="536_final_set1">
+        <case object="npc:CH_SoYeonHwa_009" party-broadcast="n" progress-mission="y" quest-decision="qd_536_12" type="talk"/>
+        <case object="zone:zone_MuShinBeaCha_Epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_536_16" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_MuShinBeaCha_1">
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_537"/>
+    </completion>
+    <mission-step id="1" quest-decision="qd_536_17" zone-1="zone_bigbonedg">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:me_bonemaskbiga_003" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zone:zone_bigbonedg" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_535_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="npc:ch_soyeonhwa_009" party-broadcast="n" progress-mission="y" quest-decision="qd_536_6" type="talk"/>
+        <case object="zone:zone_mushinbeacha_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_536_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step hide="n" id="6" quest-decision="qd_536_7" rollback="leave-zone" zone-1="zone_mushinbeacha_epic">
+      <mission id="6" required-register-value="3">
+        <case object2="npc:ch_unguksoldier_0026" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:ch_unguksoldier_0027" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="npc:ch_soyeonhwa_009" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_mushinbeacha_epic"/>
+    </mission-step>
+    <mission-step hide="n" id="7" quest-decision="qd_536_9" rollback="leave-zone" zone-1="zone_mushinbeacha_epic">
+      <mission id="7" required-register-value="1">
+        <case object2="npc:CH_UnGukSoldier_0029" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object2="npc:CH_UnGukSoldier_0030" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="npc:ch_soyeonhwa_009" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_mushinbeacha_epic"/>
+    </mission-step>
+  </quest>
+</table>

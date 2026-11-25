@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_815" broadcast-category="field" category="normal" id="815" max-repeat="1" reset-type="none" save-type="all">
+    <acquisition check-tencent-vitality="n" level="45" preceding-quest-1="q_epic_1439" preceding-quest-2="q_sub_814" preceding-quest-check="and" preceding-quest-mission-step-1="1">
+      <case acquire-quest="y" completion-count="0" completion-count-op="ge" object="npc:CH_CT_Citizen_0061" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="3" quest-decision="qd_815_2" rollback="leave-zone" time-limit="60" time-limit-type="until" zone-1="zone_JaJakSup">
+      <mission id="3" required-register-value="9">
+        <case object2="zoneenv2:e_Chest_campfire_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_815_1" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object2="zoneenv2:e_chest_firearmbox_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case gadget="Q_Rifle_0002" gadget-required="carry" object2-1="npc:ME_CT_DarkCrazyTribeC_0012" object2-2="npc:ME_CT_DarkCrazyTribeD_0008" object2-3="npc:ME_CT_DarkCrazyTribe_0055" object2-4="npc:ME_CT_DarkCrazyTribe_0056" object2-5="npc:ME_CT_DarkCrazyTribeD_0009" object2-6="npc:ME_CT_DarkCrazyTribeC_0013" object2-7="npc:ME_CT_DarkCrazyTribeD_0010" object2-8="npc:ME_CT_DarkCrazyTribe_0057" object2-9="npc:ME_CT_DarkCrazyTribeC_0014" party-broadcast="y" progress-mission="y" skill="Gadget_Q_Rifle_0002" skill3="Gadget_Q_Rifle_0002" type="skill"/>
+        <case object="NPC:CH_CT_YuBeaHak_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_Citizen_0506" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_815_2" rollback-step-id="2" zone-1="zone_JaJakSup"/>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1" reward-1="815_final_set1">
+        <case completion-count="0" completion-count-op="ge" object="npc:CH_CT_YuBeaHak_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_Citizen_0506" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case completion-count="0" completion-count-op="ge" object="npc:CH_CT_YuBeaHak_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_Citizen_0506" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="1">
+      <mission id="1" required-register-value="7">
+        <case object2="npc:ME_CT_ToGa_0002" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object="npc:CH_CT_Citizen_0506" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

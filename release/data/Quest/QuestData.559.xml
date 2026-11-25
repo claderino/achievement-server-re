@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_559" broadcast-category="field" category="normal" district-1="deasamak" id="559" max-repeat="1" save-type="all">
+    <acquisition level="20" preceding-quest-1="q_epic_540" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ch_unguksoldier_016" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="12">
+        <case object="npc:me_treegoblin_029" object2="npc:me_treegoblin_029" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case gadget-required="dont-care" object="zoneenv:e_onoff_bonfire_01" object2="zoneenv2:e_onoff_bonfire_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object="npc:ch_unguksoldier_016" party-broadcast="n" progress-mission="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reward-1="559_final_set1">
+        <case object="npc:ch_unguksoldier_016" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_304" category="epic" completed-list="y" district-1="jeryoungrim" id="304" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition level="1"/>
+    <mission-step completion-type="and" id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_jakyoungdan_013" party-broadcast="n" progress-mission="y" quest-decision="qd_304_2" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_kwakchil_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_jakyoungdan_013" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="5">
+      <mission id="5" required-register-value="5">
+        <case object2="npc:me_soracrab_004" party-broadcast="y" prob="100" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:ch_jakyoungdan_013" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object="npc:ctzn_jinm_jakyungdan_docheonpung_002" party-broadcast="n" progress-mission="y" remove-grocery="n" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="8" retired="y">
+      <mission id="8" required-register-value="1">
+        <case object="npc:Ctzn_JinM_JaKyungDan_DoCheonPung_002" party-broadcast="n" progress-mission="n" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="9" retired="y">
+      <mission id="9" required-register-value="1">
+        <case acquire-quest="y" object="npc:ctzn_jinm_jakyungdan_docheonpung_002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="10">
+      <mission id="10" required-register-value="1" reward-1="304_final_set1">
+        <case object="npc:ctzn_jinm_jakyungdan_gongsamsik_kff_001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ctzn_jinm_jakyungdan_docheonpung_002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <transit id="2" zone="zone_ChRyoungCHN_Doctor_SP">
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+    </transit>
+    <transit id="3" zone="zone_ChRyoungCHN_DoChunPung_1_sp">
+      <destination mission-step-id="1" zone-index="3"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_305"/>
+    </completion>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="1" reward-1="304_middle_set1">
+        <case object="npc:ch_gwakdekyu_001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_dochunpung_0002" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_ChRyoungCHN_DoChunPung_sp">
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_537" broadcast-category="field" category="epic" completed-list="y" district-1="deasamak" id="537" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:mh_museong_002" object2="npc:mh_museong_002" party-broadcast="n" progress-mission="y" quest-decision="qd_537_2" type="killed"/>
+        <case object="zoneenv:e_onoff_3032altar_01" object2="zoneenv2:e_onoff_3032altar_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_gomusin" type="manipulate"/>
+        <case object="zone:zone_MuoShinReungEpic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_537_3" type="enter-zone"/>
+        <case object="zoneenv:e_door_musindoor_01" object2="zoneenv2:e_door_musindoor_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_restore" type="manipulate"/>
+        <case object="zone:zone_mushinbeacha_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_537_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_BaekWoon_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zoneenv:e_onoff_3032altar_01" object2="zoneenv2:e_onoff_3032altar_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_gomusin" type="manipulate"/>
+        <case object="zone:zone_MuoShinReungEpic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_537_7" type="enter-zone"/>
+        <case object="zone:zone_mushinbeacha_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_537_1" type="enter-zone"/>
+        <case object="npc:ch_museong_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" rollback="leave-zone">
+      <mission id="5" required-register-value="1" reward-1="537_final_set1">
+        <case gadget="Q_OrbA" gadget-required="carry-and-remove" object="npc:CH_BaekWoon_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_537_4" type="talk"/>
+        <case drop-gadget="y" gadget-required="empty" object="zoneenv:e_onoff_musintreasure_01" object2="zoneenv2:e_onoff_musintreasure_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object="npc:ch_museong_0001" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="4" zone-1="zone_muoshinreungepic"/>
+    </mission-step>
+    <transit id="1" zone="zone_MuShinBeaCha_1">
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="2"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_538"/>
+    </completion>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_baekwoon_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_536_13" type="talk"/>
+        <case object="zone:zone_muoshinreungepic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_536_14" type="enter-zone"/>
+        <case object="zone:zone_mushinbeacha_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_537_1" type="enter-zone"/>
+        <case object="zoneenv:e_onoff_3032altar_01" object2="zoneenv2:e_onoff_3032altar_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_gomusin" type="manipulate"/>
+        <case object="zoneenv:e_gate_hide_06" object2="zoneenv2:e_gate_hide_06" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+        <case object="zoneenv:e_gate_hide_05" object2="zoneenv2:e_gate_hide_05" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+        <case object="zoneenv:e_gate_hide_04" object2="zoneenv2:e_gate_hide_04" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+        <case object="zoneenv:e_gate_hide_03" object2="zoneenv2:e_gate_hide_03" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+        <case object="zoneenv:e_gate_hide_02" object2="zoneenv2:e_gate_hide_02" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+        <case object="zoneenv:e_gate_hide_01" object2="zoneenv2:e_gate_hide_01" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:mh_musin_0003" object2="npc:mh_musin_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_537_5" type="killed"/>
+        <case object="zone:zone_muoshinreungepic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_537_6" type="enter-zone"/>
+        <case object="zone:zone_mushinbeacha_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_537_1" type="enter-zone"/>
+        <case object="zoneenv:e_onoff_3032altar_01" object2="zoneenv2:e_onoff_3032altar_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_gomusin" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" rollback="none">
+      <mission id="6" required-register-value="1">
+        <case object="zone:zone_mushinbeacha_2" party-broadcast="n" progress-mission="y" quest-decision="qd_538_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

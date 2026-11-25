@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_178" broadcast-category="always" category="normal" district-1="suwal" id="178" max-repeat="1" retired="y" save-type="all" tutorial="y">
+  </quest>
+  <!--<acquisition level="11" production-id="gathering-type-4" production-exp="0" reward-1="178_final_set1"><case type="manipulate" acquire-quest="y" progress-mission="y" object2="zoneenv2:e_button_4400animalcorpse_01" /><case party-broadcast="n" type="manipulate" progress-mission="y" acquire-quest="y" object2="zoneenv2:e_button_4535animalcorpse_01" /><case party-broadcast="n" type="manipulate" progress-mission="y" acquire-quest="y" object2="zoneenv2:e_button_4000animalcorpse_01" /></acquisition>-->
+</table>

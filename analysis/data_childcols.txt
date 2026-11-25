@@ -1,0 +1,910 @@
+﻿== desc 06BE10 alias=achievement elements=2
+ elem 0 table cs=06B6D0 ncols=0 nchild=0
+ elem 1 record cs=06BD78 ncols=19 nchild=0
+== desc 06B6A0 alias=achievement-register elements=2
+ elem 0 table cs=068380 ncols=0 nchild=0
+ elem 1 record cs=06B610 ncols=10 nchild=56
+  child  0 null                                       ncols=0 size=0068
+  child  1 kill-boss-npc                              ncols=10 size=0080
+      columns @068710 count=10
+        col  0 boss-npc                             type=0A req=00 cnt=01 minc=01 min=0            max=0            off=0068 sz=0008
+        col  1 first-attacker                       type=06 req=00 cnt=01 minc=00 min=0            max=0            off=0070 sz=0001
+        col  2 last-attacker                        type=06 req=00 cnt=01 minc=00 min=0            max=0            off=0071 sz=0001
+        col  3 max-level                            type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0072 sz=0001
+        col  4 team-broadcast                       type=06 req=00 cnt=01 minc=00 min=0            max=0            off=0073 sz=0001
+        col  5 difficulty-type                      type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0074 sz=0001
+        col  6 party-member-min-count               type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0075 sz=0001
+        col  7 party-member-max-count               type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0076 sz=0001
+        col  8 party-same-job                       type=06 req=00 cnt=01 minc=00 min=0            max=0            off=0077 sz=0001
+        col  9 max-combat-sec                       type=02 req=00 cnt=01 minc=00 min=-32768       max=32767        off=0078 sz=0002
+  child  2 kill-npc                                   ncols=2 size=00B0
+      columns @068A80 count=2
+        col  0 npc                                  type=0A req=00 cnt=08 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 faction                              type=0A req=00 cnt=01 minc=00 min=0            max=0            off=00A8 sz=0008
+  child  3 kill-pc                                    ncols=6 size=0088
+      columns @068B30 count=6
+        col  0 faction                              type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 race                                 type=17 req=00 cnt=01 minc=00 min=0            max=0            off=0070 sz=0001
+        col  2 target-job                           type=17 req=00 cnt=01 minc=00 min=0            max=0            off=0071 sz=0001
+        col  3 above-level                          type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0072 sz=0001
+        col  4 below-level                          type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0073 sz=0001
+        col  5 zone                                 type=03 req=00 cnt=04 minc=00 min=-2147483647  max=2147483647   off=0074 sz=0004
+  child  4 equip-item-brand-n                         ncols=3 size=00B8
+      columns @068D40 count=3
+        col  0 item-brand                           type=0A req=00 cnt=08 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 equip-type                           type=08 req=00 cnt=08 minc=00 min=0            max=0            off=00A8 sz=0001
+        col  2 item-min-level                       type=01 req=00 cnt=08 minc=00 min=-128         max=127          off=00B0 sz=0001
+  child  5 equip-item-n                               ncols=1 size=00A8
+      columns @068E50 count=1
+        col  0 item                                 type=0A req=00 cnt=08 minc=00 min=0            max=0            off=0068 sz=0008
+  child  6 use-grocery                                ncols=1 size=00A8
+      columns @068EB0 count=1
+        col  0 item                                 type=0A req=00 cnt=08 minc=00 min=0            max=0            off=0068 sz=0008
+  child  7 use-grocery-n                              ncols=1 size=00A8
+      columns @068F10 count=1
+        col  0 item                                 type=0A req=00 cnt=08 minc=00 min=0            max=0            off=0068 sz=0008
+  child  8 use-grocery-brand-n                        ncols=1 size=00A8
+      columns @068F70 count=1
+        col  0 item-brand                           type=0A req=00 cnt=08 minc=00 min=0            max=0            off=0068 sz=0008
+  child  9 time                                       ncols=0 size=0068
+  child 10 use-skill-to-npc                           ncols=7 size=00C0
+      columns @068FD0 count=7
+        col  0 skill-id                             type=03 req=00 cnt=08 minc=00 min=-2147483647  max=2147483647   off=0068 sz=0004
+        col  1 skill-include-children               type=06 req=00 cnt=08 minc=00 min=0            max=0            off=0088 sz=0001
+        col  2 skill-variation-index                type=01 req=00 cnt=01 minc=01 min=0            max=16           off=0090 sz=0001
+        col  3 skill-variation-min-level            type=01 req=00 cnt=01 minc=01 min=-128         max=127          off=0091 sz=0001
+        col  4 npc                                  type=0A req=00 cnt=04 minc=00 min=0            max=0            off=0098 sz=0008
+        col  5 effect-attribute                     type=08 req=00 cnt=01 minc=00 min=0            max=0            off=00B8 sz=0001
+        col  6 killed                               type=06 req=00 cnt=01 minc=00 min=0            max=0            off=00B9 sz=0001
+  child 11 defend-npc-skill                           ncols=6 size=00A0
+      columns @069240 count=6
+        col  0 npc-skill                            type=0A req=00 cnt=01 minc=01 min=0            max=0            off=0068 sz=0008
+        col  1 skill-id                             type=03 req=00 cnt=08 minc=00 min=-2147483647  max=2147483647   off=0070 sz=0004
+        col  2 skill-include-children               type=06 req=00 cnt=08 minc=00 min=0            max=0            off=0090 sz=0001
+        col  3 skill-variation-index                type=01 req=00 cnt=01 minc=01 min=0            max=16           off=0098 sz=0001
+        col  4 skill-variation-min-level            type=01 req=00 cnt=01 minc=01 min=-128         max=127          off=0099 sz=0001
+        col  5 skill-defend-result                  type=08 req=00 cnt=01 minc=01 min=0            max=0            off=009A sz=0001
+  child 12 pc-exhaustion                              ncols=0 size=0068
+  child 13 pc-dead                                    ncols=2 size=0070
+      columns @069450 count=2
+        col  0 restoration                          type=06 req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0001
+        col  1 timeout                              type=06 req=00 cnt=01 minc=00 min=0            max=0            off=0069 sz=0001
+  child 14 use-gadget-to-npc                          ncols=2 size=0078
+      columns @069500 count=2
+        col  0 gadget                               type=0A req=00 cnt=01 minc=01 min=0            max=0            off=0068 sz=0008
+        col  1 npc                                  type=0A req=00 cnt=01 minc=01 min=0            max=0            off=0070 sz=0008
+  child 15 quest-complete                             ncols=1 size=0070
+      columns @0695B0 count=1
+        col  0 quest                                type=0A req=00 cnt=01 minc=01 min=0            max=0            off=0068 sz=0008
+  child 16 quest-complete-count                       ncols=2 size=0070
+      columns @069610 count=2
+        col  0 reset-type                           type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0001
+        col  1 reset-by-acquire-time                type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0069 sz=0001
+  child 17 tendency-quest-complete-count              ncols=2 size=0080
+      columns @0696C0 count=2
+        col  0 required-attraction                  type=0B req=00 cnt=01 minc=01 min=0            max=0            off=0068 sz=0010
+        col  1 tendency-id                          type=01 req=00 cnt=01 minc=01 min=0            max=3            off=0078 sz=0001
+  child 18 duel-win-count                             ncols=1 size=0070
+      columns @069770 count=1
+        col  0 duel-type                            type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0001
+  child 19 duel-grade                                 ncols=1 size=0070
+      columns @0697D0 count=1
+        col  0 duel-type                            type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0001
+  child 20 manipulate-env                             ncols=2 size=00B0
+      columns @069830 count=2
+        col  0 env2                                 type=0A req=00 cnt=08 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 env2-state                           type=08 req=00 cnt=08 minc=00 min=0            max=0            off=00A8 sz=0001
+  child 21 exchange-faction-score-count               ncols=2 size=0078
+      columns @0698E0 count=2
+        col  0 npc                                  type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 min-exchange-score                   type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0070 sz=0001
+  child 22 teleport-count                             ncols=1 size=0070
+      columns @069990 count=1
+        col  0 teleport                             type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+  child 23 help-restoration                           ncols=1 size=0078
+      columns @0699F0 count=1
+        col  0 zone                                 type=03 req=00 cnt=04 minc=00 min=-2147483647  max=2147483647   off=0068 sz=0004
+  child 24 help-resurrect                             ncols=1 size=0078
+      columns @069A50 count=1
+        col  0 zone                                 type=03 req=00 cnt=04 minc=00 min=-2147483647  max=2147483647   off=0068 sz=0004
+  child 25 get-contribution-count                     ncols=1 size=00A8
+      columns @069AB0 count=1
+        col  0 npc                                  type=0A req=00 cnt=08 minc=00 min=0            max=0            off=0068 sz=0008
+  child 26 get-contribution-score                     ncols=1 size=00A8
+      columns @069B10 count=1
+        col  0 npc                                  type=0A req=00 cnt=08 minc=00 min=0            max=0            off=0068 sz=0008
+  child 27 give-faction-score-to-refiner              ncols=1 size=00A8
+      columns @069B70 count=1
+        col  0 env2                                 type=0A req=00 cnt=08 minc=00 min=0            max=0            off=0068 sz=0008
+  child 28 duel-bot-challenge-finished-floor          ncols=0 size=0068
+  child 29 accumulate-field-play-point                ncols=0 size=0068
+  child 30 growth-item                                ncols=5 size=0080
+      columns @069BD0 count=5
+        col  0 seed-item-brand                      type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 feed-item-brand                      type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0070 sz=0008
+        col  2 seed-item-before-level               type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0078 sz=0001
+        col  3 seed-item-growth-level               type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0079 sz=0001
+        col  4 feed-item-level                      type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=007A sz=0001
+  child 31 attach-equip-gem-piece                     ncols=5 size=0080
+      columns @069D90 count=5
+        col  0 primary-item-brand                   type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 secondary-item-brand                 type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0070 sz=0008
+        col  2 primary-item-grade                   type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0078 sz=0001
+        col  3 secondary-item-grade                 type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0079 sz=0001
+        col  4 max-potential                        type=06 req=00 cnt=01 minc=00 min=0            max=0            off=007A sz=0001
+  child 32 decompose-item                             ncols=6 size=0078
+      columns @069F50 count=6
+        col  0 item-brand                           type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 item-grade                           type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0070 sz=0001
+        col  2 item-level                           type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0071 sz=0001
+        col  3 equip-type                           type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0072 sz=0001
+        col  4 equip-gem-only                       type=06 req=00 cnt=01 minc=00 min=0            max=0            off=0073 sz=0001
+        col  5 weapon-gem-level                     type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0074 sz=0001
+  child 33 decompose-item-n                           ncols=1 size=00A8
+      columns @06A160 count=1
+        col  0 item                                 type=0A req=00 cnt=08 minc=00 min=0            max=0            off=0068 sz=0008
+  child 34 decompose-item-equip-type-n                ncols=4 size=0080
+      columns @06A1C0 count=4
+        col  0 item-brand                           type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 item-grade                           type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0070 sz=0001
+        col  2 item-level                           type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0071 sz=0001
+        col  3 equip-type                           type=08 req=00 cnt=08 minc=00 min=0            max=0            off=0072 sz=0001
+  child 35 decompose-item-weapon-gem-level-n          ncols=3 size=0080
+      columns @06A320 count=3
+        col  0 weapon-gem-brand                     type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 weapon-gem-grade                     type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0070 sz=0001
+        col  2 weapon-gem-level                     type=01 req=00 cnt=08 minc=00 min=-128         max=127          off=0071 sz=0001
+  child 36 attach-gem-to-weapon                       ncols=5 size=0088
+      columns @06A430 count=5
+        col  0 weapon-brand                         type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 weapon-grade                         type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0070 sz=0001
+        col  2 weapon-gem-brand                     type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0078 sz=0008
+        col  3 weapon-gem-grade                     type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0080 sz=0001
+        col  4 weapon-gem-level                     type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0081 sz=0001
+  child 37 attach-gem-to-weapon-n                     ncols=3 size=00B8
+      columns @06A5F0 count=3
+        col  0 weapon-brand                         type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 weapon-grade                         type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0070 sz=0001
+        col  2 weapon-gem                           type=0A req=00 cnt=08 minc=00 min=0            max=0            off=0078 sz=0008
+  child 38 awakening-item                             ncols=3 size=0078
+      columns @06A700 count=3
+        col  0 item-brand                           type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 equip-type                           type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0070 sz=0001
+        col  2 result                               type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0071 sz=0001
+  child 39 transform-item-brand                       ncols=4 size=0078
+      columns @06A810 count=4
+        col  0 item-brand                           type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 item-grade                           type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0070 sz=0001
+        col  2 equip-type                           type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0071 sz=0001
+        col  3 result                               type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0072 sz=0001
+  child 40 transform-item                             ncols=2 size=0078
+      columns @06A970 count=2
+        col  0 item                                 type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 result                               type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0070 sz=0001
+  child 41 zero-durability                            ncols=2 size=0078
+      columns @06AA20 count=2
+        col  0 item-brand                           type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 item-grade                           type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0070 sz=0001
+  child 42 repair-item                                ncols=2 size=0078
+      columns @06AAD0 count=2
+        col  0 item-brand                           type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 item-grade                           type=01 req=00 cnt=01 minc=00 min=-128         max=127          off=0070 sz=0001
+  child 43 detach-post-attachment-count               ncols=2 size=0070
+      columns @06AB80 count=2
+        col  0 reason                               type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0001
+        col  1 min-received-money                   type=03 req=00 cnt=01 minc=00 min=-2147483647  max=2147483647   off=006C sz=0004
+  child 44 detach-post-attachment-money               ncols=1 size=0070
+      columns @06AC30 count=1
+        col  0 reason                               type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0001
+  child 45 detach-post-attachment-item                ncols=2 size=0078
+      columns @06AC90 count=2
+        col  0 item                                 type=0A req=00 cnt=01 minc=01 min=0            max=0            off=0068 sz=0008
+        col  1 reason                               type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0070 sz=0001
+  child 46 detach-post-attachment-item-n              ncols=2 size=00B0
+      columns @06AD40 count=2
+        col  0 item                                 type=0A req=00 cnt=08 minc=00 min=0            max=0            off=0068 sz=0008
+        col  1 reason                               type=08 req=00 cnt=01 minc=00 min=0            max=0            off=00A8 sz=0001
+  child 47 inventory-size                             ncols=0 size=0068
+  child 48 wardrobe-size                              ncols=0 size=0068
+  child 49 depot-size                                 ncols=0 size=0068
+  child 50 pc-level                                   ncols=0 size=0068
+  child 51 pc-mastery-level                           ncols=0 size=0068
+  child 52 client-only                                ncols=0 size=0068
+  child 53 party-battle-win-count                     ncols=1 size=0070
+      columns @06ADF0 count=1
+        col  0 party-battle-type                    type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0001
+  child 54 party-battle-challenge-count               ncols=1 size=0070
+      columns @06AE50 count=1
+        col  0 party-battle-type                    type=08 req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0001
+  child 55 skill-training-subject-complete            ncols=1 size=0070
+      columns @06AEB0 count=1
+        col  0 skill-training-room-group            type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0068 sz=0008
+== desc 063F30 alias=filter elements=2
+ elem 0 table cs=063850 ncols=0 nchild=0
+ elem 1 record cs=063EA0 ncols=2 nchild=44
+  child  0 number                                     ncols=0 size=0018
+  child  1 race                                       ncols=0 size=0018
+  child  2 sex                                        ncols=0 size=0018
+  child  3 job                                        ncols=0 size=0018
+  child  4 stance                                     ncols=0 size=0018
+  child  5 prop                                       ncols=0 size=0018
+  child  6 prop-percent                               ncols=0 size=0018
+  child  7 prop-flag                                  ncols=0 size=0018
+  child  8 effect-flag                                ncols=0 size=0018
+  child  9 faction                                    ncols=0 size=0018
+  child 10 active-faction                             ncols=0 size=0018
+  child 11 deactivated-faction                        ncols=0 size=0018
+  child 12 faction-reputation                         ncols=0 size=0018
+  child 13 faction-level                              ncols=0 size=0018
+  child 14 effect-attribute                           ncols=0 size=0018
+  child 15 pc                                         ncols=0 size=0018
+  child 16 weapon-type                                ncols=0 size=0018
+  child 17 party-leader                               ncols=0 size=0018
+  child 18 party-member                               ncols=0 size=0018
+  child 19 inventory                                  ncols=0 size=0018
+  child 20 field-item                                 ncols=0 size=0018
+  child 21 production                                 ncols=0 size=0018
+  child 22 production-exp                             ncols=0 size=0018
+  child 23 npc                                        ncols=0 size=0018
+  child 24 npc-id                                     ncols=0 size=0018
+  child 25 npc-convoy                                 ncols=0 size=0018
+  child 26 npc-combat                                 ncols=0 size=0018
+  child 27 npc-party                                  ncols=0 size=0018
+  child 28 npc-spawn                                  ncols=0 size=0018
+  child 29 npc-brain                                  ncols=0 size=0018
+  child 30 event-broadcasted                          ncols=0 size=0018
+  child 31 env                                        ncols=0 size=0018
+  child 32 env-id                                     ncols=0 size=0018
+  child 33 env-state                                  ncols=0 size=0018
+  child 34 env-hp-percent                             ncols=0 size=0018
+  child 35 skill                                      ncols=0 size=0018
+  child 36 skill-id                                   ncols=0 size=0018
+  child 37 skill3                                     ncols=0 size=0018
+  child 38 skill3-id                                  ncols=0 size=0018
+  child 39 effect-id                                  ncols=0 size=0018
+  child 40 quest-complete                             ncols=0 size=0018
+  child 41 quest-not-complete                         ncols=0 size=0018
+  child 42 act-sequence                               ncols=0 size=0018
+  child 43 summoned                                   ncols=0 size=0018
+== desc 063690 alias=item elements=2
+ elem 0 table cs=0630A0 ncols=0 nchild=0
+ elem 1 record cs=063600 ncols=6 nchild=6
+  child  0 weapon                                     ncols=0 size=0028
+  child  1 costume                                    ncols=0 size=0028
+  child  2 grocery                                    ncols=0 size=0028
+  child  3 gem                                        ncols=7 size=0058
+      columns @0632D0 count=7
+        col  0 gem-type                             type=08 req=00 cnt=01 minc=01 min=0            max=0            off=0028 sz=0001
+        col  1 weapon-gem-type                      type=08 req=00 cnt=01 minc=01 min=0            max=0            off=0029 sz=0001
+        col  2 weapon-gem-level                     type=02 req=00 cnt=01 minc=00 min=-32768       max=32767        off=002A sz=0002
+        col  3 ability-feeding-required-item        type=0A req=00 cnt=02 minc=00 min=0            max=0            off=0030 sz=0008
+        col  4 ability-feeding-required-item-count  type=02 req=00 cnt=02 minc=00 min=-32768       max=32767        off=0040 sz=0002
+        col  5 ability-feeding-special-item         type=0A req=00 cnt=01 minc=00 min=0            max=0            off=0048 sz=0008
+        col  6 ability-feeding-special-item-count   type=02 req=00 cnt=01 minc=00 min=-32768       max=32767        off=0050 sz=0002
+  child  4 accessory                                  ncols=0 size=0028
+  child  5 enchant                                    ncols=0 size=0028
+== desc 067F70 alias=effect elements=2
+ elem 0 table cs=064390 ncols=0 nchild=0
+ elem 1 record cs=067EE0 ncols=2 nchild=468
+  child  0 melee-physical-attack                      ncols=0 size=0018
+  child  1 melee-physical-attack-hate                 ncols=0 size=0018
+  child  2 melee-physical-attack-drain                ncols=0 size=0018
+  child  3 force-attack-hp-drain                      ncols=0 size=0018
+  child  4 force-attack-sp-drain                      ncols=0 size=0018
+  child  5 melee-physical-attack-sp-drain             ncols=0 size=0018
+  child  6 melee-physical-attack-hp-sp-drain          ncols=0 size=0018
+  child  7 force-attack-hp-sp-drain                   ncols=0 size=0018
+  child  8 range-physical-attack                      ncols=0 size=0018
+  child  9 force-attack                               ncols=0 size=0018
+  child 10 force-attack-hate                          ncols=0 size=0018
+  child 11 speed-physical-attack                      ncols=0 size=0018
+  child 12 part-attack                                ncols=0 size=0018
+  child 13 stance                                     ncols=0 size=0018
+  child 14 hp-heal                                    ncols=0 size=0018
+  child 15 hp-heal-attack-power                       ncols=0 size=0018
+  child 16 hp-damage                                  ncols=0 size=0018
+  child 17 food-interval-hp-heal                      ncols=0 size=0018
+  child 18 set-immune-breaker                         ncols=0 size=0018
+  child 19 sp-heal                                    ncols=0 size=0018
+  child 20 sp-damage                                  ncols=0 size=0018
+  child 21 desire-increase                            ncols=0 size=0018
+  child 22 set-min-hate                               ncols=0 size=0018
+  child 23 set-max-hate                               ncols=0 size=0018
+  child 24 ruin-phantom                               ncols=0 size=0018
+  child 25 shout-physical-attack                      ncols=0 size=0018
+  child 26 resurrection                               ncols=0 size=0018
+  child 27 hp-drain                                   ncols=0 size=0018
+  child 28 hp-transfer                                ncols=0 size=0018
+  child 29 cast-cancel                                ncols=0 size=0018
+  child 30 unlink                                     ncols=0 size=0018
+  child 31 extend-link                                ncols=0 size=0018
+  child 32 extend-effect                              ncols=0 size=0018
+  child 33 dispel-type                                ncols=0 size=0018
+  child 34 dispel-attribute                           ncols=0 size=0018
+  child 35 dispel-buff                                ncols=0 size=0018
+  child 36 dispel-debuff                              ncols=0 size=0018
+  child 37 transit                                    ncols=0 size=0018
+  child 38 return                                     ncols=0 size=0018
+  child 39 return-to-basecamp                         ncols=0 size=0018
+  child 40 return-sim-skill                           ncols=0 size=0018
+  child 41 instantaneous-death                        ncols=0 size=0018
+  child 42 internal-force-attack                      ncols=0 size=0018
+  child 43 refill-vitality                            ncols=0 size=0018
+  child 44 dispel-soul-mask                           ncols=0 size=0018
+  child 45 increase-special-skill-gauge               ncols=0 size=0018
+  child 46 increase-caster-special-skill-gauge        ncols=0 size=0018
+  child 47 bound                                      ncols=0 size=0018
+  child 48 link                                       ncols=0 size=0018
+  child 49 knockback                                  ncols=0 size=0018
+  child 50 tumbling                                   ncols=0 size=0018
+  child 51 detection                                  ncols=0 size=0018
+  child 52 put-in-sword                               ncols=0 size=0018
+  child 53 bind-phantom                               ncols=0 size=0018
+  child 54 bleeding                                   ncols=0 size=0018
+  child 55 buff-max-hp                                ncols=0 size=0018
+  child 56 buff-max-sp                                ncols=0 size=0018
+  child 57 additional-hp                              ncols=0 size=0018
+  child 58 stun                                       ncols=0 size=0018
+  child 59 immune-attribute                           ncols=0 size=0018
+  child 60 immune-debuff                              ncols=0 size=0018
+  child 61 invincible                                 ncols=0 size=0018
+  child 62 silent                                     ncols=0 size=0018
+  child 63 seal-military-arts                         ncols=0 size=0018
+  child 64 provocation                                ncols=0 size=0018
+  child 65 increase-defence-power                     ncols=0 size=0018
+  child 66 interval-hp-heal                           ncols=0 size=0018
+  child 67 interval-hp-heal-2                         ncols=0 size=0018
+  child 68 interval-hp-heal-3                         ncols=0 size=0018
+  child 69 item-interval-hp-heal                      ncols=0 size=0018
+  child 70 item-interval-hp-heal-2                    ncols=0 size=0018
+  child 71 item-interval-hp-heal-3                    ncols=0 size=0018
+  child 72 interval-hp-damage                         ncols=0 size=0018
+  child 73 interval-sp-heal                           ncols=0 size=0018
+  child 74 interval-sp-heal-2                         ncols=0 size=0018
+  child 75 interval-sp-heal-3                         ncols=0 size=0018
+  child 76 interval-sp-heal-4                         ncols=0 size=0018
+  child 77 item-interval-sp-heal-1                    ncols=0 size=0018
+  child 78 item-interval-sp-heal-2                    ncols=0 size=0018
+  child 79 item-interval-sp-heal-3                    ncols=0 size=0018
+  child 80 item-interval-sp-heal-4                    ncols=0 size=0018
+  child 81 interval-sp-damage                         ncols=0 size=0018
+  child 82 stagger                                    ncols=0 size=0018
+  child 83 flash                                      ncols=0 size=0018
+  child 84 internal-injury                            ncols=0 size=0018
+  child 85 midair-1                                   ncols=0 size=0018
+  child 86 midair-2                                   ncols=0 size=0018
+  child 87 midair-3                                   ncols=0 size=0018
+  child 88 down                                       ncols=0 size=0018
+  child 89 swoon                                      ncols=0 size=0018
+  child 90 kneel                                      ncols=0 size=0018
+  child 91 knob-attack                                ncols=0 size=0018
+  child 92 buff-parry                                 ncols=0 size=0018
+  child 93 buff-bounce                                ncols=0 size=0018
+  child 94 opening-eyes                               ncols=0 size=0018
+  child 95 immediately-exec                           ncols=0 size=0018
+  child 96 increase-force-damage                      ncols=0 size=0018
+  child 97 increase-heal                              ncols=0 size=0018
+  child 98 force-amplification                        ncols=0 size=0018
+  child 99 concentration                              ncols=0 size=0018
+  child 100 special-deification                        ncols=0 size=0018
+  child 101 marking                                    ncols=0 size=0018
+  child 102 vital-attacked                             ncols=0 size=0018
+  child 103 infinity-shot                              ncols=0 size=0018
+  child 104 external-injury                            ncols=0 size=0018
+  child 105 external-injury-damage                     ncols=0 size=0018
+  child 106 embers                                     ncols=0 size=0018
+  child 107 embers-explosion                           ncols=0 size=0018
+  child 108 force-seed                                 ncols=0 size=0018
+  child 109 frostbite                                  ncols=0 size=0018
+  child 110 frostbite-drain                            ncols=0 size=0018
+  child 111 magnetic-seal                              ncols=0 size=0018
+  child 112 fast-freezing                              ncols=0 size=0018
+  child 113 rupture                                    ncols=0 size=0018
+  child 114 impregnability                             ncols=0 size=0018
+  child 115 prickblood                                 ncols=0 size=0018
+  child 116 defence                                    ncols=0 size=0018
+  child 117 wildfire-1                                 ncols=0 size=0018
+  child 118 wildfire-2                                 ncols=0 size=0018
+  child 119 wildfire-3                                 ncols=0 size=0018
+  child 120 wildfire-1-explosion                       ncols=0 size=0018
+  child 121 wildfire-2-explosion                       ncols=0 size=0018
+  child 122 wildfire-3-explosion                       ncols=0 size=0018
+  child 123 hide                                       ncols=0 size=0018
+  child 124 burrow                                     ncols=0 size=0018
+  child 125 burrow-scan                                ncols=0 size=0018
+  child 126 smokescreen                                ncols=0 size=0018
+  child 127 detect-hiding                              ncols=0 size=0018
+  child 128 poison-fog                                 ncols=0 size=0018
+  child 129 modify-ability-1                           ncols=0 size=0018
+  child 130 modify-ability-2                           ncols=0 size=0018
+  child 131 modify-ability-3                           ncols=0 size=0018
+  child 132 modify-ability-4                           ncols=0 size=0018
+  child 133 modify-ability-5                           ncols=0 size=0018
+  child 134 modify-ability-6                           ncols=0 size=0018
+  child 135 modify-ability-7                           ncols=0 size=0018
+  child 136 modify-ability-8                           ncols=0 size=0018
+  child 137 modify-ability-9                           ncols=0 size=0018
+  child 138 modify-ability-10                          ncols=0 size=0018
+  child 139 modify-ability-11                          ncols=0 size=0018
+  child 140 modify-ability-12                          ncols=0 size=0018
+  child 141 modify-ability-13                          ncols=0 size=0018
+  child 142 modify-ability-14                          ncols=0 size=0018
+  child 143 modify-ability-15                          ncols=0 size=0018
+  child 144 modify-ability-16                          ncols=0 size=0018
+  child 145 modify-ability-17                          ncols=0 size=0018
+  child 146 modify-ability-18                          ncols=0 size=0018
+  child 147 modify-ability-19                          ncols=0 size=0018
+  child 148 modify-ability-20                          ncols=0 size=0018
+  child 149 modify-ability-21                          ncols=0 size=0018
+  child 150 modify-ability-22                          ncols=0 size=0018
+  child 151 modify-ability-23                          ncols=0 size=0018
+  child 152 modify-ability-24                          ncols=0 size=0018
+  child 153 modify-ability-25                          ncols=0 size=0018
+  child 154 modify-ability-26                          ncols=0 size=0018
+  child 155 modify-ability-27                          ncols=0 size=0018
+  child 156 modify-ability-28                          ncols=0 size=0018
+  child 157 modify-ability-29                          ncols=0 size=0018
+  child 158 modify-ability-30                          ncols=0 size=0018
+  child 159 modify-ability-31                          ncols=0 size=0018
+  child 160 modify-ability-32                          ncols=0 size=0018
+  child 161 modify-ability-33                          ncols=0 size=0018
+  child 162 modify-ability-34                          ncols=0 size=0018
+  child 163 modify-ability-35                          ncols=0 size=0018
+  child 164 modify-ability-36                          ncols=0 size=0018
+  child 165 modify-ability-37                          ncols=0 size=0018
+  child 166 modify-ability-38                          ncols=0 size=0018
+  child 167 modify-ability-39                          ncols=0 size=0018
+  child 168 modify-ability-40                          ncols=0 size=0018
+  child 169 modify-ability-41                          ncols=0 size=0018
+  child 170 modify-ability-42                          ncols=0 size=0018
+  child 171 modify-ability-43                          ncols=0 size=0018
+  child 172 modify-ability-44                          ncols=0 size=0018
+  child 173 modify-ability-45                          ncols=0 size=0018
+  child 174 modify-ability-46                          ncols=0 size=0018
+  child 175 modify-ability-47                          ncols=0 size=0018
+  child 176 modify-ability-48                          ncols=0 size=0018
+  child 177 modify-ability-49                          ncols=0 size=0018
+  child 178 modify-ability-50                          ncols=0 size=0018
+  child 179 modify-ability-51                          ncols=0 size=0018
+  child 180 modify-ability-52                          ncols=0 size=0018
+  child 181 modify-ability-53                          ncols=0 size=0018
+  child 182 modify-ability-54                          ncols=0 size=0018
+  child 183 modify-ability-55                          ncols=0 size=0018
+  child 184 modify-ability-56                          ncols=0 size=0018
+  child 185 modify-ability-57                          ncols=0 size=0018
+  child 186 modify-ability-58                          ncols=0 size=0018
+  child 187 modify-ability-59                          ncols=0 size=0018
+  child 188 modify-ability-60                          ncols=0 size=0018
+  child 189 modify-ability-61                          ncols=0 size=0018
+  child 190 modify-ability-62                          ncols=0 size=0018
+  child 191 modify-ability-63                          ncols=0 size=0018
+  child 192 modify-ability-64                          ncols=0 size=0018
+  child 193 modify-ability-65                          ncols=0 size=0018
+  child 194 modify-ability-66                          ncols=0 size=0018
+  child 195 modify-ability-67                          ncols=0 size=0018
+  child 196 modify-ability-68                          ncols=0 size=0018
+  child 197 modify-ability-69                          ncols=0 size=0018
+  child 198 modify-ability-70                          ncols=0 size=0018
+  child 199 modify-ability-71                          ncols=0 size=0018
+  child 200 modify-ability-72                          ncols=0 size=0018
+  child 201 modify-ability-73                          ncols=0 size=0018
+  child 202 modify-ability-74                          ncols=0 size=0018
+  child 203 modify-ability-75                          ncols=0 size=0018
+  child 204 modify-ability-76                          ncols=0 size=0018
+  child 205 modify-ability-77                          ncols=0 size=0018
+  child 206 modify-ability-78                          ncols=0 size=0018
+  child 207 modify-ability-79                          ncols=0 size=0018
+  child 208 modify-ability-80                          ncols=0 size=0018
+  child 209 modify-ability-81                          ncols=0 size=0018
+  child 210 modify-ability-82                          ncols=0 size=0018
+  child 211 modify-ability-83                          ncols=0 size=0018
+  child 212 modify-ability-84                          ncols=0 size=0018
+  child 213 modify-ability-85                          ncols=0 size=0018
+  child 214 modify-ability-86                          ncols=0 size=0018
+  child 215 modify-ability-87                          ncols=0 size=0018
+  child 216 modify-ability-88                          ncols=0 size=0018
+  child 217 modify-ability-89                          ncols=0 size=0018
+  child 218 modify-ability-90                          ncols=0 size=0018
+  child 219 modify-ability-91                          ncols=0 size=0018
+  child 220 modify-ability-92                          ncols=0 size=0018
+  child 221 modify-ability-93                          ncols=0 size=0018
+  child 222 modify-ability-94                          ncols=0 size=0018
+  child 223 modify-ability-95                          ncols=0 size=0018
+  child 224 modify-ability-96                          ncols=0 size=0018
+  child 225 modify-ability-97                          ncols=0 size=0018
+  child 226 modify-ability-98                          ncols=0 size=0018
+  child 227 modify-ability-99                          ncols=0 size=0018
+  child 228 modify-ability-100                         ncols=0 size=0018
+  child 229 modify-ability-101                         ncols=0 size=0018
+  child 230 modify-ability-102                         ncols=0 size=0018
+  child 231 modify-ability-103                         ncols=0 size=0018
+  child 232 modify-ability-104                         ncols=0 size=0018
+  child 233 modify-ability-105                         ncols=0 size=0018
+  child 234 modify-ability-106                         ncols=0 size=0018
+  child 235 modify-ability-107                         ncols=0 size=0018
+  child 236 modify-ability-108                         ncols=0 size=0018
+  child 237 modify-ability-109                         ncols=0 size=0018
+  child 238 modify-ability-110                         ncols=0 size=0018
+  child 239 modify-ability-111                         ncols=0 size=0018
+  child 240 modify-ability-112                         ncols=0 size=0018
+  child 241 modify-ability-113                         ncols=0 size=0018
+  child 242 modify-ability-114                         ncols=0 size=0018
+  child 243 modify-ability-115                         ncols=0 size=0018
+  child 244 modify-ability-116                         ncols=0 size=0018
+  child 245 modify-ability-117                         ncols=0 size=0018
+  child 246 modify-ability-118                         ncols=0 size=0018
+  child 247 modify-ability-119                         ncols=0 size=0018
+  child 248 modify-ability-120                         ncols=0 size=0018
+  child 249 modify-ability-121                         ncols=0 size=0018
+  child 250 modify-ability-122                         ncols=0 size=0018
+  child 251 modify-ability-123                         ncols=0 size=0018
+  child 252 modify-ability-124                         ncols=0 size=0018
+  child 253 modify-ability-125                         ncols=0 size=0018
+  child 254 modify-ability-126                         ncols=0 size=0018
+  child 255 modify-ability-127                         ncols=0 size=0018
+  child 256 modify-ability-128                         ncols=0 size=0018
+  child 257 modify-ability-129                         ncols=0 size=0018
+  child 258 modify-ability-130                         ncols=0 size=0018
+  child 259 modify-ability-131                         ncols=0 size=0018
+  child 260 modify-ability-132                         ncols=0 size=0018
+  child 261 modify-ability-133                         ncols=0 size=0018
+  child 262 modify-ability-134                         ncols=0 size=0018
+  child 263 modify-ability-135                         ncols=0 size=0018
+  child 264 modify-ability-136                         ncols=0 size=0018
+  child 265 modify-ability-137                         ncols=0 size=0018
+  child 266 modify-ability-138                         ncols=0 size=0018
+  child 267 modify-ability-139                         ncols=0 size=0018
+  child 268 modify-ability-140                         ncols=0 size=0018
+  child 269 modify-ability-141                         ncols=0 size=0018
+  child 270 modify-ability-142                         ncols=0 size=0018
+  child 271 modify-ability-143                         ncols=0 size=0018
+  child 272 modify-ability-144                         ncols=0 size=0018
+  child 273 modify-ability-145                         ncols=0 size=0018
+  child 274 modify-ability-146                         ncols=0 size=0018
+  child 275 modify-ability-147                         ncols=0 size=0018
+  child 276 modify-ability-148                         ncols=0 size=0018
+  child 277 modify-ability-149                         ncols=0 size=0018
+  child 278 modify-ability-150                         ncols=0 size=0018
+  child 279 modify-ability-151                         ncols=0 size=0018
+  child 280 modify-ability-152                         ncols=0 size=0018
+  child 281 modify-ability-153                         ncols=0 size=0018
+  child 282 modify-ability-154                         ncols=0 size=0018
+  child 283 modify-ability-155                         ncols=0 size=0018
+  child 284 modify-ability-156                         ncols=0 size=0018
+  child 285 modify-ability-157                         ncols=0 size=0018
+  child 286 modify-ability-158                         ncols=0 size=0018
+  child 287 modify-ability-159                         ncols=0 size=0018
+  child 288 modify-ability-160                         ncols=0 size=0018
+  child 289 modify-ability-161                         ncols=0 size=0018
+  child 290 modify-ability-162                         ncols=0 size=0018
+  child 291 modify-ability-163                         ncols=0 size=0018
+  child 292 modify-ability-164                         ncols=0 size=0018
+  child 293 modify-ability-165                         ncols=0 size=0018
+  child 294 modify-ability-166                         ncols=0 size=0018
+  child 295 modify-ability-167                         ncols=0 size=0018
+  child 296 modify-ability-168                         ncols=0 size=0018
+  child 297 modify-ability-169                         ncols=0 size=0018
+  child 298 modify-ability-170                         ncols=0 size=0018
+  child 299 modify-ability-171                         ncols=0 size=0018
+  child 300 modify-ability-172                         ncols=0 size=0018
+  child 301 modify-ability-173                         ncols=0 size=0018
+  child 302 modify-ability-174                         ncols=0 size=0018
+  child 303 modify-ability-175                         ncols=0 size=0018
+  child 304 modify-ability-176                         ncols=0 size=0018
+  child 305 modify-ability-177                         ncols=0 size=0018
+  child 306 modify-ability-178                         ncols=0 size=0018
+  child 307 modify-ability-179                         ncols=0 size=0018
+  child 308 modify-ability-180                         ncols=0 size=0018
+  child 309 modify-ability-181                         ncols=0 size=0018
+  child 310 modify-ability-182                         ncols=0 size=0018
+  child 311 modify-ability-183                         ncols=0 size=0018
+  child 312 modify-ability-184                         ncols=0 size=0018
+  child 313 modify-ability-185                         ncols=0 size=0018
+  child 314 modify-ability-186                         ncols=0 size=0018
+  child 315 modify-ability-187                         ncols=0 size=0018
+  child 316 modify-ability-188                         ncols=0 size=0018
+  child 317 modify-ability-189                         ncols=0 size=0018
+  child 318 modify-ability-190                         ncols=0 size=0018
+  child 319 modify-ability-191                         ncols=0 size=0018
+  child 320 modify-ability-192                         ncols=0 size=0018
+  child 321 modify-ability-193                         ncols=0 size=0018
+  child 322 modify-ability-194                         ncols=0 size=0018
+  child 323 modify-ability-195                         ncols=0 size=0018
+  child 324 modify-ability-196                         ncols=0 size=0018
+  child 325 modify-ability-197                         ncols=0 size=0018
+  child 326 modify-ability-198                         ncols=0 size=0018
+  child 327 modify-ability-199                         ncols=0 size=0018
+  child 328 modify-ability-200                         ncols=0 size=0018
+  child 329 modify-ability-201                         ncols=0 size=0018
+  child 330 modify-ability-202                         ncols=0 size=0018
+  child 331 modify-ability-203                         ncols=0 size=0018
+  child 332 modify-ability-204                         ncols=0 size=0018
+  child 333 modify-ability-205                         ncols=0 size=0018
+  child 334 modify-ability-206                         ncols=0 size=0018
+  child 335 modify-ability-207                         ncols=0 size=0018
+  child 336 modify-ability-208                         ncols=0 size=0018
+  child 337 modify-ability-209                         ncols=0 size=0018
+  child 338 modify-ability-210                         ncols=0 size=0018
+  child 339 modify-ability-211                         ncols=0 size=0018
+  child 340 modify-ability-212                         ncols=0 size=0018
+  child 341 modify-ability-213                         ncols=0 size=0018
+  child 342 modify-ability-214                         ncols=0 size=0018
+  child 343 modify-ability-215                         ncols=0 size=0018
+  child 344 modify-ability-216                         ncols=0 size=0018
+  child 345 modify-ability-217                         ncols=0 size=0018
+  child 346 modify-ability-218                         ncols=0 size=0018
+  child 347 modify-ability-219                         ncols=0 size=0018
+  child 348 modify-ability-220                         ncols=0 size=0018
+  child 349 modify-ability-221                         ncols=0 size=0018
+  child 350 modify-ability-222                         ncols=0 size=0018
+  child 351 modify-ability-223                         ncols=0 size=0018
+  child 352 modify-ability-224                         ncols=0 size=0018
+  child 353 modify-ability-225                         ncols=0 size=0018
+  child 354 modify-ability-226                         ncols=0 size=0018
+  child 355 modify-ability-227                         ncols=0 size=0018
+  child 356 modify-ability-228                         ncols=0 size=0018
+  child 357 modify-ability-229                         ncols=0 size=0018
+  child 358 modify-ability-230                         ncols=0 size=0018
+  child 359 modify-ability-231                         ncols=0 size=0018
+  child 360 modify-ability-232                         ncols=0 size=0018
+  child 361 modify-ability-233                         ncols=0 size=0018
+  child 362 modify-ability-234                         ncols=0 size=0018
+  child 363 modify-ability-235                         ncols=0 size=0018
+  child 364 modify-ability-236                         ncols=0 size=0018
+  child 365 modify-ability-237                         ncols=0 size=0018
+  child 366 modify-ability-238                         ncols=0 size=0018
+  child 367 modify-ability-239                         ncols=0 size=0018
+  child 368 modify-ability-240                         ncols=0 size=0018
+  child 369 modify-ability-241                         ncols=0 size=0018
+  child 370 modify-ability-242                         ncols=0 size=0018
+  child 371 modify-ability-243                         ncols=0 size=0018
+  child 372 modify-ability-244                         ncols=0 size=0018
+  child 373 modify-ability-245                         ncols=0 size=0018
+  child 374 modify-ability-246                         ncols=0 size=0018
+  child 375 modify-ability-247                         ncols=0 size=0018
+  child 376 modify-ability-248                         ncols=0 size=0018
+  child 377 modify-ability-249                         ncols=0 size=0018
+  child 378 modify-ability-250                         ncols=0 size=0018
+  child 379 modify-ability-251                         ncols=0 size=0018
+  child 380 modify-ability-252                         ncols=0 size=0018
+  child 381 modify-ability-253                         ncols=0 size=0018
+  child 382 modify-ability-254                         ncols=0 size=0018
+  child 383 modify-ability-255                         ncols=0 size=0018
+  child 384 modify-ability-256                         ncols=0 size=0018
+  child 385 modify-ability-257                         ncols=0 size=0018
+  child 386 modify-ability-258                         ncols=0 size=0018
+  child 387 modify-ability-259                         ncols=0 size=0018
+  child 388 modify-ability-260                         ncols=0 size=0018
+  child 389 modify-ability-261                         ncols=0 size=0018
+  child 390 modify-ability-262                         ncols=0 size=0018
+  child 391 modify-ability-263                         ncols=0 size=0018
+  child 392 modify-ability-264                         ncols=0 size=0018
+  child 393 modify-ability-265                         ncols=0 size=0018
+  child 394 modify-ability-266                         ncols=0 size=0018
+  child 395 modify-ability-267                         ncols=0 size=0018
+  child 396 modify-ability-268                         ncols=0 size=0018
+  child 397 modify-ability-269                         ncols=0 size=0018
+  child 398 modify-ability-270                         ncols=0 size=0018
+  child 399 modify-ability-271                         ncols=0 size=0018
+  child 400 modify-ability-272                         ncols=0 size=0018
+  child 401 modify-ability-273                         ncols=0 size=0018
+  child 402 modify-ability-274                         ncols=0 size=0018
+  child 403 modify-ability-275                         ncols=0 size=0018
+  child 404 modify-ability-276                         ncols=0 size=0018
+  child 405 modify-ability-277                         ncols=0 size=0018
+  child 406 modify-ability-278                         ncols=0 size=0018
+  child 407 modify-ability-279                         ncols=0 size=0018
+  child 408 modify-ability-280                         ncols=0 size=0018
+  child 409 modify-ability-281                         ncols=0 size=0018
+  child 410 modify-ability-282                         ncols=0 size=0018
+  child 411 modify-ability-283                         ncols=0 size=0018
+  child 412 modify-ability-284                         ncols=0 size=0018
+  child 413 modify-ability-285                         ncols=0 size=0018
+  child 414 modify-ability-286                         ncols=0 size=0018
+  child 415 modify-ability-287                         ncols=0 size=0018
+  child 416 modify-ability-288                         ncols=0 size=0018
+  child 417 modify-ability-289                         ncols=0 size=0018
+  child 418 modify-ability-290                         ncols=0 size=0018
+  child 419 equip                                      ncols=0 size=0018
+  child 420 modify-move-speed                          ncols=0 size=0018
+  child 421 modify-cast-speed                          ncols=0 size=0018
+  child 422 dull                                       ncols=0 size=0018
+  child 423 initialize-recycle-group                   ncols=0 size=0018
+  child 424 modify-recycle-time                        ncols=0 size=0018
+  child 425 interval-melee-physical-damage             ncols=0 size=0018
+  child 426 interval-range-physical-damage             ncols=0 size=0018
+  child 427 interval-force-damage                      ncols=0 size=0018
+  child 428 burn                                       ncols=0 size=0018
+  child 429 binding-skill-step                         ncols=0 size=0018
+  child 430 recall-to-caster                           ncols=0 size=0018
+  child 431 recall-to-position                         ncols=0 size=0018
+  child 432 embers-explosion-timer                     ncols=0 size=0018
+  child 433 replace-position                           ncols=0 size=0018
+  child 434 poison                                     ncols=0 size=0018
+  child 435 poison2                                    ncols=0 size=0018
+  child 436 poison-explosion                           ncols=0 size=0018
+  child 437 poison2-explosion                          ncols=0 size=0018
+  child 438 applied-poison                             ncols=0 size=0018
+  child 439 spider-web                                 ncols=0 size=0018
+  child 440 time-bomb                                  ncols=0 size=0018
+  child 441 defence-block                              ncols=0 size=0018
+  child 442 dash-block                                 ncols=0 size=0018
+  child 443 dexterity                                  ncols=0 size=0018
+  child 444 help-restoration                           ncols=0 size=0018
+  child 445 grade                                      ncols=0 size=0018
+  child 446 recharge-heart-count                       ncols=0 size=0018
+  child 447 safety-area                                ncols=0 size=0018
+  child 448 recharge-guild-battle-field                ncols=0 size=0018
+  child 449 enable-guild-battle-field                  ncols=0 size=0018
+  child 450 debuff-guild-battle-field                  ncols=0 size=0018
+  child 451 duel-interference                          ncols=0 size=0018
+  child 452 dash                                       ncols=0 size=0018
+  child 453 fall-damage                                ncols=0 size=0018
+  child 454 airdash                                    ncols=0 size=0018
+  child 455 exhaustion                                 ncols=0 size=0018
+  child 456 revive-except-rule                         ncols=0 size=0018
+  child 457 use-heart-count                            ncols=0 size=0018
+  child 458 item-ability                               ncols=0 size=0018
+  child 459 achievement-ability                        ncols=0 size=0018
+  child 460 changed-property                           ncols=0 size=0018
+  child 461 oceanic                                    ncols=0 size=0018
+  child 462 fall-death                                 ncols=0 size=0018
+  child 463 air-knockback                              ncols=0 size=0018
+  child 464 ghost                                      ncols=0 size=0018
+  child 465 duel-fighter-change                        ncols=0 size=0018
+  child 466 duel-fighter-time-limit                    ncols=0 size=0018
+  child 467 mastery-stat-equip                         ncols=0 size=0018
+== desc 062F30 alias=npc elements=2
+ elem 0 table cs=062CC0 ncols=0 nchild=0
+ elem 1 record cs=062E98 ncols=5 nchild=0
+== desc 0618D0 alias=skill3 elements=2
+ elem 0 table cs=0616B0 ncols=0 nchild=0
+ elem 1 record cs=061840 ncols=3 nchild=3
+  child  0 active-skill                               ncols=0 size=0018
+  child  1 passive-skill                              ncols=0 size=0018
+  child  2 action                                     ncols=0 size=0018
+== desc 060BC0 alias=zoneenv2 elements=2
+ elem 0 table cs=0608F0 ncols=0 nchild=0
+ elem 1 record cs=060B30 ncols=1 nchild=14
+  child  0 button                                     ncols=0 size=0018
+  child  1 chest                                      ncols=0 size=0018
+  child  2 pot                                        ncols=0 size=0018
+  child  3 gate                                       ncols=0 size=0018
+  child  4 wall                                       ncols=0 size=0018
+  child  5 refiner                                    ncols=0 size=0018
+  child  6 control-point                              ncols=0 size=0018
+  child  7 portal                                     ncols=0 size=0018
+  child  8 foot-switch                                ncols=0 size=0018
+  child  9 effect-region                              ncols=0 size=0018
+  child 10 airdash                                    ncols=0 size=0018
+  child 11 airdash-leave                              ncols=0 size=0018
+  child 12 oceanic-region                             ncols=0 size=0018
+  child 13 fall-death                                 ncols=0 size=0018
+== desc 062C90 alias=quest elements=24
+ elem 0 table cs=061900 ncols=0 nchild=0
+ elem 1 quest cs=061AD8 ncols=5 nchild=0
+ elem 2 filter cs=063EA0 ncols=2 nchild=44
+  child  0 number                                     ncols=0 size=0018
+  child  1 race                                       ncols=0 size=0018
+  child  2 sex                                        ncols=0 size=0018
+  child  3 job                                        ncols=0 size=0018
+  child  4 stance                                     ncols=0 size=0018
+  child  5 prop                                       ncols=0 size=0018
+  child  6 prop-percent                               ncols=0 size=0018
+  child  7 prop-flag                                  ncols=0 size=0018
+  child  8 effect-flag                                ncols=0 size=0018
+  child  9 faction                                    ncols=0 size=0018
+  child 10 active-faction                             ncols=0 size=0018
+  child 11 deactivated-faction                        ncols=0 size=0018
+  child 12 faction-reputation                         ncols=0 size=0018
+  child 13 faction-level                              ncols=0 size=0018
+  child 14 effect-attribute                           ncols=0 size=0018
+  child 15 pc                                         ncols=0 size=0018
+  child 16 weapon-type                                ncols=0 size=0018
+  child 17 party-leader                               ncols=0 size=0018
+  child 18 party-member                               ncols=0 size=0018
+  child 19 inventory                                  ncols=0 size=0018
+  child 20 field-item                                 ncols=0 size=0018
+  child 21 production                                 ncols=0 size=0018
+  child 22 production-exp                             ncols=0 size=0018
+  child 23 npc                                        ncols=0 size=0018
+  child 24 npc-id                                     ncols=0 size=0018
+  child 25 npc-convoy                                 ncols=0 size=0018
+  child 26 npc-combat                                 ncols=0 size=0018
+  child 27 npc-party                                  ncols=0 size=0018
+  child 28 npc-spawn                                  ncols=0 size=0018
+  child 29 npc-brain                                  ncols=0 size=0018
+  child 30 event-broadcasted                          ncols=0 size=0018
+  child 31 env                                        ncols=0 size=0018
+  child 32 env-id                                     ncols=0 size=0018
+  child 33 env-state                                  ncols=0 size=0018
+  child 34 env-hp-percent                             ncols=0 size=0018
+  child 35 skill                                      ncols=0 size=0018
+  child 36 skill-id                                   ncols=0 size=0018
+  child 37 skill3                                     ncols=0 size=0018
+  child 38 skill3-id                                  ncols=0 size=0018
+  child 39 effect-id                                  ncols=0 size=0018
+  child 40 quest-complete                             ncols=0 size=0018
+  child 41 quest-not-complete                         ncols=0 size=0018
+  child 42 act-sequence                               ncols=0 size=0018
+  child 43 summoned                                   ncols=0 size=0018
+ elem 3 filter-set cs=061AF8 ncols=0 nchild=0
+ elem 4 reaction-set cs=061B18 ncols=0 nchild=0
+ elem 5 acquisition-loss cs=061B38 ncols=0 nchild=0
+ elem 6 acquisition cs=061B58 ncols=0 nchild=0
+ elem 7 mission-step cs=061BD8 ncols=1 nchild=0
+ elem 8 case cs=061F40 ncols=0 nchild=23
+  child  0 talk                                       ncols=0 size=0006
+  child  1 talk-to-item                               ncols=0 size=0006
+  child  2 talk-to-self                               ncols=0 size=0006
+  child  3 manipulate                                 ncols=0 size=0006
+  child  4 npc-manipulate                             ncols=0 size=0006
+  child  5 approach                                   ncols=1 size=0018
+      columns @061C00 count=1
+        col  0 object                               type=0B req=00 cnt=01 minc=01 min=0            max=0            off=0008 sz=0010
+  child  6 skill                                      ncols=0 size=0006
+  child  7 loot                                       ncols=0 size=0006
+  child  8 killed                                     ncols=0 size=0006
+  child  9 finish-blow                                ncols=0 size=0006
+  child 10 env-entered                                ncols=0 size=0006
+  child 11 enter-zone                                 ncols=0 size=0006
+  child 12 convoy-arrived                             ncols=0 size=0006
+  child 13 convoy-failed                              ncols=0 size=0006
+  child 14 npc-bleeding-occured                       ncols=0 size=0006
+  child 15 enter-portal                               ncols=0 size=0006
+  child 16 acquire-summoned                           ncols=0 size=0006
+  child 17 pc-social                                  ncols=0 size=0006
+  child 18 join-faction                               ncols=0 size=0006
+  child 19 duel-finish                                ncols=0 size=0006
+  child 20 party-battle                               ncols=0 size=0006
+  child 21 complete-quest                             ncols=0 size=0006
+  child 22 pick-up-fielditem                          ncols=0 size=0006
+ elem 9 tutorial-case cs=0623A0 ncols=0 nchild=34
+  child  0 acquire-item                               ncols=0 size=0006
+  child  1 equip-item                                 ncols=0 size=0006
+  child  2 use-item                                   ncols=0 size=0006
+  child  3 grow-item                                  ncols=0 size=0006
+  child  4 transform-item                             ncols=0 size=0006
+  child  5 pick-up-fielditem                          ncols=0 size=0006
+  child  6 put-down-fielditem                         ncols=0 size=0006
+  child  7 targeting                                  ncols=0 size=0006
+  child  8 talk-start                                 ncols=0 size=0006
+  child  9 window-open                                ncols=0 size=0006
+  child 10 complete-self-revival                      ncols=0 size=0006
+  child 11 npc-bleeding                               ncols=0 size=0006
+  child 12 pc-bleeding                                ncols=0 size=0006
+  child 13 exhausted                                  ncols=0 size=0006
+  child 14 attacked                                   ncols=0 size=0006
+  child 15 acquire-sp                                 ncols=0 size=0006
+  child 16 skill                                      ncols=0 size=0006
+  child 17 skill-sequence                             ncols=0 size=0006
+  child 18 skill-training                             ncols=0 size=0006
+  child 19 quest-tracking-position                    ncols=0 size=0006
+  child 20 repair-with-campfire                       ncols=0 size=0006
+  child 21 teleport                                   ncols=0 size=0006
+  child 22 expand-inventory                           ncols=0 size=0006
+  child 23 gem-compose                                ncols=0 size=0006
+  child 24 gem-decompose                              ncols=0 size=0006
+  child 25 weapon-gem                                 ncols=0 size=0006
+  child 26 detach-weapon-gem                          ncols=0 size=0006
+  child 27 airdash                                    ncols=0 size=0006
+  child 28 enlarge-mini-map                           ncols=0 size=0006
+  child 29 transparent-mini-map                       ncols=0 size=0006
+  child 30 resurrecting-summoned                      ncols=0 size=0006
+  child 31 move-to-position                           ncols=0 size=0006
+  child 32 use-heart-count                            ncols=0 size=0006
+  child 33 charge-heart-count                         ncols=0 size=0006
+ elem 10 completion-loss cs=0623C0 ncols=0 nchild=0
+ elem 11 giveup-loss cs=0623E0 ncols=0 nchild=0
+ elem 12 basic-reward cs=062400 ncols=0 nchild=0
+ elem 13 fixed-reward cs=062420 ncols=0 nchild=0
+ elem 14 optional-reward cs=062440 ncols=0 nchild=0
+ elem 15 mission cs=062568 ncols=3 nchild=0
+ elem 16 mission-step-success cs=062588 ncols=0 nchild=0
+ elem 17 mission-step-fail cs=0625A8 ncols=0 nchild=0
+ elem 18 completion cs=0625C8 ncols=0 nchild=0
+ elem 19 next-quest cs=0625E8 ncols=0 nchild=0
+ elem 20 transit cs=062668 ncols=1 nchild=0
+ elem 21 destination cs=0626E8 ncols=1 nchild=0
+ elem 22 complete cs=062708 ncols=0 nchild=0
+ elem 23 not-acquire cs=062728 ncols=0 nchild=0

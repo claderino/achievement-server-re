@@ -1,0 +1,1435 @@
+AchievementDaemon.exe 0.0.210.567  <->  RankingDaemon.exe 0.0.210.92
+pairs: 721  aligned 198, mutual-best 462, mutual-best-2 61, accepted similarity >= 0.60
+
+
+#### here: ? ####
+sub_01000 59    -> -                                            [ManageChannel.cpp]          sim=0.87 mutual-best   [here says ?]
+
+#### here: PacketUtil.h ####
+sub_01040 225   -> -                                            [PacketUtil.h]               sim=0.87 mutual-best
+sub_01130 4        (no counterpart)
+sub_01140 4        (no counterpart)
+sub_01150 9        (no counterpart)
+sub_01160 4        (no counterpart)
+sub_01170 25       (no counterpart)
+
+#### here: FragmentPacket.cpp ####
+sub_011D0 278   -> -                                            [FragmentPacket.cpp]         sim=1.00 mutual-best
+sub_012F0 112   -> -                                            [FragmentPacket.cpp]         sim=1.00 mutual-best
+sub_01360 11    -> -                                            [ManageChannel.cpp]          sim=1.00 aligned   [here says FragmentPacket.cpp]
+sub_01370 16       (no counterpart)
+sub_01380 65    -> -                                            [RankingDaemon.cpp]          sim=1.00 mutual-best   [here says FragmentPacket.cpp]
+
+#### here: DataReaderLib_StlMemory.h ####
+sub_013D0 133   -> -                                            [DataReaderLib_StlMemory.h]  sim=0.81 mutual-best
+sub_01460 93    -> -                                            [DataReaderLib_StlMemory.h]  sim=0.87 mutual-best
+sub_014C0 240   -> RefCnt_Release                               [DataReaderLib_StlMemory.h]  sim=0.87 mutual-best
+sub_015B0 16       (no counterpart)
+sub_015C0 29       (no counterpart)
+sub_015E0 69       (no counterpart)
+sub_01630 32       (no counterpart)
+sub_01650 6        (no counterpart)
+sub_01660 50       (no counterpart)
+sub_016B0 71       (no counterpart)
+sub_01700 8        (no counterpart)
+sub_01710 8        (no counterpart)
+sub_01720 8        (no counterpart)
+sub_01730 8        (no counterpart)
+sub_01740 6        (no counterpart)
+sub_01750 6        (no counterpart)
+sub_01760 6        (no counterpart)
+sub_01770 74       (no counterpart)
+sub_017C0 6        (no counterpart)
+sub_017D0 56       (no counterpart)
+
+#### here: AchievementDaemon.cpp ####
+sub_01810 355      (no counterpart)
+sub_01980 23    -> -                                            [RankingDB.cpp]              sim=1.00 aligned   [here says AchievementDaemon.cpp]
+sub_019A0 11       (no counterpart)
+sub_019B0 14       (no counterpart)
+sub_019C0 169      (no counterpart)
+sub_01A70 192      (no counterpart)
+
+#### here: LogNetwork.cpp ####
+sub_01B30 457      (no counterpart)
+
+#### here: AchievementDaemon.cpp ####
+sub_01D00 1828     (no counterpart)
+sub_02430 303      (no counterpart)
+sub_02560 325      (no counterpart)
+sub_026B0 736      (no counterpart)
+sub_02990 114   -> -                                            [InfoGateChannel.cpp]        sim=0.66 mutual-best-2   (weak)   [here says AchievementDaemon.cpp]
+
+#### here: DaemonConfig.cpp ####
+sub_02A10 407      (no counterpart)
+
+#### here: AchievementDaemon.cpp ####
+sub_02BB0 79       (no counterpart)
+sub_02C00 316   -> -                                            [RankingDaemon.cpp]          sim=0.67 mutual-best-2   (weak)   [here says AchievementDaemon.cpp]
+sub_02D40 43       (no counterpart)
+
+#### here: AchievementDB.cpp ####
+sub_02D70 1920     (no counterpart)
+sub_034F0 2008     (no counterpart)
+sub_03CD0 1297     (no counterpart)
+sub_041F0 1265     (no counterpart)
+sub_046F0 1380     (no counterpart)
+sub_04C60 1380     (no counterpart)
+sub_051D0 773      (no counterpart)
+sub_054E0 1091     (no counterpart)
+sub_05930 641      (no counterpart)
+sub_05BC0 641      (no counterpart)
+sub_05E50 180      (no counterpart)
+sub_05F10 62    -> -                                            [Timer.cpp]                  sim=0.71 mutual-best-2   [here says AchievementDB.cpp]
+sub_05F50 128      (no counterpart)
+
+#### here: Timer.cpp ####
+sub_05FD0 182   -> -                                            [Timer.cpp]                  sim=1.00 mutual-best
+sub_06090 137   -> -                                            [RankingSeason.cpp]          sim=1.00 mutual-best-2   [here says Timer.cpp]
+sub_06120 137      (no counterpart)
+sub_061B0 288   -> -                                            [GameChannel.cpp]            sim=0.79 mutual-best   [here says Timer.cpp]
+sub_062D0 223   -> -                                            [Timer.cpp]                  sim=0.79 mutual-best
+sub_063B0 225   -> -                                            [RankingSeason.cpp]          sim=0.78 mutual-best-2   [here says Timer.cpp]
+
+#### here: AutoKeyTable.cpp ####
+sub_064A0 66    -> -                                            [AutoKeyTable.cpp]           sim=1.00 mutual-best
+sub_064F0 74    -> -                                            [RankingList.cpp]            sim=0.82 aligned   [here says AutoKeyTable.cpp]
+sub_06540 16       (no counterpart)
+sub_06550 33       (no counterpart)
+sub_06575 11       (no counterpart)
+sub_06580 51       (no counterpart)
+sub_065C0 48       (no counterpart)
+
+#### here: AchievementEvent.cpp ####
+sub_065F0 205      (no counterpart)
+
+#### here: DataReaderLib_StlMemory.h ####
+sub_066C0 222   -> RefCnt_AddRef                                [DataReaderLib_StlMemory.h]  sim=0.87 mutual-best
+
+#### here: AchievementEventList.cpp ####
+sub_067A0 253      (no counterpart)
+sub_068A0 368      (no counterpart)
+sub_06A10 11       (no counterpart)
+sub_06A30 5        (no counterpart)
+sub_06A40 14       (no counterpart)
+sub_06A50 36       (no counterpart)
+sub_06A90 8        (no counterpart)
+sub_06AA0 706      (no counterpart)
+sub_06D70 23       (no counterpart)
+sub_06D90 79    -> -                                            [RankingList.cpp]            sim=0.73 aligned   [here says AchievementEventList.cpp]
+sub_06DF0 581      (no counterpart)
+
+#### here: AchievementEventManager.cpp ####
+sub_07040 476      (no counterpart)
+sub_07220 366      (no counterpart)
+sub_07390 940      (no counterpart)
+sub_07740 660      (no counterpart)
+sub_079E0 176      (no counterpart)
+sub_07A90 454      (no counterpart)
+sub_07C60 535      (no counterpart)
+sub_07E80 566      (no counterpart)
+sub_080C0 672      (no counterpart)
+sub_08360 131   -> -                                            [InfoGateChannel.cpp]        sim=0.68 mutual-best-2   (weak)   [here says AchievementEventManager.cpp]
+sub_083F0 505      (no counterpart)
+sub_085F0 242      (no counterpart)
+sub_086F0 473      (no counterpart)
+sub_088D0 455      (no counterpart)
+sub_08AA0 489      (no counterpart)
+sub_08C90 143   -> -                                            [RankingSeason.cpp]          sim=0.83 mutual-best   [here says AchievementEventManager.cpp]
+sub_08D20 373      (no counterpart)
+sub_08EA0 392   -> -                                            [SkipListExNode.cpp]         sim=0.62 mutual-best-2   (weak)   [here says AchievementEventManager.cpp]
+sub_09030 135   -> -                                            [RankingSeason.cpp]          sim=0.75 aligned   [here says AchievementEventManager.cpp]
+
+#### here: AutoKeyTable.cpp ####
+sub_090C0 140   -> -                                            [AutoKeyTable.cpp]           sim=1.00 mutual-best
+sub_09150 84       (no counterpart)
+sub_091B0 218   -> -                                            [RankingSeason.cpp]          sim=1.00 mutual-best   [here says AutoKeyTable.cpp]
+sub_09290 101   -> -                                            [RankingSeason.cpp]          sim=0.75 mutual-best-2   [here says AutoKeyTable.cpp]
+sub_09300 31       (no counterpart)
+sub_09320 584      (no counterpart)
+
+#### here: AssociativeTable.cpp ####
+sub_09570 86    -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+sub_095D0 527   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+sub_097E0 298   -> -                                            [RankingSeason.cpp]          sim=0.78 mutual-best   [here says AssociativeTable.cpp]
+sub_09910 130   -> -                                            [RankingSeason.cpp]          sim=0.73 mutual-best-2   [here says AssociativeTable.cpp]
+sub_099A0 127      (no counterpart)
+
+#### here: Timer.cpp ####
+sub_09A20 46    -> -                                            [Timer.cpp]                  sim=1.00 mutual-best-2
+sub_09A50 50       (no counterpart)
+sub_09A90 8        (no counterpart)
+
+#### here: StringBuilder.cpp ####
+sub_09AA0 329      (no counterpart)
+sub_09BF0 23       (no counterpart)
+sub_09C10 178      (no counterpart)
+sub_09CD0 146      (no counterpart)
+sub_09D70 153      (no counterpart)
+sub_09E10 96    -> -                                            [PlayerManager.cpp]          sim=0.81 mutual-best   [here says StringBuilder.cpp]
+sub_09E70 389      (no counterpart)
+sub_0A000 253      (no counterpart)
+sub_0A100 408      (no counterpart)
+sub_0A2A0 402      (no counterpart)
+
+#### here: AchievementLog.cpp ####
+sub_0A440 1892     (no counterpart)
+sub_0ABB0 43       (no counterpart)
+sub_0ABE0 14       (no counterpart)
+sub_0ABF0 6        (no counterpart)
+sub_0AC00 5        (no counterpart)
+sub_0AC10 23       (no counterpart)
+sub_0AC30 6        (no counterpart)
+sub_0AC40 6        (no counterpart)
+
+#### here: AchievementSessionHandler.cpp ####
+sub_0AC50 475      (no counterpart)
+sub_0AE30 72       (no counterpart)
+sub_0AE80 81       (no counterpart)
+sub_0AEE0 469      (no counterpart)
+sub_0B0C0 409      (no counterpart)
+sub_0B260 33       (no counterpart)
+sub_0B290 132      (no counterpart)
+sub_0B320 79       (no counterpart)
+sub_0B370 160      (no counterpart)
+sub_0B410 1309     (no counterpart)
+sub_0B930 135      (no counterpart)
+sub_0B9C0 263      (no counterpart)
+sub_0BAD0 304      (no counterpart)
+sub_0BC00 229      (no counterpart)
+sub_0BCF0 179   -> GameChannelMgr_FindGame                      [GameChannel.cpp]            sim=0.74 mutual-best-2   [here says AchievementSessionHandler.cpp]
+sub_0BDB0 569      (no counterpart)
+sub_0BFF0 192      (no counterpart)
+sub_0C0B0 172   -> -                                            [InfoGateChannel.cpp]        sim=0.78 mutual-best   [here says AchievementSessionHandler.cpp]
+sub_0C160 1071     (no counterpart)
+sub_0C590 298   -> HandleRankingGame_PingReq                    [GamePacketHandler.cpp]      sim=0.71 mutual-best-2   [here says AchievementSessionHandler.cpp]
+
+#### here: PacketUtil.cpp ####
+sub_0C6C0 1710     (no counterpart)
+sub_0CD70 164      (no counterpart)
+
+#### here: AchievementSessionHandler.cpp ####
+sub_0CE20 50       (no counterpart)
+sub_0CE60 81       (no counterpart)
+sub_0CEC0 163   -> -                                            [InfoGateChannel.cpp]        sim=0.64 mutual-best-2   (weak)   [here says AchievementSessionHandler.cpp]
+sub_0CF70 409      (no counterpart)
+sub_0D110 129      (no counterpart)
+sub_0D1A0 203      (no counterpart)
+sub_0D270 152      (no counterpart)
+sub_0D310 193      (no counterpart)
+sub_0D3E0 468      (no counterpart)
+sub_0D5C0 140      (no counterpart)
+sub_0D650 511      (no counterpart)
+sub_0D850 879   -> -                                            [RankingSeason.cpp]          sim=0.85 mutual-best-2   [here says AchievementSessionHandler.cpp]
+sub_0DBC0 62       (no counterpart)
+sub_0DC00 90       (no counterpart)
+sub_0DC60 31       (no counterpart)
+sub_0DC80 218   -> -                                            [PlayerManager.cpp]          sim=1.00 mutual-best-2   [here says AchievementSessionHandler.cpp]
+sub_0DD60 225      (no counterpart)
+sub_0DE50 135      (no counterpart)
+sub_0DEE0 101      (no counterpart)
+sub_0DF50 43       (no counterpart)
+sub_0DF80 536      (no counterpart)
+sub_0E1A0 299   -> -                                            [RankingSeason.cpp]          sim=0.78 mutual-best-2   [here says AchievementSessionHandler.cpp]
+sub_0E2D0 674   -> -                                            [RankingSeason.cpp]          sim=0.84 aligned   [here says AchievementSessionHandler.cpp]
+sub_0E580 127   -> -                                            [RankingSeason.cpp]          sim=0.73 aligned   [here says AchievementSessionHandler.cpp]
+sub_0E600 14       (no counterpart)
+sub_0E610 3        (no counterpart)
+sub_0E620 30       (no counterpart)
+sub_0E640 170   -> -                                            [AccumulateSeasonInterimScoreJobTimer.cpp] sim=0.85 mutual-best   [here says AchievementSessionHandler.cpp]
+
+#### here: Crypto.cpp ####
+sub_0E6F0 117   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+
+#### here: DataManager.cpp ####
+sub_0E770 656      (no counterpart)
+sub_0EA00 79       (no counterpart)
+sub_0EA50 79       (no counterpart)
+sub_0EAA0 2118     (no counterpart)
+sub_0F2F0 600   -> -                                            [DataManager.cpp]            sim=0.71 mutual-best-2
+sub_0F550 1251     (no counterpart)
+sub_0FA40 1866     (no counterpart)
+sub_10190 1467     (no counterpart)
+sub_10750 401      (no counterpart)
+sub_108F0 701      (no counterpart)
+sub_10BB0 319      (no counterpart)
+sub_10CF0 358      (no counterpart)
+sub_10E60 95       (no counterpart)
+sub_10EC0 218      (no counterpart)
+sub_10FA0 218      (no counterpart)
+sub_11080 879      (no counterpart)
+sub_113F0 135      (no counterpart)
+sub_11480 879      (no counterpart)
+sub_117F0 135      (no counterpart)
+sub_11880 879      (no counterpart)
+sub_11BF0 101      (no counterpart)
+sub_11C60 86    -> -                                            [RankingSeason.cpp]          sim=1.00 mutual-best-2   [here says DataManager.cpp]
+sub_11CC0 90       (no counterpart)
+sub_11D20 101      (no counterpart)
+sub_11D90 86       (no counterpart)
+sub_11DF0 90       (no counterpart)
+sub_11E50 674   -> -                                            [RankingList.cpp]            sim=0.84 mutual-best-2   [here says DataManager.cpp]
+sub_12100 674      (no counterpart)
+sub_123B0 674      (no counterpart)
+sub_12660 123      (no counterpart)
+sub_126E0 125      (no counterpart)
+sub_12760 135      (no counterpart)
+
+#### here: ParseAchievementEvent.cpp ####
+sub_127F0 7176     (no counterpart)
+sub_14400 4311     (no counterpart)
+sub_154E0 23       (no counterpart)
+
+#### here: AchievementEvent.cpp ####
+sub_15500 127      (no counterpart)
+sub_15580 23       (no counterpart)
+sub_155A0 118      (no counterpart)
+sub_15620 5        (no counterpart)
+sub_15630 44       (no counterpart)
+sub_15660 202      (no counterpart)
+sub_15730 23       (no counterpart)
+sub_15750 253      (no counterpart)
+sub_15850 352      (no counterpart)
+
+#### here: Pc.cpp ####
+sub_159B0 365      (no counterpart)
+sub_15B20 798      (no counterpart)
+sub_15E40 668      (no counterpart)
+sub_160E0 722      (no counterpart)
+sub_163C0 381      (no counterpart)
+sub_16540 566      (no counterpart)
+sub_16780 468      (no counterpart)
+sub_16960 106      (no counterpart)
+sub_169D0 1210     (no counterpart)
+sub_16E90 407      (no counterpart)
+sub_17030 226      (no counterpart)
+
+#### here: AchievementSessionHandler.cpp ####
+sub_17120 1269     (no counterpart)
+sub_17620 128      (no counterpart)
+sub_176A0 1657     (no counterpart)
+sub_17D20 464      (no counterpart)
+sub_17EF0 316      (no counterpart)
+sub_18030 46       (no counterpart)
+sub_18060 256      (no counterpart)
+sub_18160 194      (no counterpart)
+sub_18230 164      (no counterpart)
+sub_182E0 247      (no counterpart)
+
+#### here: ProcessAchievementEvent.cpp ####
+sub_183E0 471      (no counterpart)
+sub_185C0 76       (no counterpart)
+sub_18610 3        (no counterpart)
+sub_18620 32       (no counterpart)
+sub_18640 692      (no counterpart)
+sub_18900 344      (no counterpart)
+sub_18A60 263      (no counterpart)
+sub_18B70 1218     (no counterpart)
+sub_19040 674      (no counterpart)
+sub_192F0 32       (no counterpart)
+sub_19310 557      (no counterpart)
+sub_19540 680      (no counterpart)
+sub_197F0 919      (no counterpart)
+sub_19B90 220      (no counterpart)
+sub_19C70 325      (no counterpart)
+sub_19DC0 90       (no counterpart)
+sub_19E20 135      (no counterpart)
+sub_19EB0 32       (no counterpart)
+sub_19ED0 320      (no counterpart)
+sub_1A010 135      (no counterpart)
+sub_1A0A0 126      (no counterpart)
+sub_1A120 1120     (no counterpart)
+sub_1A580 72       (no counterpart)
+sub_1A5D0 72       (no counterpart)
+sub_1A620 16       (no counterpart)
+sub_1A630 16       (no counterpart)
+sub_1A640 155      (no counterpart)
+sub_1A6E0 158      (no counterpart)
+sub_1A780 158      (no counterpart)
+sub_1A820 536   -> -                                            [RankingSeason.cpp]          sim=0.61 mutual-best-2   (weak)   [here says ProcessAchievementEvent.cpp]
+sub_1AA40 215      (no counterpart)
+sub_1AB20 296      (no counterpart)
+sub_1AC50 109      (no counterpart)
+sub_1ACC0 109      (no counterpart)
+sub_1AD30 275      (no counterpart)
+
+#### here: ProcessAchievementItemEvent.cpp ####
+sub_1AE50 480      (no counterpart)
+sub_1B030 383      (no counterpart)
+sub_1B1B0 394      (no counterpart)
+sub_1B340 904      (no counterpart)
+sub_1B6D0 615      (no counterpart)
+sub_1B940 954      (no counterpart)
+sub_1BD00 235      (no counterpart)
+sub_1BDF0 235      (no counterpart)
+sub_1BEF0 188   -> -                                            [RefCntObject.cpp]           sim=0.70 aligned   [here says ProcessAchievementItemEvent.cpp]
+sub_1BFB0 70    -> -                                            [RefCntObject.cpp]           sim=0.67 aligned   (weak)   [here says ProcessAchievementItemEvent.cpp]
+sub_1C000 382      (no counterpart)
+
+#### here: AlertSender.cpp ####
+sub_1C180 283   -> -                                            [AlertSender.cpp]            sim=0.83 mutual-best
+sub_1C2A0 138   -> -                                            [AlertSender.cpp]            sim=1.00 mutual-best
+sub_1C330 29    -> Assert_FailW                                 [AlertSender.cpp]            sim=1.00 aligned
+sub_1C350 878   -> -                                            [AlertSender.cpp]            sim=0.85 mutual-best
+sub_1C6C0 667   -> -                                            [AlertSender.cpp]            sim=0.85 mutual-best
+sub_1C960 362   -> -                                            [AlertSender.cpp]            sim=0.88 mutual-best
+sub_1CAD0 43    -> -                                            [AlertSender.cpp]            sim=1.00 aligned
+
+#### here: Log.cpp ####
+sub_1CB10 266   -> -                                            [Log.cpp]                    sim=0.68 aligned   (weak)
+sub_1CC20 208   -> -                                            [Log.cpp]                    sim=0.75 aligned
+sub_1CCF0 57    -> -                                            [Log.cpp]                    sim=0.69 aligned   (weak)
+sub_1CD30 46    -> -                                            [Log.cpp]                    sim=0.74 aligned
+sub_1CD60 375   -> LogWriteA                                    [Log.cpp]                    sim=0.86 mutual-best
+sub_1CEE0 196   -> LogWrite                                     [Log.cpp]                    sim=0.87 mutual-best
+sub_1CFB0 56    -> LogWrite0                                    [Log.cpp]                    sim=0.75 aligned
+sub_1CFF0 61    -> -                                            [Log.cpp]                    sim=0.65 aligned   (weak)
+sub_1D030 136   -> -                                            [Log.cpp]                    sim=0.76 mutual-best
+sub_1D0C0 211   -> -                                            [Log.cpp]                    sim=1.00 mutual-best
+sub_1D1A0 22    -> -                                            [Log.cpp]                    sim=1.00 aligned
+
+#### here: Packet.cpp ####
+sub_1D1D0 394   -> Packet_Release                               [Packet.cpp]                 sim=0.87 mutual-best
+sub_1D360 146   -> -                                            [Packet.cpp]                 sim=1.00 mutual-best
+sub_1D400 179   -> -                                            [Packet.cpp]                 sim=1.00 mutual-best
+sub_1D4C0 255   -> -                                            [Packet.cpp]                 sim=1.00 mutual-best
+sub_1D5C0 153   -> -                                            [Packet.cpp]                 sim=1.00 mutual-best
+sub_1D660 157   -> Packet_Decompose                             [Packet.cpp]                 sim=1.00 mutual-best
+sub_1D700 335   -> -                                            [Packet.cpp]                 sim=0.64 mutual-best-2   (weak)
+
+#### here: PacketUtil.cpp ####
+sub_1D850 247   -> PacketUtil_SkipRepeatBlock                   [PacketUtil.cpp]             sim=1.00 mutual-best
+sub_1D950 708   -> PacketUtil_BeginRepeat                       [PacketUtil.cpp]             sim=1.00 mutual-best
+sub_1DC20 463   -> PacketUtil_EndRepeat                         [PacketUtil.cpp]             sim=1.00 mutual-best
+sub_1DDF0 148   -> PacketUtil_CurrentFormat                     [PacketUtil.cpp]             sim=1.00 mutual-best
+sub_1DE90 129   -> -                                            [PacketUtil.cpp]             sim=1.00 mutual-best
+sub_1DF20 318   -> PacketUtil_SkipRepeatBlockAt                 [PacketUtil.cpp]             sim=1.00 mutual-best
+sub_1E060 395   -> FragmentPacketConcatenater_Clone             [PacketUtil.cpp]             sim=0.76 mutual-best
+sub_1E1F0 16    -> -                                            [PacketUtil.cpp]             sim=1.00 aligned
+
+#### here: CrashHandler.cpp ####
+sub_1E200 373   -> -                                            [CrashHandler.cpp]           sim=0.84 mutual-best
+sub_1E380 624   -> -                                            [CrashHandler.cpp]           sim=0.98 mutual-best
+sub_1E5F0 427   -> -                                            [CrashHandler.cpp]           sim=0.90 mutual-best
+sub_1E7A0 411   -> -                                            [CrashHandler.cpp]           sim=1.00 mutual-best
+sub_1E940 917   -> -                                            [CrashHandler.cpp]           sim=0.97 mutual-best
+sub_1ECE0 128   -> -                                            [CrashHandler.cpp]           sim=0.81 mutual-best
+sub_1ED60 81       (no counterpart)
+sub_1EDC0 221   -> -                                            [CrashHandler.cpp]           sim=0.77 mutual-best
+sub_1EEA0 435   -> -                                            [CrashHandler.cpp]           sim=0.83 mutual-best
+sub_1F060 162   -> Assert_FailA                                 [CrashHandler.cpp]           sim=0.76 mutual-best
+sub_1F110 2470  -> -                                            [CrashHandler.cpp]           sim=0.95 mutual-best
+
+#### here: Db.cpp ####
+sub_1FAC0 376   -> -                                            [Db.cpp]                     sim=0.79 mutual-best
+sub_1FC40 311   -> -                                            [Db.cpp]                     sim=0.81 mutual-best
+sub_1FD80 207   -> -                                            [Db.cpp]                     sim=1.00 mutual-best
+sub_1FE50 364   -> -                                            [Db.cpp]                     sim=0.91 mutual-best
+sub_1FFC0 54       (no counterpart)
+sub_20000 223   -> -                                            [Db.cpp]                     sim=0.83 mutual-best
+sub_200E0 163   -> -                                            [Db.cpp]                     sim=1.00 mutual-best
+sub_20190 319   -> -                                            [Db.cpp]                     sim=1.00 mutual-best
+sub_202D0 113   -> -                                            [Db.cpp]                     sim=1.00 mutual-best
+sub_20350 133   -> -                                            [Db.cpp]                     sim=1.00 mutual-best
+sub_203E0 175   -> -                                            [Db.cpp]                     sim=0.78 mutual-best
+sub_20490 270   -> -                                            [Db.cpp]                     sim=1.00 mutual-best
+sub_205A0 143   -> -                                            [Db.cpp]                     sim=1.00 mutual-best
+sub_20630 178   -> -                                            [Db.cpp]                     sim=1.00 mutual-best
+sub_206F0 46    -> -                                            [Db.cpp]                     sim=1.00 aligned
+sub_20720 46    -> -                                            [Db.cpp]                     sim=1.00 aligned
+
+#### here: UpdatePerfCounter.cpp ####
+sub_20750 263   -> -                                            [UpdatePerfCounter.cpp]      sim=1.00 mutual-best
+
+#### here: Daemon.cpp ####
+sub_20860 322   -> -                                            [Daemon.cpp]                 sim=0.81 mutual-best
+
+#### here: Memory.cpp ####
+sub_209B0 1013  -> -                                            [Memory.cpp]                 sim=0.91 mutual-best
+
+#### here: Daemon.cpp ####
+sub_20DB0 474   -> -                                            [Daemon.cpp]                 sim=0.78 mutual-best
+sub_20F90 62    -> -                                            [Daemon.cpp]                 sim=0.65 mutual-best-2   (weak)
+sub_20FD0 59       (no counterpart)
+sub_21010 476   -> -                                            [Daemon.cpp]                 sim=0.89 mutual-best
+sub_211F0 278   -> -                                            [Daemon.cpp]                 sim=0.92 mutual-best
+sub_21310 235   -> -                                            [Daemon.cpp]                 sim=0.92 mutual-best
+sub_21400 2288  -> -                                            [Daemon.cpp]                 sim=0.87 mutual-best
+sub_21CF0 171   -> -                                            [Daemon.cpp]                 sim=1.00 mutual-best
+sub_21DA0 381   -> -                                            [Daemon.cpp]                 sim=0.94 mutual-best
+sub_21F20 209   -> -                                            [Daemon.cpp]                 sim=0.86 mutual-best
+sub_22000 1138  -> -                                            [Daemon.cpp]                 sim=0.95 mutual-best
+sub_22480 334   -> -                                            [Daemon.cpp]                 sim=0.73 mutual-best-2
+sub_225D0 600   -> -                                            [Daemon.cpp]                 sim=0.82 mutual-best
+sub_22830 43       (no counterpart)
+
+#### here: UpdatePerfCounter.cpp ####
+sub_22860 488   -> -                                            [UpdatePerfCounter.cpp]      sim=1.00 mutual-best
+sub_22A50 286   -> -                                            [UpdatePerfCounter.cpp]      sim=0.69 aligned   (weak)
+sub_22B80 114   -> -                                            [GameChannel.cpp]            sim=0.87 mutual-best   [here says UpdatePerfCounter.cpp]
+
+#### here: Daemon.cpp ####
+sub_22C00 155   -> -                                            [Daemon.cpp]                 sim=0.76 mutual-best
+
+#### here: RefCntObject.cpp ####
+sub_22CA0 670   -> -                                            [RefCntObject.cpp]           sim=0.97 mutual-best
+sub_22F40 22       (no counterpart)
+
+#### here: LogMedia.cpp ####
+sub_22F60 155   -> -                                            [LogMedia.cpp]               sim=1.00 mutual-best
+sub_23000 159   -> -                                            [LogMedia.cpp]               sim=1.00 mutual-best
+
+#### here: UpdatePerfCounter.cpp ####
+sub_230B0 231   -> -                                            [UpdatePerfCounter.cpp]      sim=0.69 aligned   (weak)
+sub_231A0 23    -> -                                            [UpdatePerfCounter.cpp]      sim=1.00 aligned
+
+#### here: LogFile.cpp ####
+sub_231C0 159   -> -                                            [LogFile.cpp]                sim=0.72 aligned
+sub_23260 781   -> -                                            [LogFile.cpp]                sim=0.88 mutual-best
+sub_23570 693   -> -                                            [LogFile.cpp]                sim=1.00 mutual-best
+sub_23830 486   -> -                                            [LogFile.cpp]                sim=0.95 mutual-best
+sub_23A30 188   -> -                                            [LogFile.cpp]                sim=1.00 mutual-best
+sub_23AF0 435   -> -                                            [LogFile.cpp]                sim=0.92 mutual-best
+sub_23CB0 610   -> -                                            [LogFile.cpp]                sim=0.91 mutual-best
+sub_23F20 968   -> -                                            [LogFile.cpp]                sim=0.89 mutual-best
+sub_242F0 23       (no counterpart)
+
+#### here: Network.cpp ####
+sub_24310 237   -> -                                            [Network.cpp]                sim=0.75 mutual-best-2
+sub_24400 310   -> -                                            [Network.cpp]                sim=0.86 mutual-best
+sub_24540 750   -> -                                            [Network.cpp]                sim=0.71 mutual-best-2
+sub_24830 584   -> -                                            [Network.cpp]                sim=0.79 mutual-best
+sub_24A80 197   -> -                                            [Network.cpp]                sim=0.92 mutual-best
+sub_24B50 115   -> -                                            [Network.cpp]                sim=0.85 mutual-best
+sub_24BD0 135   -> IpToWideString                               [Network.cpp]                sim=1.00 mutual-best
+sub_24C60 376   -> -                                            [Network.cpp]                sim=0.84 mutual-best
+sub_24DE0 312   -> -                                            [Network.cpp]                sim=0.72 mutual-best-2
+sub_24F20 724   -> -                                            [Network.cpp]                sim=0.94 mutual-best
+
+#### here: PacketBufferHandler.cpp ####
+sub_25200 80    -> -                                            [PacketBufferHandler.cpp]    sim=0.73 aligned
+sub_25250 44    -> -                                            [PacketBufferHandler.cpp]    sim=0.83 mutual-best
+sub_25280 181   -> -                                            [PacketBufferHandler.cpp]    sim=1.00 mutual-best
+sub_25340 22       (no counterpart)
+
+#### here: Memory.cpp ####
+sub_25360 116   -> -                                            [Memory.cpp]                 sim=0.76 mutual-best
+sub_253E0 164      (no counterpart)
+sub_25490 84       (no counterpart)
+
+#### here: LogNetwork.cpp ####
+sub_254F0 412      (no counterpart)
+
+#### here: Packet.cpp ####
+sub_25690 899      (no counterpart)
+
+#### here: Channel.cpp ####
+sub_25A20 137   -> -                                            [Channel.cpp]                sim=0.80 mutual-best-2
+sub_25AB0 177   -> -                                            [Channel.cpp]                sim=1.00 mutual-best
+sub_25B70 327   -> -                                            [Channel.cpp]                sim=0.90 mutual-best
+sub_25CC0 83    -> -                                            [Channel.cpp]                sim=1.00 mutual-best
+sub_25D20 59    -> -                                            [Channel.cpp]                sim=1.00 mutual-best
+
+#### here: Channel.h ####
+sub_25D60 87    -> -                                            [Channel.h]                  sim=0.80 mutual-best
+sub_25DC0 136   -> -                                            [Channel.h]                  sim=0.80 mutual-best
+
+#### here: Channel.cpp ####
+sub_25E50 966   -> -                                            [Channel.cpp]                sim=0.94 mutual-best
+sub_26220 30       (no counterpart)
+
+#### here: DaemonConfig.cpp ####
+sub_26240 644   -> -                                            [DaemonConfig.cpp]           sim=0.97 mutual-best
+sub_264D0 43       (no counterpart)
+
+#### here: Thread.cpp ####
+sub_26500 119   -> -                                            [Thread.cpp]                 sim=0.76 mutual-best
+sub_26580 112   -> -                                            [Thread.cpp]                 sim=0.76 mutual-best
+sub_265F0 267   -> -                                            [Thread.cpp]                 sim=0.95 mutual-best
+sub_26700 157   -> -                                            [Thread.cpp]                 sim=1.00 mutual-best
+sub_267A0 201   -> -                                            [Thread.cpp]                 sim=1.00 mutual-best
+sub_26870 138   -> -                                            [Thread.cpp]                 sim=1.00 mutual-best
+sub_26900 92    -> -                                            [Thread.cpp]                 sim=1.00 mutual-best
+sub_26960 48       (no counterpart)
+
+#### here: PacketBuffer.cpp ####
+sub_26990 911   -> Packet_ComposeFields                         [PacketBuffer.cpp]           sim=1.00 mutual-best
+sub_26D20 1147  -> Packet_DecomposeFields                       [PacketBuffer.cpp]           sim=0.97 mutual-best
+sub_271A0 261   -> -                                            [PacketBuffer.cpp]           sim=1.00 mutual-best
+sub_272D0 200   -> -                                            [PacketBuffer.cpp]           sim=0.90 mutual-best
+
+#### here: LogBuffer.cpp ####
+sub_273A0 251   -> -                                            [LogBuffer.cpp]              sim=0.95 mutual-best
+
+#### here: PacketBuffer.cpp ####
+sub_274A0 107   -> -                                            [PacketBuffer.cpp]           sim=0.79 mutual-best
+sub_27510 164   -> -                                            [PacketBuffer.cpp]           sim=0.75 mutual-best
+sub_275C0 387   -> -                                            [PacketBuffer.cpp]           sim=0.79 mutual-best
+
+#### here: DelayedRelease.cpp ####
+sub_27750 348   -> -                                            [DelayedRelease.cpp]         sim=0.71 mutual-best-2
+sub_278B0 788   -> -                                            [DelayedRelease.cpp]         sim=0.79 mutual-best
+sub_27BD0 75       (no counterpart)
+sub_27C20 23       (no counterpart)
+
+#### here: Timer.cpp ####
+sub_27C40 290   -> -                                            [Timer.cpp]                  sim=0.79 mutual-best
+sub_27D70 217   -> -                                            [Timer.cpp]                  sim=0.91 mutual-best
+sub_27E50 406   -> -                                            [Timer.cpp]                  sim=0.88 mutual-best
+sub_27FF0 283   -> -                                            [Timer.cpp]                  sim=0.92 mutual-best
+sub_28110 236   -> -                                            [Timer.cpp]                  sim=1.00 mutual-best
+sub_28200 112   -> -                                            [Timer.cpp]                  sim=1.00 mutual-best
+sub_28270 109   -> -                                            [Timer.cpp]                  sim=1.00 mutual-best
+sub_282E0 276   -> -                                            [Timer.cpp]                  sim=0.88 mutual-best
+sub_28400 132   -> -                                            [Timer.cpp]                  sim=1.00 mutual-best
+sub_28490 137      (no counterpart)
+sub_28520 169   -> -                                            [Timer.cpp]                  sim=1.00 mutual-best
+sub_285E0 44       (no counterpart)
+sub_28610 87       (no counterpart)
+sub_28690 33       (no counterpart)
+
+#### here: LogBuffer.cpp ####
+sub_286E0 217   -> -                                            [LogBuffer.cpp]              sim=1.00 mutual-best
+sub_287C0 220   -> -                                            [LogBuffer.cpp]              sim=0.82 mutual-best
+
+#### here: PacketBuffer.cpp ####
+sub_288A0 230   -> -                                            [PacketBuffer.cpp]           sim=0.95 mutual-best-2
+
+#### here: LogBuffer.cpp ####
+sub_28990 107   -> -                                            [LogBuffer.cpp]              sim=0.79 mutual-best
+sub_28A00 192   -> -                                            [LogBuffer.cpp]              sim=0.81 mutual-best
+sub_28AC0 400   -> -                                            [LogBuffer.cpp]              sim=0.77 mutual-best
+
+#### here: StringBuilder.cpp ####
+sub_28C50 49       (no counterpart)
+sub_28C90 121      (no counterpart)
+sub_28D10 207      (no counterpart)
+
+#### here: Packet.cpp ####
+sub_28DE0 255   -> -                                            [Packet.cpp]                 sim=0.67 mutual-best-2   (weak)
+sub_28EE0 23       (no counterpart)
+
+#### here: Session.cpp ####
+sub_28F00 404   -> -                                            [Session.cpp]                sim=0.78 mutual-best
+sub_290A0 575   -> -                                            [Session.cpp]                sim=0.85 mutual-best
+sub_292E0 431      (no counterpart)
+sub_29490 577   -> -                                            [Session.cpp]                sim=0.89 mutual-best
+sub_296E0 510   -> -                                            [Session.cpp]                sim=0.78 mutual-best
+sub_298E0 490   -> -                                            [Session.cpp]                sim=0.80 mutual-best
+sub_29AD0 469   -> -                                            [Session.cpp]                sim=0.96 mutual-best
+sub_29CB0 60    -> -                                            [Session.cpp]                sim=1.00 mutual-best
+sub_29CF0 237   -> -                                            [Session.cpp]                sim=1.00 mutual-best
+sub_29DE0 1025  -> -                                            [Session.cpp]                sim=0.94 mutual-best
+sub_2A1F0 377   -> -                                            [Session.cpp]                sim=0.89 mutual-best
+
+#### here: Packet.cpp ####
+sub_2A370 528   -> -                                            [Packet.cpp]                 sim=1.00 mutual-best
+
+#### here: Session.cpp ####
+sub_2A580 69    -> -                                            [Session.cpp]                sim=1.00 mutual-best
+sub_2A5D0 34       (no counterpart)
+
+#### here: Packet.cpp ####
+sub_2A600 415   -> Session_SendPacket                           [Packet.cpp]                 sim=1.00 mutual-best
+
+#### here: Session.cpp ####
+sub_2A7A0 55       (no counterpart)
+
+#### here: Connection.cpp ####
+sub_2A7E0 202   -> -                                            [Connection.cpp]             sim=1.00 mutual-best
+
+#### here: Session.cpp ####
+sub_2A8B0 243   -> -                                            [Session.cpp]                sim=1.00 mutual-best
+sub_2A9B0 38       (no counterpart)
+sub_2A9E0 129      (no counterpart)
+
+#### here: DelayedRelease.cpp ####
+sub_2AA80 295   -> -                                            [DelayedRelease.cpp]         sim=0.92 mutual-best
+sub_2ABB0 345   -> -                                            [DelayedRelease.cpp]         sim=0.81 mutual-best
+sub_2AD10 63    -> -                                            [DelayedRelease.cpp]         sim=1.00 mutual-best
+sub_2AD50 448   -> -                                            [DelayedRelease.cpp]         sim=0.85 mutual-best
+sub_2AF10 33       (no counterpart)
+sub_2AF40 47    -> -                                            [DelayedRelease.cpp]         sim=1.00 mutual-best
+sub_2AF70 109   -> -                                            [DelayedRelease.cpp]         sim=0.67 aligned   (weak)
+sub_2AFE0 6     -> -                                            [DelayedRelease.cpp]         sim=1.00 aligned
+sub_2AFF0 179   -> -                                            [DelayedRelease.cpp]         sim=0.73 aligned
+sub_2B0B0 71    -> -                                            [DelayedRelease.cpp]         sim=0.65 aligned   (weak)
+sub_2B100 54    -> -                                            [DelayedRelease.cpp]         sim=0.75 aligned
+sub_2B140 29    -> -                                            [DelayedRelease.cpp]         sim=1.00 aligned
+sub_2B160 57    -> -                                            [DelayedRelease.cpp]         sim=1.00 aligned
+sub_2B1A0 51    -> -                                            [DelayedRelease.cpp]         sim=1.00 mutual-best
+sub_2B1E0 50    -> -                                            [DelayedRelease.cpp]         sim=0.73 aligned
+sub_2B220 33    -> -                                            [DelayedRelease.cpp]         sim=1.00 aligned
+sub_2B250 232   -> -                                            [DelayedRelease.cpp]         sim=1.00 mutual-best
+sub_2B340 91    -> -                                            [DelayedRelease.cpp]         sim=1.00 mutual-best
+
+#### here: PacketBuffer.cpp ####
+sub_2B3C0 172   -> -                                            [PacketBuffer.cpp]           sim=0.71 aligned
+sub_2B470 107   -> -                                            [PacketBuffer.cpp]           sim=0.71 aligned
+sub_2B4E0 104   -> -                                            [PacketBuffer.cpp]           sim=0.71 aligned
+sub_2B550 270   -> -                                            [PacketBuffer.cpp]           sim=1.00 mutual-best
+
+#### here: PipeConsole.cpp ####
+sub_2B660 158   -> -                                            [PipeConsole.cpp]            sim=1.00 mutual-best
+sub_2B700 179   -> -                                            [PipeConsole.cpp]            sim=0.86 mutual-best
+sub_2B7C0 155   -> -                                            [PipeConsole.cpp]            sim=0.85 mutual-best
+sub_2B860 264   -> -                                            [PipeConsole.cpp]            sim=0.73 aligned
+sub_2B970 23    -> -                                            [PipeConsole.cpp]            sim=1.00 aligned
+sub_2B990 166   -> -                                            [PipeConsole.cpp]            sim=0.71 aligned
+sub_2BA40 148   -> -                                            [PipeConsole.cpp]            sim=0.90 mutual-best
+sub_2BAE0 414   -> -                                            [PipeConsole.cpp]            sim=1.00 mutual-best
+sub_2BC80 946   -> -                                            [PipeConsole.cpp]            sim=0.80 mutual-best
+sub_2C040 244      (no counterpart)
+sub_2C140 107   -> -                                            [PipeConsole.cpp]            sim=1.00 aligned
+sub_2C1B0 317   -> -                                            [PipeConsole.cpp]            sim=1.00 mutual-best
+sub_2C2F0 135   -> -                                            [PipeConsole.cpp]            sim=0.83 mutual-best
+sub_2C380 150   -> -                                            [PipeConsole.cpp]            sim=0.79 mutual-best
+sub_2C420 826   -> -                                            [PipeConsole.cpp]            sim=0.95 mutual-best
+sub_2C760 370   -> -                                            [PipeConsole.cpp]            sim=0.94 mutual-best
+sub_2C8E0 160   -> -                                            [PipeConsole.cpp]            sim=1.00 mutual-best
+sub_2C980 97    -> -                                            [PipeConsole.cpp]            sim=1.00 mutual-best
+sub_2C9F0 284      (no counterpart)
+sub_2CB10 176   -> -                                            [PipeConsole.cpp]            sim=0.81 mutual-best
+sub_2CBC0 145   -> -                                            [PipeConsole.cpp]            sim=0.85 mutual-best
+sub_2CC60 468   -> -                                            [PipeConsole.cpp]            sim=0.79 mutual-best
+sub_2CE50 23    -> -                                            [PipeConsole.cpp]            sim=1.00 aligned
+
+#### here: WindowConsole.cpp ####
+sub_2CE70 130   -> -                                            [WindowConsole.cpp]          sim=0.70 aligned
+sub_2CF00 123   -> -                                            [WindowConsole.cpp]          sim=0.84 mutual-best
+sub_2CF80 60    -> -                                            [WindowConsole.cpp]          sim=0.73 aligned
+sub_2CFC0 38    -> -                                            [WindowConsole.cpp]          sim=0.73 aligned
+sub_2CFF0 46    -> -                                            [WindowConsole.cpp]          sim=0.83 mutual-best
+sub_2D020 24       (no counterpart)
+sub_2D040 123      (no counterpart)
+sub_2D0C0 23    -> -                                            [WindowConsole.cpp]          sim=1.00 aligned
+sub_2D0E0 136   -> -                                            [WindowConsole.cpp]          sim=0.72 aligned
+sub_2D170 709   -> -                                            [WindowConsole.cpp]          sim=0.86 mutual-best
+sub_2D440 163   -> -                                            [WindowConsole.cpp]          sim=0.77 mutual-best
+sub_2D510 116   -> -                                            [WindowConsole.cpp]          sim=1.00 mutual-best
+sub_2D590 187   -> -                                            [WindowConsole.cpp]          sim=1.00 mutual-best
+sub_2D650 125   -> -                                            [WindowConsole.cpp]          sim=0.75 aligned
+sub_2D6F0 39       (no counterpart)
+sub_2D720 38    -> -                                            [WindowConsole.cpp]          sim=0.73 aligned
+
+#### here: WinServiceConsole.cpp ####
+sub_2D750 124   -> -                                            [WinServiceConsole.cpp]      sim=1.00 mutual-best
+sub_2D7D0 85    -> -                                            [WinServiceConsole.cpp]      sim=1.00 mutual-best
+sub_2D830 136   -> -                                            [WinServiceConsole.cpp]      sim=1.00 mutual-best
+sub_2D8C0 389   -> -                                            [WinServiceConsole.cpp]      sim=0.93 mutual-best
+sub_2DA50 102   -> -                                            [WinServiceConsole.cpp]      sim=0.73 aligned
+sub_2DAC0 57    -> -                                            [WinServiceConsole.cpp]      sim=0.75 aligned
+sub_2DB00 119   -> -                                            [WinServiceConsole.cpp]      sim=1.00 mutual-best
+sub_2DB80 172   -> -                                            [WinServiceConsole.cpp]      sim=1.00 mutual-best
+sub_2DC30 304   -> -                                            [WinServiceConsole.cpp]      sim=0.86 mutual-best
+sub_2DD60 640   -> -                                            [WinServiceConsole.cpp]      sim=0.93 mutual-best
+sub_2DFE0 654   -> -                                            [WinServiceConsole.cpp]      sim=0.95 mutual-best
+sub_2E270 16       (no counterpart)
+sub_2E280 73       (no counterpart)
+sub_2E2D0 33       (no counterpart)
+
+#### here: SessionBuffer.cpp ####
+sub_2E300 255   -> -                                            [SessionBuffer.cpp]          sim=0.74 aligned
+sub_2E400 23    -> -                                            [SessionBuffer.cpp]          sim=1.00 aligned
+
+#### here: Port.cpp ####
+sub_2E420 237   -> -                                            [Port.cpp]                   sim=0.81 mutual-best
+sub_2E510 294   -> -                                            [Port.cpp]                   sim=1.00 mutual-best
+sub_2E640 514   -> -                                            [Port.cpp]                   sim=1.00 mutual-best
+sub_2E850 153   -> -                                            [Port.cpp]                   sim=1.00 mutual-best
+sub_2E8F0 146   -> -                                            [Port.cpp]                   sim=1.00 mutual-best
+sub_2E990 508   -> -                                            [Port.cpp]                   sim=0.74 aligned
+sub_2EB90 330   -> -                                            [Port.cpp]                   sim=0.91 mutual-best
+sub_2ECE0 198   -> -                                            [Port.cpp]                   sim=1.00 mutual-best
+sub_2EDB0 360   -> -                                            [Port.cpp]                   sim=1.00 mutual-best
+sub_2EF20 355   -> -                                            [Port.cpp]                   sim=1.00 mutual-best
+sub_2F090 97    -> -                                            [Port.cpp]                   sim=1.00 mutual-best
+sub_2F100 70    -> -                                            [Port.cpp]                   sim=0.73 aligned
+sub_2F150 188   -> -                                            [Port.cpp]                   sim=0.77 mutual-best
+sub_2F210 26    -> -                                            [Port.cpp]                   sim=1.00 aligned
+sub_2F230 319   -> -                                            [Port.cpp]                   sim=0.82 mutual-best
+sub_2F370 172   -> -                                            [Port.cpp]                   sim=0.75 mutual-best
+sub_2F420 64    -> -                                            [Port.cpp]                   sim=0.71 aligned
+sub_2F460 43    -> -                                            [Port.cpp]                   sim=1.00 aligned
+
+#### here: IoWorkerThread.cpp ####
+sub_2F4A0 153   -> -                                            [IoWorkerThread.cpp]         sim=1.00 mutual-best
+sub_2F560 761   -> -                                            [IoWorkerThread.cpp]         sim=0.93 mutual-best
+
+#### here: MemoryManager.h ####
+sub_2F880 62    -> -                                            [MemoryManager.h]            sim=0.87 mutual-best
+sub_2F8C0 59    -> -                                            [MemoryManager.h]            sim=0.87 mutual-best
+sub_2F900 62    -> -                                            [MemoryManager.h]            sim=0.87 mutual-best-2
+sub_2F940 62       (no counterpart)
+sub_2F980 62       (no counterpart)
+sub_2F9C0 48       (no counterpart)
+sub_2F9F0 51    -> -                                            [MemoryManager.h]            sim=1.00 mutual-best
+sub_2FA30 16       (no counterpart)
+sub_2FA40 19       (no counterpart)
+sub_2FA80 39       (no counterpart)
+sub_2FAB0 16       (no counterpart)
+sub_2FAC0 11       (no counterpart)
+
+#### here: MemoryManager.cpp ####
+sub_2FAD0 237   -> -                                            [MemoryManager.cpp]          sim=1.00 mutual-best
+sub_2FBC0 118   -> -                                            [MemoryManager.cpp]          sim=1.00 mutual-best
+sub_2FC50 11       (no counterpart)
+sub_2FC60 152   -> -                                            [MemoryManager.cpp]          sim=1.00 mutual-best
+sub_2FD00 154   -> -                                            [MemoryManager.cpp]          sim=1.00 mutual-best
+sub_2FDB0 31    -> -                                            [MemoryManager.cpp]          sim=1.00 mutual-best
+sub_2FDE0 33       (no counterpart)
+
+#### here: SessionBuffer.cpp ####
+sub_2FE10 409   -> -                                            [SessionBuffer.cpp]          sim=1.00 mutual-best
+sub_2FFB0 434   -> -                                            [SessionBuffer.cpp]          sim=1.00 mutual-best
+sub_30170 155   -> -                                            [SessionBuffer.cpp]          sim=1.00 mutual-best
+sub_30210 185   -> -                                            [SessionBuffer.cpp]          sim=0.79 mutual-best
+sub_302D0 368   -> -                                            [SessionBuffer.cpp]          sim=0.78 mutual-best
+sub_30440 353   -> -                                            [SessionBuffer.cpp]          sim=0.90 mutual-best
+
+#### here: Port.cpp ####
+sub_305B0 52    -> -                                            [Port.cpp]                   sim=0.70 aligned
+
+#### here: Connection.cpp ####
+sub_305F0 338   -> -                                            [Connection.cpp]             sim=0.95 mutual-best
+sub_30750 481   -> -                                            [Connection.cpp]             sim=0.86 mutual-best
+sub_30940 178   -> -                                            [Connection.cpp]             sim=0.88 mutual-best
+sub_30A00 126   -> -                                            [Connection.cpp]             sim=1.00 mutual-best
+sub_30A80 122   -> -                                            [Connection.cpp]             sim=1.00 mutual-best
+sub_30B00 386   -> -                                            [Connection.cpp]             sim=0.95 mutual-best
+
+#### here: Listener.cpp ####
+sub_30C90 99    -> -                                            [Listener.cpp]               sim=0.85 mutual-best
+sub_30D00 664   -> -                                            [Listener.cpp]               sim=0.92 mutual-best
+sub_30FA0 64    -> -                                            [Listener.cpp]               sim=1.00 mutual-best
+sub_30FE0 173   -> -                                            [Listener.cpp]               sim=1.00 mutual-best
+sub_31090 135   -> -                                            [Listener.cpp]               sim=1.00 mutual-best
+sub_31120 281   -> -                                            [Listener.cpp]               sim=1.00 mutual-best
+sub_31240 713   -> -                                            [Listener.cpp]               sim=0.92 mutual-best
+sub_31510 6        (no counterpart)
+sub_31520 18       (no counterpart)
+
+#### here: Crypto.cpp ####
+sub_31540 385   -> -                                            [Crypto.cpp]                 sim=0.79 mutual-best
+sub_316D0 716   -> -                                            [Crypto.cpp]                 sim=0.78 mutual-best
+sub_319A0 574   -> -                                            [Crypto.cpp]                 sim=0.78 mutual-best
+sub_31BE0 868   -> -                                            [Crypto.cpp]                 sim=0.78 mutual-best
+sub_31F50 139   -> -                                            [Crypto.cpp]                 sim=0.77 mutual-best
+sub_31FE0 51    -> -                                            [Crypto.cpp]                 sim=0.70 aligned
+sub_32020 583   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_32270 48    -> -                                            [Crypto.cpp]                 sim=1.00 aligned
+sub_322A0 32    -> -                                            [Crypto.cpp]                 sim=1.00 aligned
+sub_322C0 108   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_32330 328   -> -                                            [Crypto.cpp]                 sim=0.71 aligned
+sub_32480 6        (no counterpart)
+sub_32490 882   -> -                                            [Crypto.cpp]                 sim=0.79 aligned
+sub_32810 850   -> -                                            [RankingDB.cpp]              sim=0.85 mutual-best   [here says Crypto.cpp]
+sub_32B70 166   -> -                                            [Crypto.cpp]                 sim=0.66 aligned   (weak)
+sub_32C20 163   -> -                                            [Crypto.cpp]                 sim=0.66 aligned   (weak)
+sub_32CD0 202   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_32DA0 94    -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_32E00 94    -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best-2
+sub_32E60 5553  -> -                                            [Crypto.cpp]                 sim=1.00 aligned
+sub_34420 11       (no counterpart)
+sub_34430 694   -> -                                            [Crypto.cpp]                 sim=0.79 aligned
+sub_346F0 6        (no counterpart)
+sub_34700 7        (no counterpart)
+sub_34710 61    -> -                                            [Crypto.cpp]                 sim=0.70 aligned
+sub_34750 51    -> -                                            [Crypto.cpp]                 sim=1.00 aligned
+sub_347A0 25       (no counterpart)
+sub_347C0 25       (no counterpart)
+sub_347E0 166      (no counterpart)
+sub_34890 181   -> -                                            [Crypto.cpp]                 sim=0.76 mutual-best
+sub_34950 123   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_349D0 64    -> -                                            [Crypto.cpp]                 sim=1.00 aligned
+sub_34A10 209   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_34AF0 146   -> -                                            [AccumulateSeasonInterimScoreJobTimer.cpp] sim=1.00 mutual-best-2   [here says Crypto.cpp]
+sub_34B90 87    -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_34BF0 3739  -> -                                            [Crypto.cpp]                 sim=0.80 mutual-best
+sub_35A90 4223  -> -                                            [Crypto.cpp]                 sim=0.80 mutual-best
+sub_36B10 1439  -> -                                            [Crypto.cpp]                 sim=0.80 mutual-best
+sub_370B0 303   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_371E0 313   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_37320 407   -> -                                            [Crypto.cpp]                 sim=0.79 aligned
+sub_374C0 2698  -> -                                            [Crypto.cpp]                 sim=0.80 mutual-best
+sub_37F50 356   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_380C0 490   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_382B0 122   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_38330 347   -> -                                            [Crypto.cpp]                 sim=0.78 aligned
+sub_38490 334   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_385E0 373   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_38760 169   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_38810 50    -> -                                            [Crypto.cpp]                 sim=0.70 aligned
+sub_38850 116   -> -                                            [Crypto.cpp]                 sim=0.67 aligned   (weak)
+sub_388D0 150   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_38970 171   -> -                                            [SkipListExManager.cpp]      sim=0.84 mutual-best   [here says Crypto.cpp]
+sub_38A20 173   -> -                                            [Crypto.cpp]                 sim=0.75 aligned
+sub_38AD0 20       (no counterpart)
+sub_38AF0 227   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_38BE0 212   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_38CC0 45    -> -                                            [Crypto.cpp]                 sim=1.00 aligned
+sub_38CF0 24    -> -                                            [Crypto.cpp]                 sim=1.00 aligned
+sub_38D10 112   -> -                                            [Crypto.cpp]                 sim=0.63 aligned   (weak)
+sub_38D80 158   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_38E20 623   -> -                                            [Crypto.cpp]                 sim=0.79 aligned
+sub_39090 525   -> -                                            [Crypto.cpp]                 sim=0.79 aligned
+sub_392A0 589   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_394F0 464   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_396C0 1396  -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_39C40 1396  -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best-2
+sub_3A1C0 73    -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_3A210 279   -> -                                            [Crypto.cpp]                 sim=0.83 aligned
+
+#### here: ElReaderImpl.cpp ####
+sub_3A330 183   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+
+#### here: Crypto.cpp ####
+sub_3A3F0 336   -> -                                            [Crypto.cpp]                 sim=0.97 mutual-best
+sub_3A540 311   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_3A680 199   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_3A750 6        (no counterpart)
+sub_3A760 6        (no counterpart)
+sub_3A770 7        (no counterpart)
+sub_3A780 248   -> -                                            [Crypto.cpp]                 sim=1.00 aligned
+sub_3A880 234   -> -                                            [Crypto.cpp]                 sim=1.00 aligned
+sub_3A970 53    -> -                                            [Crypto.cpp]                 sim=1.00 aligned
+sub_3A9B0 1223  -> -                                            [Crypto.cpp]                 sim=0.78 aligned
+sub_3AE80 307   -> -                                            [Crypto.cpp]                 sim=0.78 aligned
+sub_3AFC0 246   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_3B0C0 362   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_3B230 510   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_3B430 722   -> -                                            [Crypto.cpp]                 sim=0.79 aligned
+sub_3B710 216   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_3B7F0 604   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_3BA50 290   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_3BB80 180   -> -                                            [Crypto.cpp]                 sim=1.00 mutual-best
+sub_3BC40 26    -> -                                            [Crypto.cpp]                 sim=1.00 aligned
+sub_3BC60 3596  -> -                                            [Crypto.cpp]                 sim=1.00 aligned
+sub_3CA70 675   -> -                                            [Crypto.cpp]                 sim=0.79 aligned
+sub_3CD20 350   -> -                                            [Crypto.cpp]                 sim=0.78 aligned
+sub_3CE80 8     -> -                                            [Crypto.cpp]                 sim=1.00 aligned
+sub_3CE90 16    -> -                                            [Crypto.cpp]                 sim=1.00 aligned
+sub_3CEA0 16    -> -                                            [Crypto.cpp]                 sim=1.00 aligned
+
+#### here: DataReader.cpp ####
+sub_3CEB0 79    -> -                                            [DataReader.cpp]             sim=1.00 mutual-best
+sub_3CF00 75    -> -                                            [DataReader.cpp]             sim=1.00 mutual-best
+
+#### here: CRT.cpp ####
+sub_3CF50 47    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_3CF80 11       (no counterpart)
+sub_3CF90 38       (no counterpart)
+
+#### here: DataReaderImpl.cpp ####
+sub_3CFC0 79    -> -                                            [DataReaderImpl.cpp]         sim=1.00 mutual-best
+sub_3D010 79    -> -                                            [DataReaderImpl.cpp]         sim=1.00 mutual-best-2
+sub_3D060 79       (no counterpart)
+sub_3D0B0 70    -> -                                            [DataReaderImpl.cpp]         sim=1.00 mutual-best
+sub_3D100 458   -> -                                            [DataReaderImpl.cpp]         sim=0.77 aligned
+sub_3D2D0 11       (no counterpart)
+sub_3D2E0 188   -> -                                            [DataReaderImpl.cpp]         sim=1.00 mutual-best
+sub_3D3A0 188   -> -                                            [DataReaderImpl.cpp]         sim=1.00 mutual-best-2
+sub_3D460 76    -> -                                            [DataReaderImpl.cpp]         sim=1.00 aligned
+sub_3D4B0 147   -> -                                            [DataReaderImpl.cpp]         sim=1.00 mutual-best
+sub_3D550 119   -> -                                            [DataReaderImpl.cpp]         sim=0.76 mutual-best
+sub_3D5D0 14       (no counterpart)
+sub_3D5E0 80    -> -                                            [DataReaderImpl.cpp]         sim=1.00 mutual-best
+sub_3D630 80    -> -                                            [DataReaderImpl.cpp]         sim=1.00 mutual-best-2
+sub_3D680 58    -> -                                            [DataReaderImpl.cpp]         sim=1.00 aligned
+sub_3D6C0 38    -> -                                            [DataReaderImpl.cpp]         sim=0.70 aligned
+sub_3D6F0 197   -> -                                            [DataReaderImpl.cpp]         sim=1.00 mutual-best
+sub_3D7C0 905   -> -                                            [DataReaderImpl.cpp]         sim=1.00 mutual-best
+sub_3DB50 94    -> -                                            [DataReaderImpl.cpp]         sim=0.66 aligned   (weak)
+sub_3DBB0 94    -> -                                            [DataReaderImpl.cpp]         sim=0.66 aligned   (weak)
+sub_3DC10 136   -> -                                            [DataReaderImpl.cpp]         sim=0.73 aligned
+sub_3DCA0 70       (no counterpart)
+sub_3DCF0 25       (no counterpart)
+sub_3DD10 21       (no counterpart)
+sub_3DD50 53       (no counterpart)
+sub_3DD90 62    -> -                                            [DataReaderImpl.cpp]         sim=0.73 aligned
+sub_3DDD0 48    -> -                                            [DataReaderImpl.cpp]         sim=0.73 aligned
+sub_3DE00 11       (no counterpart)
+sub_3DE10 710   -> -                                            [DataReaderImpl.cpp]         sim=1.00 mutual-best
+
+#### here: ElReaderImpl.cpp ####
+sub_3E0E0 753   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_3E3E0 572   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_3E620 233   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_3E710 250   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_3E810 123   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_3E890 154   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_3E930 113   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_3E9B0 105   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best-2
+sub_3EA20 93    -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_3EA80 148   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_3EB20 165   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best-2
+sub_3EBD0 151   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+
+#### here: Crypto.cpp ####
+sub_3EC70 111      (no counterpart)
+
+#### here: ElReaderImpl.cpp ####
+sub_3ECE0 450   -> -                                            [ElReaderImpl.cpp]           sim=0.79 mutual-best
+sub_3EEB0 50    -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_3EEF0 123   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_3EF70 31       (no counterpart)
+sub_3EF90 1365  -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_3F4F0 956   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_3F8B0 205   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_3F980 802   -> -                                            [ElReaderImpl.cpp]           sim=0.93 mutual-best
+sub_3FCB0 516   -> -                                            [ElReaderImpl.cpp]           sim=0.79 mutual-best
+sub_3FEC0 163   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_3FF70 164   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best-2
+sub_4001C 4        (no counterpart)
+sub_40020 163      (no counterpart)
+sub_400D0 163      (no counterpart)
+sub_40180 184   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_40240 368   -> -                                            [ElReaderImpl.cpp]           sim=0.78 mutual-best
+sub_403B0 362   -> -                                            [ElReaderImpl.cpp]           sim=0.78 mutual-best-2
+sub_40520 366      (no counterpart)
+sub_40690 424   -> -                                            [ElReaderImpl.cpp]           sim=0.79 mutual-best
+sub_40840 503   -> -                                            [ElReaderImpl.cpp]           sim=0.79 mutual-best
+sub_40A40 186   -> -                                            [ElReaderImpl.cpp]           sim=0.77 aligned
+sub_40B00 153   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_40BA0 92    -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_40C00 479   -> -                                            [ElReaderImpl.cpp]           sim=0.79 mutual-best
+sub_40DE0 1008  -> -                                            [ElReaderImpl.cpp]           sim=0.94 mutual-best
+sub_411D0 369   -> -                                            [ElReaderImpl.cpp]           sim=0.89 mutual-best
+sub_41350 187   -> -                                            [ElReaderImpl.cpp]           sim=0.88 mutual-best
+sub_41410 194   -> -                                            [ElReaderImpl.cpp]           sim=0.88 mutual-best
+
+#### here: AliasImpl.cpp ####
+sub_414E0 295   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+
+#### here: ElReaderImpl.cpp ####
+sub_41610 303   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_41740 346   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_418A0 410   -> -                                            [ElReaderImpl.cpp]           sim=0.92 mutual-best
+sub_41A40 603   -> -                                            [ElReaderImpl.cpp]           sim=0.96 mutual-best
+sub_41CA0 603   -> -                                            [ElReaderImpl.cpp]           sim=0.96 mutual-best
+sub_41F00 149   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_41FA0 146   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_42040 227   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_42130 288   -> -                                            [ElReaderImpl.cpp]           sim=0.91 mutual-best
+sub_42250 872   -> -                                            [ElReaderImpl.cpp]           sim=0.89 mutual-best
+sub_425C0 428   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_42770 439   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_42930 276   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_42A50 705   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_42D20 37    -> -                                            [ElReaderImpl.cpp]           sim=1.00 aligned
+sub_42D50 589   -> -                                            [ElReaderImpl.cpp]           sim=0.88 mutual-best
+sub_42FA0 290   -> -                                            [ElReaderImpl.cpp]           sim=0.76 aligned
+sub_430D0 250   -> -                                            [ElReaderImpl.cpp]           sim=0.80 aligned
+sub_431D0 347   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_43330 347      (no counterpart)
+sub_43490 189   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_43550 151   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_435F0 277   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_43710 392   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+sub_438A0 135   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best
+
+#### here: AliasImpl.cpp ####
+sub_43940 119   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_439C0 411   -> -                                            [AliasImpl.cpp]              sim=0.79 mutual-best
+sub_43B60 50    -> -                                            [AliasImpl.cpp]              sim=1.00 aligned
+sub_43BC0 117   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_43C40 90    -> -                                            [AliasImpl.cpp]              sim=1.00 aligned
+
+#### here: ElReaderImpl.cpp ####
+sub_43CA0 295   -> -                                            [ElReaderImpl.cpp]           sim=1.00 mutual-best-2
+
+#### here: AliasImpl.cpp ####
+sub_43DD0 155   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_43E70 114   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_43EF0 266   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_44000 501   -> -                                            [AliasImpl.cpp]              sim=0.89 mutual-best
+sub_44200 86    -> -                                            [AliasImpl.cpp]              sim=1.00 aligned
+sub_44260 291   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_44390 339   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_444F0 323   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+
+#### here: AutoKeyTable.cpp ####
+sub_44640 88    -> -                                            [AutoKeyTable.cpp]           sim=1.00 mutual-best
+
+#### here: AliasImpl.cpp ####
+sub_446A0 222   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_44780 291   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best-2
+sub_448B0 329   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_44A00 339   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best-2
+sub_44B60 182   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_44C20 552   -> -                                            [AliasImpl.cpp]              sim=0.89 mutual-best
+sub_44E50 88    -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best-2
+sub_44EB0 755   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_451B0 125   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_45230 126   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_452B0 949   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_45670 194   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_45740 572   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+
+#### here: AssociativeTable.cpp ####
+sub_45980 250   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+
+#### here: AliasImpl.cpp ####
+sub_45A80 169   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_45B30 91    -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_45B90 578   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_45DE0 104   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_45E50 343   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best
+sub_45FB0 484   -> -                                            [AliasImpl.cpp]              sim=0.89 mutual-best
+sub_461B0 770   -> -                                            [AliasImpl.cpp]              sim=0.93 mutual-best
+
+#### here: AssociativeTable.cpp ####
+sub_464D0 88    -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+
+#### here: AliasImpl.cpp ####
+sub_46530 185   -> -                                            [AliasImpl.cpp]              sim=0.87 mutual-best
+
+#### here: AssociativeTable.cpp ####
+sub_465F0 101   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+sub_46660 57       (no counterpart)
+
+#### here: AliasImpl.cpp ####
+sub_466A0 1471  -> -                                            [AliasImpl.cpp]              sim=0.93 mutual-best
+
+#### here: QuestTableImpl.cpp ####
+sub_46C60 131   -> -                                            [QuestTableImpl.cpp]         sim=1.00 mutual-best
+sub_46CF0 232   -> -                                            [QuestTableImpl.cpp]         sim=1.00 mutual-best
+sub_46DE0 232   -> -                                            [QuestTableImpl.cpp]         sim=1.00 mutual-best-2
+sub_46ED0 160   -> -                                            [QuestTableImpl.cpp]         sim=1.00 mutual-best
+sub_46F70 116   -> -                                            [QuestTableImpl.cpp]         sim=1.00 mutual-best
+sub_46FF0 190   -> -                                            [QuestTableImpl.cpp]         sim=1.00 mutual-best
+sub_470B0 1477  -> -                                            [QuestTableImpl.cpp]         sim=1.00 mutual-best
+sub_47680 219   -> -                                            [QuestTableImpl.cpp]         sim=0.83 aligned
+sub_47770 3        (no counterpart)
+sub_477B0 613   -> -                                            [QuestTableImpl.cpp]         sim=1.00 mutual-best
+sub_47A20 613   -> -                                            [QuestTableImpl.cpp]         sim=1.00 mutual-best-2
+sub_47C90 734   -> -                                            [QuestTableImpl.cpp]         sim=0.84 aligned
+sub_47F70 785   -> -                                            [QuestTableImpl.cpp]         sim=0.88 mutual-best
+sub_48290 514   -> -                                            [QuestTableImpl.cpp]         sim=0.88 mutual-best
+sub_484A0 599   -> -                                            [QuestTableImpl.cpp]         sim=0.85 mutual-best
+sub_48700 185   -> -                                            [QuestTableImpl.cpp]         sim=1.00 mutual-best
+sub_487C0 281   -> -                                            [QuestTableImpl.cpp]         sim=1.00 mutual-best
+sub_48910 47    -> -                                            [QuestTableImpl.cpp]         sim=1.00 aligned
+sub_48940 1857  -> -                                            [QuestTableImpl.cpp]         sim=0.80 mutual-best
+sub_49090 2346  -> -                                            [QuestTableImpl.cpp]         sim=0.84 mutual-best
+sub_499C0 2504  -> -                                            [QuestTableImpl.cpp]         sim=0.82 mutual-best
+sub_4A390 377   -> -                                            [QuestTableImpl.cpp]         sim=1.00 mutual-best
+sub_4A510 27       (no counterpart)
+
+#### here: BinaryDataFile.cpp ####
+sub_4A530 1072  -> -                                            [BinaryDataFile.cpp]         sim=0.86 mutual-best
+sub_4A960 1139  -> -                                            [BinaryDataFile.cpp]         sim=0.86 mutual-best
+sub_4ADE0 219   -> -                                            [BinaryDataFile.cpp]         sim=1.00 mutual-best
+sub_4AEC0 203   -> -                                            [BinaryDataFile.cpp]         sim=1.00 mutual-best-2
+sub_4AF90 517   -> -                                            [BinaryDataFile.cpp]         sim=1.00 mutual-best
+sub_4B1A0 314   -> -                                            [BinaryDataFile.cpp]         sim=1.00 mutual-best
+sub_4B2E0 49    -> -                                            [BinaryDataFile.cpp]         sim=1.00 aligned
+
+#### here: AssociativeTable.cpp ####
+sub_4B350 126   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+sub_4B3D0 328   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+sub_4B520 220   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+sub_4B600 175   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+sub_4B6C0 172   -> -                                            [AssociativeTable.cpp]       sim=0.87 mutual-best
+sub_4B770 66    -> -                                            [AssociativeTable.cpp]       sim=0.84 mutual-best
+sub_4B7D0 51       (no counterpart)
+sub_4B810 102   -> -                                            [AssociativeTable.cpp]       sim=0.85 mutual-best
+sub_4B880 108   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+sub_4B8F0 886   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+
+#### here: AliasImpl.cpp ####
+sub_4BC70 250   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best-2
+
+#### here: AssociativeTable.cpp ####
+sub_4BD70 421   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+
+#### here: AliasImpl.cpp ####
+sub_4BF20 88    -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best-2
+
+#### here: AssociativeTable.cpp ####
+sub_4BF80 462   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+sub_4C150 574   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+sub_4C390 540   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+sub_4C5B0 163   -> -                                            [AssociativeTable.cpp]       sim=0.90 mutual-best
+sub_4C660 690   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+sub_4C920 342   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+sub_4CB40 530      (no counterpart)
+sub_4CD60 136   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+
+#### here: AliasImpl.cpp ####
+sub_4CDF0 101   -> -                                            [AliasImpl.cpp]              sim=1.00 mutual-best-2
+
+#### here: AssociativeTable.cpp ####
+sub_4CE60 272   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best
+sub_4CF70 101   -> -                                            [AssociativeTable.cpp]       sim=0.69 aligned   (weak)
+sub_4D010 6        (no counterpart)
+sub_4D020 90    -> -                                            [AssociativeTable.cpp]       sim=0.75 aligned
+sub_4D0A0 227   -> -                                            [AssociativeTable.cpp]       sim=1.00 mutual-best-2
+sub_4D190 3        (no counterpart)
+sub_4D1A0 47    -> -                                            [AssociativeTable.cpp]       sim=1.00 aligned
+sub_4D1D0 48    -> -                                            [AssociativeTable.cpp]       sim=1.00 aligned
+
+#### here: AutoKeyTable.cpp ####
+sub_4D240 116   -> -                                            [AutoKeyTable.cpp]           sim=1.00 mutual-best
+sub_4D2C0 337   -> -                                            [AutoKeyTable.cpp]           sim=1.00 mutual-best
+sub_4D420 203   -> -                                            [AutoKeyTable.cpp]           sim=1.00 mutual-best
+sub_4D510 279   -> -                                            [AutoKeyTable.cpp]           sim=0.88 mutual-best
+sub_4D630 66    -> -                                            [AutoKeyTable.cpp]           sim=0.84 mutual-best
+sub_4D680 172   -> -                                            [AutoKeyTable.cpp]           sim=0.87 mutual-best
+sub_4D730 46       (no counterpart)
+sub_4D760 50    -> -                                            [AutoKeyTable.cpp]           sim=1.00 aligned
+sub_4D7A0 78       (no counterpart)
+sub_4D7F0 86    -> -                                            [AutoKeyTable.cpp]           sim=0.71 aligned
+sub_4D850 117   -> -                                            [AutoKeyTable.cpp]           sim=0.86 mutual-best
+sub_4D8D0 47    -> -                                            [AutoKeyTable.cpp]           sim=1.00 aligned
+sub_4D900 251   -> -                                            [AutoKeyTable.cpp]           sim=1.00 mutual-best
+sub_4DA00 746   -> -                                            [AutoKeyTable.cpp]           sim=1.00 mutual-best
+sub_4DCF0 135      (no counterpart)
+sub_4DD80 192   -> -                                            [AutoKeyTable.cpp]           sim=1.00 mutual-best
+sub_4DE40 363   -> -                                            [AutoKeyTable.cpp]           sim=1.00 mutual-best
+sub_4DFB0 571   -> -                                            [AutoKeyTable.cpp]           sim=1.00 mutual-best
+sub_4E1F0 607   -> -                                            [AutoKeyTable.cpp]           sim=1.00 mutual-best
+sub_4E450 134   -> -                                            [AutoKeyTable.cpp]           sim=0.77 aligned
+sub_4E4E0 128   -> -                                            [AutoKeyTable.cpp]           sim=1.00 mutual-best
+sub_4E560 25    -> -                                            [AutoKeyTable.cpp]           sim=1.00 aligned
+sub_4E580 81    -> -                                            [AutoKeyTable.cpp]           sim=1.00 mutual-best
+sub_4E5E0 11       (no counterpart)
+sub_4E5F0 195   -> -                                            [AutoKeyTable.cpp]           sim=0.87 mutual-best
+sub_4E6C0 28       (no counterpart)
+sub_4E6E0 38    -> -                                            [AutoKeyTable.cpp]           sim=0.70 aligned
+sub_4E710 2142  -> -                                            [AutoKeyTable.cpp]           sim=0.71 aligned
+sub_4EF70 34    -> -                                            [AutoKeyTable.cpp]           sim=1.00 aligned
+sub_4EFA0 242   -> -                                            [AutoKeyTable.cpp]           sim=1.00 mutual-best
+sub_4F0A0 620   -> -                                            [AutoKeyTable.cpp]           sim=0.89 mutual-best
+
+#### here: CRT.cpp ####
+sub_4F320 31    -> __security_check_cookie                      [CRT.cpp]                    sim=0.70 aligned
+sub_4F348 105   -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_4F3B4 74    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_4F400 93    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_4F460 176   -> -                                            [CRT.cpp]                    sim=0.70 mutual-best-2   (weak)
+sub_4F510 23       (no counterpart)
+sub_4F528 100   -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_4F58C 101   -> -                                            [CRT.cpp]                    sim=0.73 aligned
+sub_4F5F4 384   -> -                                            [CRT.cpp]                    sim=0.78 mutual-best
+sub_4F774 206   -> -                                            [CRT.cpp]                    sim=0.77 mutual-best
+sub_4F844 18    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4F856 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4F85C 99    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_4F8C0 29    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4F8DE 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4F8E4 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4F900 78    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4F94E 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4F954 143   -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4F9E4 6        (no counterpart)
+sub_4F9EA 6        (no counterpart)
+sub_4F9F0 330   -> -                                            [CRT.cpp]                    sim=0.76 mutual-best
+sub_4FB3A 6        (no counterpart)
+sub_4FB40 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FB46 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FB4C 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FB52 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FB58 65    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_4FB9C 24    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FBB4 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FBBC 56    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_4FBF4 56    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best-2
+sub_4FC2C 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FC40 48    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FC70 70    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_4FCC0 65    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_4FD02 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FD08 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FD10 3     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FD14 179   -> -                                            [CRT.cpp]                    sim=0.69 aligned   (weak)
+sub_4FDC8 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FDCE 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FDD4 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FDDA 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FDE0 6     -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FDE8 148   -> -                                            [DataReader.cpp]             sim=1.00 mutual-best-2   [here says CRT.cpp]
+sub_4FE80 28    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FEA0 28    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FEC0 28    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FEE0 22    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FF00 22    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FF20 16       (no counterpart)
+sub_4FF30 55    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_4FF70 96    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_4FFE0 16       (no counterpart)
+sub_4FFF0 55       (no counterpart)
+sub_50030 96    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best-2
+sub_50090 39    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_500C0 16       (no counterpart)
+sub_500D0 28    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_500F0 63    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_50130 28    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_50150 60    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_50190 47       (no counterpart)
+sub_501C0 16       (no counterpart)
+sub_501D0 16       (no counterpart)
+sub_501E0 16       (no counterpart)
+sub_501F0 16       (no counterpart)
+sub_50200 16       (no counterpart)
+sub_50210 16       (no counterpart)
+sub_50220 16       (no counterpart)
+sub_50230 16       (no counterpart)
+sub_50240 16       (no counterpart)
+sub_50250 28    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_50270 28    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_50290 16       (no counterpart)
+sub_502A0 28       (no counterpart)
+sub_502C0 28       (no counterpart)
+sub_502E0 28       (no counterpart)
+sub_50300 28       (no counterpart)
+sub_50320 16       (no counterpart)
+sub_50330 16       (no counterpart)
+sub_50340 60    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best-2
+sub_50380 16       (no counterpart)
+sub_50390 16       (no counterpart)
+sub_503A0 23       (no counterpart)
+sub_503C0 23       (no counterpart)
+sub_503E0 16       (no counterpart)
+sub_503F0 16       (no counterpart)
+sub_50400 47    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_50430 47    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_50460 23    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_50477 65    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_504B8 44    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_504E4 27       (no counterpart)
+sub_504FF 44    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_5052B 30    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_50550 34    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_50580 23    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_505A0 14       (no counterpart)
+sub_505B0 16       (no counterpart)
+sub_505C0 14       (no counterpart)
+sub_505D0 16       (no counterpart)
+sub_505E0 16       (no counterpart)
+sub_505F0 16       (no counterpart)
+sub_50600 16       (no counterpart)
+sub_50610 112   -> -                                            [CRT.cpp]                    sim=0.62 aligned   (weak)
+sub_50680 48       (no counterpart)
+sub_506B0 53       (no counterpart)
+sub_506F0 16       (no counterpart)
+sub_50700 16       (no counterpart)
+sub_50710 16       (no counterpart)
+sub_50720 32       (no counterpart)
+sub_50740 23    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_50760 23       (no counterpart)
+sub_50780 53    -> -                                            [CRT.cpp]                    sim=0.73 aligned
+sub_507C0 23       (no counterpart)
+sub_507E0 23       (no counterpart)
+sub_50800 23       (no counterpart)
+sub_50820 53    -> -                                            [CRT.cpp]                    sim=0.73 aligned
+sub_50860 53    -> -                                            [CRT.cpp]                    sim=0.73 aligned
+sub_508A0 53    -> -                                            [CRT.cpp]                    sim=0.73 aligned
+sub_508E0 224   -> -                                            [CRT.cpp]                    sim=0.91 mutual-best-2
+sub_509C0 96    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_50A20 18    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_50A40 16       (no counterpart)
+sub_50A50 16       (no counterpart)
+sub_50A60 32       (no counterpart)
+sub_50A80 32       (no counterpart)
+sub_50AA0 32       (no counterpart)
+sub_50AC0 49       (no counterpart)
+sub_50B00 49       (no counterpart)
+sub_50B40 16       (no counterpart)
+sub_50B50 16       (no counterpart)
+sub_50B60 16       (no counterpart)
+sub_50B70 45    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_50BA0 16       (no counterpart)
+sub_50BB0 16       (no counterpart)
+sub_50BC0 160   -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_50C60 112   -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_50CD0 34    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_50D00 16       (no counterpart)
+sub_50D10 16       (no counterpart)
+sub_50D20 16       (no counterpart)
+sub_50D30 16       (no counterpart)
+sub_50D40 16       (no counterpart)
+sub_50D50 368      (no counterpart)
+sub_50EC0 32       (no counterpart)
+sub_50EE0 96    -> -                                            [CRT.cpp]                    sim=0.68 aligned   (weak)
+sub_50F40 110   -> -                                            [CRT.cpp]                    sim=0.88 mutual-best
+sub_50FB0 16       (no counterpart)
+sub_50FC0 16       (no counterpart)
+sub_50FD0 16       (no counterpart)
+sub_50FE0 14       (no counterpart)
+sub_50FF0 32       (no counterpart)
+sub_51010 96    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best-2
+sub_51070 53       (no counterpart)
+sub_510B0 53       (no counterpart)
+sub_510F0 53       (no counterpart)
+sub_51130 28    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_51150 53       (no counterpart)
+sub_51190 53       (no counterpart)
+sub_511D0 53       (no counterpart)
+sub_51210 16       (no counterpart)
+sub_51220 16       (no counterpart)
+sub_51230 16       (no counterpart)
+sub_51240 16       (no counterpart)
+sub_51250 28    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_51270 16       (no counterpart)
+sub_51280 16       (no counterpart)
+sub_51290 16       (no counterpart)
+sub_512A0 16       (no counterpart)
+sub_512B0 16       (no counterpart)
+sub_512C0 16       (no counterpart)
+sub_512D0 16       (no counterpart)
+sub_512E0 16       (no counterpart)
+sub_512F0 16       (no counterpart)
+sub_51300 32       (no counterpart)
+sub_51320 32       (no counterpart)
+sub_51340 32       (no counterpart)
+sub_51360 32       (no counterpart)
+sub_51380 32       (no counterpart)
+sub_513A0 32       (no counterpart)
+sub_513C0 32       (no counterpart)
+sub_513E0 32       (no counterpart)
+sub_51400 32       (no counterpart)
+sub_51420 32       (no counterpart)
+sub_51440 37    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_51470 34    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_514A0 16       (no counterpart)
+sub_514B0 28    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_514D0 16       (no counterpart)
+sub_514E0 16       (no counterpart)
+sub_514F0 16       (no counterpart)
+sub_51500 34    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_51530 28    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_51550 28    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_51570 28    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_51590 16       (no counterpart)
+sub_515A0 16       (no counterpart)
+sub_515B0 32       (no counterpart)
+sub_515D0 32       (no counterpart)
+sub_515F0 16       (no counterpart)
+sub_51600 16       (no counterpart)
+sub_51610 16       (no counterpart)
+sub_51620 16       (no counterpart)
+sub_51630 16       (no counterpart)
+sub_51640 16       (no counterpart)
+sub_51650 16       (no counterpart)
+sub_51660 16       (no counterpart)
+sub_51670 16       (no counterpart)
+sub_51680 16       (no counterpart)
+sub_51690 16       (no counterpart)
+sub_516A0 16       (no counterpart)
+sub_516B0 16       (no counterpart)
+sub_516C0 80       (no counterpart)
+sub_51710 25    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_51730 33    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_51780 38    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best
+sub_517B0 38    -> -                                            [CRT.cpp]                    sim=1.00 mutual-best-2
+sub_517E0 54    -> -                                            [CRT.cpp]                    sim=0.65 mutual-best-2   (weak)
+sub_51860 15       (no counterpart)
+sub_51870 72       (no counterpart)
+sub_518C0 14    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_518D0 83    -> -                                            [CRT.cpp]                    sim=0.72 aligned
+sub_51930 14    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_51940 14    -> -                                            [CRT.cpp]                    sim=1.00 aligned
+sub_51950 50       (no counterpart)
+sub_51990 16       (no counterpart)
+sub_519A0 12       (no counterpart)

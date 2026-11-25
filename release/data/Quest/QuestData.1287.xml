@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest activated-faction="factionmain1" alias="q_sub_1287" broadcast-category="field" category="normal" id="1287" main-faction="factionmain1" max-repeat="-1" reset-type="daily" save-type="all">
+    <acquisition faction="factionmain1" level="45">
+      <case acquire-quest="y" object="npc:ch_sa_bff_murimmedic_0001_0001" party-broadcast="n" progress-mission="n" type="talk">
+        <filter-set name="active-faction">
+          <filter subject2="case:talked:pc" type="active-faction" value="factionmain1"/>
+        </filter-set>
+      </case>
+    </acquisition>
+    <mission-step completion-type="and" id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:MH_SA_BFF_HonCheonMiner_0001" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+      <mission id="2" required-register-value="1">
+        <case object2="npc:MH_SA_BFF_HonCheonMiner_0002" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+      <mission id="3" required-register-value="1">
+        <case object2="npc:ME_SA_BFF_HoncheonGeoGeoBoong_0006" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="4" required-register-value="1" reward-1="1287_final_set1" reward-2="1287_final_set2">
+        <case object="npc:ch_sa_bff_murimmedic_0001_0001" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set name="active-faction">
+            <filter subject2="case:talked:pc" type="active-faction" value="factionmain1"/>
+          </filter-set>
+        </case>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

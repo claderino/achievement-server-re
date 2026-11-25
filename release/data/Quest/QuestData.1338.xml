@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1338" broadcast-category="field" category="job" district-1="jeryoungrim" id="1338" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition job-1="소환사" level="6" preceding-quest-1="q_epic_306" preceding-quest-2="q_sub_1337" preceding-quest-check="and">
+      <case acquire-quest="y" party-broadcast="n" type="talk-to-self"/>
+    </acquisition>
+    <mission-step id="1" quest-decision="qd_1338_2" zone-1="zone_MangJa_ClassQ_3_C6">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_HwaJung_0055" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_MangJa_ClassQ_3_C6" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1338_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1338_4" zone-1="zone_MangJa_ClassQ_3_C6">
+      <mission id="2" required-register-value="3">
+        <tutorial-case progress-mission="y" range-max="2" range-min="2" type="skill-sequence" zone="zone_MangJa_ClassQ_3_C6"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1338_6" range-max="1" range-min="1" type="skill-sequence" zone="zone_MangJa_ClassQ_3_C6"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1338_5" range-max="0" range-min="0" type="skill-sequence" zone="zone_MangJa_ClassQ_3_C6"/>
+        <case object="npc:CH_HwaJung_0055" party-broadcast="n" type="approach"/>
+        <case object="npc:MH_SummonHunter_0002" party-broadcast="n" type="approach"/>
+        <case object="zone:zone_MangJa_ClassQ_3_C6" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1338_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_1338_7" zone-1="zone_MangJa_ClassQ_3_C6">
+      <mission id="3" required-register-value="1" reward-1="1338_final_set1">
+        <case object="npc:CH_HwaJung_0055" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_MangJa_ClassQ_3_C6" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1338_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_MangJa_ClassQ_3_SP">
+      <destination mission-step-id="1" zone-index="6"/>
+      <destination mission-step-id="2" zone-index="6"/>
+      <destination mission-step-id="3" zone-index="6"/>
+    </transit>
+  </quest>
+</table>

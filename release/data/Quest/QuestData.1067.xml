@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1067" category="normal" id="1067" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" level="50" preceding-quest-1="q_sub_1119" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:CH_SA_GwanChulSu_0002" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="5">
+        <case gadget="Q_Basket_0001" gadget-required="carry" object2="zoneenv2:e_chest_MI_field_01_1" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case gadget="Q_Basket_0001" gadget-required="carry" object2="zoneenv2:e_chest_MI_field_02_1" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case gadget="Q_Basket_0001" gadget-required="carry" object2="zoneenv2:e_chest_MI_field_04_1" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case gadget="Q_Basket_0001" gadget-required="carry" object2="zoneenv2:e_chest_MI_field_05_1" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget="Q_Basket_0001" gadget-required="not-a" object2="zoneenv2:e_chest_seedsbasket_01_1" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget="Q_Basket_0001" gadget-required="not-a" object2="zoneenv2:e_chest_seedsbasket_02_1" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget="Q_Basket_0001" gadget-required="not-a" object2="zoneenv2:e_chest_seedsbasket_03_1" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case gadget="Q_Sprayer_0001" gadget-required="carry" object="npc:CE_SA_Seeding_0003" party-broadcast="n" progress-mission="reaction-only" type="npc-manipulate"/>
+        <case drop-gadget="y" gadget="Q_Sprayer_0001" gadget-required="not-a" object2="zoneenv2:e_chest_wateringcan_01_1" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget="Q_Sprayer_0001" gadget-required="not-a" object2="zoneenv2:e_chest_wateringcan_02_1" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget="Q_FlameThrower_Water" gadget-required="not-a" object2="zoneenv2:e_chest_sprinkler_01_1" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget="Q_DoubleFire_0001" gadget-required="not-a" object2="zoneenv2:e_chest_weaponbox_01_1" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case object2="npc:ME_SA_Pest_0005" party-broadcast="y" progress-mission="reaction-only" type="killed"/>
+        <case object2="npc:ME_SA_Pest_0006" party-broadcast="y" progress-mission="reaction-only" type="killed"/>
+        <case object2="npc:ME_SA_Pest_0007" party-broadcast="y" progress-mission="reaction-only" type="killed"/>
+        <case object2="npc:ME_SA_Pest_0008" party-broadcast="y" progress-mission="reaction-only" type="killed"/>
+        <case object2="npc:ME_SA_Juno_0003" party-broadcast="y" progress-mission="reaction-only" type="killed"/>
+        <case object2="npc:ME_SA_Juno_0004" party-broadcast="y" progress-mission="reaction-only" type="killed"/>
+        <case object2="npc:ME_SA_JunoBig_0003" party-broadcast="y" progress-mission="reaction-only" type="killed"/>
+        <case object2="npc:ME_SA_JunoBig_0004" party-broadcast="y" progress-mission="reaction-only" type="killed"/>
+        <case gadget-required="empty" object="npc:CE_SA_GoodWheat_0003" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1067_final_set1" reward-2="1067_final_set2">
+        <case object="npc:CH_SA_GwanChulSu_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

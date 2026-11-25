@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_333" broadcast-category="field" category="normal" district-1="jeryoungrim" id="333" max-repeat="1" retired="y" save-type="all" tutorial="y">
+    <acquisition level="3" preceding-quest-1="q_epic_305" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ctzn_jinf_jakyungdan_changmilan_001" party-broadcast="n" type="talk"/>
+      <fixed-reward sex-3="sex-none" slot-1="item:Quest_Tutorial_EquipGem_0012"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <tutorial-case progress-mission="y" type="gem-decompose" zone="zone_MangJaSup"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ctzn_jinf_jakyungdan_changmilan_001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <fixed-reward slot-1="item:Quest_Tutorial_EquipGem_0010" slot-2="item:Quest_Tutorial_EquipGem_0011"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <tutorial-case progress-mission="y" type="gem-compose" zone="zone_MangJaSup"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1" reward-1="333_final_set1">
+        <case object="npc:ctzn_jinf_jakyungdan_changmilan_001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <completion-loss item-1="Quest_Tutorial_EquipGem_0010" item-2="Quest_Tutorial_EquipGem_0011"/>
+      </mission>
+    </mission-step>
+    <giveup-loss item-1="Quest_Tutorial_EquipGem_0010" item-2="Quest_Tutorial_EquipGem_0011" item-3="Quest_Tutorial_EquipGem_0012" item-4="Quest_Grocery_EquipGemResolvent_0001"/>
+  </quest>
+</table>

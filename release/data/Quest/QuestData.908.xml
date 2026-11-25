@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_908" category="epic" completed-list="y" district-1="suwal" id="908" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_KyeongChunMaeng_0062" progress-mission="y" type="talk"/>
+        <case object="zone:zone_PungCha_House" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_908_7" type="enter-zone"/>
+        <case object="npc:ch_sinryong_0085" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="npc:mh_jegukgun_0004" party-broadcast="y" prob="100" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object2="npc:mh_jegukgun_0297" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:mh_jegukgun_0296" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zone:zone_PungCha_House" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_908_7" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_KyeongChunMaeng_0062" progress-mission="y" quest-decision="qd_908_8" type="talk"/>
+        <case object="zone:zone_PungCha_House" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_908_7" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_gyeongchunmaeng_0004" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" zone-1="zone_heulpungpinancher">
+      <mission id="5" required-register-value="1">
+        <case object="npc:ce_pigbig_0008" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+        <case object="zone:zone_heulpungpinancher" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_908_10" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" rollback="leave-zone">
+      <mission id="6" required-register-value="1">
+        <case convoy="epic_908_con_1" object="npc:CH_PungJeoHoe_0012" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object="zone:zone_heulpungpinancher" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_908_9" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7" rollback="leave-zone">
+      <mission id="7" required-register-value="1">
+        <case convoy="epic_908_con_1" object="zone:zone_heulpungpinancher" party-broadcast="y" progress-mission="y" type="convoy-arrived"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_908_2" rollback-step-id="6" zone-1="zone_heulpungpinancher">
+        <case convoy="epic_908_con_1" object="zone:zone_heulpungpinancher" party-broadcast="n" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case object2="zoneenv2:4105_footswitch_1" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="npc:ch_pungjeohoe_0031" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_931"/>
+    </completion>
+    <mission-step id="9">
+      <mission id="9" required-register-value="1">
+        <case object="npc:CH_PungJeoHoe_0031" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="5">
+        <case object2="npc:me_wolfb_0007" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:ch_pungjeohoe_0031" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1" reward-1="908_final_set1">
+        <case gadget-required="dont-care" object="npc:ch_gyeongchunmaeng_0004" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_pungjeohoe_0033" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_heulpungpinancher_phase">
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

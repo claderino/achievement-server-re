@@ -1,0 +1,21 @@
+﻿; (unnamed)  sub_01380  module=FragmentPacket.cpp  (ends before sub_013D0)
+  01380   push     rbx                                           
+  01382   sub      rsp, 0x20                                     
+  01386   mov      rbx, rcx                                      
+  01389   mov      rcx, qword ptr [rcx]                          
+  0138C   test     rcx, rcx                                      
+  0138F   je       0x13bb                                        
+  01391   movsxd   rax, dword ptr [rbx + 8]                      
+  01395   cmp      eax, 0xa                                      
+  01398   je       0x13ac                                        
+  0139A   mov      rcx, qword ptr [rcx + 0x10]                   
+  0139E   mov      r8, rax                                       
+  013A1   xor      r9d, r9d                                      
+  013A4   xor      edx, edx                                      
+  013A6   call     qword ptr [rip + 0x511fc]                        ; __imp_ODBC32.dll!SQLSetStmtAttrW
+  013AC   mov      rcx, qword ptr [rbx]                          
+  013AF   call     0x1fd80                                          ; sub_1FD80
+  013B4   mov      qword ptr [rbx], 0                            
+  013BB   add      rsp, 0x20                                     
+  013BF   pop      rbx                                           
+  013C0   ret                                                    

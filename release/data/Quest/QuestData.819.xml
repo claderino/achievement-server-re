@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_819" broadcast-category="field" category="normal" id="819" max-repeat="1" reset-type="none" save-type="all">
+    <acquisition check-tencent-vitality="n" level="45" preceding-quest-1="q_epic_1439" preceding-quest-check="and" preceding-quest-mission-step-1="1">
+      <case acquire-quest="y" completion-count="0" completion-count-op="ge" object="npc:CH_CT_Mercenary_0013" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="3">
+        <case object="npc:CH_CT_Mercenary_0020" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_CT_Mercenary_0018" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+        <case object="npc:CH_CT_Mercenary_0014" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="819_final_set1">
+        <case completion-count="0" completion-count-op="ge" object="npc:CH_CT_Mercenary_0013" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1275" broadcast-category="field" category="normal" id="1275" max-repeat="1" save-type="all">
+    <acquisition level="50" preceding-quest-check="and" preceding-quest-retired-1="q_epic_288">
+      <case acquire-quest="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1" reset-teleport-recycle-time="n">
+        <case object="npc:CH_SA_JeGukGun_0179" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reset-teleport-recycle-time="n">
+        <case object="npc:CH_SA_SinRyoung_0022" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1" reset-teleport-recycle-time="n">
+        <case object="npc:CH_SA_Citizen_0315" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1" reset-teleport-recycle-time="n">
+        <case object="npc:CH_SA_BaramContents_0012" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="or" id="5">
+      <mission id="5" required-register-value="1" reset-teleport-recycle-time="n" reward-1="1275_final_set1">
+        <case object="npc:CH_SA_BFF_MurimMedic_0001_0001" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set>
+            <filter subject2="case:talked:pc" type="active-faction" value="factionmain1"/>
+          </filter-set>
+        </case>
+      </mission>
+      <mission id="6" required-register-value="1" reset-teleport-recycle-time="n" reward-1="1275_final_set1">
+        <case object="npc:CH_SA_BFF_HonCheonMedic_0001_0001" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set>
+            <filter subject2="case:talked:pc" type="active-faction" value="factionmain2"/>
+          </filter-set>
+        </case>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

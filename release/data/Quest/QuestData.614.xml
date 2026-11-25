@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_614" category="normal" district-1="deasamak" id="614" max-repeat="1" save-type="all">
+    <acquisition level="25" preceding-quest-1="q_epic_511" preceding-quest-check="and">
+      <case loot-item="Quest_614_1" object2="npc:mh_mayeongganggun_0006" party-broadcast="n" type="loot"/>
+      <case acquire-quest="y" item="Quest_614_1" party-broadcast="n" type="talk-to-item"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1" reward-1="614_final_set1">
+        <case grocery="Quest_614_1" object="npc:ch_unguksoldier_009" party-broadcast="n" progress-mission="y" remove-grocery="y" required-item-1="Quest_614_1" required-item-depot="bag" required-item-loss="y" type="talk"/>
+        <completion-loss item-1="Quest_614_1"/>
+      </mission>
+    </mission-step>
+    <giveup-loss item-1="Quest_614_1"/>
+  </quest>
+</table>

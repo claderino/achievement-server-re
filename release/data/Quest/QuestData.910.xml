@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_910" category="epic" completed-list="y" district-1="suwal" id="910" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:zone_changgo_sungwoo" party-broadcast="n" progress-mission="y" quest-decision="qd_910_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" rollback="leave-zone">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_yeonglin_0086" party-broadcast="n" progress-mission="y" quest-decision="qd_910_8" type="talk"/>
+        <case object="zone:zone_changgo_sungwoo" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_910_2" type="enter-zone"/>
+        <case object="npc:mh_jegukgun_0340" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" rollback="leave-zone">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:MH_JeGukGun_0340" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail quest-decision="qd_910_9" rollback-step-id="2" zone-1="zone_changgo_sungwoo"/>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:ch_yeonglin_0086" party-broadcast="n" progress-mission="y" quest-decision="qd_910_3" type="talk"/>
+        <case object="zone:zone_changgo_sungwoo" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_910_7" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="npc:ch_pungjeohoe_0004" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_changgo_sungwoo" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_910_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="5">
+        <case object2="npc:mh_chunggak_0192" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object2="npc:mh_chunggak_0191" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object2="npc:mh_chunggak_0190" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object2="npc:mh_chunggak_0188" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object2="npc:mh_chunggak_0187" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object2="npc:mh_chunggak_0186" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+        <case object="zone:zone_changgo_sungwoo" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_910_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_911"/>
+    </completion>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1" reward-1="910_final_set1">
+        <case object="npc:ch_pungjeohoe_0004" party-broadcast="n" progress-mission="y" quest-decision="qd_910_10" type="talk"/>
+        <case object="zone:zone_changgo_sungwoo" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_910_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

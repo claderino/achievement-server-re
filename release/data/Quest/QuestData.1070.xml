@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1070" broadcast-category="field" category="normal" id="1070" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" level="50" preceding-quest-1="q_sub_1119" preceding-quest-2="q_sub_1069" preceding-quest-check="and">
+      <case acquire-quest="y" completion-count="0" completion-count-op="ge" object="npc:CH_SA_GuakChill_0004" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case drop-gadget="y" gadget-required="empty" object="npc:ME_SA_PigBig_0004" party-broadcast="n" progress-mission="reaction-only" type="npc-manipulate"/>
+        <case gadget="Q_Deadbody_PigA_2" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_charcoal_01_1" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object="npc:CH_SA_BunYang_0009" party-broadcast="n" type="approach"/>
+        <case gadget="Q_Deadbody_PigA_2" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_charcoal_02" party-broadcast="y" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1070_final_set1" reward-2="1070_final_set2">
+        <case object="npc:CH_SA_GuakChill_0004" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

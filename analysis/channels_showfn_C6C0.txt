@@ -1,0 +1,365 @@
+﻿; (unnamed)  sub_0C6C0  module=PacketUtil.cpp  (ends before sub_0CD70)
+  0C6C0   push     rbp                                           
+  0C6C2   push     r13                                           
+  0C6C4   push     r15                                           
+  0C6C6   lea      rbp, [rsp - 0x47]                             
+  0C6CB   sub      rsp, 0xd0                                     
+  0C6D2   mov      rax, qword ptr [rip + 0x97ae7]                   ; __security_cookie
+  0C6D9   xor      rax, rsp                                      
+  0C6DC   mov      qword ptr [rbp + 0x27], rax                   
+  0C6E0   xor      r15d, r15d                                    
+  0C6E3   mov      r13, rdx                                      
+  0C6E6   lea      rax, [rip + 0x6dd23]                             ; "hqqqqhChh;Chh;"
+  0C6ED   mov      qword ptr [rbp - 9], rax                      
+  0C6F1   lea      rax, [rip + 0x6eb40]                             ; rdata_0007B238 -> sub_0ABE0
+  0C6F8   lea      r9, [rbp - 0x21]                              
+  0C6FC   mov      qword ptr [rbp - 0x11], rax                   
+  0C700   lea      rax, [rbp - 0x49]                             
+  0C704   lea      r8d, [r15 + 5]                                
+  0C708   mov      qword ptr [rsp + 0x38], rax                   
+  0C70D   lea      rax, [rbp - 0x19]                             
+  0C711   lea      rdx, [rbp - 0x11]                             
+  0C715   mov      qword ptr [rsp + 0x30], rax                   
+  0C71A   lea      rax, [rbp - 0x31]                             
+  0C71E   mov      rcx, r13                                      
+  0C721   mov      qword ptr [rsp + 0x28], rax                   
+  0C726   lea      rax, [rbp - 0x29]                             
+  0C72A   mov      qword ptr [rbp - 0x21], r15                   
+  0C72E   mov      qword ptr [rbp - 0x29], r15                   
+  0C732   mov      qword ptr [rbp - 0x31], r15                   
+  0C736   mov      qword ptr [rbp - 0x19], r15                   
+  0C73A   mov      qword ptr [rsp + 0x20], rax                   
+  0C73F   mov      word ptr [rbp - 0x49], r15w                   
+  0C744   mov      dword ptr [rbp - 1], 0xe                      
+  0C74B   mov      dword ptr [rbp + 3], 1                        
+  0C752   mov      dword ptr [rbp + 7], 2                        
+  0C759   mov      dword ptr [rbp + 0x23], 0xffffffff            
+  0C760   call     0x1d700                                          ; sub_1D700
+  0C765   cmp      r15w, ax                                      
+  0C769   jae      0xcd2d                                        
+  0C76F   mov      qword ptr [rsp + 0x100], rsi                  
+  0C777   mov      qword ptr [rsp + 0xc0], r14                   
+  0C77F   test     r13, r13                                      
+  0C782   jne      0xc7cf                                        
+  0C784   lea      r9, [rip + 0x47325]                              ; L"== CRASH == ASSERT CRASH"
+  0C78B   lea      rdx, [rip + 0x81c4e]                             ; L"src\PacketUtil.cpp"
+  0C792   mov      r8d, 0xf1                                     
+  0C798   xor      ecx, ecx                                      
+  0C79A   call     0x1cee0                                          ; LogWrite
+  0C79F   lea      r8, [rip + 0x4730a]                              ; L"== CRASH == ASSERT CRASH"
+  0C7A6   lea      rcx, [rip + 0x81c33]                             ; L"src\PacketUtil.cpp"
+  0C7AD   mov      edx, 0xf1                                     
+  0C7B2   call     0x1c330                                          ; Assert_FailW
+  0C7B7   lea      r8, [rip + 0x472ee]                              ; rdata_00053AAC
+  0C7BE   lea      rcx, [rip + 0x81c4b]                             ; "src\PacketUtil.cpp"
+  0C7C5   mov      edx, 0xf1                                     
+  0C7CA   call     0x1f060                                          ; sub_1F060
+  0C7CF   mov      rax, qword ptr [r13 + 8]                      
+  0C7D3   mov      qword ptr [rsp + 0xf0], rbx                   
+  0C7DB   mov      qword ptr [rsp + 0x108], rdi                  
+  0C7E3   movzx    ecx, word ptr [rax]                           
+  0C7E6   lea      rdx, [rax + 2]                                
+  0C7EA   mov      eax, dword ptr [rbp + 7]                      
+  0C7ED   sub      cx, 2                                         
+  0C7F1   add      rdx, rax                                      
+  0C7F4   mov      qword ptr [rsp + 0xc8], r12                   
+  0C7FC   movzx    r8d, cx                                       
+  0C800   lea      rcx, [rbp - 0x11]                             
+  0C804   sub      r8d, eax                                      
+  0C807   call     0x1e060                                          ; sub_1E060
+  0C80C   mov      esi, r15d                                     
+  0C80F   movsx    r14d, ax                                      
+  0C813   test     r14d, r14d                                    
+  0C816   jle      0xc9f1                                        
+  0C81C   lea      rbx, [rip + 0x7ef55]                             ; rdata_0008B778 -> sub_06580
+  0C823   lea      rax, [rbp - 0x39]                             
+  0C827   lea      r9, [rbp - 0x3d]                              
+  0C82B   lea      rdx, [rbp - 0x11]                             
+  0C82F   mov      r8d, 2                                        
+  0C835   mov      rcx, r13                                      
+  0C838   mov      qword ptr [rsp + 0x20], rax                   
+  0C83D   call     0x1d700                                          ; sub_1D700
+  0C842   cmp      r15w, ax                                      
+  0C846   jae      0xcc27                                        
+  0C84C   movsxd   rcx, dword ptr [rbp + 0x23]                   
+  0C850   lea      r8, [rip + 0x6cc29]                              ; L"AchievementSessionHandler.cpp"
+  0C857   mov      r9d, 0x294                                    
+  0C85D   mov      eax, dword ptr [rbp + rcx*4 + 0x17]           
+  0C861   mov      edx, 0x70                                     
+  0C866   inc      eax                                           
+  0C868   mov      dword ptr [rbp + 3], eax                      
+  0C86B   dec      word ptr [rbp + rcx*2 + 0xf]                  
+  0C870   mov      rcx, qword ptr [rip + 0xaabb1]                   ; data_000B7428 = 50399360
+  0C877   mov      rax, qword ptr [rcx]                          
+  0C87A   call     qword ptr [rax + 0x18]                        
+  0C87D   mov      rdi, rax                                      
+  0C880   test     rax, rax                                      
+  0C883   je       0xc9aa                                        
+  0C889   movzx    eax, word ptr [rbp - 0x39]                    
+  0C88D   movzx    r11d, word ptr [rbp - 0x3d]                   
+  0C892   movzx    r10d, word ptr [rbp - 0x49]                   
+  0C897   mov      r9, qword ptr [rbp - 0x19]                    
+  0C89B   mov      r8, qword ptr [rbp - 0x31]                    
+  0C89F   mov      rdx, qword ptr [rbp - 0x29]                   
+  0C8A3   mov      rcx, qword ptr [rbp - 0x21]                   
+  0C8A7   mov      dword ptr [rdi + 0xc], 1                      
+  0C8AE   mov      dword ptr [rdi + 8], 0xa                      
+  0C8B5   mov      qword ptr [rdi + 0x10], r15                   
+  0C8B9   mov      qword ptr [rdi + 0x18], r15                   
+  0C8BD   mov      qword ptr [rdi + 0x28], r15                   
+  0C8C1   mov      qword ptr [rdi + 0x30], r15                   
+  0C8C5   mov      dword ptr [rdi + 0x38], r15d                  
+  0C8C9   mov      qword ptr [rdi + 0x40], r15                   
+  0C8CD   lea      r12, [rip + 0x6b284]                             ; rdata_00077B58 -> sub_06580
+  0C8D4   mov      qword ptr [rdi], r12                          
+  0C8D7   mov      qword ptr [rdi + 0x48], r15                   
+  0C8DB   mov      qword ptr [rdi + 0x50], r15                   
+  0C8DF   mov      qword ptr [rdi + 0x58], r15                   
+  0C8E3   mov      qword ptr [rdi + 0x60], r15                   
+  0C8E7   lock inc qword ptr [rip + 0xaaed1]                        ; data_000B77C0
+  0C8EF   lock inc qword ptr [rip + 0xaaf09]                        ; data_000B7800 = 18
+  0C8F7   mov      qword ptr [rdi + 0x18], rcx                   
+  0C8FB   mov      qword ptr [rdi + 0x20], rdx                   
+  0C8FF   lea      rcx, [rip + 0xba2a2]                             ; data_000C6BA8
+  0C906   mov      qword ptr [rdi + 0x40], rcx                   
+  0C90A   mov      rcx, qword ptr [rip + 0xaae97]                   ; data_000B77A8 = 14087056
+  0C911   mov      qword ptr [rdi], rbx                          
+  0C914   mov      qword ptr [rdi + 0x28], r8                    
+  0C918   mov      qword ptr [rdi + 0x30], r9                    
+  0C91C   mov      word ptr [rdi + 0x3a], r10w                   
+  0C921   mov      word ptr [rdi + 0x68], r11w                   
+  0C926   mov      word ptr [rdi + 0x6a], ax                     
+  0C92A   mov      r12d, 0x3f5                                   
+  0C930   mov      word ptr [rdi + 0x38], r12w                   
+  0C935   mov      rcx, qword ptr [rcx + 0x740]                  
+  0C93C   mov      rdx, rdi                                      
+  0C93F   call     0x8aa0                                           ; sub_08AA0
+  0C944   mov      r11, qword ptr [rip + 0xaae5d]                   ; data_000B77A8 = 14087056
+  0C94B   mov      r12, qword ptr [r11 + 0x738]                  
+  0C952   cmp      byte ptr [r12 + 0x28], r15b                   
+  0C957   je       0xc993                                        
+  0C959   lea      rcx, [r12 + 0x30]                             
+  0C95E   call     qword ptr [rip + 0x4591c]                        ; __imp_KERNEL32.dll!EnterCriticalSection
+  0C964   lea      rcx, [r12 + 0x58]                             
+  0C969   mov      rdx, rdi                                      
+  0C96C   call     0x67a0                                           ; sub_067A0
+  0C971   lea      rcx, [r12 + 0x30]                             
+  0C976   call     qword ptr [rip + 0x45914]                        ; __imp_KERNEL32.dll!LeaveCriticalSection
+  0C97C   mov      rcx, qword ptr [r12 + 0x78]                   
+  0C981   test     rcx, rcx                                      
+  0C984   je       0xc98c                                        
+  0C986   call     qword ptr [rip + 0x45914]                        ; __imp_KERNEL32.dll!SetEvent
+  0C98C   lea      rbx, [rip + 0x7ede5]                             ; rdata_0008B778 -> sub_06580
+  0C993   lea      rdx, [rip + 0x6cae6]                             ; L"AchievementSessionHandler.cpp"
+  0C99A   mov      r8d, 0x29d                                    
+  0C9A0   mov      rcx, rdi                                      
+  0C9A3   call     0x14c0                                           ; RefCnt_Release
+  0C9A8   jmp      0xc9e6                                        
+  0C9AA   movsx    eax, word ptr [rbp - 0x39]                    
+  0C9AE   movsx    ecx, word ptr [rbp - 0x3d]                    
+  0C9B2   movsx    edx, word ptr [rbp - 0x49]                    
+  0C9B6   mov      dword ptr [rsp + 0x38], eax                   
+  0C9BA   mov      rax, qword ptr [rbp - 0x31]                   
+  0C9BE   mov      dword ptr [rsp + 0x30], ecx                   
+  0C9C2   mov      dword ptr [rsp + 0x28], edx                   
+  0C9C6   lea      r9, [rip + 0x6db03]                              ; L"[achievement], increment register from client event; create failed, pcdbid:0x%I64x, cluster-id:%d, register-id:%d, register-value:%d"
+  0C9CD   lea      rdx, [rip + 0x6caac]                             ; L"AchievementSessionHandler.cpp"
+  0C9D4   mov      r8d, 0x297                                    
+  0C9DA   xor      ecx, ecx                                      
+  0C9DC   mov      qword ptr [rsp + 0x20], rax                   
+  0C9E1   call     0x1cee0                                          ; LogWrite
+  0C9E6   inc      esi                                           
+  0C9E8   cmp      esi, r14d                                     
+  0C9EB   jl       0xc823                                        
+  0C9F1   movsxd   rax, dword ptr [rbp + 0x23]                   
+  0C9F5   test     eax, eax                                      
+  0C9F7   js       0xca08                                        
+  0C9F9   movsxd   rcx, dword ptr [rbp + rax*4 + 0x17]           
+  0C9FE   mov      rax, qword ptr [rbp - 9]                      
+  0CA02   cmp      byte ptr [rcx + rax], 0x43                    
+  0CA06   je       0xca53                                        
+  0CA08   lea      r9, [rip + 0x470a1]                              ; L"== CRASH == ASSERT CRASH"
+  0CA0F   lea      rdx, [rip + 0x819ca]                             ; L"src\PacketUtil.cpp"
+  0CA16   mov      r8d, 0xf8                                     
+  0CA1C   xor      ecx, ecx                                      
+  0CA1E   call     0x1cee0                                          ; LogWrite
+  0CA23   lea      r8, [rip + 0x47086]                              ; L"== CRASH == ASSERT CRASH"
+  0CA2A   lea      rcx, [rip + 0x819af]                             ; L"src\PacketUtil.cpp"
+  0CA31   mov      edx, 0xf8                                     
+  0CA36   call     0x1c330                                          ; Assert_FailW
+  0CA3B   lea      r8, [rip + 0x4706a]                              ; rdata_00053AAC
+  0CA42   lea      rcx, [rip + 0x819c7]                             ; "src\PacketUtil.cpp"
+  0CA49   mov      edx, 0xf8                                     
+  0CA4E   call     0x1f060                                          ; sub_1F060
+  0CA53   mov      rax, qword ptr [rbp - 0x11]                   
+  0CA57   lea      rcx, [rbp - 0x11]                             
+  0CA5B   call     qword ptr [rax + 0x38]                        
+  0CA5E   mov      rax, qword ptr [r13 + 8]                      
+  0CA62   dec      dword ptr [rbp + 0x23]                        
+  0CA65   movzx    ecx, word ptr [rax]                           
+  0CA68   lea      rdx, [rax + 2]                                
+  0CA6C   mov      eax, dword ptr [rbp + 7]                      
+  0CA6F   sub      cx, 2                                         
+  0CA73   add      rdx, rax                                      
+  0CA76   movzx    r8d, cx                                       
+  0CA7A   lea      rcx, [rbp - 0x11]                             
+  0CA7E   sub      r8d, eax                                      
+  0CA81   call     0x1e060                                          ; sub_1E060
+  0CA86   mov      esi, r15d                                     
+  0CA89   movsx    r14d, ax                                      
+  0CA8D   test     r14d, r14d                                    
+  0CA90   jle      0xcc97                                        
+  0CA96   lea      rbx, [rip + 0x7ed0b]                             ; rdata_0008B7A8 -> sub_06580
+  0CA9D   nop      dword ptr [rax]                               
+  0CAA0   lea      rax, [rbp - 0x41]                             
+  0CAA4   lea      r9, [rbp - 0x45]                              
+  0CAA8   lea      rdx, [rbp - 0x11]                             
+  0CAAC   mov      r8d, 2                                        
+  0CAB2   mov      rcx, r13                                      
+  0CAB5   mov      qword ptr [rsp + 0x20], rax                   
+  0CABA   call     0x1d700                                          ; sub_1D700
+  0CABF   cmp      r15w, ax                                      
+  0CAC3   jae      0xcd48                                        
+  0CAC9   movsxd   rcx, dword ptr [rbp + 0x23]                   
+  0CACD   lea      r8, [rip + 0x6c9ac]                              ; L"AchievementSessionHandler.cpp"
+  0CAD4   mov      r9d, 0x2b0                                    
+  0CADA   mov      eax, dword ptr [rbp + rcx*4 + 0x17]           
+  0CADE   mov      edx, 0x70                                     
+  0CAE3   inc      eax                                           
+  0CAE5   mov      dword ptr [rbp + 3], eax                      
+  0CAE8   dec      word ptr [rbp + rcx*2 + 0xf]                  
+  0CAED   mov      rcx, qword ptr [rip + 0xaa934]                   ; data_000B7428 = 50399360
+  0CAF4   mov      rax, qword ptr [rcx]                          
+  0CAF7   call     qword ptr [rax + 0x18]                        
+  0CAFA   mov      rdi, rax                                      
+  0CAFD   test     rax, rax                                      
+  0CB00   je       0xcc50                                        
+  0CB06   movzx    eax, word ptr [rbp - 0x41]                    
+  0CB0A   movzx    r11d, word ptr [rbp - 0x45]                   
+  0CB0F   movzx    r10d, word ptr [rbp - 0x49]                   
+  0CB14   mov      r9, qword ptr [rbp - 0x19]                    
+  0CB18   mov      r8, qword ptr [rbp - 0x31]                    
+  0CB1C   mov      rdx, qword ptr [rbp - 0x29]                   
+  0CB20   mov      rcx, qword ptr [rbp - 0x21]                   
+  0CB24   mov      dword ptr [rdi + 0xc], 1                      
+  0CB2B   mov      dword ptr [rdi + 8], 0xa                      
+  0CB32   mov      qword ptr [rdi + 0x10], r15                   
+  0CB36   mov      qword ptr [rdi + 0x18], r15                   
+  0CB3A   mov      qword ptr [rdi + 0x28], r15                   
+  0CB3E   mov      qword ptr [rdi + 0x30], r15                   
+  0CB42   mov      dword ptr [rdi + 0x38], r15d                  
+  0CB46   mov      qword ptr [rdi + 0x40], r15                   
+  0CB4A   lea      r12, [rip + 0x6b007]                             ; rdata_00077B58 -> sub_06580
+  0CB51   mov      qword ptr [rdi], r12                          
+  0CB54   mov      qword ptr [rdi + 0x48], r15                   
+  0CB58   mov      qword ptr [rdi + 0x50], r15                   
+  0CB5C   mov      qword ptr [rdi + 0x58], r15                   
+  0CB60   mov      qword ptr [rdi + 0x60], r15                   
+  0CB64   lock inc qword ptr [rip + 0xaac54]                        ; data_000B77C0
+  0CB6C   lock inc qword ptr [rip + 0xaac8c]                        ; data_000B7800 = 18
+  0CB74   mov      qword ptr [rdi + 0x18], rcx                   
+  0CB78   mov      qword ptr [rdi + 0x20], rdx                   
+  0CB7C   lea      rcx, [rip + 0xba04d]                             ; data_000C6BD0
+  0CB83   mov      qword ptr [rdi + 0x40], rcx                   
+  0CB87   mov      rcx, qword ptr [rip + 0xaac1a]                   ; data_000B77A8 = 14087056
+  0CB8E   mov      qword ptr [rdi], rbx                          
+  0CB91   mov      qword ptr [rdi + 0x28], r8                    
+  0CB95   mov      qword ptr [rdi + 0x30], r9                    
+  0CB99   mov      word ptr [rdi + 0x3a], r10w                   
+  0CB9E   mov      word ptr [rdi + 0x68], r11w                   
+  0CBA3   mov      word ptr [rdi + 0x6a], ax                     
+  0CBA7   mov      r12d, 0x3f6                                   
+  0CBAD   mov      word ptr [rdi + 0x38], r12w                   
+  0CBB2   mov      rcx, qword ptr [rcx + 0x740]                  
+  0CBB9   mov      rdx, rdi                                      
+  0CBBC   call     0x8aa0                                           ; sub_08AA0
+  0CBC1   mov      r11, qword ptr [rip + 0xaabe0]                   ; data_000B77A8 = 14087056
+  0CBC8   mov      r12, qword ptr [r11 + 0x738]                  
+  0CBCF   cmp      byte ptr [r12 + 0x28], r15b                   
+  0CBD4   je       0xcc10                                        
+  0CBD6   lea      rcx, [r12 + 0x30]                             
+  0CBDB   call     qword ptr [rip + 0x4569f]                        ; __imp_KERNEL32.dll!EnterCriticalSection
+  0CBE1   lea      rcx, [r12 + 0x58]                             
+  0CBE6   mov      rdx, rdi                                      
+  0CBE9   call     0x67a0                                           ; sub_067A0
+  0CBEE   lea      rcx, [r12 + 0x30]                             
+  0CBF3   call     qword ptr [rip + 0x45697]                        ; __imp_KERNEL32.dll!LeaveCriticalSection
+  0CBF9   mov      rcx, qword ptr [r12 + 0x78]                   
+  0CBFE   test     rcx, rcx                                      
+  0CC01   je       0xcc09                                        
+  0CC03   call     qword ptr [rip + 0x45697]                        ; __imp_KERNEL32.dll!SetEvent
+  0CC09   lea      rbx, [rip + 0x7eb98]                             ; rdata_0008B7A8 -> sub_06580
+  0CC10   lea      rdx, [rip + 0x6c869]                             ; L"AchievementSessionHandler.cpp"
+  0CC17   mov      r8d, 0x2b9                                    
+  0CC1D   mov      rcx, rdi                                      
+  0CC20   call     0x14c0                                           ; RefCnt_Release
+  0CC25   jmp      0xcc8c                                        
+  0CC27   mov      rax, qword ptr [rbp - 0x31]                   
+  0CC2B   lea      r9, [rip + 0x6d7ee]                              ; L"[achievement], increment register from client event; decompose failed, pcdbid:0x%I64x"
+  0CC32   lea      rdx, [rip + 0x6c847]                             ; L"AchievementSessionHandler.cpp"
+  0CC39   mov      r8d, 0x28e                                    
+  0CC3F   xor      ecx, ecx                                      
+  0CC41   mov      qword ptr [rsp + 0x20], rax                   
+  0CC46   call     0x1cee0                                          ; LogWrite
+  0CC4B   jmp      0xcd05                                        
+  0CC50   movsx    eax, word ptr [rbp - 0x41]                    
+  0CC54   movsx    ecx, word ptr [rbp - 0x45]                    
+  0CC58   movsx    edx, word ptr [rbp - 0x49]                    
+  0CC5C   mov      dword ptr [rsp + 0x38], eax                   
+  0CC60   mov      rax, qword ptr [rbp - 0x31]                   
+  0CC64   mov      dword ptr [rsp + 0x30], ecx                   
+  0CC68   mov      dword ptr [rsp + 0x28], edx                   
+  0CC6C   lea      r9, [rip + 0x6da1d]                              ; L"[achievement], complete achievement from client event; create failed, pcdbid:0x%I64x, cluster-id:%d, achievement-id:%d, achievement-step:%d"
+  0CC73   lea      rdx, [rip + 0x6c806]                             ; L"AchievementSessionHandler.cpp"
+  0CC7A   mov      r8d, 0x2b3                                    
+  0CC80   xor      ecx, ecx                                      
+  0CC82   mov      qword ptr [rsp + 0x20], rax                   
+  0CC87   call     0x1cee0                                          ; LogWrite
+  0CC8C   inc      esi                                           
+  0CC8E   cmp      esi, r14d                                     
+  0CC91   jl       0xcaa0                                        
+  0CC97   movsxd   rax, dword ptr [rbp + 0x23]                   
+  0CC9B   test     eax, eax                                      
+  0CC9D   js       0xccaf                                        
+  0CC9F   movsxd   r9, dword ptr [rbp + rax*4 + 0x17]            
+  0CCA4   mov      rax, qword ptr [rbp - 9]                      
+  0CCA8   cmp      byte ptr [r9 + rax], 0x43                     
+  0CCAD   je       0xccfa                                        
+  0CCAF   lea      r9, [rip + 0x46dfa]                              ; L"== CRASH == ASSERT CRASH"
+  0CCB6   lea      rdx, [rip + 0x81723]                             ; L"src\PacketUtil.cpp"
+  0CCBD   mov      r8d, 0xf8                                     
+  0CCC3   xor      ecx, ecx                                      
+  0CCC5   call     0x1cee0                                          ; LogWrite
+  0CCCA   lea      r8, [rip + 0x46ddf]                              ; L"== CRASH == ASSERT CRASH"
+  0CCD1   lea      rcx, [rip + 0x81708]                             ; L"src\PacketUtil.cpp"
+  0CCD8   mov      edx, 0xf8                                     
+  0CCDD   call     0x1c330                                          ; Assert_FailW
+  0CCE2   lea      r8, [rip + 0x46dc3]                              ; rdata_00053AAC
+  0CCE9   lea      rcx, [rip + 0x81720]                             ; "src\PacketUtil.cpp"
+  0CCF0   mov      edx, 0xf8                                     
+  0CCF5   call     0x1f060                                          ; sub_1F060
+  0CCFA   mov      rax, qword ptr [rbp - 0x11]                   
+  0CCFE   lea      rcx, [rbp - 0x11]                             
+  0CD02   call     qword ptr [rax + 0x38]                        
+  0CD05   mov      r12, qword ptr [rsp + 0xc8]                   
+  0CD0D   mov      rdi, qword ptr [rsp + 0x108]                  
+  0CD15   mov      rbx, qword ptr [rsp + 0xf0]                   
+  0CD1D   mov      rsi, qword ptr [rsp + 0x100]                  
+  0CD25   mov      r14, qword ptr [rsp + 0xc0]                   
+  0CD2D   mov      al, 1                                         
+  0CD2F   mov      rcx, qword ptr [rbp + 0x27]                   
+  0CD33   xor      rcx, rsp                                      
+  0CD36   call     0x4f320                                          ; __security_check_cookie
+  0CD3B   add      rsp, 0xd0                                     
+  0CD42   pop      r15                                           
+  0CD44   pop      r13                                           
+  0CD46   pop      rbp                                           
+  0CD47   ret                                                    
+  0CD48   mov      rax, qword ptr [rbp - 0x31]                   
+  0CD4C   lea      r9, [rip + 0x6d88d]                              ; L"[achievement], complete achievement from client; decompose failed, pcdbid:0x%I64x"
+  0CD53   lea      rdx, [rip + 0x6c726]                             ; L"AchievementSessionHandler.cpp"
+  0CD5A   mov      r8d, 0x2aa                                    
+  0CD60   xor      ecx, ecx                                      
+  0CD62   mov      qword ptr [rsp + 0x20], rax                   
+  0CD67   call     0x1cee0                                          ; LogWrite
+  0CD6C   jmp      0xcd05                                        

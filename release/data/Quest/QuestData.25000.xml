@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_25000" broadcast-category="always" category="dungeon" dungeon="dungeon_test2" id="25000" max-repeat="1" save-type="nothing" valid-date-end-day="02" valid-date-end-month="01" valid-date-end-year="2100" valid-date-start-day="01" valid-date-start-month="01" valid-date-start-year="2099" valid-time-end-hour="22" valid-time-start-hour="20">
+    <acquisition check-tencent-vitality="n" level="1">
+      <case acquire-quest="y" object="zoneenv:portal_testdungeon_lobby_u1d" object2="zoneenv2:portal_testdungeon_lobby_u1d" party-broadcast="n" type="enter-portal"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:mh_mokujin_0036" object2="npc:mh_mokujin_0036" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:mh_mokujin_0037" object2="npc:mh_mokujin_0037" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:mh_mokujin_0038" object2="npc:mh_mokujin_0038" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <transit id="3" zone="zone_testdungeon_u3_default">
+      <destination mission-step-id="3" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_testdungeon_u2_default">
+      <destination mission-step-id="2" zone-index="1"/>
+    </transit>
+    <transit id="1" zone="zone_testdungeon_u1_default">
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

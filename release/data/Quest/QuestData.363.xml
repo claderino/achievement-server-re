@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_363" broadcast-category="field" category="normal" district-1="jeryoungrim" id="363" max-repeat="1" save-type="all">
+    <acquisition level="7" preceding-quest-1="q_epic_310" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ctzn_jinm_seavillctzn_wangbuja_001" party-broadcast="n" type="talk"/>
+      <case object="npc:ch_haetalyi_0001" party-broadcast="n" type="approach"/>
+    </acquisition>
+    <mission-step completion-type="and" id="1" quest-decision="qd_363_4" zone-1="zone_huekummrim_uchn">
+      <mission id="1" required-register-value="50">
+        <case object2="npc:me_soracrab_0007" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case drop-gadget="n" gadget-required="empty" object2="zoneenv2:e_harpoon_03" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_363_3" type="manipulate"/>
+        <case drop-gadget="n" gadget-required="empty" object2="zoneenv2:e_harpoon_02" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_363_2" type="manipulate"/>
+        <case drop-gadget="n" gadget-required="empty" object2="zoneenv2:e_harpoon_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_363_1" type="manipulate"/>
+        <case object2-1="npc:me_soracrab_0007" object2-2="npc:me_soracrab_0009" party-broadcast="n" skill="gadget_spearguna_lv10" skill3="gadget_spearguna_lv10" type="skill"/>
+        <case object2-1="npc:me_soracrab_0007" object2-2="npc:me_soracrab_0009" party-broadcast="n" skill="gadget_spearguna_lv10_shoot" skill3="gadget_spearguna_lv10_shoot" type="skill"/>
+        <case object2="npc:me_soracrab_0009" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="363_final_set1">
+        <case object="npc:ctzn_jinm_seavillctzn_wangbuja_001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_haetalyi_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

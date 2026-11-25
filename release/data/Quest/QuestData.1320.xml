@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1320" broadcast-category="field" category="job" district-1="jeryoungrim" id="1320" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition job-1="역사" level="10" preceding-quest-1="q_epic_311" preceding-quest-2="q_sub_1319" preceding-quest-check="and" preceding-quest-mission-step-1="7">
+      <case acquire-quest="y" party-broadcast="n" type="talk-to-self"/>
+    </acquisition>
+    <mission-step id="2" quest-decision="qd_1320_8" zone-1="zone_HuekUmmRim_ClassQ_6_C3">
+      <mission id="2" required-register-value="2">
+        <tutorial-case progress-mission="y" range-max="1" range-min="1" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_6_C3"/>
+        <case object="zone:zone_HuekUmmRim_ClassQ_6_C3" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1320_9" type="enter-zone"/>
+        <case object="npc:mh_mokujin_0032" party-broadcast="n" type="approach"/>
+        <tutorial-case progress-mission="y" quest-decision="qd_1320_7" range-max="0" range-min="0" type="skill-sequence" zone="zone_HuekUmmRim_ClassQ_6_C3"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_1320_10" zone-1="zone_HuekUmmRim_ClassQ_6_C3">
+      <mission id="3" required-register-value="1" reward-1="1320_final_set1">
+        <case object="npc:ch_hwajung_0006" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_HuekUmmRim_ClassQ_6_C3" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1320_11" type="enter-zone"/>
+        <case object="npc:MH_HwaJung_0006" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_HuekUmmRim_ClassQ_6_SP">
+      <destination mission-step-id="3" zone-index="2"/>
+      <destination mission-step-id="2" zone-index="2"/>
+      <destination mission-step-id="1" zone-index="2"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_sub_1307"/>
+    </completion>
+    <mission-step id="1" quest-decision="qd_1320_16" zone-1="zone_HuekUmmRim_ClassQ_6_C3">
+      <mission id="1" required-register-value="1">
+        <case object="zone:zone_HuekUmmRim_ClassQ_6_C3" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1320_17" type="enter-zone"/>
+        <case object="npc:ch_hwajung_0006" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_606" broadcast-category="field" category="normal" district-1="deasamak" id="606" max-repeat="1" save-type="all">
+    <acquisition level="24" preceding-quest-1="q_epic_508" preceding-quest-2="q_sub_605" preceding-quest-check="and">
+      <case acquire-quest="y" drop-gadget="y" gadget-required="empty" object="npc:ch_tongkeunbanjum_0001" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case drop-gadget="y" gadget="q_eggc" gadget-required="carry-and-remove" object="zoneenv:e_onoff_ugabrazier_01" object2="zoneenv2:e_onoff_ugabrazier_01" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget="q_eggc" gadget-required="carry-and-remove" object="zoneenv:e_onoff_ugabrazier_02" object2="zoneenv2:e_onoff_ugabrazier_02" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget="q_eggc" gadget-required="carry-and-remove" object="zoneenv:e_onoff_ugabrazier_03" object2="zoneenv2:e_onoff_ugabrazier_03" party-broadcast="n" progress-mission="reaction-only" type="manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object="npc:ch_tongkeunbanjum_0001" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+        <case gadget="q_eggc" gadget-required="carry-and-remove" object="npc:ch_ilmimun_0002" party-broadcast="n" progress-mission="y" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="606_final_set1">
+        <case object="npc:ch_ilmimun_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

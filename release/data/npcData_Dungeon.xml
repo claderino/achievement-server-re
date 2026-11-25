@@ -1,0 +1,1214 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="AIData" release-side="achievement" type="npc" version="0.232">
+	<record alias="Z_CE_C3_Basic" level="1" mastery-level="0"/>
+	<record alias="Z_CH_C3_Basic" level="1" mastery-level="0"/>
+	<record alias="Z_ME_C3_Basic" level="1" mastery-level="0"/>
+	<record alias="Z_MH_C3_Basic" level="1" mastery-level="0"/>
+	<record alias="ME_FireGorilla_0001" boss-npc="ME_FireGorilla_0001_BossNpc" level="37" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0001" boss-npc="MH_BokGonPe_0001_BossNpc" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0002" level="36" mastery-level="0"/>
+	<record alias="ME_HaetaeStone_0002" level="36" mastery-level="0"/>
+	<record alias="ME_GuGuBung_0002" boss-npc="ME_GuGuBung_0002_BossNpc" level="21" mastery-level="0"/>
+	<record alias="MH_BladeMaster_0001" boss-npc="MH_BladeMaster_0001_BossNpc" level="20" mastery-level="0"/>
+	<record alias="MH_BladeMaster_0002" level="20" mastery-level="0"/>
+	<record alias="MH_BladeMaster_0003" level="20" mastery-level="0"/>
+	<record alias="MH_KungfuMaster_0001" level="20" mastery-level="0"/>
+	<record alias="MH_KungfuMaster_0002" level="20" mastery-level="0"/>
+	<record alias="MH_Destroyer_0001" level="20" mastery-level="0"/>
+	<record alias="MH_ForceMaster_0001" level="20" mastery-level="0"/>
+	<record alias="MH_ForceMaster_0002" level="20" mastery-level="0"/>
+	<record alias="MH_ForceMaster_0003" level="20" mastery-level="0"/>
+	<record alias="MH_ForceMaster_0004" level="20" mastery-level="0"/>
+	<record alias="MH_Shooter_0002" level="20" mastery-level="0"/>
+	<record alias="MH_Shooter_0003" level="20" mastery-level="0"/>
+	<record alias="ME_Dog_0003" level="20" mastery-level="0"/>
+	<record alias="MH_ZombieA_0005" level="21" mastery-level="0"/>
+	<record alias="MH_ZombieA_0006" level="21" mastery-level="0"/>
+	<record alias="ME_GuGuBung_0003" boss-npc="ME_GuGuBung_0003_BossNpc" level="21" mastery-level="0"/>
+	<record alias="ME_Dummy_0008" level="21" mastery-level="0"/>
+	<record alias="ME_Dummy_0010" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0011" level="20" mastery-level="0"/>
+	<record alias="MH_JaKyoungDan_0001" level="45" mastery-level="0"/>
+	<record alias="MH_JaKyoungDan_0002" level="20" mastery-level="0"/>
+	<record alias="MH_JaKyoungDan_0003" level="20" mastery-level="0"/>
+	<record alias="MH_ChungGak_0020" level="20" mastery-level="0"/>
+	<record alias="MH_ChungGak_0021" level="20" mastery-level="0"/>
+	<record alias="MH_ChungGak_0022" level="20" mastery-level="0"/>
+	<record alias="MH_JaKyoungDan_0005" level="20" mastery-level="0"/>
+	<record alias="MH_JaKyoungDan_0006" level="20" mastery-level="0"/>
+	<record alias="ME_RewardBox_0001" level="1" mastery-level="0"/>
+	<record alias="MH_ChungGak_0040" boss-npc="MH_ChungGak_0040_BossNpc" level="20" mastery-level="0"/>
+	<record alias="MH_BladeMaster_0004" level="20" mastery-level="0"/>
+	<record alias="MH_BladeMaster_0005" level="20" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0025" boss-npc="MH_BokGonPe_0025_BossNpc" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0026" boss-npc="MH_BokGonPe_0026_BossNpc" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0027" boss-npc="MH_BokGonPe_0027_BossNpc" level="36" mastery-level="0"/>
+	<record alias="ME_ChungGakABoss_0001" boss-npc="ME_ChungGakABoss_0001_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakABoss_0002" boss-npc="ME_ChungGakABoss_0002_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakABoss_0003" boss-npc="ME_ChungGakABoss_0003_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakABoss_0004" boss-npc="ME_ChungGakABoss_0004_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakABoss_0005" boss-npc="ME_ChungGakABoss_0005_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_ChungGakBBoss_0001" boss-npc="ME_ChungGakBBoss_0001_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakBBoss_0004" boss-npc="ME_ChungGakBBoss_0004_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakBBoss_0005" boss-npc="ME_ChungGakBBoss_0005_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakBBoss_0006" boss-npc="ME_ChungGakBBoss_0006_BossNPC" level="46" mastery-level="0"/>
+	<record alias="MH_ChungGak_0119" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0120" boss-npc="MH_ChungGak_0120_BossNpc" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanBStaff_0004" level="45" mastery-level="0"/>
+	<record alias="ME_Tiger_0011" level="45" mastery-level="0"/>
+	<record alias="ME_Spider_0016" level="45" mastery-level="0"/>
+	<record alias="ME_GrassBeast_0015" level="45" mastery-level="0"/>
+	<record alias="ME_Noctiluca_0013" level="45" mastery-level="0"/>
+	<record alias="ME_Bear_0016" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0123" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0124" level="45" mastery-level="0"/>
+	<record alias="ME_Wolf_0019" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0125" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0126" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0127" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0128" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanA_0002" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanC_0001" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0130" level="45" mastery-level="0"/>
+	<record alias="MH_Brainwashed_0001" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0131" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0132" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0133" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0134" boss-npc="MH_ChungGak_0134_BossNpc" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0135" boss-npc="MH_ChungGak_0135_BossNpc" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0136" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0137" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanBStaff_0005" level="45" mastery-level="0"/>
+	<record alias="ME_DongCheonHong_0001" boss-npc="ME_DongCheonHong_0001_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_DongCheonHong_0002" boss-npc="ME_DongCheonHong_0002_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_FishmanC_0002" boss-npc="ME_FishmanC_0002_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanC_0003" boss-npc="ME_FishmanC_0003_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0144" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0145" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0146" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0147" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0148" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0149" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0150" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0151" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0152" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0153" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0154" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0155" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0158" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0159" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0160" level="45" mastery-level="0"/>
+	<record alias="ME_Wolf_0020" level="45" mastery-level="0"/>
+	<record alias="ME_DarkCrazyTribeBigB_0001" level="45" mastery-level="0"/>
+	<record alias="ME_BigulBogul_0009" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0169" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0170" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0172" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0173" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0176" level="45" mastery-level="0"/>
+	<record alias="ME_Tiger_0012" level="46" mastery-level="0"/>
+	<record alias="ME_Tiger_0013" level="46" mastery-level="0"/>
+	<record alias="MH_ChungGak_0177" level="45" mastery-level="0"/>
+	<record alias="ME_Mine_0002" level="46" mastery-level="0"/>
+	<record alias="ME_Mine_0003" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0045" level="45" mastery-level="0"/>
+	<record alias="MH_MokuJin_0033" level="1" mastery-level="0"/>
+	<record alias="MH_MokuJin_0034" level="1" mastery-level="0"/>
+	<record alias="MH_MokuJin_0035" level="1" mastery-level="0"/>
+	<record alias="MH_MokuJin_0036" level="1" mastery-level="0"/>
+	<record alias="MH_MokuJin_0037" level="1" mastery-level="0"/>
+	<record alias="MH_MokuJin_0038" level="1" mastery-level="0"/>
+	<record alias="MH_ChungGak_0201" boss-npc="MH_ChungGak_0201_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0202" boss-npc="MH_ChungGak_0202_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0203" boss-npc="MH_ChungGak_0203_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0204" boss-npc="MH_ChungGak_0204_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_pest_0021" level="45" mastery-level="0"/>
+	<record alias="ME_PotAxParty_0018" level="45" mastery-level="0"/>
+	<record alias="ME_PotAxPartyC2_0004" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0205" boss-npc="MH_ChungGak_0205_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_Slave_0003" level="45" mastery-level="0"/>
+	<record alias="MH_Slave_0004" level="45" mastery-level="0"/>
+	<record alias="MH_Slave_0005" level="45" mastery-level="0"/>
+	<record alias="MH_Slave_0006" level="45" mastery-level="0"/>
+	<record alias="ME_PotAxParty_0020" level="20" mastery-level="0"/>
+	<record alias="MH_ChungGak_0211" level="45" mastery-level="0"/>
+	<record alias="ME_PotAxParty_0021" level="2" mastery-level="0"/>
+	<record alias="ME_PotAxParty_0022" level="20" mastery-level="0"/>
+	<record alias="MH_ChungGak_0213" level="45" mastery-level="0"/>
+	<record alias="MH_ForceMaster_0005" level="20" mastery-level="0"/>
+	<record alias="MH_ForceMaster_0006" level="20" mastery-level="0"/>
+	<record alias="MH_ForceMaster_0007" level="20" mastery-level="0"/>
+	<record alias="MH_KungfuMaster_0003" level="20" mastery-level="0"/>
+	<record alias="MH_ChungGak_0206" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0207" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0208" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0209" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0210" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0222" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0067" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0068" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0069" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0070" level="45" mastery-level="0"/>
+	<record alias="ME_DarkCrazyTribeBigB_0002" level="45" mastery-level="0"/>
+	<record alias="ME_DarkCrazyTribeB_0001" level="45" mastery-level="0"/>
+	<record alias="ME_DarkCrazyTribeA_0001" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0240" boss-npc="MH_ChungGak_0240_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0241" boss-npc="MH_ChungGak_0241_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Bear_0017" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0242" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0243" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0244" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0245" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0246" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0247" level="45" mastery-level="0"/>
+	<record alias="ME_PigTribeB_0005" level="45" mastery-level="0"/>
+	<record alias="ME_BigulBogul_0014" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0248" level="45" mastery-level="0"/>
+	<record alias="ME_DarkCrazyTribeBigB_0003" level="45" mastery-level="0"/>
+	<record alias="ME_PigTribeA_0014" level="45" mastery-level="0"/>
+	<record alias="ME_PigTribeA_0015" level="45" mastery-level="0"/>
+	<record alias="ME_CrocodileSharkTribeB_0015" level="45" mastery-level="0"/>
+	<record alias="ME_CrocodileSharkTribeB_0016" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0085" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0086" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0087" level="46" mastery-level="0"/>
+	<record alias="ME_Dummy_0088" level="46" mastery-level="0"/>
+	<record alias="ME_Dummy_0089" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0090" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0094" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0251" boss-npc="MH_ChungGak_0251_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0043" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0044" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0045" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0046" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPae_0012" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0047" level="36" mastery-level="0"/>
+	<record alias="ME_BokGonPe_0048" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPae_0014" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0049" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0050" level="36" mastery-level="0"/>
+	<record alias="ME_FishmanC_0006" level="45" mastery-level="0"/>
+	<record alias="ME_SkullFighter_0021" level="36" mastery-level="0"/>
+	<record alias="ME_SkullSorcery_0016" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0051" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0052" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0053" level="36" mastery-level="0"/>
+	<record alias="MH_Shaman_0007" level="36" mastery-level="0"/>
+	<record alias="ME_SkullSorcery_0017" level="36" mastery-level="0"/>
+	<record alias="ME_SkullFighter_0022" level="36" mastery-level="0"/>
+	<record alias="ME_Pest_0023" level="36" mastery-level="0"/>
+	<record alias="ME_Dummy_0096" level="36" mastery-level="0"/>
+	<record alias="MH_MuYeongDan_0037" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0054" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0055" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0056" level="36" mastery-level="0"/>
+	<record alias="ME_SkullSorcery_0018" level="36" mastery-level="0"/>
+	<record alias="ME_SkullFighter_0023" level="36" mastery-level="0"/>
+	<record alias="ME_SkullSorcery_0019" level="36" mastery-level="0"/>
+	<record alias="ME_SkullFighter_0024" level="36" mastery-level="0"/>
+	<record alias="ME_Dummy_0097" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0057" level="36" mastery-level="0"/>
+	<record alias="ME_Dummy_0098" level="36" mastery-level="0"/>
+	<record alias="MH_ChungGak_0252" boss-npc="MH_ChungGak_0252_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0253" boss-npc="MH_ChungGak_0253_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0254" boss-npc="MH_ChungGak_0254_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0255" boss-npc="MH_ChungGak_0255_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_PotAxPartyA_0007" level="36" mastery-level="0"/>
+	<record alias="ME_PotAxPartyB_0008" level="36" mastery-level="0"/>
+	<record alias="ME_SpiderSmall_0006" level="36" mastery-level="0"/>
+	<record alias="ME_MudSoldier_0017" level="36" mastery-level="0"/>
+	<record alias="ME_SpiderQueen_0002" level="36" mastery-level="0"/>
+	<record alias="ME_Dummy_0099" level="46" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0062" level="36" mastery-level="0"/>
+	<record alias="ME_SpiderSmall_0007" level="36" mastery-level="0"/>
+	<record alias="ME_Dummy_0120" level="36" mastery-level="0"/>
+	<record alias="ME_Dummy_0122" level="36" mastery-level="0"/>
+	<record alias="ME_Deer_0005" level="45" mastery-level="0"/>
+	<record alias="ME_KingFrog_0013" level="45" mastery-level="0"/>
+	<record alias="ME_BearNamed_0006" level="45" mastery-level="0"/>
+	<record alias="ME_Tiger_0019" level="45" mastery-level="0"/>
+	<record alias="ME_PungJer_0003" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanBStaff_0006" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanA_0004" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGakABossKismet_0001" level="45" mastery-level="0"/>
+	<record alias="MH_MudSoldierGonKungfuFighter_0007" level="36" mastery-level="0"/>
+	<record alias="ME_Dummy_0125" level="46" mastery-level="0"/>
+	<record alias="ME_Dummy_0126" level="46" mastery-level="0"/>
+	<record alias="ME_Dummy_0127" level="46" mastery-level="0"/>
+	<record alias="ME_Dummy_0128" level="46" mastery-level="0"/>
+	<record alias="ME_Dummy_0129" level="46" mastery-level="0"/>
+	<record alias="ME_Dummy_0130" level="46" mastery-level="0"/>
+	<record alias="ME_DarkCrazyTribeBigB_0004" level="45" mastery-level="0"/>
+	<record alias="ME_KangSiTall_0011" level="36" mastery-level="0"/>
+	<record alias="ME_KangSi_0012" level="36" mastery-level="0"/>
+	<record alias="ME_Dummy_0138" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0139" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0141" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0142" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0143" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0144" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0145" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0146" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0147" level="45" mastery-level="0"/>
+	<record alias="MH_MokIn_0001" level="45" mastery-level="0"/>
+	<record alias="MH_MokIn_0002" level="45" mastery-level="0"/>
+	<record alias="MH_MokIn_0003" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0148" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0149" level="20" mastery-level="0"/>
+	<record alias="ME_Dummy_0150" level="36" mastery-level="0"/>
+	<record alias="ME_Dummy_0151" level="36" mastery-level="0"/>
+	<record alias="ME_Dummy_0152" level="36" mastery-level="0"/>
+	<record alias="ME_Dummy_0153" level="36" mastery-level="0"/>
+	<record alias="ME_Dummy_0154" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0155" boss-npc="ME_Dummy_0155_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0156" boss-npc="ME_Dummy_0156_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0157" level="45" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0064" level="36" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0065" level="36" mastery-level="0"/>
+	<record alias="ME_Pest_0029" level="45" mastery-level="0"/>
+	<record alias="MH_BokGonPe_0066" level="36" mastery-level="0"/>
+	<record alias="ME_Nucleus_0006" level="50" mastery-level="0"/>
+	<record alias="MH_ChungGak_0269" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0270" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0271" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0272" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0273" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0274" level="45" mastery-level="0"/>
+	<record alias="ME_NaHanThunder_0001" boss-npc="ME_NaHanThunder_0001_BossNpc" level="46" mastery-level="0"/>
+	<record alias="ME_NaHanWind_0001" boss-npc="ME_NaHanWind_0001_BossNpc" level="46" mastery-level="0"/>
+	<record alias="ME_ChungGakBBoss_0007" boss-npc="ME_ChungGakBBoss_0007_BossNpc" level="45" mastery-level="0"/>
+	<record alias="ME_Nucleus_0011" level="50" mastery-level="0"/>
+	<record alias="ME_Nucleus_0012" level="50" mastery-level="0"/>
+	<record alias="ME_Dummy_0284" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0285" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0286" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0275" level="45" mastery-level="0"/>
+	<record alias="MH_BaeYiDo_0001" boss-npc="MH_BaeYiDo_0001_BossNpc" level="45" mastery-level="0"/>
+	<record alias="ME_BaeYiDo_0002" boss-npc="ME_BaeYiDo_0002_BossNpc" level="45" mastery-level="0"/>
+	<record alias="ME_BaeYiDo_0003" boss-npc="ME_BaeYiDo_0003_BossNpc" level="45" mastery-level="0"/>
+	<record alias="ME_IronTurtleEgg_0003" level="45" mastery-level="0"/>
+	<record alias="ME_Minowoo_0001" boss-npc="ME_Minowoo_0001_BossNpc" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakBBoss_0010" boss-npc="ME_RuneMechaBattle_0010_BossNpc" level="45" mastery-level="0"/>
+	<record alias="ME_RuneMechaBattle_0019" level="45" mastery-level="0"/>
+	<record alias="ME_ZombieA_0057" level="45" mastery-level="0"/>
+	<record alias="ME_SkullSorcery_0024" level="45" mastery-level="0"/>
+	<record alias="ME_SkullCaptain_0014" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0498" level="45" mastery-level="0"/>
+	<record alias="ME_RuneMechaBattle_0020" boss-npc="ME_RuneMechaBattle_0020_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_PotAxPartyA_0009" level="45" mastery-level="0"/>
+	<record alias="ME_PotAxPartyB_0009" level="45" mastery-level="0"/>
+	<record alias="ME_PotAxPartyC_0009" level="45" mastery-level="0"/>
+	<record alias="MH_HwangPungDan_0015" level="45" mastery-level="0"/>
+	<record alias="MH_HwangPungDan_0016" level="45" mastery-level="0"/>
+	<record alias="MH_HwangPungDan_0017" level="45" mastery-level="0"/>
+	<record alias="ME_DokebiGonNamed_0003" boss-npc="ME_DokebiGonNamed_0003_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_AngSi_0051" level="45" mastery-level="0"/>
+	<record alias="MH_AngSi_0052" level="45" mastery-level="0"/>
+	<record alias="MH_AngSi_0053" level="45" mastery-level="0"/>
+	<record alias="MH_AngSi_0054" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0501" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0502" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0503" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0504" boss-npc="MH_JeGukGun_0504_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_RuneMechaBattle_0021" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanA_0006" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanBStaff_0008" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanC_0009" boss-npc="ME_FishmanC_0009_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_BelliedFireFrog_0013" level="45" mastery-level="0"/>
+	<record alias="ME_FrogTribeC_0018" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0505" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0506" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0507" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0508" boss-npc="MH_JeGukGun_0508_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_RuneMechaBattle_0022" level="45" mastery-level="0"/>
+	<record alias="ME_BoneMaskBigA_0009" level="45" mastery-level="0"/>
+	<record alias="ME_BoneMaskBigALeader_0003" level="45" mastery-level="0"/>
+	<record alias="ME_Pest_0038" level="45" mastery-level="0"/>
+	<record alias="ME_PestBig_0002" boss-npc="ME_PestBig_0002_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_BigulBogul_0016" level="45" mastery-level="0"/>
+	<record alias="MH_BigulBogul_0017" level="45" mastery-level="0"/>
+	<record alias="MH_BigulBogul_0018" level="45" mastery-level="0"/>
+	<record alias="ME_KangSi_0013" level="45" mastery-level="0"/>
+	<record alias="ME_KangSiTallScaleDown1_0005" level="45" mastery-level="0"/>
+	<record alias="ME_KangSiTall_0012" boss-npc="ME_KangSiTall_0012_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_KangSiFat_0002" boss-npc="ME_KangSiFat_0002_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_IronTurtleBig_0001" boss-npc="ME_IronTurtleBig_0001_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_CheonYoungBig_0001" boss-npc="ME_CheonYoungBig_0001_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_StrangeMonkeyTribeA_0014" level="45" mastery-level="0"/>
+	<record alias="ME_StrangeMonkeyTribeB_0013" level="45" mastery-level="0"/>
+	<record alias="ME_StrangeMonkeyTribeAScaleUp1_0002" level="45" mastery-level="0"/>
+	<record alias="ME_StrangeMonkeyTribeAScaleUp1_0003" level="45" mastery-level="0"/>
+	<record alias="ME_StrangeMonkeyTribeAScaleUp1_0004" level="45" mastery-level="0"/>
+	<record alias="ME_StrangeMonkeyTribeAScaleUp1_0005" level="45" mastery-level="0"/>
+	<record alias="ME_PigTribeC_0003" boss-npc="ME_PigTribeC_0003_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_NakWonDaeSung_0005" level="45" mastery-level="0"/>
+	<record alias="ME_GolemLeader_0015" boss-npc="ME_GolemLeader_0015_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0513" boss-npc="MH_JeGukGun_0513_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0514" boss-npc="MH_JeGukGun_0514_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0515" boss-npc="MH_JeGukGun_0515_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_RuneMechaFireGorillaA_0003" boss-npc="ME_RuneMechaFireGorillaA_0003_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_RuneMechaFireGorillaA_0004" boss-npc="ME_RuneMechaFireGorillaA_0004_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_MudSoldierBoss_0001" boss-npc="ME_MudSoldierBoss_0001_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_DokebiAssassin_0009" level="45" mastery-level="0"/>
+	<record alias="ME_DokebiGon_0011" level="45" mastery-level="0"/>
+	<record alias="ME_PigTribeC_0004" boss-npc="ME_PigTribeC_0004_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_NakWonDaeSung_0006" level="45" mastery-level="0"/>
+	<record alias="ME_MudSoldierBoss_0002" level="45" mastery-level="0"/>
+	<record alias="ME_PotAxPartyA_0010" boss-npc="ME_PotAxPartyA_0010_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_RuneMechaBattle_0026" level="45" mastery-level="0"/>
+	<record alias="ME_RuneMechaBattle_0027" level="45" mastery-level="0"/>
+	<record alias="ME_Golem_0074" boss-npc="ME_Golem_0074_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Golem_0075" boss-npc="ME_Golem_0075_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Golem_0076" boss-npc="ME_Golem_0076_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_PigBig_0023" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0517" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0518" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0519" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0520" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0521" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0522" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0523" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0524" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0525" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0526" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0527" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0528" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0285" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0286" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0287" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0288" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0289" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0290" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0337" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0338" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0339" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0291" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0292" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanCBoss_0001" boss-npc="ME_FishmanCBoss_0001_BossNpc" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanC_0011" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanC_0012" level="45" mastery-level="0"/>
+	<record alias="ME_DarkCrazyTribeB_0008" level="45" mastery-level="0"/>
+	<record alias="ME_DarkCrazyTribeA_0004" level="45" mastery-level="0"/>
+	<record alias="ME_DarkCrazyTribeB_0009" level="45" mastery-level="0"/>
+	<record alias="ME_DarkCrazyTribeB_0010" level="45" mastery-level="0"/>
+	<record alias="ME_DarkCrazyTribeA_0005" level="45" mastery-level="0"/>
+	<record alias="ME_DarkCrazyTribeBigB_0005" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0293" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0294" level="45" mastery-level="0"/>
+	<record alias="ME_WolfScaleUp1_0001" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0295" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0296" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0297" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0298" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0299" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0300" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0301" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0302" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0303" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0304" boss-npc="MH_ChungGak_0304_BossNpc" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0340" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0305" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0307" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0308" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0309" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0310" boss-npc="MH_ChungGak_0310_BossNpc" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0341" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0311" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0312" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0313" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0314" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0315" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0316" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0317" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0318" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0319" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0320" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0321" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0322" level="45" mastery-level="0"/>
+	<record alias="ME_GatlingGunWoman_0001" boss-npc="ME_GatlingGunWoman_0001_BossNpc" level="46" mastery-level="0"/>
+	<record alias="ME_Tiger_0031" level="46" mastery-level="0"/>
+	<record alias="ME_Tiger_0032" level="46" mastery-level="0"/>
+	<record alias="ME_GeoGeoBoong_0001" boss-npc="ME_GeoGeoBoong_0001_BossNpc" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0329" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0330" boss-npc="MH_ChungGak_0330_BossNpc" level="45" mastery-level="0"/>
+	<record alias="ME_SoraCrab_0011" level="45" mastery-level="0"/>
+	<record alias="ME_SoraCrab_0012" level="45" mastery-level="0"/>
+	<record alias="ME_BlueCrabScaleUp1_0002" level="45" mastery-level="0"/>
+	<record alias="ME_CrocodileSharkTribeB_0027" level="45" mastery-level="0"/>
+	<record alias="ME_CrocodileSharkTribeB_0028" level="45" mastery-level="0"/>
+	<record alias="ME_CrocodileSharkTribeDSorcerer_0016" level="45" mastery-level="0"/>
+	<record alias="ME_CrocodileSharkTribeC2ScaleUp1_0001" boss-npc="ME_CrocodileSharkTribeC2ScaleUp1_0001_BossNpc" level="45" mastery-level="0"/>
+	<record alias="ME_SeaMonsterBoss_0001" boss-npc="ME_SeaMonsterBoss_0001_BossNpc" level="45" mastery-level="0"/>
+	<record alias="ME_CrocodileSharkTribeB_0029" boss-npc="ME_CrocodileSharkTribeB_0029_BossNpc" level="45" mastery-level="0"/>
+	<record alias="ME_DarkCrazyTribeB_0011" level="45" mastery-level="0"/>
+	<record alias="ME_PigBig_0024" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanA_0007" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0343" level="46" mastery-level="0"/>
+	<record alias="ME_Dummy_0344" level="46" mastery-level="0"/>
+	<record alias="ME_CrocodileSharkTribeB_0030" level="45" mastery-level="0"/>
+	<record alias="ME_IronTurtleBig_0002" boss-npc="ME_IronTurtleBig_0002_BossNpc" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0331" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0346" level="46" mastery-level="0"/>
+	<record alias="ME_Dummy_0347" level="46" mastery-level="0"/>
+	<record alias="ME_Dummy_0348" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0349" boss-npc="ME_Dummy_0349_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_PotAxPartyC_0010" level="45" mastery-level="0"/>
+	<record alias="ME_PotAxPartyB_0010" level="45" mastery-level="0"/>
+	<record alias="ME_PotAxPartyB_0011" level="45" mastery-level="0"/>
+	<record alias="ME_Bear_0026" level="45" mastery-level="0"/>
+	<record alias="ME_Bear_0027" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0335" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0336" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0337" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0338" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0339" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0340" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0341" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0342" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0343" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0344" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0345" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0346" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0348" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0349" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0350" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0351" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0352" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0353" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0354" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0355" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0356" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakB2Boss_0001" boss-npc="ME_ChungGakB2Boss_0001_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakB2Boss_0002" boss-npc="ME_ChungGakB2Boss_0002_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakB2Boss_0003" boss-npc="ME_ChungGakB2Boss_0003_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGakB2Boss_0004" boss-npc="MH_ChungGakB2Boss_0004_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGakB2Boss_0005" boss-npc="MH_ChungGakB2Boss_0005_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakB2Boss_0006" boss-npc="ME_ChungGakB2Boss_0006_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_CrocodileSharkTribeB_0031" level="45" mastery-level="0"/>
+	<record alias="ME_CrocodileSharkTribeB_0032" level="45" mastery-level="0"/>
+	<record alias="ME_DarkCrazyTribeBigB_0006" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanA_0008" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanBStaff_0009" level="45" mastery-level="0"/>
+	<record alias="MH_HeukMokIn_0004" level="45" mastery-level="0"/>
+	<record alias="MH_HeukMokIn_0005" level="45" mastery-level="0"/>
+	<record alias="MH_HeukMokIn_0006" level="45" mastery-level="0"/>
+	<record alias="ME_PigTribeA_0020" level="45" mastery-level="0"/>
+	<record alias="ME_PigTribeA_0021" level="45" mastery-level="0"/>
+	<record alias="ME_PigTribeB_0011" level="45" mastery-level="0"/>
+	<record alias="ME_Tiger_0033" level="45" mastery-level="0"/>
+	<record alias="ME_Wolf_0029" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0361" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0362" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0363" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGak_0364" level="45" mastery-level="0"/>
+	<record alias="MH_ChungGakB3Boss_0001" boss-npc="MH_ChungGakB3Boss_0001_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakB3Boss_0002" boss-npc="ME_ChungGakB3Boss_0002_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_Tiger_0034" level="46" mastery-level="0"/>
+	<record alias="ME_Tiger_0035" level="46" mastery-level="0"/>
+	<record alias="ME_DarkCrazyTribeB_0012" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0356" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0357" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0358" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0359" boss-npc="ME_Dummy_0359_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0360" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0361" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0362" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0363" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0364" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0365" level="45" mastery-level="0"/>
+	<record alias="ME_NaHanWindTornado_0001" boss-npc="ME_NaHanWindTornado_0001_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_NaHanElectricBall_0001" boss-npc="ME_NaHanElectricBall_0001_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_ChungGakB2Boss_0007" boss-npc="ME_ChungGakB2Boss_0007_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakB2Boss_0009" boss-npc="ME_ChungGakB2Boss_0009_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakB2Boss_0010" boss-npc="ME_ChungGakB2Boss_0010_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_CrocodileSharkTrabeA_0001" boss-npc="ME_CrocodileSharkTrabeA_0001_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakB2Boss_0011" boss-npc="ME_ChungGakB2Boss_0011_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakB2Boss_0012" boss-npc="ME_ChungGakB2Boss_0012_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakB2Boss_0013" boss-npc="ME_ChungGakB2Boss_0013_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_Golem_0078" level="45" mastery-level="0"/>
+	<record alias="ME_Golem_0079" level="45" mastery-level="0"/>
+	<record alias="ME_Golem_0080" level="45" mastery-level="0"/>
+	<record alias="ME_CrocodileSharkTrabeA_0002" boss-npc="ME_CrocodileSharkTrabeA_0002_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_RuneMechaMine_0003" boss-npc="ME_RuneMechaMine_0003_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_ChungGakB3Boss_0003" boss-npc="ME_ChungGakB3Boss_0003_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0366" level="45" mastery-level="0"/>
+	<record alias="ME_JunoBoss_0002" boss-npc="ME_JunoBoss_0002_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_GyeongCheonMaeng_0013" level="45" mastery-level="0"/>
+	<record alias="ME_Juno_0011" level="45" mastery-level="0"/>
+	<record alias="ME_Pest_0039" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0369" boss-npc="ME_Dummy_0369_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_Dummy_0370" level="46" mastery-level="0"/>
+	<record alias="ME_Dummy_0374" boss-npc="ME_Dummy_0374_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0375" level="45" mastery-level="0"/>
+	<record alias="ME_IronTurtleEgg_0004" level="45" mastery-level="0"/>
+	<record alias="ME_ZombieA_0060" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0376" level="46" mastery-level="0"/>
+	<record alias="ME_Minowoo_0002" boss-npc="ME_Minowoo_0002_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0377" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0378" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0379" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0380" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0381" boss-npc="ME_Dummy_0381_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0382" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0383" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0384" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0385" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0386" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0387" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0388" level="46" mastery-level="0"/>
+	<record alias="ME_Dummy_0389" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0390" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanC_0013" boss-npc="ME_FishmanC_0013_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Nucleus_0014" level="45" mastery-level="0"/>
+	<record alias="ME_Golem_0081" level="45" mastery-level="0"/>
+	<record alias="ME_Golem_0082" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0531" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0532" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0533" level="45" mastery-level="0"/>
+	<record alias="MH_JeGukGun_0534" level="45" mastery-level="0"/>
+	<record alias="ME_PotAxPartyB_0012" level="45" mastery-level="0"/>
+	<record alias="ME_RewardBox_0017" boss-npc="ME_RewardBox_0017_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_Nucleus_0017" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0394" boss-npc="ME_Dummy_0394_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0395" boss-npc="ME_Dummy_0395_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0396" boss-npc="ME_Dummy_0396_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0397" boss-npc="ME_Dummy_0397_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0398" boss-npc="ME_Dummy_0398_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0399" boss-npc="ME_Dummy_0399_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0400" boss-npc="ME_Dummy_0400_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_Dummy_0401" boss-npc="ME_Dummy_0401_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_NaHanWind_0002" boss-npc="ME_NaHanWind_0002_BossNpc" level="46" mastery-level="0"/>
+	<record alias="ME_Dummy_0402" boss-npc="ME_Dummy_0402_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_FishmanC_0014" level="45" mastery-level="0"/>
+	<record alias="ME_FrogTribeC_0019" level="45" mastery-level="0"/>
+	<record alias="CH_DoCheonPung_0001" faction="3" level="45" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0001" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0002" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0003" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0004" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0005" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0006" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0015" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0016" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_JaKyoungDan_0017" faction="3" level="20" mastery-level="0"/>
+	<record alias="CH_Destroyer_0001" level="27" mastery-level="0"/>
+	<record alias="CH_KungfuMaster_0001" level="27" mastery-level="0"/>
+	<record alias="CH_MuSinGwan_0001" level="27" mastery-level="0"/>
+	<record alias="CH_MuSinGwan_0006" level="27" mastery-level="0"/>
+	<record alias="CH_BladeMaster_0001" level="27" mastery-level="0"/>
+	<record alias="CH_MuSinGwan_0007" level="27" mastery-level="0"/>
+	<record alias="CH_MuSinGwan_0005" level="27" mastery-level="0"/>
+	<record alias="CH_MuSinGwan_0002" level="27" mastery-level="0"/>
+	<record alias="CH_Graverobber_0001" level="35" mastery-level="0"/>
+	<record alias="CH_Trainee_0001" level="27" mastery-level="0"/>
+	<record alias="CH_MaYeongGangGun_0055" level="37" mastery-level="0"/>
+	<record alias="CH_MaYeongGangGun_0056" level="37" mastery-level="0"/>
+	<record alias="CH_Gagman_0001" level="1" mastery-level="0"/>
+	<record alias="CH_Gagman_0002" level="1" mastery-level="0"/>
+	<record alias="CH_Gagman_0003" level="1" mastery-level="0"/>
+	<record alias="CH_Gagman_0004" level="1" mastery-level="0"/>
+	<record alias="CH_DongHae_A_0001" level="43" mastery-level="0"/>
+	<record alias="CH_DongHae_A_0002" level="43" mastery-level="0"/>
+	<record alias="CH_DongHae_B_0001" level="45" mastery-level="0"/>
+	<record alias="CH_DongHae_B_0002" level="45" mastery-level="0"/>
+	<record alias="CH_Strom_DongHae_A_0001" level="45" mastery-level="0"/>
+	<record alias="CH_KyeongChunMaeng_0066" level="45" mastery-level="0"/>
+	<record alias="CH_KyeongChunMaeng_0067" level="45" mastery-level="0"/>
+	<record alias="CH_KyeongChunMaeng_0068" level="45" mastery-level="0"/>
+	<record alias="CH_ChungGak_0010" level="45" mastery-level="0"/>
+	<record alias="CH_Hyosik_0001" level="45" mastery-level="0"/>
+	<record alias="CH_KyeongHye_0001" level="45" mastery-level="0"/>
+	<record alias="CH_MuYeongDan_0007" level="45" mastery-level="0"/>
+	<record alias="CH_Legendary_0001" level="45" mastery-level="0"/>
+	<record alias="ME_C3_Wolf_0005" level="53" mastery-level="0"/>
+	<record alias="ME_C3_SilverSabelTiger_0001" level="53" mastery-level="0"/>
+	<record alias="ME_C3_KangSiTall_0003" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Nucleus_0008" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0001" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0002" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0003" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0004" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0005" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0006" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0007" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0008" level="53" mastery-level="0"/>
+	<record alias="ME_C3_SnowBall_0002" boss-npc="ME_C3_SnowBall_0002_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_SnowmanA_0001" level="53" mastery-level="0"/>
+	<record alias="ME_C3_SnowmanB_0001" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0009" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0010" boss-npc="MH_C3_SeolOkGung_0010_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_MudSoldierLeader_0001" level="53" mastery-level="0"/>
+	<record alias="ME_C3_KangSiFat_0002" level="53" mastery-level="0"/>
+	<record alias="ME_C3_SeolOkGungBoss_0001" boss-npc="ME_C3_SeolOkGungBoss_0001_BossNPC" level="54" mastery-level="0"/>
+	<record alias="ME_C3_SeolOkGungBoss_0002" boss-npc="ME_C3_SeolOkGungBoss_0002_BossNPC" level="54" mastery-level="0"/>
+	<record alias="ME_C3_SeolOkGungBoss_0003" boss-npc="ME_C3_SeolOkGungBoss_0003_BossNPC" level="54" mastery-level="0"/>
+	<record alias="ME_C3_SeolOkGungBoss_0005" boss-npc="ME_C3_SeolOkGungBoss_0005_BossNPC" level="54" mastery-level="0"/>
+	<record alias="ME_C3_Yetty_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Bear_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SilverSabelTiger_0002" level="50" mastery-level="0"/>
+	<record alias="ME_C3_GolemB_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_MudSoldierBoss_0003" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Haetae_0003" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Yetty_0002" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Yetty_0003" level="50" mastery-level="0"/>
+	<record alias="ME_C3_KangSiFat_0003" level="50" mastery-level="0"/>
+	<record alias="ME_C3_GolemLeaderIce_0001" level="50" mastery-level="0"/>
+	<record alias="MH_C3_YettyCaveBoss_0001" level="51" mastery-level="0"/>
+	<record alias="ME_C3_YettyCaveBoss_0002" boss-npc="ME_C3_YettyCaveBoss_0002_BossNPC" level="51" mastery-level="0"/>
+	<record alias="ME_C3_HolyMushroom_0001" level="51" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGungBoss_0006" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Nucleus_0009" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Nucleus_0010" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0135" level="45" mastery-level="0"/>
+	<record alias="ME_C3_GrassBeast_0004" level="45" mastery-level="0"/>
+	<record alias="ME_C3_Deer_0002" level="45" mastery-level="0"/>
+	<record alias="ME_C3_KingFrog_0003" level="45" mastery-level="0"/>
+	<record alias="ME_C3_BearNamed_0002" level="45" mastery-level="0"/>
+	<record alias="ME_C3_Tiger_0012" level="45" mastery-level="0"/>
+	<record alias="ME_C3_PungJer_0002" level="45" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0136" level="45" mastery-level="0"/>
+	<record alias="ME_C3_Nucleus_0011" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Nucleus_0012" level="50" mastery-level="0"/>
+	<record alias="CH_C3_SeolOkGung_0001" level="48" mastery-level="0"/>
+	<record alias="CH_C3_SeolOkGung_0002" level="48" mastery-level="0"/>
+	<record alias="CH_C3_SeolOkGung_0003" level="48" mastery-level="0"/>
+	<record alias="CH_C3_YettyCave_0001" level="48" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0137" level="45" mastery-level="0"/>
+	<record alias="ME_C3_SeolOkGungBoss_0007" level="54" mastery-level="0"/>
+	<record alias="ME_C3_SeolOkGungBoss_0008" boss-npc="ME_C3_SeolOkGungBoss_0008_BossNPC" level="54" mastery-level="0"/>
+	<record alias="ME_C3_MudSoldierLeader_0002" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0011" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0012" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0013" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0014" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0015" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0016" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0017" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0018" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0138" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0019" level="54" mastery-level="0"/>
+	<record alias="ME_C3_RewardBox_0010" boss-npc="ME_C3_RewardBox_0010_BossNPC" level="53" mastery-level="0"/>
+	<record alias="CH_C3_SeolOkGung_0004" level="48" mastery-level="0"/>
+	<record alias="CH_C3_YettyCave_0002" level="48" mastery-level="0"/>
+	<record alias="CH_C3_Trader_0001" level="48" mastery-level="0"/>
+	<record alias="ME_C3_SeolOkGungBoss_0009" boss-npc="ME_C3_SeolOkGungBoss_0009_BossNPC" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0020" level="53" mastery-level="0"/>
+	<record alias="CH_C3_SeolOkGung_0005" level="48" mastery-level="0"/>
+	<record alias="CH_C3_SeolOkGung_0006" level="48" mastery-level="0"/>
+	<record alias="ME_C3_SkullSorcery_0012" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SkullFighter_0009" level="50" mastery-level="0"/>
+	<record alias="ME_C3_KangSiTall_0004" level="50" mastery-level="0"/>
+	<record alias="ME_C3_KangSi_0004" level="50" mastery-level="0"/>
+	<record alias="ME_C3_KangSiFat_0004" boss-npc="ME_C3_KangSiFat_0004_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_DokebiAssassin_0002" level="50" mastery-level="0"/>
+	<record alias="ME_C3_DokebiGon_0003" level="50" mastery-level="0"/>
+	<record alias="ME_C3_GeneralWorldB_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SkullB_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_ZombieBUnGuk_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Spider_0003" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Scorpion_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_CrocodileSharkTribeDSorcerer_0002" level="50" mastery-level="0"/>
+	<record alias="ME_C3_CrocodileSharkTribeB_0009" level="50" mastery-level="0"/>
+	<record alias="ME_C3_PVE_DemonShadowD_1_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_DemonShadowCBig_0001" boss-npc="ME_C3_DemonShadowCBig_0001_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_DemonShadowCBig_0002" boss-npc="ME_C3_DemonShadowCBig_0002_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_DemonShadowCBig_0003" boss-npc="ME_C3_DemonShadowCBig_0003_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_PVE_DemonShadowB_1_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_DemonShadow_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SkullB_0002" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SinSi_0001" boss-npc="ME_C3_SinSi_0001_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_GalMaWang_0001" boss-npc="ME_C3_GalMaWang_0001_BossNPC" level="51" mastery-level="0"/>
+	<record alias="MH_C3_Shaman_0002" level="50" mastery-level="0"/>
+	<record alias="MH_C3_Shaman_0003" level="50" mastery-level="0"/>
+	<record alias="MH_C3_TaeSangMun_0001" level="50" mastery-level="0"/>
+	<record alias="MH_C3_TaeSangMun_0002" level="50" mastery-level="0"/>
+	<record alias="MH_C3_TaeSangMun_0003" level="50" mastery-level="0"/>
+	<record alias="ME_C3_JukGyoDan_0002" level="50" mastery-level="0"/>
+	<record alias="ME_C3_AkGyoNoJang_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_AkGyoJok_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_CrocodileSharkTribeBKingAkKyo_0001" level="50" mastery-level="0"/>
+	<record alias="MH_C3_AngSi_0005" level="50" mastery-level="0"/>
+	<record alias="MH_C3_AngSi_0006" level="50" mastery-level="0"/>
+	<record alias="MH_C3_AngSi_0007" level="50" mastery-level="0"/>
+	<record alias="MH_C3_AngSi_0009" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0139" boss-npc="ME_C3_Dummy_0139_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0140" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0141" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0142" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0143" level="50" mastery-level="0"/>
+	<record alias="ME_C3_GuardStone_0001" boss-npc="ME_C3_GuardStone_0001_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_GuardStone_0002" boss-npc="ME_C3_GuardStone_0002_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_GuardStone_0003" boss-npc="ME_C3_GuardStone_0003_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Wolf_0006" level="50" mastery-level="0"/>
+	<record alias="ME_C3_ZombieB_0002" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Scorpion_0002" level="51" mastery-level="0"/>
+	<record alias="ME_C3_PVE_DemonShadowD_1_0002" level="50" mastery-level="0"/>
+	<record alias="ME_C3_PVE_DemonShadowB_1_0002" level="50" mastery-level="0"/>
+	<record alias="ME_C3_DemonShadow_0002" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SkullB_0003" level="50" mastery-level="0"/>
+	<record alias="ME_C3_PVE_DemonShadowD_1_0003" level="50" mastery-level="0"/>
+	<record alias="ME_C3_PVE_DemonShadowB_1_0003" level="50" mastery-level="0"/>
+	<record alias="ME_C3_DemonShadow_0003" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SkullB_0004" level="50" mastery-level="0"/>
+	<record alias="MH_C3_SinRyong_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Wolf_0007" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Wolf_0008" level="50" mastery-level="0"/>
+	<record alias="MH_C3_TaeSangMun_0004" level="50" mastery-level="0"/>
+	<record alias="ME_C3_CrocodileSharkTribeBKingAkKyo_0002" level="50" mastery-level="0"/>
+	<record alias="MH_C3_AngSi_0010" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SkullB_0005" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SkullB_0006" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SkullB_0007" level="50" mastery-level="0"/>
+	<record alias="ME_C3_ZombieB_0003" level="50" mastery-level="0"/>
+	<record alias="ME_C3_ZombieB_0004" level="50" mastery-level="0"/>
+	<record alias="ME_C3_ZombieB_0005" level="50" mastery-level="0"/>
+	<record alias="MH_C3_TaeSangMun_0005" level="50" mastery-level="0"/>
+	<record alias="MH_C3_TaeSangMun_0006" level="50" mastery-level="0"/>
+	<record alias="ME_C3_CrocodileSharkTribeDSorcerer_0005" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SeolOkGungBoss_0013" boss-npc="ME_C3_SeolOkGungBoss_0013_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_SeolOkGungBoss_0014" boss-npc="ME_C3_SeolOkGungBoss_0014_BossNPC" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0021" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0022" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0023" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0024" level="53" mastery-level="0"/>
+	<record alias="ME_C3_HolyMushroom_0002" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0144" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0145" level="50" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0025" boss-npc="MH_C3_SeolOkGung_0025_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_JunoBoss_0003" boss-npc="ME_C3_JunoBoss_0003_BossNPC" level="54" mastery-level="0"/>
+	<record alias="ME_C3_JunoBoss_0004" boss-npc="ME_C3_JunoBoss_0004_BossNPC" level="54" mastery-level="0"/>
+	<record alias="ME_C3_PotAxPartyA_0009" level="50" mastery-level="0"/>
+	<record alias="ME_C3_PotAxPartyA_0010" level="50" mastery-level="0"/>
+	<record alias="ME_C3_UnbalanceZombie_0002" level="50" mastery-level="0"/>
+	<record alias="ME_C3_PVE_DemonShadowD_1_0004" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SkullB_0008" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SkullB_0009" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Wolf_0009" level="50" mastery-level="0"/>
+	<record alias="ME_C3_BabaA_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_BabaB_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_BabaB2_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_BabaC_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_BabaLeader_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Icewing_0001" level="50" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0026" level="53" mastery-level="0"/>
+	<record alias="ME_C3_SnowBall_0003" boss-npc="ME_C3_SnowBall_0003_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SnowBall_0004" boss-npc="ME_C3_SnowBall_0004_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_JunoBoss_0005" boss-npc="ME_C3_JunoBoss_0005_BossNPC" level="54" mastery-level="0"/>
+	<record alias="ME_C3_JunoBoss_0006" boss-npc="ME_C3_JunoBoss_0006_BossNPC" level="54" mastery-level="0"/>
+	<record alias="ME_C3_GuardStone_0004" boss-npc="ME_C3_GuardStone_0004_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0146" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0147" level="50" mastery-level="0"/>
+	<record alias="ME_C3_AkGyoJok_0004" level="50" mastery-level="0"/>
+	<record alias="ME_C3_AkGyoJok_0005" level="50" mastery-level="0"/>
+	<record alias="ME_C3_AkGyoJok_0006" level="50" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0027" level="53" mastery-level="0"/>
+	<record alias="ME_C3_AkGyoJok_0007" level="50" mastery-level="0"/>
+	<record alias="ME_C3_AkGyoJok_0008" level="50" mastery-level="0"/>
+	<record alias="ME_C3_AkGyoJok_0009" level="50" mastery-level="0"/>
+	<record alias="ME_C3_AkGyoJok_0010" level="50" mastery-level="0"/>
+	<record alias="ME_C3_AkGyoJok_0011" level="50" mastery-level="0"/>
+	<record alias="ME_C3_AkGyoJok_0012" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0148" boss-npc="ME_C3_Dummy_0148_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0149" boss-npc="ME_C3_Dummy_0149_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0150" boss-npc="ME_C3_Dummy_0150_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0151" boss-npc="ME_C3_Dummy_0151_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_PotAxPartyA_0011" level="50" mastery-level="0"/>
+	<record alias="ME_C3_PotAxPartyA_0012" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0152" level="50" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0028" boss-npc="MH_C3_SeolOkGung_0028_BossNPC" level="53" mastery-level="0"/>
+	<record alias="MH_C3_MokuJin_0007" level="53" mastery-level="0"/>
+	<record alias="MH_C3_MokuJin_0008" level="53" mastery-level="0"/>
+	<record alias="MH_C3_MokuJin_0009" level="53" mastery-level="0"/>
+	<record alias="MH_C3_MokuJin_0010" level="53" mastery-level="0"/>
+	<record alias="MH_C3_TaeSangMun_0007" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0153" level="50" mastery-level="0"/>
+	<record alias="ME_C3_KangSi_0008" level="50" mastery-level="0"/>
+	<record alias="ME_C3_KangSiTall_0006" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Wolf_0010" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SkullB_0010" level="50" mastery-level="0"/>
+	<record alias="ME_C3_PVE_DemonShadowD_1_0005" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SkullB_0011" level="50" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0029" level="53" mastery-level="0"/>
+	<record alias="ME_C3_SaMyoJeong_0001" level="53" mastery-level="0"/>
+	<record alias="ME_C3_SnakeMan_0001" level="53" mastery-level="0"/>
+	<record alias="ME_C3_ZombieIce_0001" level="53" mastery-level="0"/>
+	<record alias="MH_C3_TaeSangMun_0008" level="50" mastery-level="0"/>
+	<record alias="MH_C3_SinRyong_0002" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0154" level="50" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0030" level="54" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0031" level="54" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0032" level="54" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0033" level="54" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0034" level="54" mastery-level="0"/>
+	<record alias="MH_C3_MokuJin_0011" level="53" mastery-level="0"/>
+	<record alias="MH_C3_MokuJin_0012" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0035" boss-npc="MH_C3_SeolOkGung_0035_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0155" boss-npc="ME_C3_Dummy_0155_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0156" boss-npc="ME_C3_Dummy_0156_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0157" boss-npc="ME_C3_Dummy_0157_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0158" boss-npc="ME_C3_Dummy_0158_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0159" boss-npc="ME_C3_Dummy_0159_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0160" boss-npc="ME_C3_Dummy_0160_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0161" boss-npc="ME_C3_Dummy_0161_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0162" boss-npc="ME_C3_Dummy_0162_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0163" boss-npc="ME_C3_Dummy_0163_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0164" boss-npc="ME_C3_Dummy_0164_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_SnowWoman_0001" level="53" mastery-level="0"/>
+	<record alias="ME_C3_SnowWoman_0002" boss-npc="ME_C3_SnowWoman_0002_BossNPC" level="53" mastery-level="0"/>
+	<record alias="MH_C3_SeolOkGung_0036" boss-npc="MH_C3_SeolOkGung_0036_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_JukGyoDan_0004" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0165" boss-npc="ME_C3_Dummy_0165_BossNPC" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0166" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0167" boss-npc="ME_C3_Dummy_0167_BossNPC" level="54" mastery-level="0"/>
+	<record alias="ME_C3_Yetty_0004" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0168" level="53" mastery-level="0"/>
+	<record alias="ME_C3_AkGyoJok_0013" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0169" boss-npc="ME_C3_Dummy_0169_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_RewardBox_0011" level="1" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0170" level="50" mastery-level="0"/>
+	<record alias="ME_C3_BabaTotem_0001" level="50" mastery-level="0"/>
+	<record alias="MH_C3_MokuJin_0013" boss-npc="MH_C3_MokuJin_0013_BossNPC" level="53" mastery-level="0"/>
+	<record alias="MH_C3_MokuJin_0014" level="53" mastery-level="0"/>
+	<record alias="MH_C3_MokuJin_0015" boss-npc="MH_C3_MokuJin_0015_BossNPC" level="53" mastery-level="0"/>
+	<record alias="MH_C3_MokuJin_0016" level="53" mastery-level="0"/>
+	<record alias="MH_C3_MokuJin_0017" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0171" boss-npc="ME_C3_Dummy_0171_BossNPC" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0172" level="50" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0037" boss-npc="MH_C3_JeGukGun_0037_BossNpc" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0038" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0039" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0040" boss-npc="MH_C3_JeGukGun_0040_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Minowoo_0003" boss-npc="ME_C3_Minowoo_0003_BossNpc" level="52" mastery-level="0"/>
+	<record alias="MH_C3_RedMoKuJin_0001" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Spider_0004" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Scorpion_0003" level="52" mastery-level="0"/>
+	<record alias="ME_C3_HolyMushroom_0003" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Mine_0009" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0173" boss-npc="ME_C3_Dummy_0173_BossNpc" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0041" boss-npc="MH_C3_JeGukGun_0041_BossNpc" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0042" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0043" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Nucleus_0013" boss-npc="ME_C3_Nucleus_0013_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Golem_0009" level="52" mastery-level="0"/>
+	<record alias="ME_C3_DokkebiGonB_0001" boss-npc="ME_C3_DokkebiGonB_0001_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0174" level="52" mastery-level="0"/>
+	<record alias="ME_C3_PotAxPartyA_0013" level="52" mastery-level="0"/>
+	<record alias="ME_C3_PotAxPartyB_0010" level="52" mastery-level="0"/>
+	<record alias="ME_C3_PotAxPartyC_0004" level="52" mastery-level="0"/>
+	<record alias="ME_C3_KangSiFat_0005" boss-npc="ME_C3_KangSiFat_0005_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Scorpion_0004" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0175" level="52" mastery-level="0"/>
+	<record alias="ME_C3_GolemLeaderIce_0002" boss-npc="ME_C3_GolemLeaderIce_0002_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_GolemLeader_0004" level="52" mastery-level="0"/>
+	<record alias="ME_C3_GolemLeader_0005" level="52" mastery-level="0"/>
+	<record alias="ME_C3_GolemLeader_0006" level="52" mastery-level="0"/>
+	<record alias="ME_C3_GolemLeader_0007" level="52" mastery-level="0"/>
+	<record alias="ME_C3_SeaMonsterBoss_0002" boss-npc="ME_C3_SeaMonsterBoss_0002_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_PileBunkerEmpire_0002" boss-npc="ME_C3_PileBunkerEmpire_0002_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_CrocodileSharkTribeC_0003" boss-npc="ME_C3_CrocodileSharkTribeC_0003_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_BabaBoss_0001" boss-npc="ME_C3_BabaBoss_0001_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0176" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0177" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0178" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0179" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0044" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0045" boss-npc="MH_C3_JeGukGun_0045_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0180" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0046" boss-npc="MH_C3_JeGukGun_0046_BossNpc" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0047" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0048" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0181" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0182" level="52" mastery-level="0"/>
+	<record alias="ME_C3_GeoGeoBoong_0002" boss-npc="ME_C3_GeoGeoBoong_0002_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_GeoGeoBoong_0003" boss-npc="ME_C3_GeoGeoBoong_0003_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_FatManGold_0001" boss-npc="ME_C3_FatManGold_0001_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_FatManSilver_0001" boss-npc="ME_C3_FatManSilver_0001_BossNpc" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0049" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0050" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0051" level="52" mastery-level="0"/>
+	<record alias="ME_C3_SeolOkGungBoss_0015" level="54" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0183" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0184" level="53" mastery-level="0"/>
+	<record alias="ME_C3_SeolOkGungBoss_0016" level="54" mastery-level="0"/>
+	<record alias="ME_C3_SeolOkGungBoss_0017" level="54" mastery-level="0"/>
+	<record alias="ME_C3_SeolOkGungBoss_0018" level="54" mastery-level="0"/>
+	<record alias="PVE_YukSon" level="50" mastery-level="0"/>
+	<record alias="MH_C3_NoGongGu_0001" boss-npc="MH_C3_NoGongGu_0001_BossNpc" level="53" mastery-level="0"/>
+	<record alias="ME_C3_BaeYiDoMachine_0001" boss-npc="ME_C3_BaeYiDoMachine_0001_BossNpc" level="53" mastery-level="0"/>
+	<record alias="ME_C3_NoGongGu_0002" boss-npc="ME_C3_NoGongGu_0002_BossNpc" level="53" mastery-level="0"/>
+	<record alias="ME_C3_BaeYiDoMachine_0002" level="53" mastery-level="0"/>
+	<record alias="ME_C3_BaeYiDoMachine_0003" level="53" mastery-level="0"/>
+	<record alias="ME_C3_BaeYiDoMachine_0004" level="53" mastery-level="0"/>
+	<record alias="ME_C3_SuradoBoss_0001" boss-npc="ME_C3_SuradoBoss_0001_BossNpc" level="54" mastery-level="0"/>
+	<record alias="ME_C3_SuradoBoss_0002" boss-npc="ME_C3_SuradoBoss_0002_BossNpc" level="54" mastery-level="0"/>
+	<record alias="ME_C3_SuradoBoss_0003" boss-npc="ME_C3_SuradoBoss_0003_BossNpc" level="54" mastery-level="0"/>
+	<record alias="ME_C3_SuradoBoss_0004" boss-npc="ME_C3_SuradoBoss_0004_BossNpc" level="54" mastery-level="0"/>
+	<record alias="ME_C3_SuradoBoss_0005" boss-npc="ME_C3_SuradoBoss_0005_BossNpc" level="54" mastery-level="0"/>
+	<record alias="ME_C3_SuradoBoss_0006" boss-npc="ME_C3_SuradoBoss_0006_BossNpc" level="54" mastery-level="0"/>
+	<record alias="ME_C3_SuradoBoss_0007" boss-npc="ME_C3_SuradoBoss_0007_BossNpc" level="54" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0185" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0186" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0187" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0188" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0189" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0190" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0191" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0192" level="50" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0193" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0194" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0195" level="52" mastery-level="0"/>
+	<record alias="ME_C3_BaeYiDoMachine_0005" boss-npc="ME_C3_BaeYiDoMachine_0005_BossNpc" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0196" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0197" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0198" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0199" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0200" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0201" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0202" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0203" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0204" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0205" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0206" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0207" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0208" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0209" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0210" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0211" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0212" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0213" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0214" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0215" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0216" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0217" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0218" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0219" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0220" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0221" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0222" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0223" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0224" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0225" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0226" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0227" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0228" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0229" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0230" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0231" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0232" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0233" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0234" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0235" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0236" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0237" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0238" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0239" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0240" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0241" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0242" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0243" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0244" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0245" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0246" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0247" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0248" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0249" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0250" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0251" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0252" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0253" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0254" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0255" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0256" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0257" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0258" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0259" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0260" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0261" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0262" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0263" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0264" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0265" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0266" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0267" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0268" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0269" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0270" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0271" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0272" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0273" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0274" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0275" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0276" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0277" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0278" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0279" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0280" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0281" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0282" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0283" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0284" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0285" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0286" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0287" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0288" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0289" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0290" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0291" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0292" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0293" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0294" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0295" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0296" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0297" boss-npc="ME_C3_Dummy_0297_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_BaeYiDoMachine_0006" level="53" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0298" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0299" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0300" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0301" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0302" level="52" mastery-level="0"/>
+	<record alias="MH_C3_NoGongGu_0003" level="52" mastery-level="0"/>
+	<record alias="MH_C3_NoGongGu_0004" boss-npc="MH_C3_NoGongGu_0004_BossNpc" level="53" mastery-level="0"/>
+	<record alias="MH_C3_NoGongGu_0005" boss-npc="MH_C3_NoGongGu_0005_BossNpc" level="53" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0052" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0053" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0054" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0055" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0056" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0057" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0058" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0059" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0060" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0303" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0304" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0305" level="52" mastery-level="0"/>
+	<record alias="MH_C3_BaeYiDo_0004" boss-npc="MH_C3_BaeYiDo_0004_BossNpc" level="53" mastery-level="0"/>
+	<record alias="CH_C3_MuYeongDan_0002" level="50" mastery-level="0"/>
+	<record alias="ME_C3_DemonShadowE_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SkullB_0012" level="50" mastery-level="0"/>
+	<record alias="ME_C3_SkullCaptain_0003" level="50" mastery-level="0"/>
+	<record alias="ME_C3_PotAxPartyC_0005" level="50" mastery-level="0"/>
+	<record alias="ME_C3_PotAxPartyC_0006" level="50" mastery-level="0"/>
+	<record alias="ME_C3_PotAxPartyC_0007" level="50" mastery-level="0"/>
+	<record alias="ME_C3_PotAxPartyC_0008" level="50" mastery-level="0"/>
+	<record alias="MH_C3_BlueMoKuJin_0001" level="52" mastery-level="0"/>
+	<record alias="ME_C3_NakWon_0001" boss-npc="ME_C3_NakWon_0001_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_HyeolPung_0001" boss-npc="ME_C3_HyeolPung_0001_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_WebubsaSom_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_ItemBox_0001" level="1" mastery-level="0"/>
+	<record alias="ME_C3_ItemBox_0002" level="1" mastery-level="0"/>
+	<record alias="ME_C3_ItemBox_0003" level="1" mastery-level="0"/>
+	<record alias="ME_C3_ItemBox_0004" level="1" mastery-level="0"/>
+	<record alias="ME_C3_ItemBox_0005" level="1" mastery-level="0"/>
+	<record alias="ME_C3_DokebiGonNamed_0003" boss-npc="ME_C3_DokebiGonNamed_0003_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_DokebiGonNamed_0004" boss-npc="ME_C3_DokebiGonNamed_0004_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0306" boss-npc="ME_C3_Dummy_0306_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_BabaTotem_0002" level="52" mastery-level="0"/>
+	<record alias="ME_C3_BabaTotem_0003" level="52" mastery-level="0"/>
+	<record alias="ME_C3_BaeYiDoMachine_0007" boss-npc="ME_C3_BaeYiDoMachine_0007_BossNpc" level="53" mastery-level="0"/>
+	<record alias="ME_C3_RuneMechaMine_0002" level="52" mastery-level="0"/>
+	<record alias="ME_C3_RuneMechaBTurret_0001" level="52" mastery-level="0"/>
+	<record alias="ME_C3_RuneMechaMine_0003" level="52" mastery-level="0"/>
+	<record alias="ME_C3_HolyMushroom_0004" level="52" mastery-level="0"/>
+	<record alias="ME_C3_BabaTotem_0004" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Mine_0010" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0061" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0062" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0063" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0064" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0065" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0066" level="52" mastery-level="0"/>
+	<record alias="ME_C3_JeGukGun_0067" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0068" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0069" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0070" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0307" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0308" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0309" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0310" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0311" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0312" boss-npc="ME_C3_Dummy_0312_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0313" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0314" level="52" mastery-level="0"/>
+	<record alias="ME_C3_DokkebiGonBNamed_0001" level="52" mastery-level="0"/>
+	<record alias="ME_C3_DokkebiGonBNamed_0002" level="52" mastery-level="0"/>
+	<record alias="ME_C3_PotAxPartyA_0014" level="52" mastery-level="0"/>
+	<record alias="ME_C3_PestBig_0002" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0071" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0072" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0073" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0074" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0075" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0076" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0077" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0078" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0079" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0080" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0081" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0082" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0315" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0316" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0317" boss-npc="ME_C3_Dummy_0317_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0318" boss-npc="ME_C3_Dummy_0318_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0319" level="52" mastery-level="0"/>
+	<record alias="ME_C3_PestBig_0003" level="52" mastery-level="0"/>
+	<record alias="ME_C3_RuneMechaBattle_0014" boss-npc="ME_C3_RuneMechaBattle_0014_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_PotAxParty_0006" boss-npc="ME_C3_PotAxParty_0006_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Golem_0010" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Nucleus_0014" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0083" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0320" boss-npc="ME_C3_Dummy_0320_BossNpc" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0321" level="52" mastery-level="0"/>
+	<record alias="ME_C3_RuneMechaBattle_0015" level="52" mastery-level="0"/>
+	<record alias="ME_C3_HaetaeStone_0003" level="52" mastery-level="0"/>
+	<record alias="ME_C3_RuneMechaB_0001" level="52" mastery-level="0"/>
+	<record alias="ME_C3_BabaLeader_0002" level="52" mastery-level="0"/>
+	<record alias="ME_C3_BabaB2_0002" level="52" mastery-level="0"/>
+	<record alias="ME_C3_RuneMechaBattle_0016" level="52" mastery-level="0"/>
+	<record alias="ME_C3_RuneMechaBattle_0017" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0322" level="52" mastery-level="0"/>
+	<record alias="MH_C3_MudSoldier_0011" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0323" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0084" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0085" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0086" level="52" mastery-level="0"/>
+	<record alias="MH_C3_JeGukGun_0087" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0324" level="46" mastery-level="0"/>
+	<record alias="ME_C3_RuneMechaBTurret_0002" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0325" level="53" mastery-level="0"/>
+	<record alias="ME_C3_RewardBox_0012" level="1" mastery-level="0"/>
+	<record alias="ME_C3_RewardBox_0013" level="1" mastery-level="0"/>
+	<record alias="ME_C3_RewardBox_0014" level="1" mastery-level="0"/>
+	<record alias="ME_C3_RewardBox_0015" level="1" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0326" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0327" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0328" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0329" level="53" mastery-level="0"/>
+	<record alias="ME_C3_BaeYiDoMachine_0008" level="53" mastery-level="0"/>
+	<record alias="ME_C3_BaeYiDoMachine_0009" level="53" mastery-level="0"/>
+	<record alias="ME_C3_ChungGakB2Boss_0001" boss-npc="ME_C3_ChungGakB2Boss_0001_BossNPC" level="52" mastery-level="0"/>
+	<record alias="ME_C3_ChungGakB2Boss_0002" boss-npc="ME_C3_ChungGakB2Boss_0002_BossNPC" level="52" mastery-level="0"/>
+	<record alias="ME_C3_ChungGakB3Boss_0001" boss-npc="ME_C3_ChungGakB3Boss_0001_BossNPC" level="52" mastery-level="0"/>
+	<record alias="ME_C3_ChungGakB3Boss_0002" boss-npc="ME_C3_ChungGakB3Boss_0002_BossNPC" level="51" mastery-level="0"/>
+	<record alias="ME_C3_CrocodileSharkTrabeA_0001" boss-npc="ME_C3_CrocodileSharkTrabeA_0001_BossNPC" level="51" mastery-level="0"/>
+	<record alias="ME_C3_CrocodileSharkTrabeA_0002" boss-npc="ME_C3_CrocodileSharkTrabeA_0002_BossNPC" level="51" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0330" boss-npc="ME_C3_Dummy_0330_BossNPC" level="52" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0331" level="52" mastery-level="0"/>
+	<record alias="ME_C3_RuneMechaMine_0004" boss-npc="ME_C3_RuneMechaMine_0004_BossNPC" level="51" mastery-level="0"/>
+	<record alias="MH_C3_HeukMokIn_0001" level="51" mastery-level="0"/>
+	<record alias="MH_C3_HeukMokIn_0002" level="51" mastery-level="0"/>
+	<record alias="MH_C3_HeukMokIn_0003" level="51" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0332" level="46" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0333" level="52" mastery-level="0"/>
+	<record alias="CH_C3_KyeongChunMaeng_0001" level="50" mastery-level="0"/>
+	<record alias="ME_C3_RewardBox_0016" level="1" mastery-level="0"/>
+	<record alias="ME_C3_ChungGakBBoss_0001" boss-npc="ME_C3_ChungGakBBoss_0001_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_C3_ChungGakBBoss_0002" boss-npc="ME_C3_ChungGakBBoss_0002_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_C3_ChungGakBBoss_0003" boss-npc="MH_C3_ChungGakBBoss_0003_BossNPC" level="45" mastery-level="0"/>
+	<record alias="MH_C3_ChungGakBBoss_0004" boss-npc="MH_C3_ChungGakBBoss_0004_BossNPC" level="45" mastery-level="0"/>
+	<record alias="ME_C3_ChungGakBBoss_0005" boss-npc="ME_C3_ChungGakBBoss_0005_BossNPC" level="46" mastery-level="0"/>
+	<record alias="ME_C3_IronTurtleEgg_0001" level="45" mastery-level="0"/>
+	<record alias="ME_C3_DemonShadowBoss_0001" boss-npc="ME_C3_DemonShadowBoss_0001_BossNPC" level="51" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0334" level="51" mastery-level="0"/>
+	<record alias="CH_C3_Trader_0002" level="45" mastery-level="0"/>
+	<record alias="CH_C3_Trader_0003" level="45" mastery-level="0"/>
+	<record alias="ME_C3_Dummy_0335" boss-npc="ME_C3_Dummy_0335_BossNPC" level="50" mastery-level="0"/>
+</table>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1517" category="epic" completed-list="y" id="1517" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <completion>
+      <next-quest quest="q_epic_1518"/>
+    </completion>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_SB_DongJinA_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_1517_1" type="talk"/>
+        <case object="zone:zone_GeonWon_BuYuHamDae_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1517_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_SB_ChinChin_0010" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_GeonWon_BuYuHamDae_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1517_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="9">
+        <case object2="npc:ME_SB_AnthroCrocodile3_0004" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_SB_AnthroCrocodile3_0003" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_SB_AnthroCrocodile3_0002" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_SB_AnthroCrocodile3_0001" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_SB_AnthroCrocodile2_0004" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_SB_AnthroCrocodile2_0003" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_SB_AnthroCrocodile2_0002" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_SB_AnthroCrocodile2_0001" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_SB_AnthroCrocodile1_0005" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_SB_AnthroCrocodile1_0004" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_SB_AnthroCrocodile1_0002" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_SB_AnthroCrocodile1_0001" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_SB_AnthroCrocodile2_0008" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_SB_AnthroCrocodile1_0010" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_SB_AnthroCrocodile2_0007" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:ME_SB_AnthroCrocodile1_0009" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zone:zone_GeonWon_BuYuHamDae_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1517_4" type="enter-zone"/>
+        <case object2="npc:ME_SB_AnthroCrocodile1_0008" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="zone:zone_GeonWon_BeoRyeoJinSoup_Holyplace_1" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+        <case object="zone:zone_GeonWon_BuYuHamDae_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1517_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object2="npc:me_sb_anthrocrocodile1_0003" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="zone:zone_GeonWon_BeoRyeoJinSoup_Holyplace_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1517_5" type="enter-zone"/>
+        <case object="zone:zone_GeonWon_BuYuHamDae_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1517_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case object="zone:zone_GeonWon_BeoRyeoJinSoup_Holyplace_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1517_6" type="enter-zone"/>
+        <case object2="zoneenv2:e_chest_6170_controlpad_01" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object="zone:zone_GeonWon_BuYuHamDae_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1517_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="9" required-register-value="1">
+        <case object="npc:CH_SB_DongJinA_0008" party-broadcast="n" progress-mission="y" type="talk"/>
+        <fixed-reward slot-1="item:Quest_Scroll_Geonwon_0001"/>
+        <case object="zone:zone_GeonWon_BuYuHamDae_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1517_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case grocery="quest_scroll_geonwon_0001" item="Quest_Scroll_Geonwon_0001" party-broadcast="n" progress-mission="y" required-item-1="quest_scroll_geonwon_0001" required-item-depot="bag" required-item-loss="y" type="talk-to-item"/>
+        <case object="npc:CH_SB_DongJinA_0008" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="zone:zone_GeonWon_BuYuHamDae_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1517_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_GeonWon_BuYuHamDae">
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_GeonWon_BeoRyeoJinSoup_Holyplace_D">
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+    </transit>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_SB_DongJinA_0008" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_GeonWon_BuYuHamDae_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1517_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1517_2" rollback="leave-zone" zone-1="zone_GeonWon_BeoRyeoJinSoup_Holyplace_1">
+      <mission id="6" required-register-value="4">
+        <case object2="zoneenv2:e_Chest_6170_CrystalBall_04" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_6170_CrystalBall_03" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_6170_CrystalBall_02" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_6170_CrystalBall_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="zone:zone_GeonWon_BuYuHamDae_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1517_4" type="enter-zone"/>
+        <case object="zone:zone_GeonWon_BeoRyeoJinSoup_Holyplace_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1517_8" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="6" zone-1="zone_GeonWon_BeoRyeoJinSoup_Holyplace_1"/>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1517_final_set1">
+        <case object="npc:CH_SB_DongJinA_0008" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_GeonWon_BuYuHamDae_Epic7_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1517_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

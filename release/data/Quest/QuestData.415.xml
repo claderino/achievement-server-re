@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_415" broadcast-category="field" category="normal" district-1="jeryoungrim" id="415" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition level="8" preceding-quest-1="q_epic_310" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:CH_JaKyoungDan_031" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <tutorial-case progress-mission="y" type="weapon-gem"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_JaKyoungDan_031" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <tutorial-case progress-mission="y" type="detach-weapon-gem"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1" reward-1="415_final_set1">
+        <case object="npc:CH_JaKyoungDan_031" party-broadcast="n" progress-mission="y" type="talk"/>
+        <completion-loss item-1="quest_tutorial_weapon_0001" item-2="quest_grocery_weapongem_0001" job-1="검사"/>
+        <completion-loss item-1="quest_tutorial_weapon_0002" item-2="quest_grocery_weapongem_0001" job-1="권사"/>
+        <completion-loss item-1="quest_tutorial_weapon_0003" item-2="quest_grocery_weapongem_0001" job-1="소환사"/>
+        <completion-loss item-1="quest_tutorial_weapon_0004" item-2="quest_grocery_weapongem_0001" job-1="기공사"/>
+        <completion-loss item-1="quest_tutorial_weapon_0005" item-2="quest_grocery_weapongem_0001" job-1="역사"/>
+        <completion-loss item-1="quest_tutorial_weapon_0006" item-2="quest_grocery_weapongem_0001" job-1="암살자"/>
+        <completion-loss item-1="quest_tutorial_weapon_0001" item-2="quest_grocery_weapongem_0001" job-1="귀검사"/>
+        <case party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+    <giveup-loss item-1="quest_grocery_weapongem_0001" item-2="quest_tutorial_weapon_0001" job-1="검사"/>
+    <giveup-loss item-1="quest_grocery_weapongem_0001" item-2="quest_tutorial_weapon_0002" job-1="권사"/>
+    <giveup-loss item-1="quest_grocery_weapongem_0001" item-2="quest_tutorial_weapon_0003" job-1="소환사"/>
+    <giveup-loss item-1="quest_grocery_weapongem_0001" item-2="quest_tutorial_weapon_0004" job-1="기공사"/>
+    <giveup-loss item-1="quest_grocery_weapongem_0001" item-2="quest_tutorial_weapon_0005" job-1="역사"/>
+    <giveup-loss item-1="quest_grocery_weapongem_0001" item-2="quest_tutorial_weapon_0006" job-1="암살자"/>
+    <giveup-loss item-1="quest_grocery_weapongem_0001" item-2="quest_tutorial_weapon_0001" job-1="귀검사"/>
+  </quest>
+</table>

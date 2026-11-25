@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_511" category="epic" completed-list="y" district-1="deasamak" id="511" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:zone_YuGaCHN_Musung_2" party-broadcast="n" progress-mission="y" quest-decision="qd_511_1" type="enter-zone"/>
+        <case object="zone:zone_YuGaCHN_BaekUn_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_510_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_yugachon_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_YuGaCHN_Musung_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_511_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object2="zoneenv2:e_onoff_dropscull_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object="zone:zone_YuGaCHN_Musung_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_511_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object2="zoneenv2:e_onoff_scullbox_01" party-broadcast="n" progress-mission="y" quest-decision="qd_511_3" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_511_5" zone-1="zone_yugachn_musung_2">
+      <mission id="5" required-register-value="1" reward-1="511_final_set1">
+        <case object="npc:ch_chinchin_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_YuGaCHN_Musung_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_511_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_YuGaCHN_BaekUn_1">
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="zone_YuGaCHN_Musung_1">
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_512"/>
+    </completion>
+  </quest>
+</table>

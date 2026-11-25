@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_934" broadcast-category="field" category="epic" completed-list="y" id="934" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_SA_Citizen_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_YuGaChon_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_YuGaChon_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_YuGaChon_0016" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_YuGaChon_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_YuGaChon_0014" party-broadcast="n" progress-mission="n" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:MH_SA_MaYeongGangGun_0005" party-broadcast="n" progress-mission="y" quest-decision="qd_934_1" type="talk"/>
+        <case object="zone:zone_HwangSaIlJok_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_934_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_934_3" rollback="none" zone-1="zone_HwangSaIlJok_p">
+      <mission id="8" required-register-value="4">
+        <case object2="npc:MH_SA_MaYeongGangGun_0009" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_SA_MaYeongGangGun_0008" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_SA_MaYeongGangGun_0007" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:MH_SA_MaYeongGangGun_0006" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="zone:zone_HwangSaIlJok_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_934_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="9" required-register-value="1" reset-teleport-recycle-time="y" reward-1="934_final_set1">
+        <case object="npc:CH_SA_Aliba_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_HwangSaIlJok_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_934_5" type="enter-zone"/>
+        <case object="npc:CH_SA_MaYeongGangGun_0009" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_MaYeongGangGun_0010" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_MaYeongGangGun_0007" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1165"/>
+    </completion>
+    <transit id="1" zone="zone_HwangSaIlJok">
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+    </transit>
+    <mission-step id="7" rollback="none">
+      <mission id="7" required-register-value="1">
+        <case object2="zoneenv2:3058_Footswich_2" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="zone:zone_HwangSaIlJok_p" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_934_23" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="2" zone="StartZone_Default">
+      <destination mission-step-id="9" zone-index="2"/>
+      <destination mission-step-id="8" zone-index="2"/>
+      <destination mission-step-id="7" zone-index="2"/>
+      <destination mission-step-id="6" zone-index="2"/>
+      <destination mission-step-id="5" zone-index="2"/>
+      <destination mission-step-id="4" zone-index="2"/>
+      <destination mission-step-id="3" zone-index="2"/>
+      <destination mission-step-id="2" zone-index="2"/>
+      <destination mission-step-id="1" zone-index="2"/>
+    </transit>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="zone:zone_HwangSaIlJok_p" party-broadcast="n" progress-mission="y" quest-decision="qd_934_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_SA_YuGaChon_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_YuGaChon_0014" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_Citizen_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_YuGaChon_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_YuGaChon_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_YuGaChon_0016" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_YuGaChon_0017" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="3">
+        <case object2="zoneenv2:e_onoff_poisongrass_01" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_onoff_poisongrass_02" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_onoff_poisongrass_03" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_onoff_poisongrass_04" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_onoff_poisongrass_05" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_onoff_poisongrass_06" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object2="zoneenv2:e_onoff_poisongrass_07" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object="npc:CH_YuGaChon_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_YuGaChon_0016" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_YuGaChon_0015" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_YuGaChon_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_Citizen_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_YuGaChon_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

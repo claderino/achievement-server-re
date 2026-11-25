@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1674" category="normal" id="1674" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition level="55" preceding-quest-1="q_epic_1657" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:CH_WA_Hookcanyon_0001" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:MH_WA_Hookcanyon_Boss_0001" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1674_final_set1" reward-2="1674_final_set2">
+        <case object="npc:CH_WA_Hookcanyon_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

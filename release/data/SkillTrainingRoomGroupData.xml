@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="ZoneData0" release-side="achievement" type="skill-training-room-group" version="0.8">
+	<record id="1" subject-id-1="1" subject-id-2="2" subject-id-3="3" subject-id-4="4" subject-id-5="5" subject-id-6="6" subject-id-7="7" subject-id-8="8"/>
+	<record id="2" subject-id-1="11" subject-id-2="12" subject-id-3="13" subject-id-4="14" subject-id-5="15"/>
+	<record id="3" subject-id-1="21" subject-id-2="22" subject-id-3="23" subject-id-4="24" subject-id-5="25" subject-id-6="26" subject-id-7="27" subject-id-8="28"/>
+	<record id="4" subject-id-1="31" subject-id-2="32"/>
+	<record id="11" subject-id-1="51" subject-id-2="52" subject-id-3="53" subject-id-4="54" subject-id-5="55" subject-id-6="56" subject-id-7="57" subject-id-8="58"/>
+	<record id="12" subject-id-1="61" subject-id-2="62" subject-id-3="63" subject-id-4="64" subject-id-5="65"/>
+	<record id="13" subject-id-1="71" subject-id-2="72" subject-id-3="73" subject-id-4="74" subject-id-5="75" subject-id-6="76" subject-id-7="77" subject-id-8="78"/>
+	<record id="14" subject-id-1="81" subject-id-2="82" subject-id-3="83"/>
+	<record id="101" subject-id-1="101" subject-id-2="102" subject-id-3="103" subject-id-4="104" subject-id-5="105" subject-id-6="106"/>
+	<record id="102" subject-id-1="111" subject-id-2="112" subject-id-3="113" subject-id-4="114" subject-id-5="115" subject-id-6="116" subject-id-7="117"/>
+	<record id="103" subject-id-1="121" subject-id-2="122" subject-id-3="123" subject-id-4="124"/>
+	<record id="104" subject-id-1="131" subject-id-2="132" subject-id-3="133" subject-id-4="134" subject-id-5="135" subject-id-6="136" subject-id-7="137" subject-id-8="138"/>
+	<record id="111" subject-id-1="151" subject-id-2="152" subject-id-3="153" subject-id-4="154" subject-id-5="155" subject-id-6="156"/>
+	<record id="112" subject-id-1="161" subject-id-2="162" subject-id-3="163" subject-id-4="164" subject-id-5="165" subject-id-6="166" subject-id-7="167"/>
+	<record id="113" subject-id-1="171" subject-id-2="172" subject-id-3="173"/>
+	<record id="114" subject-id-1="181" subject-id-2="182" subject-id-3="183" subject-id-4="184" subject-id-5="185" subject-id-6="186" subject-id-7="187"/>
+	<record id="201" subject-id-1="201" subject-id-2="202" subject-id-3="203" subject-id-4="204" subject-id-5="205" subject-id-6="206"/>
+	<record id="202" subject-id-1="211" subject-id-2="212" subject-id-3="213" subject-id-4="214" subject-id-5="215" subject-id-6="216" subject-id-7="217"/>
+	<record id="203" subject-id-1="221" subject-id-2="222" subject-id-3="223" subject-id-4="224"/>
+	<record id="204" subject-id-1="231" subject-id-2="232"/>
+	<record id="211" subject-id-1="251" subject-id-2="252" subject-id-3="253" subject-id-4="254" subject-id-5="255" subject-id-6="256"/>
+	<record id="212" subject-id-1="261" subject-id-2="262" subject-id-3="263" subject-id-4="264" subject-id-5="265"/>
+	<record id="213" subject-id-1="271" subject-id-2="272" subject-id-3="273" subject-id-4="274" subject-id-5="275"/>
+	<record id="214" subject-id-1="281" subject-id-2="282"/>
+	<record id="301" subject-id-1="301" subject-id-2="302" subject-id-3="303" subject-id-4="304" subject-id-5="305" subject-id-6="306"/>
+	<record id="302" subject-id-1="311" subject-id-2="312" subject-id-3="313" subject-id-4="314" subject-id-5="315" subject-id-6="316"/>
+	<record id="303" subject-id-1="321" subject-id-2="322" subject-id-3="323" subject-id-4="324" subject-id-5="325"/>
+	<record id="304" subject-id-1="331" subject-id-2="332" subject-id-3="333"/>
+	<record id="311" subject-id-1="351" subject-id-2="352" subject-id-3="353" subject-id-4="354" subject-id-5="355" subject-id-6="356"/>
+	<record id="312" subject-id-1="361" subject-id-2="362" subject-id-3="363" subject-id-4="364" subject-id-5="365" subject-id-6="366"/>
+	<record id="313" subject-id-1="371" subject-id-2="372" subject-id-3="373"/>
+	<record id="314" subject-id-1="381" subject-id-2="382" subject-id-3="383"/>
+	<record id="401" subject-id-1="401" subject-id-2="402" subject-id-3="403" subject-id-4="404" subject-id-5="405" subject-id-6="406" subject-id-7="407"/>
+	<record id="402" subject-id-1="411" subject-id-2="412" subject-id-3="413" subject-id-4="414" subject-id-5="415"/>
+	<record id="403" subject-id-1="421" subject-id-2="422" subject-id-3="423" subject-id-4="424" subject-id-5="425" subject-id-6="426" subject-id-7="427"/>
+	<record id="404" subject-id-1="431" subject-id-2="432" subject-id-3="433" subject-id-4="434" subject-id-5="435"/>
+	<record id="411" subject-id-1="451" subject-id-2="452" subject-id-3="453" subject-id-4="454" subject-id-5="455" subject-id-6="456" subject-id-7="457"/>
+	<record id="412" subject-id-1="461" subject-id-2="462" subject-id-3="463" subject-id-4="464" subject-id-5="465" subject-id-6="466"/>
+	<record id="413" subject-id-1="471" subject-id-2="472" subject-id-3="473" subject-id-4="474" subject-id-5="475" subject-id-6="476"/>
+	<record id="414" subject-id-1="481" subject-id-2="482" subject-id-3="483" subject-id-4="484"/>
+	<record id="501" subject-id-1="501" subject-id-2="502" subject-id-3="503" subject-id-4="504" subject-id-5="505" subject-id-6="506"/>
+	<record id="502" subject-id-1="511" subject-id-2="512" subject-id-3="513" subject-id-4="514" subject-id-5="515" subject-id-6="516"/>
+	<record id="503" subject-id-1="521" subject-id-2="522" subject-id-3="523" subject-id-4="524" subject-id-5="525" subject-id-6="526"/>
+	<record id="504" subject-id-1="531" subject-id-2="532"/>
+	<record id="511" subject-id-1="551" subject-id-2="552" subject-id-3="553" subject-id-4="554" subject-id-5="555" subject-id-6="556"/>
+	<record id="512" subject-id-1="561" subject-id-2="562" subject-id-3="563" subject-id-4="564" subject-id-5="565" subject-id-6="566"/>
+	<record id="513" subject-id-1="571" subject-id-2="572" subject-id-3="573" subject-id-4="574" subject-id-5="575" subject-id-6="576"/>
+	<record id="514" subject-id-1="581" subject-id-2="582"/>
+	<record id="601" subject-id-1="601" subject-id-2="602" subject-id-3="603" subject-id-4="604" subject-id-5="605" subject-id-6="606" subject-id-7="607" subject-id-8="608"/>
+	<record id="602" subject-id-1="611" subject-id-2="612" subject-id-3="614" subject-id-4="615" subject-id-5="616"/>
+	<record id="603" subject-id-1="621" subject-id-2="622" subject-id-3="623" subject-id-4="624" subject-id-5="625" subject-id-6="626" subject-id-7="627" subject-id-8="628"/>
+	<record id="604" subject-id-1="631" subject-id-2="632" subject-id-3="633"/>
+	<record id="611" subject-id-1="651" subject-id-2="652" subject-id-3="653" subject-id-4="654" subject-id-5="655" subject-id-6="656" subject-id-7="657" subject-id-8="658"/>
+	<record id="612" subject-id-1="661" subject-id-2="662" subject-id-3="664" subject-id-4="665" subject-id-5="666"/>
+	<record id="613" subject-id-1="671" subject-id-2="672" subject-id-3="673" subject-id-4="674" subject-id-5="675" subject-id-6="676"/>
+	<record id="614" subject-id-1="681" subject-id-2="682" subject-id-3="683" subject-id-4="684"/>
+	<record id="701" subject-id-1="701" subject-id-2="702" subject-id-3="703" subject-id-4="704" subject-id-5="705" subject-id-6="706" subject-id-7="707"/>
+	<record id="702" subject-id-1="711" subject-id-2="712" subject-id-3="713" subject-id-4="714" subject-id-5="715" subject-id-6="716"/>
+	<record id="703" subject-id-1="721" subject-id-2="722" subject-id-3="723" subject-id-4="724"/>
+	<record id="704" subject-id-1="731" subject-id-2="732"/>
+	<record id="711" subject-id-1="751" subject-id-2="752" subject-id-3="753" subject-id-4="754" subject-id-5="755" subject-id-6="756" subject-id-7="757"/>
+	<record id="712" subject-id-1="761" subject-id-2="762" subject-id-3="763" subject-id-4="764" subject-id-5="765"/>
+	<record id="713" subject-id-1="771" subject-id-2="772" subject-id-3="773" subject-id-4="774" subject-id-5="775"/>
+	<record id="714" subject-id-1="781" subject-id-2="782"/>
+	<record id="801" subject-id-1="801" subject-id-2="802" subject-id-3="803" subject-id-4="804" subject-id-5="805" subject-id-6="806"/>
+	<record id="802" subject-id-1="811" subject-id-2="812" subject-id-3="813" subject-id-4="814" subject-id-5="815" subject-id-6="816"/>
+	<record id="803" subject-id-1="821" subject-id-2="822" subject-id-3="823"/>
+	<record id="804" subject-id-1="831" subject-id-2="832" subject-id-3="833"/>
+	<record id="811" subject-id-1="851" subject-id-2="852" subject-id-3="853" subject-id-4="854" subject-id-5="855" subject-id-6="856"/>
+	<record id="812" subject-id-1="861" subject-id-2="862" subject-id-3="863" subject-id-4="864" subject-id-5="865" subject-id-6="866"/>
+	<record id="813" subject-id-1="871" subject-id-2="872" subject-id-3="873"/>
+	<record id="814" subject-id-1="881" subject-id-2="882"/>
+</table>

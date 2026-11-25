@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1510" broadcast-category="field" category="epic" completed-list="y" id="1510" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1" rollback="none">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CE_WA_DoDanHa_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_ChRyoungCHN_DoChunPung_epic7_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1510_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1510_2" rollback="none" zone-1="zone_ChRyoungCHN_DoChunPung_epic7_2 ">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CE_WA_BeonYang_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" rollback="none" zone-1="zone_ChRyoungCHN_DoChunPung_epic7_2">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CE_WA_DoDanHa_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_1510_3" type="talk"/>
+        <case object="zone:zone_ChRyoungCHN_DoChunPung_epic7_2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1510_17" type="enter-zone"/>
+        <case object="zone:zone_DongHae_chungkak_A_1_epic_7" party-broadcast="n" progress-mission="y" quest-decision="qd_1510_12" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1510_13" rollback="leave-zone" zone-1="zone_DongHae_chungkak_A_1_epic_7">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CE_WA_ChungGak_0006" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case idx="2" object="npc:CE_WA_DeaTaHwan_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1510_7" type="npc-bleeding-occured"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3"/>
+    </mission-step>
+    <transit id="1" zone="zone_ChRyoungCHN_DoChunPung_1_sp">
+      <destination mission-step-id="2" zone-index="5"/>
+      <destination mission-step-id="1" zone-index="5"/>
+      <destination mission-step-id="3" zone-index="5"/>
+      <destination mission-step-id="4" zone-index="5"/>
+      <destination mission-step-id="5" zone-index="5"/>
+      <destination mission-step-id="6" zone-index="5"/>
+    </transit>
+    <mission-step id="6" rollback="leave-zone" zone-1="zone_DongHae_chungkak_A_1_epic_7">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CE_WA_DeaTaHwan_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_1510_8" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3"/>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1510_9" rollback="leave-zone" zone-1="zone_DongHae_chungkak_B_5_Setup">
+      <mission id="9" required-register-value="1">
+        <case acquire-quest="n" object="npc:CE_WA_ChungGak_0009" party-broadcast="n" progress-mission="y" quest-decision="qd_1510_9" type="talk"/>
+        <case object2="zoneenv2:4755_foot_1" party-broadcast="n" progress-mission="reaction-only" type="env-entered"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8"/>
+    </mission-step>
+    <mission-step id="11" quest-decision="qd_1510_10" rollback="leave-zone" zone-1="zone_DongHae_chungkak_B_5_Setup">
+      <mission id="11" required-register-value="4">
+        <case object2="zoneenv2:e_Chest_4755_HeakChunJuA_04" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_4755_HeakChunJuA_03" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_4755_HeakChunJuA_02" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Chest_4755_HeakChunJuA_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+      </mission>
+      <mission id="12" required-register-value="1">
+        <case object2="npc:ME_WA_DongHae_epic7_0058" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8"/>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1511"/>
+    </completion>
+    <mission-step id="12" quest-decision="qd_1510_11" rollback="leave-zone" zone-1="zone_DongHae_chungkak_B_5_Setup">
+      <mission id="13" required-register-value="1" reward-1="1510_final_set1">
+        <case object="npc:CE_WA_ChungGak_0028" party-broadcast="n" progress-mission="y" team-broadcast="n" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8"/>
+    </mission-step>
+    <mission-step id="7" rollback="none">
+      <mission id="7" required-register-value="1">
+        <case object="zone:zone_EastChungGakJiBu_1" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+        <case object2="zoneenv:e_button_4756_DongHaeA_01" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="npc:CE_WA_ChungGak_0011" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10" rollback="leave-zone">
+      <mission id="10" required-register-value="1">
+        <case object="npc:CE_WA_dummy_0002" party-broadcast="n" progress-mission="y" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="8"/>
+    </mission-step>
+    <mission-step id="8" rollback="none">
+      <mission id="8" required-register-value="1">
+        <case gadget-required="dont-care" object="npc:CE_WA_ChungGak_0011" party-broadcast="n" progress-mission="y" quest-decision="qd_1510_15" type="talk"/>
+        <case object="npc:CE_WA_ChungGak_0010" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="zone:zone_DongHae_chungkak_B_5_Setup" party-broadcast="n" progress-mission="y" quest-decision="qd_1510_22" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" rollback="leave-zone">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CE_WA_BeonYang_0007" party-broadcast="n" progress-mission="y" quest-decision="qd_1510_16" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="zone:zone_DongHae_chungkak_A_1_epic_7"/>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_971" broadcast-category="field" category="normal" district-1="suwal" id="971" max-repeat="1" save-type="all">
+    <acquisition level="35" preceding-quest-1="q_epic_902" preceding-quest-check="and" preceding-quest-mission-step-1="6">
+      <case acquire-quest="y" object="npc:ch_yeonglin_0015" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1" quest-decision="qd_971_3" zone-1="zone_kiringul">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ch_yeonglin_0014" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object="zone:zone_kiringul" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_971_1" type="enter-zone"/>
+        <case object="zoneenv:4500_foot_1" object2="zoneenv2:4500_foot_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_971_2" type="env-entered"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="971_final_set1">
+        <case object="npc:ch_yeonglin_0015" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

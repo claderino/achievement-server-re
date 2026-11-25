@@ -1,0 +1,769 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="AIData" release-side="achievement" type="fielditem" version="0.57">
+	<record alias="None" id="1" type="use"/>
+	<record alias="Ref_Bomb" id="2" type="throw"/>
+	<record alias="Ref_Pot" id="3" type="use" use-skill3-1="Gadget_PotA_Damage_Lv1"/>
+	<record alias="Ref_Sword" id="4" type="use" use-skill3-1="Gadget_SlowswordA_Damage_Lv1"/>
+	<record alias="Ref_SwordB" id="5" type="use" use-skill3-1="Gadget_Q_IronHammerA"/>
+	<record alias="Ref_Rifle" id="6" type="use" use-skill3-1="Gadget_TwoHand_RifleA_Lv15"/>
+	<record alias="Ref_Revolver" id="7" type="use" use-skill3-1="Gadget_Test_Revolver_Damage_Lv1"/>
+	<record alias="Ref_ShieldA" id="8" type="use" use-skill3-1="Gadget_TwoHand_Shield_All"/>
+	<record alias="Ref_Rope" id="9" type="use" use-skill3-1="Gadget_OneHand_RopeA_Lv15"/>
+	<record alias="Ref_Middle" id="10" type="use"/>
+	<record alias="Ref_PoisonNeedle" id="11" type="use" use-skill3-1="Gadget_OneHand_PoisonNeedleA_Lv25"/>
+	<record alias="Ref_HideTool" id="12" type="use"/>
+	<record alias="Ref_Torchlight" id="13" type="use" use-skill3-1="Gadget_PotA_Damage_Lv1"/>
+	<record alias="Ref_OilCask" id="14" type="throw"/>
+	<record alias="Ref_SorceryBomb" id="15" type="use" use-skill3-1="Gadget_Ref_SorceryBomb"/>
+	<record alias="Ref_Dagger" id="16" type="use" use-skill3-1="Gadget_PotA_Damage_Lv1"/>
+	<record alias="Ref_BiYeon" id="17" type="use" use-skill3-1="Gadget_Ref_BiYeon"/>
+	<record alias="Ref_WaterPot" id="18" type="use" use-skill3-1="Gadget_Q_WaterPotE"/>
+	<record alias="Ref_FlameThrower" id="19" type="use" use-skill3-1="Gadget_FlameThrowerA_Lv39" use-skill3-2="Gadget_SlowswordA_Damage_Lv1"/>
+	<record alias="Ref_SmokeBomb" id="20" type="use"/>
+	<record alias="Ref_ShieldB" id="21" type="use" use-skill3-1="Gadget_TwoHand_Shield_All"/>
+	<record alias="TwoHand_HealPot_Lv13" id="62" type="throw"/>
+	<record alias="OneHand_SlowSwordA_Lv15" id="63" type="use" use-skill3-1="Gadget_SlowswordA_Damage_Lv1"/>
+	<record alias="OneHand_RopeA_Lv15" id="68" type="use" use-skill3-1="Gadget_OneHand_RopeA_Lv15"/>
+	<record alias="OneHand_TimeBombA_Lv13" id="70" type="throw"/>
+	<record alias="OneHand_TimeBombA_KnockBack_Lv13" id="72" type="throw"/>
+	<record alias="OneHand_DetecterA" id="73" type="throw"/>
+	<record alias="OneHand_DetecterB" id="74" type="use" use-skill3-1="Gadget_OneHand_DetecterB"/>
+	<record alias="OneHand_DetectKitA" id="75" type="use"/>
+	<record alias="OneHand_DetecterD" id="76" type="use" use-skill3-1="Gadget_OneHand_DetecterB"/>
+	<record alias="OneHand_RopeA_All" id="80" type="use" use-skill3-1="Gadget_OneHand_RopeA_Lv15"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv1" id="84" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv1"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv2" id="85" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv2"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv3" id="86" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv3"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv4" id="87" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv4"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv5" id="88" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv5"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv6" id="89" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv6"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv7" id="90" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv7"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv8" id="91" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv8"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv9" id="92" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv9"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv10" id="93" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv10"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv11" id="94" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv11"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv12" id="95" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv12"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv13" id="96" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv13"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv14" id="97" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv14"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv15" id="98" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv15"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv16" id="99" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv16"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv17" id="100" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv17"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv18" id="101" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv18"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv19" id="102" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv19"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv20" id="103" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv20"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv21" id="104" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv21"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv22" id="105" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv22"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv23" id="106" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv23"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv24" id="107" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv24"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv25" id="108" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv25"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv26" id="109" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv26"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv27" id="110" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv27"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv28" id="111" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv28"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv29" id="112" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv29"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv30" id="113" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv30"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv31" id="114" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv31"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv32" id="115" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv32"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv33" id="116" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv33"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv34" id="117" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv34"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv35" id="118" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv35"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv36" id="119" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv36"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv37" id="120" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv37"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv38" id="121" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv38"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv39" id="122" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv39"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv40" id="123" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv40"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv41" id="124" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv41"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv42" id="125" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv42"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv43" id="126" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv43"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv44" id="127" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv44"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv45" id="128" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv45"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv46" id="129" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv46"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv47" id="130" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv47"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv48" id="131" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv48"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv49" id="132" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv49"/>
+	<record alias="TwoHand_Flylizard_LanternA_Lv50" id="133" type="use" use-skill3-1="Gadget_TwoHand_Flylizard_LanternA_Lv50"/>
+	<record alias="BombA_Lv1" id="134" type="use" use-skill3-1="Gadget_BombA_Lv1"/>
+	<record alias="BombA_Lv2" id="135" type="use" use-skill3-1="Gadget_BombA_Lv2"/>
+	<record alias="BombA_Lv3" id="136" type="use" use-skill3-1="Gadget_BombA_Lv3"/>
+	<record alias="BombA_Lv4" id="137" type="use" use-skill3-1="Gadget_BombA_Lv4"/>
+	<record alias="BombA_Lv5" id="138" type="use" use-skill3-1="Gadget_BombA_Lv5"/>
+	<record alias="BombA_Lv6" id="139" type="use" use-skill3-1="Gadget_BombA_Lv6"/>
+	<record alias="BombA_Lv7" id="140" type="use" use-skill3-1="Gadget_BombA_Lv7"/>
+	<record alias="BombA_Lv8" id="141" type="use" use-skill3-1="Gadget_BombA_Lv8"/>
+	<record alias="BombA_Lv9" id="142" type="use" use-skill3-1="Gadget_BombA_Lv9"/>
+	<record alias="BombA_Lv10" id="143" type="use" use-skill3-1="Gadget_BombA_Lv10"/>
+	<record alias="BombA_Lv11" id="144" type="use" use-skill3-1="Gadget_BombA_Lv11"/>
+	<record alias="BombA_Lv12" id="145" type="use" use-skill3-1="Gadget_BombA_Lv12"/>
+	<record alias="BombA_Lv13" id="146" type="use" use-skill3-1="Gadget_BombA_Lv13"/>
+	<record alias="BombA_Lv14" id="147" type="use" use-skill3-1="Gadget_BombA_Lv14"/>
+	<record alias="BombA_Lv15" id="148" type="use" use-skill3-1="Gadget_BombA_Lv15"/>
+	<record alias="BombA_Lv16" id="149" type="use" use-skill3-1="Gadget_BombA_Lv16"/>
+	<record alias="BombA_Lv17" id="150" type="use" use-skill3-1="Gadget_BombA_Lv17"/>
+	<record alias="BombA_Lv18" id="151" type="use" use-skill3-1="Gadget_BombA_Lv18"/>
+	<record alias="BombA_Lv19" id="152" type="use" use-skill3-1="Gadget_BombA_Lv19"/>
+	<record alias="BombA_Lv20" id="153" type="use" use-skill3-1="Gadget_BombA_Lv20"/>
+	<record alias="BombA_Lv21" id="154" type="use" use-skill3-1="Gadget_BombA_Lv21"/>
+	<record alias="BombA_Lv22" id="155" type="use" use-skill3-1="Gadget_BombA_Lv22"/>
+	<record alias="BombA_Lv23" id="156" type="use" use-skill3-1="Gadget_BombA_Lv23"/>
+	<record alias="BombA_Lv24" id="157" type="use" use-skill3-1="Gadget_BombA_Lv24"/>
+	<record alias="BombA_Lv25" id="158" type="use" use-skill3-1="Gadget_BombA_Lv25"/>
+	<record alias="BombA_Lv26" id="159" type="use" use-skill3-1="Gadget_BombA_Lv26"/>
+	<record alias="BombA_Lv27" id="160" type="use" use-skill3-1="Gadget_BombA_Lv27"/>
+	<record alias="BombA_Lv28" id="161" type="use" use-skill3-1="Gadget_BombA_Lv28"/>
+	<record alias="BombA_Lv29" id="162" type="use" use-skill3-1="Gadget_BombA_Lv29"/>
+	<record alias="BombA_Lv30" id="163" type="use" use-skill3-1="Gadget_BombA_Lv30"/>
+	<record alias="BombA_Lv31" id="164" type="use" use-skill3-1="Gadget_BombA_Lv31"/>
+	<record alias="BombA_Lv32" id="165" type="use" use-skill3-1="Gadget_BombA_Lv32"/>
+	<record alias="BombA_Lv33" id="166" type="use" use-skill3-1="Gadget_BombA_Lv33"/>
+	<record alias="BombA_Lv34" id="167" type="use" use-skill3-1="Gadget_BombA_Lv34"/>
+	<record alias="BombA_Lv35" id="168" type="use" use-skill3-1="Gadget_BombA_Lv35"/>
+	<record alias="BombA_Lv36" id="169" type="use" use-skill3-1="Gadget_BombA_Lv36"/>
+	<record alias="BombA_Lv37" id="170" type="use" use-skill3-1="Gadget_BombA_Lv37"/>
+	<record alias="BombA_Lv38" id="171" type="use" use-skill3-1="Gadget_BombA_Lv38"/>
+	<record alias="BombA_Lv39" id="172" type="use" use-skill3-1="Gadget_BombA_Lv39"/>
+	<record alias="BombA_Lv40" id="173" type="use" use-skill3-1="Gadget_BombA_Lv40"/>
+	<record alias="BombA_Lv41" id="174" type="use" use-skill3-1="Gadget_BombA_Lv41"/>
+	<record alias="BombA_Lv42" id="175" type="use" use-skill3-1="Gadget_BombA_Lv42"/>
+	<record alias="BombA_Lv43" id="176" type="use" use-skill3-1="Gadget_BombA_Lv43"/>
+	<record alias="BombA_Lv44" id="177" type="use" use-skill3-1="Gadget_BombA_Lv44"/>
+	<record alias="BombA_Lv45" id="178" type="use" use-skill3-1="Gadget_BombA_Lv45"/>
+	<record alias="BombA_Lv46" id="179" type="use" use-skill3-1="Gadget_BombA_Lv46"/>
+	<record alias="BombA_Lv47" id="180" type="use" use-skill3-1="Gadget_BombA_Lv47"/>
+	<record alias="BombA_Lv48" id="181" type="use" use-skill3-1="Gadget_BombA_Lv48"/>
+	<record alias="BombA_Lv49" id="182" type="use" use-skill3-1="Gadget_BombA_Lv49"/>
+	<record alias="BombA_Lv50" id="183" type="use" use-skill3-1="Gadget_BombA_Lv50"/>
+	<record alias="BombA_Lv51" id="184" type="use" use-skill3-1="Gadget_BombA_Lv51"/>
+	<record alias="ShockBombA_Lv26" id="185" type="throw"/>
+	<record alias="BombS_Lv20" id="188" type="use" use-skill3-1="Gadget_BombS_Lv20"/>
+	<record alias="Deadbody_Pest" id="189" type="throw"/>
+	<record alias="Deadbody_PestSmall" id="190" type="throw"/>
+	<record alias="Deadbody_HolyMushroom" id="191" type="throw"/>
+	<record alias="CharmA" id="192" type="use" use-skill3-1="Gadget_CharmA"/>
+	<record alias="Deadbody_GrassBeast" id="193" type="throw"/>
+	<record alias="Q_Deadbody_KangsiA" id="10002" type="use"/>
+	<record alias="Q_RockA" id="10004" type="use"/>
+	<record alias="Q_Grass_BagA" id="10005" type="use"/>
+	<record alias="Q_WaterPotB" id="10020" type="use"/>
+	<record alias="Q_Aromatic_FirewoodA" id="10021" type="use"/>
+	<record alias="Q_RockB" id="10028" type="use"/>
+	<record alias="Q_LiquorPotA" id="10029" type="use"/>
+	<record alias="Q_Secretion_PotA" id="10031" type="use"/>
+	<record alias="Q_RockC" id="10032" type="use"/>
+	<record alias="Q_TorchlightB" id="10047" type="use"/>
+	<record alias="Q_IronHammerA" id="10051" type="use" use-skill3-1="Gadget_Q_IronHammerA"/>
+	<record alias="Q_PoYeon_PotA" id="10052" type="use"/>
+	<record alias="Q_PoYeon_PotB" id="10053" type="use"/>
+	<record alias="Q_Aboil_PotA" id="10060" type="use"/>
+	<record alias="Q_WaterPotC" id="10061" type="use"/>
+	<record alias="Q_PoisonedNeedleA" id="10063" type="use" use-skill3-1="Gadget_Q_PoisonedNeedleA"/>
+	<record alias="Q_Dark_SwordA" id="10064" type="use" use-skill3-1="Gadget_Q_Dark_SwordA"/>
+	<record alias="Q_FirewoodC" id="10067" type="use"/>
+	<record alias="Q_DrumA" id="10073" type="use"/>
+	<record alias="Q_AmmBoxA" id="10084" type="use"/>
+	<record alias="Q_JaKyungDanA" id="10085" type="use"/>
+	<record alias="Q_SapA" id="10091" type="use"/>
+	<record alias="Q_IronHammerB" id="10092" type="use" use-skill3-1="Gadget_Q_IronHammerB"/>
+	<record alias="Q_TorchlightE" id="10096" type="use"/>
+	<record alias="Q_PotA" id="10098" type="use"/>
+	<record alias="Q_HaystackA" id="10100" type="use"/>
+	<record alias="Q_LampA" id="10102" type="use"/>
+	<record alias="Q_LampB" id="10103" type="use"/>
+	<record alias="Q_TorchlightF" id="10104" type="use"/>
+	<record alias="Q_BabyA" id="10106" type="use"/>
+	<record alias="Q_BombA" id="10107" type="use" use-skill3-1="Gadget_Q_BombA"/>
+	<record alias="Q_MarbleA" id="10110" type="use"/>
+	<record alias="Q_BombB" id="10111" type="throw"/>
+	<record alias="Q_WaterPotE" id="10112" type="use" use-skill3-1="Gadget_Q_WaterPotE"/>
+	<record alias="Q_BowlA" id="10113" type="use"/>
+	<record alias="Q_OrepartsB" id="10114" type="use" use-skill3-1="Gadget_Q_OrepartsB"/>
+	<record alias="Q_RedBombA" id="10121" type="throw"/>
+	<record alias="Q_BlueBombA" id="10122" type="use" use-skill3-1="Gadget_Q_BlueBombA"/>
+	<record alias="Q_YellowBombA" id="10123" type="throw"/>
+	<record alias="Q_TorchlightA" id="10124" type="use"/>
+	<record alias="Q_IronHammerC" id="10125" type="use" use-skill3-1="Gadget_Q_IronHammerC"/>
+	<record alias="Q_Deadbody_PigA" id="10126" type="use"/>
+	<record alias="Q_EggB" id="10127" type="use"/>
+	<record alias="Q_GourdBottleC" id="10128" type="use"/>
+	<record alias="Q_RifleA" id="10129" type="use" use-skill3-1="Gadget_Q_RifleA"/>
+	<record alias="Q_RockD" id="10130" type="use" use-skill3-1="Gadget_Q_RockD"/>
+	<record alias="Q_PerfumeA" id="10131" type="use"/>
+	<record alias="Q_RifleB" id="10133" type="use" use-skill3-1="Gadget_Q_RifleB"/>
+	<record alias="Q_EggC" id="10134" type="use"/>
+	<record alias="Q_TorchlightC" id="10137" type="use"/>
+	<record alias="Q_BombE" id="10138" type="use" use-skill3-1="Gadget_Q_BombE"/>
+	<record alias="Q_RifleC" id="10139" type="use" use-skill3-1="Gadget_Q_RifleC"/>
+	<record alias="Q_SmokedA" id="10144" type="use"/>
+	<record alias="Q_RockE" id="10145" type="use"/>
+	<record alias="Q_DaggerB" id="10148" type="use" use-skill3-1="Gadget_Q_DaggerB"/>
+	<record alias="Q_BombG" id="10149" type="throw"/>
+	<record alias="Q_PrisonerA" id="10150" type="use"/>
+	<record alias="Q_PrisonerB" id="10151" type="use"/>
+	<record alias="Q_PrisonerC" id="10152" type="use"/>
+	<record alias="Q_PrisonerD" id="10153" type="use"/>
+	<record alias="Q_ClothA" id="10154" type="use"/>
+	<record alias="Q_BombA_Lv32" id="10155" type="throw"/>
+	<record alias="Q_RedBombB" id="10156" type="throw"/>
+	<record alias="Q_BombH" id="10157" type="throw"/>
+	<record alias="Q_BombI" id="10158" type="throw"/>
+	<record alias="Q_RedMarbleA" id="10159" type="use" use-skill3-1="Gadget_Q_RedMarbleA"/>
+	<record alias="Q_OrbA" id="10160" type="use"/>
+	<record alias="Q_BagA" id="10162" type="use"/>
+	<record alias="Q_BombC" id="10163" type="throw"/>
+	<record alias="Q_DrumstickA" id="10166" type="use"/>
+	<record alias="RockA" id="10167" type="use"/>
+	<record alias="FlameThrowerA_Lv39" id="10168" type="use" use-skill3-1="Gadget_FlameThrowerA_Lv39"/>
+	<record alias="GinSengA_Lv38" id="10169" type="throw"/>
+	<record alias="FireBombA_Lv38" id="10170" type="use" use-skill3-1="Gadget_FireBombA_Lv38"/>
+	<record alias="IceBombA_Lv38" id="10171" type="use" use-skill3-1="Gadget_IceBombA_Lv38"/>
+	<record alias="BoneA" id="10172" type="use" use-skill3-1="Gadget_BoneA"/>
+	<record alias="BlueBatA" id="10173" type="use" use-skill3-1="Gadget_BlueBatA"/>
+	<record alias="RifleA_Lv44" id="10176" type="use" use-skill3-1="Gadget_RifleA_Lv44"/>
+	<record alias="AtomA_Green" id="10179" type="use" use-skill3-1="Gadget_AtomA_Green"/>
+	<record alias="AtomA_Red" id="10180" type="use" use-skill3-1="Gadget_AtomA_Red"/>
+	<record alias="AtomA_Blue" id="10181" type="use" use-skill3-1="Gadget_AtomA_Blue"/>
+	<record alias="AtomA_Heal" id="10182" type="throw"/>
+	<record alias="AtomA_Destroy" id="10183" type="throw"/>
+	<record alias="AtomA_Explosion" id="10184" type="throw"/>
+	<record alias="AtomB_Heal" id="10185" type="throw"/>
+	<record alias="AtomB_Destroy" id="10186" type="throw"/>
+	<record alias="AtomB_Explosion" id="10187" type="throw"/>
+	<record alias="FlameThrowerA_Lv43" id="10188" type="use" use-skill3-1="Gadget_FlameThrowerA_Lv43"/>
+	<record alias="WedgeA" id="10189" type="use"/>
+	<record alias="WedgeB" id="10190" type="use"/>
+	<record alias="WedgeC" id="10191" type="use"/>
+	<record alias="WedgeD" id="10192" type="use"/>
+	<record alias="WedgeE" id="10193" type="use"/>
+	<record alias="TorchlightA_Lv42" id="10194" type="use" use-skill3-1="Gadget_TorchlightA_Lv42"/>
+	<record alias="ShieldC_Lv42" id="10195" type="use" use-skill3-1="Gadget_ShieldC_Lv42"/>
+	<record alias="BeeHiveB" id="10198" type="use" use-skill3-1="Gadget_BeeHiveB"/>
+	<record alias="FireBombB_Lv39" id="10199" type="use" use-skill3-1="Gadget_FireBombB_Lv39"/>
+	<record alias="IceBombA_Lv16" id="10201" type="throw" use-skill3-1="Gadget_IceBombA_Lv16"/>
+	<record alias="Q_SmokedA_2" id="10202" type="use"/>
+	<record alias="Q_GrilledA" id="10203" type="use"/>
+	<record alias="Q_StaffA" id="10204" type="use" use-skill3-1="Gadget_Q_StaffA"/>
+	<record alias="Q_StoneA" id="10205" type="use" use-skill3-1="Gadget_Q_StoneA"/>
+	<record alias="Q_TorchlightA_2" id="10206" type="use"/>
+	<record alias="Q_StaffA_2" id="10207" type="use" use-skill3-1="Gadget_Q_StaffA_2"/>
+	<record alias="Q_BombA_2" id="10208" type="use" use-skill3-1="Gadget_Q_BombA_2"/>
+	<record alias="Q_GrilledPigA" id="10211" type="use"/>
+	<record alias="RifleB_Lv44" id="10215" type="use" use-skill3-1="Gadget_RifleB_Lv44"/>
+	<record alias="Q_BottleC" id="10219" type="use"/>
+	<record alias="D_SpeargunA_Lv45" id="10223" type="use" use-skill3-1="Gadget_D_SpeargunA_Lv45_Shoot" use-skill3-2="Gadget_D_SpeargunA_Lv45"/>
+	<record alias="D_BombA_Lv45" id="10224" type="throw"/>
+	<record alias="D_BombB_Lv45" id="10225" type="throw"/>
+	<record alias="D_BoneA_Lv45" id="10226" type="use" use-skill3-1="Gadget_BoneA"/>
+	<record alias="LampA" id="10227" type="use" use-skill3-1="Gadget_LampA"/>
+	<record alias="AtomA_Heal_Lv39" id="10228" type="throw"/>
+	<record alias="AtomA_Destroy_Lv39" id="10229" type="throw"/>
+	<record alias="AtomA_Explosion_Lv39" id="10230" type="throw"/>
+	<record alias="AtomB_Heal_Lv39" id="10231" type="throw"/>
+	<record alias="AtomB_Destroy_Lv39" id="10232" type="throw"/>
+	<record alias="AtomB_Explosion_Lv39" id="10233" type="throw"/>
+	<record alias="Deadbody_PigA" id="10234" type="use"/>
+	<record alias="Q_RifleC_2" id="10242" type="use" use-skill3-1="Gadget_Q_RifleC_2"/>
+	<record alias="Q_TorchlightA_4" id="10243" type="use"/>
+	<record alias="Q_WaterPotA_2" id="10244" type="use"/>
+	<record alias="Q_CrapA" id="10245" type="use" use-skill3-1="Gadget_Q_CrapA"/>
+	<record alias="Q_StoneA_2" id="10246" type="use" use-skill3-1="Gadget_Q_StoneA_2"/>
+	<record alias="Q_Deadbody_PigA_3" id="10247" type="use"/>
+	<record alias="Q_RockA_2" id="10248" type="use"/>
+	<record alias="Q_GourdBottleC_2" id="10249" type="use"/>
+	<record alias="Q_RifleA_2" id="10250" type="use" use-skill3-1="Gadget_Q_RifleA_2"/>
+	<record alias="Q_BombA_3" id="10251" type="throw"/>
+	<record alias="FlameThrowerA_Lv14" id="10255" type="use" use-skill3-1="Gadget_FlameThrowerA_Lv14"/>
+	<record alias="FlameThrowerA_Lv20" id="10256" type="use" use-skill3-1="Gadget_FlameThrowerA_Lv20"/>
+	<record alias="FlameThrowerA_Lv24" id="10257" type="use" use-skill3-1="Gadget_FlameThrowerA_Lv24"/>
+	<record alias="FlameThrowerA_Lv30" id="10258" type="use" use-skill3-1="Gadget_FlameThrowerA_Lv30"/>
+	<record alias="FlameThrowerA_Lv34" id="10259" type="use" use-skill3-1="Gadget_FlameThrowerA_Lv34"/>
+	<record alias="AntidotA" id="10260" type="use" use-skill3-1="Gadget_AntidotA"/>
+	<record alias="RifleA_Lv17" id="10261" type="use" use-skill3-1="Gadget_RifleA_Lv17"/>
+	<record alias="DynamiteA_Lv45" id="10263" type="use" use-skill3-1="Gadget_DynamiteA_Lv45"/>
+	<record alias="Q_TorchlightA_5" id="10264" type="use"/>
+	<record alias="Q_MarbleA_Blue" id="10265" type="use"/>
+	<record alias="Q_MarbleA_Green" id="10266" type="use"/>
+	<record alias="Q_WaterPotA_3" id="10267" type="use"/>
+	<record alias="RifleA_Lv39" id="10268" type="use" use-skill3-1="Gadget_RifleA_Lv39"/>
+	<record alias="RifleA_Lv42" id="10269" type="use" use-skill3-1="Gadget_RifleA_Lv42"/>
+	<record alias="BombS_Lv20_2" id="10270" type="use" use-skill3-1="Gadget_BombS_Lv20_2"/>
+	<record alias="BombS_1" id="10271" type="use" use-skill3-1="Gadget_BombS_1"/>
+	<record alias="BombS_Lv36" id="10272" type="use" use-skill3-1="Gadget_Bombs_Lv36"/>
+	<record alias="Rifle_Detect_Lv43" id="10273" type="use" use-skill3-1="Gadget_Q_RifleA"/>
+	<record alias="BlackMoonStone_01" id="10274" type="use"/>
+	<record alias="BombC_Lv43_1" id="10275" type="use" use-skill3-1="Gadget_BombC_Lv43_1"/>
+	<record alias="BombC_Lv42_1" id="10276" type="use" use-skill3-1="Gadget_BombC_Lv42_1"/>
+	<record alias="BombC_Lv42_2" id="10277" type="use" use-skill3-1="Gadget_BombC_Lv42_2"/>
+	<record alias="BombC_Lv42_3" id="10278" type="use" use-skill3-1="Gadget_BombC_Lv42_3"/>
+	<record alias="BombC_Lv43_2" id="10279" type="use" use-skill3-1="Gadget_BombC_Lv43_2"/>
+	<record alias="FlameThrowerC_Lv43_1" id="10280" type="use" use-skill3-1="Gadget_FlameThrowerC_Lv43_1"/>
+	<record alias="FlameThrowerC_Lv42_1" id="10281" type="use" use-skill3-1="Gadget_FlameThrowerC_Lv42_1"/>
+	<record alias="FlameThrowerC_Lv42_2" id="10282" type="use" use-skill3-1="Gadget_FlameThrowerC_Lv42_2"/>
+	<record alias="FlameThrowerC_Lv42_3" id="10283" type="use" use-skill3-1="Gadget_FlameThrowerC_Lv42_3"/>
+	<record alias="FlameThrowerC_Lv43_2" id="10284" type="use" use-skill3-1="Gadget_FlameThrowerC_Lv43_2"/>
+	<record alias="RifleC_Lv43_1" id="10285" type="use" use-skill3-1="Gadget_RifleC_Lv43_1"/>
+	<record alias="RifleC_Lv42_1" id="10286" type="use" use-skill3-1="Gadget_RifleC_Lv42_1"/>
+	<record alias="RifleC_Lv42_2" id="10287" type="use" use-skill3-1="Gadget_RifleC_Lv42_2"/>
+	<record alias="RifleC_Lv43_2" id="10288" type="use" use-skill3-1="Gadget_RifleC_Lv43_2"/>
+	<record alias="IronHammerA_Lv40" id="10289" type="use" use-skill3-1="Gadget_IronHammerA_Lv40"/>
+	<record alias="RifleC_F" id="10290" type="use" use-skill3-1="Gadget_RifleC_F"/>
+	<record alias="SpeargunA_Lv40_F" id="10293" type="use" use-skill3-1="Gadget_SpeargunA_Lv40_F_Shoot" use-skill3-2="Gadget_SpeargunA_Lv40_F"/>
+	<record alias="HandAxe_F" id="10298" type="use" use-skill3-1="Gadget_HandAxe_F"/>
+	<record alias="Q_HandAxe_Lv37" id="10299" type="use" use-skill3-1="Gadget_Q_HandAxe_Lv37"/>
+	<record alias="BombS_In01" id="10301" type="use" use-skill3-1="Gadget_BombS_In01"/>
+	<record alias="RifleS_In01" id="10302" type="use" use-skill3-1="Gadget_RifleS_In01"/>
+	<record alias="Q_IronHammerA_2" id="10303" type="use" use-skill3-1="Gadget_Q_IronHammerA_2"/>
+	<record alias="EffectBall_In01" id="10304" type="throw"/>
+	<record alias="EffectBall_In02" id="10305" type="throw"/>
+	<record alias="EffectBall_In03" id="10306" type="throw"/>
+	<record alias="AntiPoisonBall_01" id="10307" type="throw"/>
+	<record alias="EffectBall_In01_2" id="10310" type="throw"/>
+	<record alias="EffectBall_In02_2" id="10311" type="throw"/>
+	<record alias="EffectBall_In03_2" id="10312" type="throw"/>
+	<record alias="Arena_Fire_01" id="10313" type="use"/>
+	<record alias="Arena_Fire_02" id="10314" type="use"/>
+	<record alias="HideBall_01" id="10315" type="use" use-skill3-1="Gadget_HideBall_01"/>
+	<record alias="Arena_Bomb_Ice_01" id="10316" type="use" use-skill3-1="Gadget_Arena_Bomb_Ice_01"/>
+	<record alias="Arena_Bomb_Flash_01" id="10317" type="use" use-skill3-1="Gadget_IceBombA_Arena_Bomb_Flash_01"/>
+	<record alias="Arena_Bomb_Poison_01" id="10318" type="throw"/>
+	<record alias="TorchlightA_Lv12" id="10319" type="use" use-skill3-1="Gadget_TorchlightA_Lv12"/>
+	<record alias="SpeargunA_Lv10" id="10320" type="use" use-skill3-1="Gadget_SpeargunA_Lv10_Shoot" use-skill3-2="Gadget_SpeargunA_Lv10"/>
+	<record alias="SkullBomb_In01" id="10321" type="use" use-skill3-1="Gadget_SkullBomb_In01"/>
+	<record alias="SkullBomb_In02" id="10322" type="use" use-skill3-1="Gadget_SkullBomb_In02"/>
+	<record alias="BombS_In02" id="10323" type="throw"/>
+	<record alias="BlueBatA_In01" id="10324" type="use" use-skill3-1="Gadget_BlueBatA_In01"/>
+	<record alias="EffectBall_In04" id="10325" type="throw"/>
+	<record alias="EffectBall_In05" id="10326" type="throw"/>
+	<record alias="Q_FlameThrowerA_Lv10" id="10327" type="use" use-skill3-1="Gadget_Q_FlameThrowerA_Lv10"/>
+	<record alias="TorchtreeA_lv12" id="10329" type="use" use-skill3-1="Gadget_TorchtreeA_lv12"/>
+	<record alias="EffectBall_In06" id="10330" type="throw"/>
+	<record alias="EffectBall_In07" id="10331" type="throw"/>
+	<record alias="BombBoxA_In01" id="10332" type="use" use-skill3-1="Gadget_BombBoxA_In01"/>
+	<record alias="Arena_Rifle_01" id="10333" type="use" use-skill3-1="Gadget_RifleA_Lv44"/>
+	<record alias="Arena_Launcher_01" id="10334" type="use" use-skill3-1="Gadget_Arena_Launcher_01_Shoot" use-skill3-2="Gadget_Arena_Launcher_01_Bomb"/>
+	<record alias="Arena_MachineGun_01" id="10335" type="use" use-skill3-1="Gadget_Arena_MachineGun_01"/>
+	<record alias="Arena_SniperGun_01" id="10336" type="use" use-skill3-1="Gadget_RifleA_Lv44"/>
+	<record alias="Arena_FlameThrower_01" id="10337" type="use" use-skill3-1="Gadget_Q_FlameThrowerA_Lv10"/>
+	<record alias="Arena_FireBomb_01" id="10338" type="throw"/>
+	<record alias="Arena_FlashBomb_01" id="10339" type="use" use-skill3-1="Gadget_SkullBomb_In01"/>
+	<record alias="Arena_ShadowBomb_01" id="10340" type="use" use-skill3-1="Gadget_SkullBomb_In01"/>
+	<record alias="Arena_HealBomb_01" id="10341" type="throw"/>
+	<record alias="Arena_Staff_01" id="10342" type="use" use-skill3-1="Gadget_Arena_Staff_01"/>
+	<record alias="Arena_Staff_02" id="10343" type="use" use-skill3-1="Gadget_Arena_Staff_02"/>
+	<record alias="Arena_Staff_03" id="10344" type="use" use-skill3-1="Gadget_Arena_Staff_03"/>
+	<record alias="Arena_Staff_04" id="10345" type="use" use-skill3-1="Gadget_Arena_Staff_04"/>
+	<record alias="Tower_Rifle_01" id="10346" type="use" use-skill3-1="Gadget_Tower_Rifle_01" use-skill3-2="Gadget_Tower_Rifle_FlameThrower_01"/>
+	<record alias="BombB_In01" id="10347" type="throw"/>
+	<record alias="EffectBall_In08" id="10348" type="throw"/>
+	<record alias="EffectBall_In09" id="10349" type="throw"/>
+	<record alias="RifleS_In02" id="10350" type="use" use-skill3-1="Gadget_RifleS_In02"/>
+	<record alias="BombS_In03" id="10351" type="use" use-skill3-1="Gadget_BombS_In03"/>
+	<record alias="Q_FireWood_0001" id="10352" type="use"/>
+	<record alias="Q_Torchlight_0001" id="10353" type="use"/>
+	<record alias="Q_Torchlight_0002" id="10354" type="use"/>
+	<record alias="Q_FoodDish_0001" id="10355" type="use"/>
+	<record alias="Q_Rifle_0001" id="10356" type="use" use-skill3-1="Gadget_Q_Rifle_0001"/>
+	<record alias="Q_IronHammer_0001" id="10357" type="use" use-skill3-1="Gadget_Q_IronHammer_0001"/>
+	<record alias="Q_FireWood_0002" id="10358" type="use"/>
+	<record alias="Q_Rifle_0002" id="10359" type="use" use-skill3-1="Gadget_Q_Rifle_0002"/>
+	<record alias="Q_WaterPot_0001" id="10360" type="use" use-skill3-1="Gadget_Q_WaterPot_0001"/>
+	<record alias="Q_Egg_0001" id="10362" type="use"/>
+	<record alias="Q_IcePick_0001" id="10364" type="use" use-skill3-1="Gadget_Q_IcePick_0001"/>
+	<record alias="Q_Torchlight_0004" id="10365" type="use"/>
+	<record alias="Q_Octopus_0001" id="10370" type="use"/>
+	<record alias="Q_Octopus_0002" id="10371" type="use"/>
+	<record alias="Q_Octopus_0003" id="10372" type="use"/>
+	<record alias="Q_Torchlight_0005" id="10373" type="use" use-skill3-1="Gadget_Q_Torchlight_0005"/>
+	<record alias="Q_Torchlight_0006" id="10374" type="use"/>
+	<record alias="Q_Torchlight_0007" id="10375" type="use"/>
+	<record alias="Q_Egg_0002" id="10376" type="use" use-skill3-1="Gadget_Q_Egg_0002"/>
+	<record alias="Q_FireWood_0003" id="10377" type="use" use-skill3-1="Gadget_Q_FireWood_0003"/>
+	<record alias="Q_Bomb_0001" id="10378" type="throw"/>
+	<record alias="Q_Torchlight_0008" id="10379" type="use"/>
+	<record alias="Q_FlameThrower_0001" id="10380" type="use" use-skill3-1="Gadget_Q_FlameThrower_0001"/>
+	<record alias="Q_Mokujin_0001" id="10381" type="use"/>
+	<record alias="Q_Mokujin_0002" id="10382" type="use"/>
+	<record alias="Q_Mokujin_0003" id="10383" type="use"/>
+	<record alias="Q_Bomb_0002" id="10384" type="use" use-skill3-1="Gadget_Q_Bomb_0002"/>
+	<record alias="Q_Bomb_0003" id="10385" type="throw"/>
+	<record alias="Q_Rifle_0003" id="10386" type="use" use-skill3-1="Gadget_Q_Rifle_0003"/>
+	<record alias="Q_MachineGun_0001" id="10387" type="use" use-skill3-1="Gadget_Q_MachineGun_0001"/>
+	<record alias="Q_BeeHive_0001" id="10390" type="use" use-skill3-1="Gadget_Q_BeeHive_0001"/>
+	<record alias="Q_WoodClub_001" id="10391" type="use" use-skill3-1="Gadget_Q_WoodClub_001"/>
+	<record alias="Q_Bomb_0004" id="10392" type="use" use-skill3-1="Gadget_Q_Bomb_0004"/>
+	<record alias="Q_Torchlight_0009" id="10393" type="use"/>
+	<record alias="Q_OilBox_0001" id="10394" type="throw"/>
+	<record alias="Q_FireWoodC_0003" id="10395" type="use"/>
+	<record alias="Bone_PVE_0001" id="10396" type="use"/>
+	<record alias="Bone_PVE_0002" id="10397" type="use"/>
+	<record alias="EffectBall_PVE_0001" id="10398" type="throw"/>
+	<record alias="EffectBall_PVE_0002" id="10399" type="throw"/>
+	<record alias="EffectBall_PVE_0003" id="10400" type="throw"/>
+	<record alias="EffectBall_PVE_0004" id="10401" type="throw"/>
+	<record alias="EffectBall_PVE_0005" id="10402" type="throw"/>
+	<record alias="EffectBall_PVE_0006" id="10403" type="throw"/>
+	<record alias="Q_Bottle_0001" id="10404" type="use"/>
+	<record alias="Q_Body_0001" id="10405" type="use"/>
+	<record alias="Q_PoisonedNeedle_0002" id="10406" type="use" use-skill3-1="Gadget_Q_PoisonedNeedle_0002"/>
+	<record alias="Q_Rifle_0006" id="10410" type="use" use-skill3-1="Gadget_Q_Rifle_0006"/>
+	<record alias="WaterPot_0002" id="10411" type="use"/>
+	<record alias="Shield_0001" id="10412" type="use" use-skill3-1="Gadget_Shield_0001"/>
+	<record alias="SnowBall_In_01" id="10414" type="use" use-skill3-1="Gadget_SnowBall_In_01"/>
+	<record alias="SnowBall_In_02" id="10415" type="throw"/>
+	<record alias="SnowBall_In_03" id="10416" type="throw"/>
+	<record alias="Q_Torchlight_0010" id="10417" type="use"/>
+	<record alias="Q_Torchlight_0011" id="10418" type="use"/>
+	<record alias="Q_Baby_0001" id="10419" type="use"/>
+	<record alias="Q_AboilPot_0001" id="10420" type="use"/>
+	<record alias="Body_In_01" id="10421" type="use"/>
+	<record alias="Shield_In_01" id="10422" type="use" use-skill3-1="Gadget_Shield_In_01_Throw" use-skill3-2="Gadget_Shield_In_01"/>
+	<record alias="SnowBall_In_04" id="10423" type="use" use-skill3-1="Gadget_SnowBall_In_04"/>
+	<record alias="SnowBall_In_05" id="10424" type="throw"/>
+	<record alias="SnowBall_In_06" id="10425" type="throw"/>
+	<record alias="Q_WaterPot_0002" id="10426" type="use" use-skill3-1="Gadget_Q_WaterPot_0002"/>
+	<record alias="Ref_Test_Bomb" id="10427" type="throw"/>
+	<record alias="Ref_Test_Pot" id="10428" type="use" use-skill3-1="Gadget_Test_Pot"/>
+	<record alias="Ref_Test_OnehandSword" id="10429" type="use" use-skill3-1="Gadget_Test_OnehandSword"/>
+	<record alias="Ref_Test_TwoHandSword" id="10430" type="use" use-skill3-1="Gadget_Test_TwohandSword"/>
+	<record alias="Ref_Test_Rifle" id="10431" type="use" use-skill3-1="Gadget_Test_Rifle"/>
+	<record alias="Ref_Test_Revolver" id="10432" type="use" use-skill3-1="Gadget_Test_Revolver"/>
+	<record alias="Ref_Test_Shield" id="10433" type="use" use-skill3-1="Gadget_Test_Shield"/>
+	<record alias="Ref_Test_Needle" id="10434" type="use" use-skill3-1="Gadget_Test_Needle"/>
+	<record alias="Ref_Test_Torchlight" id="10435" type="throw"/>
+	<record alias="Ref_Test_FlameThrower" id="10436" type="use" use-skill3-1="Gadget_Test_FlameThrower"/>
+	<record alias="Ref_Test_Launcher" id="10437" type="use" use-skill3-1="Gadget_Test_Launcher_Shoot" use-skill3-2="Gadget_Test_Launcher_Bomb"/>
+	<record alias="Ref_Test_MachineGun" id="10438" type="use" use-skill3-1="Gadget_Test_MachineGun"/>
+	<record alias="Ref_Test_Dagger" id="10439" type="use" use-skill3-1="Gadget_Test_Dagger"/>
+	<record alias="Ref_Test_SniperGun" id="10440" type="use" use-skill3-1="Gadget_Test_SniperGun"/>
+	<record alias="Ref_Test_Staff" id="10441" type="use" use-skill3-1="Gadget_CTF_Flag_01" use-skill3-2="Gadget_CTF_Flag_02"/>
+	<record alias="Ref_Test_Mirror" id="10442" type="use" use-skill3-1="Gadget_Test_Mirror" use-skill3-2="Gadget_Test_Mirror_Throw"/>
+	<record alias="NokRimDo_Bomb_0001" id="10443" type="throw"/>
+	<record alias="NokRimDo_Bomb_0002" id="10444" type="use" use-skill3-1="Gadget_NokRimDo_Bomb_0002"/>
+	<record alias="Q_Bomb_0005" id="10445" type="throw"/>
+	<record alias="AntiPoison_0001" id="10446" type="throw"/>
+	<record alias="Q_Bomb_0006" id="10447" type="use" use-skill3-1="Gadget_Q_Bomb_0006"/>
+	<record alias="Q_Rifle_0007" id="10448" type="use" use-skill3-1="Gadget_Q_Rifle_0007"/>
+	<record alias="MachineGun_Lv50" id="10449" type="use" use-skill3-1="Gadget_MachineGun_Lv50"/>
+	<record alias="FlameThrower_Lv50" id="10450" type="use" use-skill3-1="Gadget_FlameThrower_Lv50"/>
+	<record alias="SkullBomb_Lv50" id="10451" type="use" use-skill3-1="Gadget_SkullBomb_Lv50"/>
+	<record alias="Q_RedBall_0002" id="10452" type="use"/>
+	<record alias="Q_BlueBall_0002" id="10453" type="use"/>
+	<record alias="RedBall_In01" id="10454" type="throw"/>
+	<record alias="Q_Bomb_0007" id="10455" type="throw"/>
+	<record alias="Q_Rifle_0008" id="10456" type="use" use-skill3-1="Gadget_Q_Rifle_0008"/>
+	<record alias="Q_StoneA_3" id="10457" type="use" use-skill3-1="Gadget_Q_StoneA_3"/>
+	<record alias="Q_FlameThrower_0002" id="10458" type="use" use-skill3-1="Gadget_Q_FlameThrower_0002"/>
+	<record alias="Q_Launcher_01" id="10459" type="use" use-skill3-1="Gadget_Q_Launcher_01" use-skill3-2="Gadget_Q_Launcher_01_Bomb"/>
+	<record alias="Q_Rifle_0009" id="10460" type="use" use-skill3-1="Gadget_Q_Rifle_0009"/>
+	<record alias="Q_Torchlight_0012" id="10461" type="use"/>
+	<record alias="Q_Rifle_0010" id="10462" type="use" use-skill3-1="Gadget_Q_Rifle_0010"/>
+	<record alias="BombS_In04" id="10463" type="use" use-skill3-1="Gadget_BombS_In04"/>
+	<record alias="Q_ExBall_0001" id="10464" type="throw"/>
+	<record alias="MachineGun_Lv47" id="10465" type="use" use-skill3-1="Gadget_MachineGun_Lv47"/>
+	<record alias="NokRimDo_Bomb_0003" id="10466" type="use" use-skill3-1="Gadget_NokRimDo_Bomb_0003"/>
+	<record alias="NokRimDo_HandAxe_0001" id="10467" type="use" use-skill3-1="Gadget_NokRimDo_HandAxe_0001"/>
+	<record alias="FlameThrower_In01" id="10468" type="use" use-skill3-1="Gadget_FlameThrower_In01"/>
+	<record alias="BombS_In05" id="10469" type="use" use-skill3-1="Gadget_BombS_In05"/>
+	<record alias="Q_FlameThrower_0003" id="10470" type="use" use-skill3-1="Gadget_Q_FlameThrower_0003"/>
+	<record alias="Q_FlameThrower_0004" id="10471" type="use" use-skill3-1="Gadget_Q_FlameThrower_0004"/>
+	<record alias="Q_SnowBall_0001" id="10472" type="use" use-skill3-1="Gadget_Q_SnowBall_0001"/>
+	<record alias="Q_Redball_0003" id="10473" type="use"/>
+	<record alias="Q_BlueBall_0003" id="10474" type="use"/>
+	<record alias="Q_Rifle_0011" id="10475" type="use" use-skill3-1="Gadget_Q_Rifle_0011"/>
+	<record alias="Q_Club_0001" id="10476" type="use"/>
+	<record alias="Arena_EffectBall_01" id="10477" type="throw"/>
+	<record alias="Q_PoisonedNeedle_0003" id="10478" type="use" use-skill3-1="Gadget_Q_PoisonedNeedle_0002"/>
+	<record alias="EffectBall_In10" id="10479" type="throw"/>
+	<record alias="EffectBall_In11" id="10480" type="throw"/>
+	<record alias="Q_RedBall_0004" id="10481" type="use"/>
+	<record alias="WebShooter_0001" id="10482" type="use" use-skill3-1="Gadget_WebShooter_0001"/>
+	<record alias="BlueBall_0001" id="10483" type="use" use-skill3-1="Gadget_BlueBall_0001"/>
+	<record alias="Q_Bomb_0008" id="10484" type="throw"/>
+	<record alias="MachineGun_Lv50_lv2" id="10485" type="use" use-skill3-1="Gadget_MachineGun_Lv50_Lv2"/>
+	<record alias="EffectBall_In12" id="10486" type="throw"/>
+	<record alias="SniperGun_In01" id="10487" type="use" use-skill3-1="Gadget_SniperGun_In01"/>
+	<record alias="FlameThrower_Lv50_02" id="10488" type="use" use-skill3-1="Gadget_FlameThrower_Lv50_Lv2"/>
+	<record alias="EffectBall_In13" id="10489" type="throw"/>
+	<record alias="RedBall_0001" id="10490" type="use" use-skill3-1="Gadget_RedBall_0001"/>
+	<record alias="EffectBall_Lv48_01" id="10491" type="throw"/>
+	<record alias="EffectBall_Lv48_02" id="10492" type="throw"/>
+	<record alias="Q_Rifle_0012" id="10493" type="use" use-skill3-1="Gadget_Q_Rifle_0012"/>
+	<record alias="Q_FlameThrower_0005" id="10494" type="use" use-skill3-1="Gadget_Q_FlameThrower_0005"/>
+	<record alias="Q_FlameThrower_0006" id="10495" type="use" use-skill3-1="Gadget_Q_FlameThrower_0006"/>
+	<record alias="BombS_In06" id="10496" type="use" use-skill3-1="Gadget_BombS_In06"/>
+	<record alias="BombS_In07" id="10497" type="use" use-skill3-1="Gadget_BombS_In07"/>
+	<record alias="Launcher_In01" id="10498" type="use" use-skill3-1="Gadget_Launcher_In01"/>
+	<record alias="Launcher_In02" id="10499" type="use" use-skill3-1="Gadget_Launcher_In02"/>
+	<record alias="Launcher_In03" id="10500" type="use" use-skill3-1="Gadget_Launcher_In03"/>
+	<record alias="Launcher_In04" id="10501" type="use" use-skill3-1="Gadget_Launcher_In04"/>
+	<record alias="IronHammerA_In01" id="10502" type="use" use-skill3-1="Gadget_IronHammerA_In01"/>
+	<record alias="BlueBall_In01" id="10503" type="use" use-skill3-1="Gadget_BlueBall_In01_02"/>
+	<record alias="RedBall_0002" id="10504" type="use"/>
+	<record alias="MachineGun_Lv50_03" id="10505" type="use" use-skill3-1="Gadget_MachineGun_Lv50_03"/>
+	<record alias="RedBombB_02" id="10506" type="throw"/>
+	<record alias="BatA_0001" id="10507" type="use" use-skill3-1="Gadget_BatA_0001"/>
+	<record alias="EffectBall_01" id="10508" type="throw"/>
+	<record alias="BlueBall_0002" id="10509" type="use" use-skill3-1="Gadget_BlueBall_0002"/>
+	<record alias="Arena_EffectBall_02" id="10510" type="throw"/>
+	<record alias="EffectBall_Su01" id="10511" type="throw"/>
+	<record alias="MachineGun_Su01" id="10512" type="use" use-skill3-1="Gadget_MachineGun_Su01"/>
+	<record alias="FlameThrower_Su01" id="10513" type="use" use-skill3-1="Gadget_FlameThrower_Su01"/>
+	<record alias="Bomb_Su01" id="10514" type="use" use-skill3-1="Gadget_Bomb_Su01"/>
+	<record alias="SniperGun_Su01" id="10515" type="use" use-skill3-1="Gadget_SniperGun_Su01"/>
+	<record alias="Nucleus_In01" id="10516" type="throw"/>
+	<record alias="Nucleus_In02" id="10517" type="throw"/>
+	<record alias="Nucleus_In03" id="10518" type="throw"/>
+	<record alias="EffectBall_In14" id="10519" type="throw"/>
+	<record alias="Q_Firewood_0004" id="10520" type="use"/>
+	<record alias="Q_Mokujin_0004" id="10521" type="use"/>
+	<record alias="Q_Mokujin_0005" id="10522" type="use"/>
+	<record alias="Q_Deadbody_PigA_2" id="10523" type="use"/>
+	<record alias="Q_Basket_0001" id="10524" type="use"/>
+	<record alias="Q_Sprayer_0001" id="10525" type="use"/>
+	<record alias="Q_FlameThrower_Water" id="10526" type="use" use-skill3-1="Gadget_Q_FlameThrower_Water"/>
+	<record alias="Q_WoodClub_002" id="10527" type="use" use-skill3-1="Gadget_Q_WoodClub_002"/>
+	<record alias="Q_WaterPot_0003" id="10528" type="use" use-skill3-1="Gadget_Q_WaterPot_0003"/>
+	<record alias="Q_Basket_0002" id="10529" type="use"/>
+	<record alias="Q_DoubleFire_0001" id="10530" type="use" use-skill3-1="Gadget_Q_DoubleFire_0001"/>
+	<record alias="RedBombB_In01" id="10531" type="use" use-skill3-1="Gadget_RedBombB_In01"/>
+	<record alias="Q_BeonA_Bomb_001" id="10532" type="throw"/>
+	<record alias="EffectBall_In15" id="10533" type="throw"/>
+	<record alias="EffectBall_Su02" id="10534" type="throw"/>
+	<record alias="BombS_In08" id="10535" type="use" use-skill3-1="Gadget_BombS_In08"/>
+	<record alias="Q_Bomb_0009" id="10536" type="use" use-skill3-1="Gadget_Q_Bomb_Epic6"/>
+	<record alias="Q_MachineGun_0002" id="10537" type="use" use-skill3-1="Gadget_Q_MachineGun_Epic6"/>
+	<record alias="Q_FireWood_0005" id="10538" type="use"/>
+	<record alias="EffectBall_02" id="10539" type="throw"/>
+	<record alias="EffectBall_03" id="10540" type="throw"/>
+	<record alias="EffectBall_04" id="10541" type="throw"/>
+	<record alias="EffectBall_05" id="10542" type="throw"/>
+	<record alias="EffectBall_In16" id="10543" type="throw"/>
+	<record alias="BombBoxA_In02" id="10544" type="use" use-skill3-1="Gadget_HuekUmm_BombBox"/>
+	<record alias="FlameThrower_In02" id="10545" type="use" use-skill3-1="Gadget_HuekUmm_FlameThrower"/>
+	<record alias="SniperGun_In02" id="10546" type="use" use-skill3-1="Gadget_HuekUmm_SniperGun"/>
+	<record alias="ChungGakDanA_01" id="10547" type="use"/>
+	<record alias="ChungGakDanA_02" id="10548" type="use"/>
+	<record alias="ChungGakDanA_03" id="10549" type="use"/>
+	<record alias="Q_FlameThrower_Water_01" id="10550" type="use" use-skill3-1="Gadget_Epic6_FlameThrower_Water"/>
+	<record alias="Q_WaterPot_0004" id="10551" type="use" use-skill3-1="Gadget_Q_WaterPot_0004"/>
+	<record alias="PoisonedNeedle_0001" id="10552" type="use" use-skill3-1="Gadget_PoisonedNeedle_0001"/>
+	<record alias="EffectBall_In17" id="10553" type="throw"/>
+	<record alias="EffectBall_06" id="10554" type="throw"/>
+	<record alias="EffectBall_In18" id="10555" type="use" use-skill3-1="Gadget_HuekUmmLim_Bomb"/>
+	<record alias="Q_CrocodileSharkTribeC2_01" id="10556" type="use"/>
+	<record alias="EffectBall_In19" id="10557" type="throw"/>
+	<record alias="EffectBall_In20" id="10558" type="throw"/>
+	<record alias="DemonASword_01" id="10559" type="use" use-skill3-1="Gadget_Q_StaffA"/>
+	<record alias="HaeJukSun_Bomb_0001" id="10560" type="use" use-skill3-1="Gadget_HaeJukSun_Bomb_0001"/>
+	<record alias="EffectBall_07" id="10561" type="throw"/>
+	<record alias="Q_CrocodileSharkTribeC2_02" id="10562" type="use"/>
+	<record alias="Q_CrocodileSharkTribeC2_03" id="10563" type="use"/>
+	<record alias="Q_CrocodileSharkTribeC2_04" id="10564" type="use"/>
+	<record alias="BombS_In09" id="10565" type="use" use-skill3-1="Gadget_CH_Event_Damage_Defend_Boom"/>
+	<record alias="EffectBall_In21" id="10566" type="throw"/>
+	<record alias="EffectBall_In22" id="10567" type="throw"/>
+	<record alias="EffectBall_08" id="10568" type="throw"/>
+	<record alias="Gadget_EffectBall_In15_Epic6" id="10569" type="throw"/>
+	<record alias="BombA_HeukChang" id="10570" type="use" use-skill3-1="Gadget_HuekChang_Bomb"/>
+	<record alias="FreezingThrowerA_HeukChang" id="10571" type="use" use-skill3-1="Gadget_HuekChang_SnowGun"/>
+	<record alias="EffectBall_HeukChang" id="10572" type="use" use-skill3-1="Gadget_HuekChang_Heal_Bomb"/>
+	<record alias="Q_Grass_BagB" id="10573" type="use"/>
+	<record alias="EffectBall_In23" id="10574" type="throw"/>
+	<record alias="Q_Bomb_0010" id="10575" type="use" use-skill3-1="Gadget_Q_Bomb_0010"/>
+	<record alias="Arena_EffectBall_03" id="10576" type="throw"/>
+	<record alias="EffectBall_In24" id="10577" type="throw"/>
+	<record alias="Launcher_In05" id="10578" type="use" use-skill3-1="Gadget_Launcher_In05"/>
+	<record alias="Launcher_In06" id="10579" type="use" use-skill3-1="Gadget_Launcher_In06"/>
+	<record alias="Launcher_In07" id="10580" type="use" use-skill3-1="Gadget_Launcher_In07"/>
+	<record alias="IronHammerA_In02" id="10581" type="use" use-skill3-1="Gadget_IronHammerA_In02"/>
+	<record alias="BombS_In10" id="10582" type="throw"/>
+	<record alias="BombS_In11" id="10583" type="throw"/>
+	<record alias="BombS_In12" id="10584" type="throw"/>
+	<record alias="Q_FoodDish_0002" id="10585" type="use"/>
+	<record alias="Q_Herbal_0001" id="10586" type="use"/>
+	<record alias="Q_Herbal_0002" id="10587" type="use"/>
+	<record alias="Launcher_Bc01" id="10588" type="use" use-skill3-1="Gadget_Arena_Launcher_01_Shoot" use-skill3-2="Gadget_Arena_Launcher_01_Bomb"/>
+	<record alias="MachineGun_Bc01" id="10589" type="use" use-skill3-1="Gadget_Arena_MachineGun_01"/>
+	<record alias="SniperGun_Bc01" id="10590" type="use" use-skill3-1="Gadget_Q_Rifle_0003"/>
+	<record alias="BombS_Bc01" id="10591" type="use" use-skill3-1="Gadget_BombA_Lv45"/>
+	<record alias="EffectBall_Bc01" id="10592" type="throw"/>
+	<record alias="SpiritBall_Bc01" id="10593" type="throw"/>
+	<record alias="Q_IronHammerA_0001" id="10594" type="use" use-skill3-1="Gadget_Q_IronHammerA"/>
+	<record alias="Q_Vase_0001" id="10595" type="use"/>
+	<record alias="Q_MachineGun_0003" id="10596" type="use" use-skill3-1="Gadget_Haobang_MachineGun_01"/>
+	<record alias="Q_Bomb_0011" id="10597" type="use" use-skill3-1="Gadget_BombA_Lv46"/>
+	<record alias="Q_Red_Water_Jar_01" id="10598" type="use"/>
+	<record alias="Q_FlameThrower_Water_02" id="10599" type="use" use-skill3-1="Gadget_Q_FlameThrower_Water"/>
+	<record alias="Q_BombB_0001" id="10600" type="throw"/>
+	<record alias="Q_BombB_0002" id="10601" type="throw"/>
+	<record alias="Q_SpeargunA_0001" id="10602" type="use" use-skill3-1="Gadget_D_SpeargunA_Lv45_Shoot" use-skill3-2="Gadget_D_SpeargunA_Lv45"/>
+	<record alias="Q_Launcher_02" id="10603" type="use" use-skill3-1="Gadget_Arena_Launcher_01_Shoot" use-skill3-2="Gadget_Arena_Launcher_01_Bomb"/>
+	<record alias="Q_FlameThrower_0007" id="10604" type="use" use-skill3-1="Gadget_Q_FlameThrower_0006"/>
+	<record alias="Q_Bomb_0012" id="10605" type="throw"/>
+	<record alias="Q_StoneA_4" id="10606" type="use" use-skill3-1="Gadget_Q_StoneA_3"/>
+	<record alias="Q_Torchlight_0013" id="10607" type="use"/>
+	<record alias="Q_Torchlight_0014" id="10608" type="use"/>
+	<record alias="Arena_Launcher_02" id="10609" type="use" use-skill3-1="Gadget_Arena_Launcher_02_Bomb" use-skill3-2="Gadget_Arena_Launcher_02_Flame"/>
+	<record alias="Arena_MachineGun_02" id="10610" type="use" use-skill3-1="Gadget_Arena_MachineGun_02"/>
+	<record alias="EffectBall_In25" id="10611" type="throw"/>
+	<record alias="EffectBall_In26" id="10612" type="throw"/>
+	<record alias="EffectBall_BFF" id="10613" type="throw"/>
+	<record alias="Q_MurimInjured_0001" id="10614" type="use"/>
+	<record alias="Q_HoncheonInjured_0001" id="10615" type="use"/>
+	<record alias="Q_oddacientegg_0001" id="10616" type="use"/>
+	<record alias="Q_windmeteorites_0001" id="10617" type="use"/>
+	<record alias="EffectBall_In27" id="10618" type="throw"/>
+	<record alias="EffectBall_In28" id="10619" type="throw"/>
+	<record alias="EffectBall_In29" id="10620" type="throw"/>
+	<record alias="EffectBall_In30_Lake" id="10621" type="throw"/>
+	<record alias="EffectBall_In31_Lake" id="10622" type="throw"/>
+	<record alias="EffectBall_In32_Lake" id="10623" type="throw"/>
+	<record alias="BFF_IronHammer_01" id="10624" type="use" use-skill3-1="Gadget_IronHammerA_In02_BFF"/>
+	<record alias="BFF_FlameThrower_01" id="10625" type="use" use-skill3-1="Gadget_HuekUmm_FlameThrower_BFF"/>
+	<record alias="BFF_PoisonThrower_01" id="10626" type="use" use-skill3-1="Gadget_Epic6_FlameThrower_Water_BFF"/>
+	<record alias="BFF_SniperGun_01" id="10627" type="use" use-skill3-1="Gadget_Q_Rifle_0003_BFF"/>
+	<record alias="BFF_Launcher_01" id="10628" type="use" use-skill3-1="Gadget_Arena_Launcher_01_Shoot_BFF" use-skill3-2="Gadget_Arena_Launcher_01_Bomb_BFF"/>
+	<record alias="BFF_MachineGun_01" id="10629" type="use" use-skill3-1="Gadget_Arena_MachineGun_01_BFF"/>
+	<record alias="EffectBall_09" id="10630" type="throw"/>
+	<record alias="Q_BombBoxA_01" id="10631" type="use" use-skill3-1="Gadget_PungNyeon_BombBox"/>
+	<record alias="Q_FlameThrower_0008" id="10632" type="use" use-skill3-1="Gadget_PungNyeon_FlameThrower"/>
+	<record alias="Q_SniperGun_01" id="10633" type="use" use-skill3-1="Gadget_PungNyeon_SniperGun"/>
+	<record alias="Q_MachineGun_01" id="10634" type="use" use-skill3-1="Gadget_PungNyeon_MachineGun"/>
+	<record alias="Q_MurimInjured_0002" id="10635" type="use"/>
+	<record alias="Q_HoncheonInjured_0002" id="10636" type="use"/>
+	<record alias="EffectBall_In30" id="10637" type="throw"/>
+	<record alias="EffectBall_10" id="10638" type="throw"/>
+	<record alias="BombS_Majeok" id="10639" type="throw"/>
+	<record alias="Torchlight_Majeok" id="10640" type="throw"/>
+	<record alias="Launcher_Majeok" id="10641" type="use" use-skill3-1="Gadget_Launcher_Majeok_Bomb" use-skill3-2="Gadget_Launcher_Majeok_Flame"/>
+	<record alias="EffectBall_Majeok" id="10642" type="throw"/>
+	<record alias="EffectBall_RainbowLake" id="10643" type="throw"/>
+	<record alias="Q_FreezingThrower_01" id="10644" type="use" use-skill3-1="GadGet_Q_FreezingThrower_01"/>
+	<record alias="Q_FlameThrower_01" id="10645" type="use" use-skill3-1="Gadget_Q_FlameThrower_01"/>
+	<record alias="Q_FlameThrower_02" id="10646" type="use" use-skill3-1="Gadget_Q_FlameThrower_02"/>
+	<record alias="EffectBall_PungNyeon" id="10647" type="throw"/>
+	<record alias="Q_rainbow_bagA" id="10648" type="use"/>
+	<record alias="JackPot_EffectBall" id="10649" type="throw"/>
+	<record alias="Q_FoodDish_0003" id="10650" type="use"/>
+	<record alias="BFF_PigTribeC_FlameThrower" id="10651" type="use" use-skill3-1="Gadget_BFF_PigTribeC_FlameThrower"/>
+	<record alias="BFF_BoneMaskBigALeader_FlameThrower" id="10652" type="use" use-skill3-1="Gadget_BFF_BoneMaskBigALeader_FlameThrower"/>
+	<record alias="BFF_PigTribeC_BombA" id="10653" type="use" use-skill3-1="Gadget_BFF_PigTribeC_BombA"/>
+	<record alias="BFF_BoneMaskBigALeader_BombA" id="10654" type="use" use-skill3-1="Gadget_BFF_BoneMaskBigALeader_BombA"/>
+	<record alias="BFF_PigTribeC_BombB" id="10655" type="throw"/>
+	<record alias="BFF_BoneMaskBigALeader_BombB" id="10656" type="throw"/>
+	<record alias="BFF_HumanNotEVE_BombA" id="10657" type="use" use-skill3-1="Gadget_BFF_HumanNotEVE_BombA"/>
+	<record alias="BFF_HumanNotEVE_BombB" id="10658" type="throw"/>
+	<record alias="BombS_HeaSang50Lv" id="10659" type="use" use-skill3-1="Gadget_BombS_HeaSang50Lv"/>
+	<record alias="Q_Birthday_Rifle" id="10660" type="use" use-skill3-1="Gadget_Q_Birthday_Rifle"/>
+	<record alias="EffectBall_China_01" id="10661" type="throw"/>
+	<record alias="EffectBall_China_02" id="10662" type="use" use-skill3-1="Gadget_EffectBall_China_02"/>
+	<record alias="EffectBall_China_03" id="10663" type="throw"/>
+	<record alias="DK_TimeBomb_01" id="10664" type="throw" use-skill3-1="Gadget_DK_TimeBomb_01"/>
+	<record alias="DK_IceBomb_01" id="10665" type="use" use-skill3-1="Gadget_DK_IceBomb_01"/>
+	<record alias="DK_PoisonBomb_01" id="10666" type="use" use-skill3-1="Gadget_DK_PoisonBomb_01"/>
+	<record alias="DK_SmokeBomb_01" id="10667" type="throw" use-skill3-1="Gadget_DK_SmokeBomb_01"/>
+	<record alias="DK_FlameThrower_01" id="10668" type="use" use-skill3-1="Gadget_DK_FlameThrower_01"/>
+	<record alias="DK_FreezingThrower_01" id="10669" type="use" use-skill3-1="Gadget_DK_FreezingThrower_01"/>
+	<record alias="DK_Launcher_01" id="10670" type="use" use-skill3-1="Gadget_DK_Launcher_01"/>
+	<record alias="DK_MachineGun_01" id="10671" type="use" use-skill3-1="Gadget_DK_MachineGun_01"/>
+	<record alias="DK_ShockGun_01" id="10672" type="use" use-skill3-1="Gadget_DK_ShockGun_01"/>
+	<record alias="Q_DK_TimeBomb_01" id="10673" type="use" use-skill3-1="Gadget_Q_DK_TimeBomb_01"/>
+	<record alias="DK_EffectBall_01" id="10674" type="throw"/>
+	<record alias="Q_FlameThrower_03" id="10675" type="use" use-skill3-1="Gadget_Q_FlameThrower_03"/>
+	<record alias="SniperRifleA_Jr01" id="10676" type="use" use-skill3-1="Gadget_SniperRifleA_Jr01" use-skill3-2="Gadget_SniperRifleA_Jr01_2"/>
+	<record alias="SniperRifleA_Jr02" id="10677" type="use" use-skill3-1="Gadget_SniperRifleA_Jr02" use-skill3-2="Gadget_SniperRifleA_Jr02_2"/>
+	<record alias="TimeBombBig_Jr01" id="10678" type="use" use-skill3-1="Gadget_TimeBombBig_Jr01"/>
+	<record alias="FireGun_Jr01" id="10679" type="use" use-skill3-1="Gadget_FireGun_Jr01" use-skill3-2="Gadget_FireGun_Jr01_2" use-skill3-3="Gadget_FireGun_Jr01_3"/>
+	<record alias="FireGun_Jr02" id="10680" type="use" use-skill3-1="Gadget_FireGun_Jr02" use-skill3-2="Gadget_FireGun_Jr02_2" use-skill3-3="Gadget_FireGun_Jr02_3"/>
+	<record alias="MachineGunA_Gold_Jr01" id="10681" type="use" use-skill3-1="Gadget_MachineGunA_Gold_Jr01" use-skill3-2="Gadget_MachineGunA_Gold_Jr01_2"/>
+	<record alias="Capturerifle_Gold_Jr01" id="10682" type="use" use-skill3-1="Gadget_Capturerifle_Gold_Jr01" use-skill3-2="Gadget_Capturerifle_Gold_Jr01_2"/>
+	<record alias="RedBall_Jr01" id="10683" type="throw"/>
+	<record alias="BlueBall_Jr01" id="10684" type="throw"/>
+	<record alias="DK_EffectBall_02" id="10685" type="throw"/>
+	<record alias="DK_EffectBall_03" id="10686" type="throw"/>
+	<record alias="EffectBall_MushRoom" id="10687" type="throw"/>
+	<record alias="NightWindPlain_Seed_01" id="10688" type="use"/>
+	<record alias="NightWindPlain_Seed_02" id="10689" type="use"/>
+	<record alias="NightWindPlain_Seed_03" id="10690" type="use"/>
+	<record alias="NightWindPlain_Thrower_01" id="10691" type="use" use-skill3-1="Gadget_NightWindPlain_Thrower_01"/>
+	<record alias="NightWindPlain_Thrower_02" id="10692" type="use" use-skill3-1="Gadget_NightWindPlain_Thrower_02"/>
+	<record alias="NightWindPlain_EffectBall_In01" id="10693" type="throw"/>
+	<record alias="NightWindPlain_EffectBall_In02" id="10694" type="throw"/>
+	<record alias="NightWindPlain_Thrower_03" id="10695" type="use"/>
+	<record alias="NightWindPlain_EffectBall_In03" id="10696" type="throw"/>
+	<record alias="NightWindPlain_EffectBall_In04" id="10697" type="throw"/>
+	<record alias="NightWindPlain_EffectBall_In05" id="10698" type="throw"/>
+	<record alias="NightWindPlain_EffectBall_In06" id="10699" type="throw"/>
+	<record alias="NightWindPlain_EffectBall_In07" id="10700" type="throw"/>
+	<record alias="NightWindPlain_EffectBall_In08" id="10701" type="use" use-skill3-1="Gadget_NightWindPlain_Bomb"/>
+	<record alias="BC02_Launcher_01" id="10702" type="use" use-skill3-1="Gadget_BC02_Launcher_01_Shoot" use-skill3-2="Gadget_BC02_Launcher_01_Bomb"/>
+	<record alias="BC02_MachineGun_01" id="10703" type="use" use-skill3-1="Gadget_BC02_MachineGun_01"/>
+	<record alias="BC02_Bomb_Ice_01" id="10704" type="use" use-skill3-1="Gadget_BC02_Bomb_Ice_01"/>
+	<record alias="SacrificeGrave_Shield_01" id="10705" type="use" use-skill3-1="Gadget_SacrificeGrave_Shield_01_Throw" use-skill3-2="Gadget_SacrificeGrave_Shield_01"/>
+	<record alias="ElectricBall_Bomb_01" id="10706" type="throw"/>
+	<record alias="Q_FlameThrower_04" id="10707" type="use" use-skill3-1="Gadget_DK_FlameThrower_01"/>
+	<record alias="Launcher_In08" id="10708" type="use" use-skill3-1="Gadget_Launcher_In08"/>
+	<record alias="Launcher_In09" id="10709" type="use" use-skill3-1="Gadget_Launcher_In09"/>
+	<record alias="PaCheon_RedBall_01" id="10710" type="throw"/>
+	<record alias="PaCheon_EffectBall_01" id="10711" type="throw"/>
+	<record alias="PaCheon_EffectBall_02" id="10712" type="throw"/>
+	<record alias="PaCheon_EffectBall_03" id="10713" type="throw"/>
+	<record alias="Lightning_Load_01" id="10714" type="use" use-skill3-1="Gadget_BuyuDong_Thunderbolt"/>
+	<record alias="PaCheon_EffectBall_04" id="10715" type="throw"/>
+	<record alias="Event_Gadget_01" id="10716" type="use" use-skill3-1="Gadget_Event_Gadget_01" use-skill3-2="Gadget_Event_Gadget_01_bomb"/>
+	<record alias="Event_Gadget_02" id="10717" type="use" use-skill3-1="Gadget_Event_Gadget_02" use-skill3-2="Gadget_Event_Gadget_02_bomb_midair"/>
+	<record alias="Event_Gadget_03" id="10718" type="use" use-skill3-1="Gadget_Event_Gadget_03"/>
+	<record alias="Event_Gadget_04" id="10719" type="use" use-skill3-1="Gadget_Event_Gadget_04"/>
+	<record alias="Event_Gadget_05" id="10720" type="throw"/>
+	<record alias="PaCheon_EffectBall_05" id="10721" type="throw"/>
+	<record alias="Q_Magi_Bomb_01" id="10722" type="throw"/>
+	<record alias="Q_Epic7_Prison_Bomb" id="10723" type="use" use-skill3-1="Gadget_Q_Epic7_RedBall_Prison"/>
+	<record alias="Naryu_EffectBall_In01" id="10724" type="throw"/>
+	<record alias="TX_Event_SnowBall_01" id="10725" type="use" use-skill3-1="Gadget_TX_Q_SnowBall_0001"/>
+	<record alias="TX_Event_SnowBall_02" id="10726" type="use" use-skill3-1="Gadget_TX_Q_SnowBall_0002"/>
+	<record alias="TX_Event_SnowBall_03" id="10727" type="use" use-skill3-1="Gadget_TX_Q_SnowBall_0003"/>
+	<record alias="TX_Event_SnowBall_04" id="10728" type="use" use-skill3-1="Gadget_TX_Q_SnowBall_0003"/>
+	<record alias="TX_Event_BombBoxA_01" id="10729" type="use" use-skill3-1="Gadget_TX_BombBoxA_In_01"/>
+	<record alias="TX_Event_BombA_01" id="10730" type="use" use-skill3-1="Gadget_TX_BombA_In_01"/>
+	<record alias="Geonwon_FlameThrower_Water" id="10731" type="use" use-skill3-1="Geonwon_FlameThrower_Water"/>
+	<record alias="Naryu_EffectBall_In02" id="10732" type="throw"/>
+	<record alias="TX_Event_EffectBall_01" id="10733" type="throw"/>
+	<record alias="Geonwon_Food_01" id="10734" type="use"/>
+	<record alias="Geonwon_Food_02" id="10735" type="use"/>
+	<record alias="Naryu_EffectBall_In03" id="10736" type="throw"/>
+	<record alias="Naryu_EffectBall_In04" id="10737" type="throw"/>
+	<record alias="Naryu_EffectBall_In05" id="10738" type="throw"/>
+	<record alias="Naryu_EffectBall_In06" id="10739" type="throw"/>
+	<record alias="Naryu_EffectBall_In07" id="10740" type="throw"/>
+	<record alias="Q_Bomb_0013" id="10741" type="use" use-skill3-1="Gadget_BombA_Lv47"/>
+	<record alias="QA_TX_Event_SnowBall_01" id="10742" type="use" use-skill3-1="QA_Gadget_TX_BombA_In_01"/>
+	<record alias="VT_TimingTest_01" id="10743" type="use" use-skill3-1="Gadget_VT_TimingTest_01_in_01" use-skill3-2="Gadget_VT_TimingTest_01_in_02" use-skill3-3="Gadget_VT_TimingTest_01_in_03" use-skill3-4="Gadget_VT_TimingTest_01_in_04"/>
+	<record alias="EffectBall_In33_Lab" id="10744" type="throw"/>
+	<record alias="EffectBall_In34_Dispel_Lab" id="10745" type="throw"/>
+	<record alias="CTF_Pipe_01" id="10746" type="use" use-skill3-1="Gadget_CTF_Pipe_01" use-skill3-2="Gadget_CTF_Pipe_02" use-skill3-3="Gadget_CTF_Pipe_03"/>
+	<record alias="VT_Road_01" id="10747" type="use" use-skill3-1="GWD_VT_B1_Gadget_LifeStaff_FlashHeal" use-skill3-2="GWD_VT_B1_Gadget_LifeStaff_GreaterHeal" use-skill3-3="GWD_VT_B1_Gadget_LifeStaff_Vanish"/>
+	<record alias="SecretHall_EffectBall_In01" id="10748" type="throw"/>
+	<record alias="VT_healball_0001" id="10749" type="use" use-skill3-1="GWD_VT_B1_Gadget_LifeStaff_FlashHeal" use-skill3-2="GWD_VT_B1_Gadget_LifeStaff_GreaterHeal" use-skill3-3="GWD_VT_B1_Gadget_LifeStaff_Vanish"/>
+	<record alias="VT_healball_0002" id="10750" type="use" use-skill3-1="GWD_VT_B1_Gadget_LifeStaff_FlashHeal" use-skill3-2="GWD_VT_B1_Gadget_LifeStaff_GreaterHeal" use-skill3-3="GWD_VT_B1_Gadget_LifeStaff_Vanish"/>
+	<record alias="Gadget_TX_Toad_EffectBall" id="10751" type="throw"/>
+	<record alias="Gadget_TX_Toad_DispelBall" id="10752" type="throw"/>
+	<record alias="SecretHall_EffectBall_In02" id="10753" type="throw"/>
+	<record alias="SecretHall_Magi_Bomb_01" id="10754" type="throw"/>
+	<record alias="SecretHall_EffectBall_In03" id="10755" type="throw"/>
+	<record alias="VT_EffectBall_01" id="10756" type="throw"/>
+	<record alias="TX_BlueBall_In_01" id="10757" type="use" use-skill3-1="Gadget_TX_BlueBall_In_01_2" use-skill3-2="Gadget_TX_BlueBall_In_04" use-skill3-3="Gadget_TX_BlueBall_In_05"/>
+	<record alias="TX_BlueBall_In_02" id="10758" type="use" use-skill3-1="Gadget_TX_BlueBall_In_01" use-skill3-2="Gadget_TX_BlueBall_In_04" use-skill3-3="Gadget_TX_BlueBall_In_05"/>
+	<record alias="SacrificeGrave_Shield_01_Easy" id="10759" type="use" use-skill3-1="Gadget_SacrificeGrave_Shield_01_Throw_Easy" use-skill3-2="Gadget_SacrificeGrave_Shield_01"/>
+	<record alias="SpeargunA_In01" id="10760" type="use" use-skill3-1="Gadget_SpeargunA_In01_Throw" use-skill3-2="Gadget_SpeargunA_In01_ReelIn" use-skill3-3="Gadget_SpeargunA_In01_ReelOut" use-skill3-4="Gadget_SpeargunA_In01_Catch"/>
+	<record alias="Shield_FishmanCArmor_In01" id="10761" type="use" use-skill3-1="Gadget_Shield_FishmanCArmor_In01"/>
+	<record alias="Mokujin_Body_In01" id="10762" type="use"/>
+	<record alias="Mokujin_Head_In01" id="10763" type="use"/>
+	<record alias="Mokujin_Arm_In01" id="10764" type="use"/>
+	<record alias="Mokujin_Leg_In01" id="10765" type="use"/>
+	<record alias="Q_FirewoodC_0004" id="10766" type="use"/>
+	<record alias="Q_Torchlight_0015" id="10767" type="use"/>
+	<record alias="Q_Torchlight_0016" id="10768" type="use"/>
+	<record alias="TreeVill_Bomb_In01" id="10769" type="use" use-skill3-1="Gadget_TreeVill_Bomb"/>
+	<record alias="Q_IronHammerA_01" id="10770" type="use" use-skill3-1="Gadget_IronHammerA_In01"/>
+	<record alias="TreeVill_Restriction_Bomb_01" id="10771" type="throw"/>
+	<record alias="Q_Power_Load_01" id="10772" type="use" use-skill3-1="Gadget_Q_Epic8_Thunderbolt"/>
+	<record alias="TreeVill_EffectBall_In01" id="10773" type="throw"/>
+	<record alias="TreeVill_EffectBall_In02" id="10774" type="throw"/>
+	<record alias="TreeVill_EffectBall_In03" id="10775" type="throw"/>
+</table>

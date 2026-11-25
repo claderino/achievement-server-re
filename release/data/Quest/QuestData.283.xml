@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_283" broadcast-category="field" category="epic" completed-list="n" id="283" max-repeat="1" retired="y" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="zone:zone_ChooAngka" party-broadcast="n" progress-mission="y" quest-decision="qd_283_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_283_2" zone-1="zone_ChooAngka">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_CT_JinSoA_0025" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object="zone:zone_ChooAngka" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_283_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_283_3" rollback="none" zone-1="zone_ChooAngka">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CH_CT_ORakDang_0018" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object="zone:zone_ChooAngka" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_283_5" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object2="npc:ME_CT_ChuAngKa_0020" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object="zone:zone_ChooAngka" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_283_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1" reward-1="283_final_set1">
+        <case object="npc:CH_CT_DoCheonPung_0011" party-broadcast="n" progress-mission="y" type="talk">
+          <filter-set name="50이상">
+            <filter field="level" op="ge" subject2="case:talked:pc" type="prop" value="50"/>
+          </filter-set>
+        </case>
+        <case object="npc:CH_CT_DoCheonPung_0011" party-broadcast="n" type="talk">
+          <filter-set name="49이하">
+            <filter field="level" op="le" subject2="case:talked:pc" type="prop" value="49"/>
+          </filter-set>
+        </case>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_284"/>
+    </completion>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_CT_Citizen_0429" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="Zone_ChunMyungJiWii">
+      <complete zone-index="2"/>
+    </transit>
+  </quest>
+</table>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1648" broadcast-category="field" category="epic" completed-list="y" id="1648" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:zone_SuchunTemple_Epic8_5" party-broadcast="n" progress-mission="y" quest-decision="qd_1648_02" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_NamedKun_0003" party-broadcast="n" progress-mission="y" quest-decision="qd_1648_1" type="talk"/>
+        <case object="zone:zone_SuchunTemple_Epic8_5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1648_03" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:MH_WA_Epic8_NamedKun_0004" party-broadcast="n" progress-mission="y" quest-decision="qd_1648_2" type="talk"/>
+        <case object="zone:zone_SuchunTemple_Epic8_5" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1648_04" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="zone:zone_PurifySpring_Epic8_1" party-broadcast="n" progress-mission="y" quest-decision="qd_1648_05" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object2="zoneenv2:6540_foot_1" party-broadcast="n" progress-mission="y" quest-decision="qd_1648_3" type="env-entered"/>
+        <case object="zone:zone_PurifySpring_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1648_06" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1648_4" rollback="leave-zone" zone-1="zone_PurifySpring_Epic8_1  ">
+      <mission id="6" required-register-value="3">
+        <case idx="1" object="npc:ME_WA_Epic8_0217" party-broadcast="n" progress-mission="y" type="npc-bleeding-occured"/>
+        <case object="zone:zone_PurifySpring_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1648_07" type="enter-zone"/>
+        <case idx="1" object="npc:ME_WA_Epic8_0218" party-broadcast="n" progress-mission="y" type="npc-bleeding-occured"/>
+        <case idx="1" object="npc:ME_WA_Epic8_0219" party-broadcast="n" progress-mission="y" type="npc-bleeding-occured"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_PurifySpring_Epic8_1"/>
+    </mission-step>
+    <mission-step id="7" rollback="leave-zone">
+      <mission id="7" required-register-value="1">
+        <case acquire-quest="n" object="npc:ME_WA_Epic8_NamedKun_0010" party-broadcast="n" progress-mission="y" quest-decision="qd_1648_5" type="talk"/>
+        <case object="zone:zone_PurifySpring_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1648_08" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_PurifySpring_Epic8_1"/>
+    </mission-step>
+    <mission-step id="9" rollback="leave-zone">
+      <mission id="9" required-register-value="1">
+        <case object2="zoneenv2:e_Chest_6540_garden_01" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object="zone:zone_PurifySpring_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1648_09" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_PurifySpring_Epic8_1"/>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1648_final_set1">
+        <case object="npc:MH_WA_Epic8_NamedKun_0013" party-broadcast="n" progress-mission="y" quest-decision="qd_1648_7" type="talk"/>
+        <case object="zone:zone_SuchunVillage" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1648_010" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <transit id="2" zone="zone_PurifySpring_D">
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+    </transit>
+    <transit id="1" zone="zone_SuchunTemple_D">
+      <destination mission-step-id="3" zone-index="5"/>
+      <destination mission-step-id="2" zone-index="5"/>
+      <destination mission-step-id="1" zone-index="5"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_1650"/>
+    </completion>
+    <mission-step id="8" rollback="leave-zone">
+      <mission id="8" required-register-value="1">
+        <case object2="npc:ME_WA_Dummy_0058" party-broadcast="n" progress-mission="y" quest-decision="qd_1648_6" type="pc-social"/>
+        <case object="zone:zone_PurifySpring_Epic8_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1648_010" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5" zone-1="zone_PurifySpring_Epic8_1"/>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1424" category="epic" completed-list="y" id="1424" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_SA_Citizen_0069" party-broadcast="n" type="approach"/>
+        <case object="zone:Zone_WindPlain_2" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+        <case object="npc:CH_SA_Citizen_0254" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CH_SA_Citizen_0069" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case object="npc:CH_SA_Citizen_0072" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object2="npc:CE_SA_Dummy_0002" party-broadcast="n" progress-mission="y" quest-decision="qd_1424_1" type="pc-social"/>
+      </mission>
+      <mission id="8" required-register-value="1">
+        <case object2="npc:CE_SA_Dummy_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_1424_2" type="pc-social"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="10" required-register-value="1">
+        <case object="npc:CH_SA_JeGukGun_0036" party-broadcast="n" progress-mission="y" quest-decision="qd_1424_3" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="11" required-register-value="1">
+        <case object="npc:CH_SA_JeGukGun_0036" party-broadcast="n" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="12" required-register-value="1">
+        <case object="npc:CH_SA_JeGukGun_0037" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12" zone-1="Zone_Nokriomdo_P">
+      <mission id="13" required-register-value="1">
+        <case object="zone:Zone_Nokriomdo_P" party-broadcast="n" progress-mission="y" quest-decision="qd_1424_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13" quest-decision="qd_1424_11" zone-1="Zone_Nokriomdo_P">
+      <mission id="14" required-register-value="1">
+        <case idx="3" object="npc:CH_SA_NokLimDo_0007" party-broadcast="y" progress-mission="y" type="npc-bleeding-occured"/>
+        <case object="zone:Zone_Nokriomdo_P" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1424_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="14" quest-decision="qd_1424_8" rollback="leave-zone" zone-1="Zone_Nokriomdo_P">
+      <mission id="15" required-register-value="1">
+        <case object="npc:CH_SA_NokLimDo_0008" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Nokriomdo_P" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1424_7" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="10"/>
+    </mission-step>
+    <mission-step id="15" quest-decision="qd_1424_10" rollback="leave-zone" zone-1="Zone_Nokriomdo_P">
+      <mission id="16" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1424_final_set1">
+        <case object="npc:CH_SA_YuCheon_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Nokriomdo_P" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1424_9" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="10"/>
+    </mission-step>
+    <transit id="1" zone="zone_nokriomdo_h">
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="13" zone-index="1"/>
+      <destination mission-step-id="14" zone-index="1"/>
+      <destination mission-step-id="15" zone-index="1"/>
+    </transit>
+    <completion>
+      <next-quest quest="q_epic_1425"/>
+    </completion>
+    <mission-step id="8">
+      <mission id="9" required-register-value="1">
+        <case object="npc:CH_SA_Citizen_0070" party-broadcast="n" progress-mission="y" quest-decision="qd_1424_12" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:ME_CT_KangSiFat_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:ME_BC_KangSiFat_0001" party-broadcast="n" progress-mission="y" type="killed"/>
+        <case object="npc:CH_BC_Mokujin_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1424_16" type="talk"/>
+        <case object="npc:CH_SA_TakMagulCitizen_0001" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_TakMagulCitizen_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_TakMagulCitizen_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1424_13" zone-1="zone_takmagul_epic">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_SA_TakMagulCitizen_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_BC_Mokujin_0001" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1424_16" type="talk"/>
+        <case object="npc:CH_SA_TakMagulCitizen_0002" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_SA_TakMagulCitizen_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_1424_15" zone-1="zone_windplain">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_SA_Citizen_0254" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

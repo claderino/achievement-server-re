@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_921" category="epic" completed-list="y" district-1="suwal" id="921" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ce_akgyojok_0009" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ce_akgyojok_0011" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <fixed-reward slot-1="item:quest_scroll_soowolpyungwon_0033"/>
+      </mission>
+    </mission-step>
+    <mission-step hide="y" id="2" quest-decision="qd_921_9" zone-1="zone_dogabigul">
+      <mission id="2" required-register-value="1">
+        <case object2="npc:me_dokebigon_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:ce_akgyojok_0009" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step hide="y" id="3" quest-decision="qd_921_9" zone-1="zone_dogabigul">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:me_dokebigon_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:ce_akgyojok_0009" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step hide="y" id="4" quest-decision="qd_921_9" zone-1="zone_dogabigul">
+      <mission id="4" required-register-value="1">
+        <case object2="npc:me_dokebigon_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:ce_akgyojok_0009" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step hide="y" id="5" quest-decision="qd_921_9" zone-1="zone_dogabigul">
+      <mission id="5" required-register-value="1">
+        <case object2="npc:me_dokebigon_0002" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:ce_akgyojok_0009" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_921_10" zone-1="zone_dogabigul">
+      <mission id="6" required-register-value="1">
+        <case loot-item="quest_scroll_soowolpyungwon_0034" object2="npc:me_dokebigon_0002" party-broadcast="n" progress-mission="y" type="loot"/>
+        <completion-loss item-1="quest_scroll_soowolpyungwon_0033" item-count-1="0"/>
+        <case object="npc:ce_akgyojok_0009" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case item="quest_scroll_soowolpyungwon_0034" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+        <case object="npc:ce_akgyojok_0009" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case object="npc:ce_akgyojok_0009" party-broadcast="n" progress-mission="y" quest-decision="qd_921_11" type="talk"/>
+        <completion-loss item-1="quest_scroll_soowolpyungwon_0034" item-count-1="0"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_921_2" rollback="none" zone-1="zone_guimunguan_epic">
+      <mission id="9" required-register-value="1">
+        <case object="npc:ch_baekmoon_0006" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_guimunguan_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_921_1" type="enter-zone"/>
+        <case object="npc:ce_akgyojok_0009" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10" quest-decision="qd_921_3" rollback="leave-zone" zone-1="zone_guimunguan_epic">
+      <mission id="10" required-register-value="1">
+        <case idx="3" object="npc:mh_yuran_0004" party-broadcast="n" progress-mission="y" type="npc-bleeding-occured"/>
+      </mission>
+      <mission-step-fail rollback-step-id="9" zone-1="zone_guimunguan_epic"/>
+    </mission-step>
+    <mission-step id="11">
+      <mission id="11" required-register-value="1">
+        <case object="npc:ch_baekmoon_0006" party-broadcast="n" progress-mission="y" quest-decision="qd_921_5" type="talk"/>
+        <case object="zone:zone_guimunguan_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_921_4" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12" rollback="none">
+      <mission id="12" required-register-value="1">
+        <case object="npc:ce_crocodilesharktribeaelder_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_guimunguan_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_921_6" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13" rollback="leave-zone">
+      <mission id="13" required-register-value="1">
+        <case object2="npc:ce_crocodilesharktribeaelder_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_921_7" type="pc-social"/>
+      </mission>
+      <mission-step-fail rollback-step-id="12" zone-1="zone_guimunguan_epic"/>
+    </mission-step>
+    <mission-step id="14">
+      <mission id="14" required-register-value="1" reward-1="921_final_set1">
+        <case object="npc:ce_akgyonojang_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:zone_guimunguan_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_921_8" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_922"/>
+    </completion>
+  </quest>
+</table>

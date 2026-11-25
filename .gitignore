@@ -1,0 +1,26 @@
+# Large runtime / debug artifacts
+run/log/
+run/direct_err.txt
+run/direct_out.txt
+run/start_out.txt
+run/timer_marker.txt
+*.dmp
+
+# Build intermediates (release/bin holds the shipped binaries)
+AchievementDaemon/build/
+**/*.obj
+**/*.pdb
+**/*.ilk
+**/*.tlog
+tests/e2e/*.exe
+
+# Ghidra scratch project and DB backups
+analysis/ghidra_proj/
+analysis/db/*.mdf
+analysis/db/*.bak
+analysis/db/*.ldf
+
+# Misc logs / probes
+*.log
+tests/e2e/probe_out.txt
+tests/e2e/probe_build.log

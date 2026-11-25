@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1219" broadcast-category="field" category="normal" id="1219" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_epic_1449" preceding-quest-2="q_epic_293" preceding-quest-check="or">
+      <case acquire-quest="y" object="npc:CH_WB_ChungGak_0050" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:ME_WA_Heajuk_A2_0026" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object2="npc:me_wa_heajuk_a2_boss_0002" party-broadcast="n" type="killed"/>
+        <case object2="npc:me_wa_heajuk_a2_boss_0001" party-broadcast="n" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1219_final_set1" reward-2="1219_final_set2">
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+        <case object="npc:CH_WB_ChungGak_0050" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

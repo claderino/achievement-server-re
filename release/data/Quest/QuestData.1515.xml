@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1515" category="epic" completed-list="y" id="1515" max-repeat="1" save-type="all">
+    <acquisition level="1" preceding-quest-check="and"/>
+    <completion>
+      <next-quest quest="q_epic_1516"/>
+    </completion>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_SB_DokGoGeom_0004" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_sb_chinchin_0008" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ch_sb_buna_0009" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ch_sb_bunyang_0010" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case object="npc:ch_sb_chawoonhang_0001" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="npc:CH_SB_BunYang_0010" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:ch_sb_chawoonhang_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CH_SB_GeonWon_0148" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="8" required-register-value="1">
+        <case object2="npc:me_sb_chameleontribe3_0003" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+      <mission id="7" required-register-value="1">
+        <case object2="npc:ME_SB_ChameleonTribe2_0003" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+      <mission id="6" required-register-value="1">
+        <case object2="npc:ME_SB_ChameleonTribe_0007" party-broadcast="y" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="9" required-register-value="1">
+        <case object="zone:zone_GeonWon_BeoRyeoJinSoup_cave_1" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="10" required-register-value="1">
+        <case object2="npc:me_sb_chameleontribe_0006" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="11" required-register-value="1">
+        <case object2="zoneenv2:e_Chest_6170_AncientDevice_01" party-broadcast="n" progress-mission="y" type="loot"/>
+        <case object="zone:zone_GeonWon_BeoRyeoJinSoup_cave_1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1515_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="12" required-register-value="1" reward-1="1515_final_set1">
+        <case object="npc:ch_sb_geonwon_0148" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:ch_sb_geonwon_0169" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <transit id="1" zone="zone_GeonWon_SaetBaRam_YeoGwan_D">
+      <destination mission-step-id="3" zone-index="2"/>
+      <destination mission-step-id="2" zone-index="2"/>
+      <destination mission-step-id="1" zone-index="2"/>
+    </transit>
+    <transit id="2" zone="zone_GeonWon_BeoRyeoJinSoup_cave_D">
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+    </transit>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object="npc:CH_SB_GeonWon_0169" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

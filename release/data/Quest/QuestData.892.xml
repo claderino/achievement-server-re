@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_892" broadcast-category="field" category="normal" district-1="deasamak" id="892" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" level="22" preceding-quest-1="q_epic_506" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ch_shaman_025" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:ce_board_0010" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1" rollback="leave-zone" zone-1="zone_takki_party_2">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:mh_shaman_0008" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="892_final_set1" reward-2="892_final_set2">
+        <case object="npc:ch_shaman_025" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="0" fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

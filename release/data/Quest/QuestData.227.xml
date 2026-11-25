@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_227" broadcast-category="field" category="epic" completed-list="y" district-1="startzone" id="227" max-repeat="1" save-type="all" tutorial="y">
+    <acquisition level="1"/>
+    <mission-step completion-type="and" id="2">
+      <mission id="2" required-register-value="1" reward-1="227_middle_set1">
+        <case object="zone:startzone_renew_blade" progress-mission="reaction-only" quest-decision="qd_227_m1_exc" type="enter-zone"/>
+        <case object="npc:CH_WB_YoungMook_0001" party-broadcast="n" progress-mission="y" quest-decision="qd_227_m1_1" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="3">
+      <mission id="3" required-register-value="1">
+        <case object2="zoneenv2:1102_foot_2" progress-mission="y" type="env-entered"/>
+        <case object="zone:startzone_renew_blade" progress-mission="reaction-only" quest-decision="qd_227_m2_exc" type="enter-zone"/>
+        <case object2="zoneenv2:1103_foot_2" progress-mission="y" type="env-entered"/>
+        <case object2="zoneenv2:1104_foot_2" progress-mission="y" type="env-entered"/>
+        <case object2="zoneenv2:1105_foot_2" progress-mission="y" type="env-entered"/>
+        <case object2="zoneenv2:1106_foot_2" progress-mission="y" type="env-entered"/>
+        <case object2="zoneenv2:1107_foot_2" progress-mission="y" type="env-entered"/>
+        <case object="npc:ch_youngmook_0009" type="talk"/>
+        <case object="npc:ch_youngmook_0013" type="talk"/>
+        <case object2="zoneenv2:1108_foot_2" progress-mission="y" type="env-entered"/>
+        <case object2="zoneenv2:1109_foot_2" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object2="zoneenv2:1111_foot_2" party-broadcast="n" progress-mission="y" type="env-entered"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="4" quest-decision="qd_227_ms3_1" zone-1="startzone_renew_donggul">
+      <mission id="4" required-register-value="3">
+        <case object2="npc:mh_mokujin_0002" progress-mission="y" type="killed"/>
+        <case object="npc:ch_youngmook_0009" type="talk"/>
+        <case object="npc:ch_musung_0004" type="approach"/>
+        <case object="zone:startzone_renew_donggul" progress-mission="reaction-only" quest-decision="qd_common_donggul_exc" type="enter-zone"/>
+        <case object="npc:ch_wb_youngmook_0001" party-broadcast="n" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="5">
+      <mission id="5" required-register-value="1">
+        <tutorial-case progress-mission="y" type="pc-bleeding"/>
+        <case object="zone:startzone_renew_donggul" progress-mission="reaction-only" quest-decision="qd_227_m4_exc" type="enter-zone"/>
+        <case object="npc:mh_musung_0001" type="approach"/>
+        <case object="npc:ch_youngmook_0009" type="talk"/>
+        <case object="npc:ch_wb_youngmook_0001" party-broadcast="n" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="6" quest-decision="qd_227_ms5_1" rollback="leave-world" zone-1="startzone_renew_donggul">
+      <mission id="6" required-register-value="1">
+        <tutorial-case progress-mission="y" type="complete-self-revival"/>
+        <case object="zone:startzone_renew_donggul" progress-mission="reaction-only" quest-decision="qd_227_m4_exc" type="enter-zone"/>
+        <fixed-reward item-count-1="1" slot-1="item:Merchant_Grocery_Potion_1255"/>
+        <case object="npc:mh_musung_0001" type="talk"/>
+        <case object="npc:ch_youngmook_0009" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="5"/>
+    </mission-step>
+    <mission-step completion-type="and" id="7">
+      <mission id="7" required-register-value="1">
+        <case object="zone:startzone_renew_donggul" progress-mission="reaction-only" quest-decision="qd_227_m6_exc" type="enter-zone"/>
+        <tutorial-case progress-mission="y" type="use-item"/>
+        <case object="npc:ch_musung_0001" type="talk"/>
+        <case object="npc:ch_youngmook_0009" type="talk"/>
+        <tutorial-case progress-mission="y" type="use-item"/>
+        <tutorial-case progress-mission="y" type="use-item"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="and" id="10">
+      <mission id="10" required-register-value="1" reward-1="227_final_set1">
+        <case object="zone:startzone_renew_donggul" progress-mission="reaction-only" quest-decision="qd_227_m6_exc" type="enter-zone"/>
+        <case object="npc:ch_musung_0001" progress-mission="y" quest-decision="qd_227_m7_1" type="talk"/>
+        <case object="npc:ch_youngmook_0009" type="talk"/>
+        <completion-loss item-1="quest_grocery_repairtool_0001"/>
+        <case object2="zoneenv2:e_onoff_supplybox_01" party-broadcast="y" type="manipulate"/>
+        <case object2="zoneenv2:e_onoff_bulletbox_01" party-broadcast="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_243"/>
+    </completion>
+    <transit id="1" zone="startzone_renew_blade">
+      <destination mission-step-id="8" zone-index="7"/>
+      <destination mission-step-id="7" zone-index="7"/>
+      <destination mission-step-id="6" zone-index="7"/>
+      <destination mission-step-id="5" zone-index="7"/>
+      <destination mission-step-id="4" zone-index="7"/>
+      <destination mission-step-id="2" zone-index="0"/>
+      <destination mission-step-id="3" zone-index="0"/>
+      <destination mission-step-id="10" zone-index="7"/>
+      <destination mission-step-id="9" zone-index="7"/>
+      <destination mission-step-id="1" zone-index="0"/>
+    </transit>
+    <mission-step id="8" retired="y">
+      <mission id="8" required-register-value="1">
+        <fixed-reward item-count-1="10" slot-1="item:quest_grocery_repairtool_0001"/>
+        <case object="npc:ch_musung_0001" progress-mission="y" type="talk"/>
+        <case object="npc:ch_youngmook_0009" type="talk"/>
+        <case object="zone:startzone_renew_donggul" progress-mission="reaction-only" quest-decision="qd_227_m6_exc" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" retired="y">
+      <mission id="9" required-register-value="1">
+        <tutorial-case progress-mission="y" type="repair-with-campfire"/>
+        <case object="npc:ch_youngmook_0009" type="talk"/>
+        <case object="npc:ch_musung_0001" type="approach"/>
+        <case object="zone:startzone_renew_donggul" progress-mission="reaction-only" quest-decision="qd_227_m6_exc" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case progress-mission="y" type="talk-to-self"/>
+        <case object="npc:ch_youngmook_0009" type="approach"/>
+        <case object="npc:ch_youngmook_0013" type="approach"/>
+        <case object="zone:startzone_renew_blade" progress-mission="reaction-only" quest-decision="qd_227_m1_exc" type="enter-zone"/>
+        <case object="npc:CH_WB_YoungMook_0001" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

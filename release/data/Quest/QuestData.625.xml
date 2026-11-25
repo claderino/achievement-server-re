@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_625" broadcast-category="field" category="normal" district-1="deasamak" id="625" max-repeat="1" save-type="all">
+    <acquisition level="26" preceding-quest-1="q_epic_515" preceding-quest-check="and">
+      <case acquire-quest="y" object="npc:ch_treasurehunter_0001" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zoneenv:e_FootSwitch_625_Search" object2="zoneenv2:e_FootSwitch_625_Search" party-broadcast="y" progress-mission="y" type="env-entered"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_625_1" zone-1="zone_pungsailjok">
+      <mission id="2" required-register-value="1">
+        <case object="zoneenv:e_destroy_meshtrap_01" object2="zoneenv2:e_destroy_meshtrap_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object="npc:ch_treasurehunter_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case convoy="sub_625_con_1" object="npc:ch_treasurehunter_0004" party-broadcast="y" progress-mission="y" type="talk"/>
+        <case object="zone:zone_pungsailjok" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_625_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" rollback="leave-zone">
+      <mission id="4" required-register-value="1">
+        <case convoy="sub_625_con_1" object="zone:zone_pungsailjok" party-broadcast="y" progress-mission="y" type="convoy-arrived"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="zone_pungsailjok">
+        <case convoy="sub_625_con_1" object="zone:zone_pungsailjok" party-broadcast="n" progress-mission="reaction-only" type="convoy-failed"/>
+      </mission-step-fail>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1" reward-1="625_final_set1">
+        <case object="npc:ch_treasurehunter_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

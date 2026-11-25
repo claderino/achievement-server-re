@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_25073" attraction-1="dungeon:Dungeon_DongHae_chungkak_B" broadcast-category="field" category="attraction" id="25073" max-repeat="-1" save-type="nothing">
+    <acquisition level="40"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:ME_ChungGakBBoss_0006" object2="npc:ME_ChungGakBBoss_0006" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="25073_final_set1">
+        <case party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

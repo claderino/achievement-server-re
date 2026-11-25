@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_967" broadcast-category="field" category="normal" id="967" max-repeat="1" reset-type="daily" retired="y" save-type="all">
+    <acquisition check-tencent-vitality="n" level="15" preceding-quest-1="q_epic_313" preceding-quest-check="and">
+      <case acquire-quest="y" party-broadcast="n" type="talk-to-self">
+        <filter-set>
+          <filter field="level" op="ge" subject="case:talk-to-self:pc" subject2="case:talk-to-self:pc" type="prop" value="15"/>
+        </filter-set>
+      </case>
+      <case acquire-quest="y" object="npc:ch_merchantcharm_001" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission check-tencent-vitality="n" id="1" required-register-value="1">
+        <case object="npc:me_samyojeong_0011" object2="npc:me_samyojeong_0011" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="30" type="loot"/>
+        <case object="npc:me_treegoblin_0014" object2="npc:me_treegoblin_0014" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="30" type="loot"/>
+      </mission>
+      <mission check-tencent-vitality="n" id="2" required-register-value="1">
+        <case object="npc:me_moran_0001" object2="npc:me_moran_0001" party-broadcast="y" prob="100" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+      </mission>
+      <mission check-tencent-vitality="n" id="3" required-register-value="1">
+        <case object="npc:me_pest_0010" object2="npc:me_pest_0010" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+      </mission>
+      <mission check-tencent-vitality="n" id="4" required-register-value="1">
+        <case object="npc:me_jr_kingfrog_0001" object2="npc:me_jr_kingfrog_0001" party-broadcast="y" progress-mission="y" quest-symbol-drop-prob="100" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission check-tencent-vitality="n" id="5" required-register-value="1">
+        <case object="zoneenv:e_chest_2300small_burner_01" object2="zoneenv2:e_chest_2300small_burner_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission check-tencent-vitality="n" id="6" required-register-value="1" reward-1="967_final_set1" reward-2="967_final_set2">
+        <case party-broadcast="n" progress-mission="y" type="talk-to-self">
+          <filter-set>
+            <filter field="level" op="ge" subject="case:talk-to-self:pc" subject2="case:talk-to-self:pc" type="prop" value="15"/>
+          </filter-set>
+        </case>
+        <case object="npc:ch_merchantcharm_001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

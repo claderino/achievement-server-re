@@ -1,0 +1,234 @@
+﻿; (unnamed)  sub_0C160  module=AchievementSessionHandler.cpp  (ends before sub_0C590)
+  0C160   mov      r11, rsp                                      
+  0C163   push     rdi                                           
+  0C164   push     r13                                           
+  0C166   sub      rsp, 0x78                                     
+  0C16A   mov      rdi, rcx                                      
+  0C16D   lea      rcx, [r11 + 0x18]                             
+  0C171   mov      rax, rdx                                      
+  0C174   mov      qword ptr [r11 - 0x60], rcx                   
+  0C178   lea      rcx, [r11 - 0x38]                             
+  0C17C   lea      r9, [r11 - 0x34]                              
+  0C180   mov      qword ptr [r11 - 0x68], rcx                   
+  0C184   lea      r8, [r11 + 0x20]                              
+  0C188   lea      rdx, [rip + 0x6dded]                             ; "hiih"
+  0C18F   mov      rcx, rax                                      
+  0C192   call     0x1d660                                          ; Packet_Decompose
+  0C197   xor      r13d, r13d                                    
+  0C19A   cmp      r13w, ax                                      
+  0C19E   jb       0xc1e5                                        
+  0C1A0   mov      rax, qword ptr [rdi + 0x68]                   
+  0C1A4   lea      r9, [rip + 0x6dde5]                              ; L"[achievement-game], hello failed; decompose failed, session:0x%I64x"
+  0C1AB   lea      rdx, [rip + 0x6d2ce]                             ; L"AchievementSessionHandler.cpp"
+  0C1B2   mov      r8d, 0x226                                    
+  0C1B8   xor      ecx, ecx                                      
+  0C1BA   mov      qword ptr [rsp + 0x20], rax                   
+  0C1BF   call     0x1cee0                                          ; LogWrite
+  0C1C4   lea      r9d, [r13 + 2]                                
+  0C1C8   lea      r8d, [r13 + 3]                                
+  0C1CC   lea      rdx, [rip + 0x6de45]                             ; "hh"
+  0C1D3   mov      rcx, rdi                                      
+  0C1D6   call     0x2a5d0                                          ; sub_2A5D0
+  0C1DB   mov      al, 1                                         
+  0C1DD   add      rsp, 0x78                                     
+  0C1E1   pop      r13                                           
+  0C1E3   pop      rdi                                           
+  0C1E4   ret                                                    
+  0C1E5   mov      ecx, dword ptr [rsp + 0x54]                   
+  0C1E9   mov      eax, dword ptr [rsp + 0x50]                   
+  0C1ED   cmp      ecx, 9                                        
+  0C1F0   jne      0xc545                                        
+  0C1F6   cmp      eax, 0x18                                     
+  0C1F9   jne      0xc545                                        
+  0C1FF   mov      rax, qword ptr [rdi + 0x40]                   
+  0C203   mov      qword ptr [rsp + 0x90], rbx                   
+  0C20B   mov      qword ptr [rsp + 0x70], rbp                   
+  0C210   mov      ebx, dword ptr [rax + 0x10]                   
+  0C213   mov      rax, qword ptr [rip + 0xab58e]                   ; data_000B77A8 = 14087056
+  0C21A   mov      qword ptr [rsp + 0x68], rsi                   
+  0C21F   mov      rbp, qword ptr [rax + 0x758]                  
+  0C226   movzx    esi, word ptr [rsp + 0xa0]                    
+  0C22E   mov      qword ptr [rsp + 0x60], r12                   
+  0C233   mov      rcx, rbp                                      
+  0C236   xor      r12b, r12b                                    
+  0C239   call     qword ptr [rip + 0x46041]                        ; __imp_KERNEL32.dll!EnterCriticalSection
+  0C23F   mov      r11, qword ptr [rbp + 0x48]                   
+  0C243   mov      rax, qword ptr [rbp + 0x50]                   
+  0C247   cmp      r11, rax                                      
+  0C24A   je       0xc26a                                        
+  0C24C   nop      dword ptr [rax]                               
+  0C250   cmp      dword ptr [r11], ebx                          
+  0C253   jne      0xc25c                                        
+  0C255   cmp      word ptr [r11 + 4], si                        
+  0C25A   je       0xc267                                        
+  0C25C   add      r11, 8                                        
+  0C260   cmp      r11, rax                                      
+  0C263   jne      0xc250                                        
+  0C265   jmp      0xc26a                                        
+  0C267   mov      r12b, 1                                       
+  0C26A   mov      rcx, rbp                                      
+  0C26D   call     qword ptr [rip + 0x4601d]                        ; __imp_KERNEL32.dll!LeaveCriticalSection
+  0C273   mov      rsi, qword ptr [rsp + 0x68]                   
+  0C278   mov      rbp, qword ptr [rsp + 0x70]                   
+  0C27D   test     r12b, r12b                                    
+  0C280   mov      r12, qword ptr [rsp + 0x60]                   
+  0C285   jne      0xc2c7                                        
+  0C287   mov      rax, qword ptr [rdi + 0x40]                   
+  0C28B   mov      rbx, qword ptr [rdi + 0x68]                   
+  0C28F   mov      ecx, dword ptr [rax + 0x10]                   
+  0C292   call     0x24bd0                                          ; IpToWideString
+  0C297   lea      r9, [rip + 0x6deb2]                              ; L"[achievement-game], hello failed; not allowed ip, session:0x%I64x, ip:%s"
+  0C29E   lea      rdx, [rip + 0x6d1db]                             ; L"AchievementSessionHandler.cpp"
+  0C2A5   mov      qword ptr [rsp + 0x28], rax                   
+  0C2AA   mov      r8d, 0x237                                    
+  0C2B0   xor      ecx, ecx                                      
+  0C2B2   mov      qword ptr [rsp + 0x20], rbx                   
+  0C2B7   call     0x1cee0                                          ; LogWrite
+  0C2BC   mov      r9d, 4                                        
+  0C2C2   jmp      0xc51e                                        
+  0C2C7   mov      rcx, qword ptr [rip + 0xab15a]                   ; data_000B7428 = 50399360
+  0C2CE   lea      r8, [rip + 0x6d1ab]                              ; L"AchievementSessionHandler.cpp"
+  0C2D5   mov      r9d, 0x23d                                    
+  0C2DB   mov      rax, qword ptr [rcx]                          
+  0C2DE   mov      edx, 0x38                                     
+  0C2E3   call     qword ptr [rax + 0x18]                        
+  0C2E6   mov      rbx, rax                                      
+  0C2E9   test     rax, rax                                      
+  0C2EC   je       0xc4f4                                        
+  0C2F2   movzx    ecx, word ptr [rsp + 0xa0]                    
+  0C2FA   mov      dword ptr [rax + 0xc], 1                      
+  0C301   mov      dword ptr [rax + 8], 0xa                      
+  0C308   mov      qword ptr [rax + 0x10], r13                   
+  0C30C   mov      qword ptr [rax + 0x18], r13                   
+  0C310   mov      word ptr [rax + 0x20], 1                      
+  0C316   lea      rax, [rip + 0x6ef6b]                             ; rdata_0007B288 -> sub_0B260
+  0C31D   mov      word ptr [rbx + 0x28], cx                     
+  0C321   mov      qword ptr [rbx], rax                          
+  0C324   call     qword ptr [rip + 0x45e1e]                        ; __imp_KERNEL32.dll!GetTickCount64
+  0C32A   mov      rcx, qword ptr [rip + 0xab65f]                   ; data_000B7990 = 14087056
+  0C331   sub      rax, qword ptr [rcx + 0x38]                   
+  0C335   mov      rdx, rdi                                      
+  0C338   mov      rcx, rbx                                      
+  0C33B   mov      qword ptr [rbx + 0x30], rax                   
+  0C33F   mov      rax, qword ptr [rbx]                          
+  0C342   call     qword ptr [rax + 0x20]                        
+  0C345   mov      r11, qword ptr [rip + 0xab45c]                   ; data_000B77A8 = 14087056
+  0C34C   mov      rdx, rbx                                      
+  0C34F   mov      rcx, qword ptr [r11 + 0x758]                  
+  0C356   call     0xbc00                                           ; sub_0BC00
+  0C35B   test     al, al                                        
+  0C35D   jne      0xc3c3                                        
+  0C35F   mov      rax, qword ptr [rdi + 0x68]                   
+  0C363   lea      r9, [rip + 0x6de86]                              ; L"[achievement-game], hello failed; cannot create channel, session:0x%I64x"
+  0C36A   lea      rdx, [rip + 0x6d10f]                             ; L"AchievementSessionHandler.cpp"
+  0C371   mov      r8d, 0x24a                                    
+  0C377   xor      ecx, ecx                                      
+  0C379   mov      qword ptr [rsp + 0x20], rax                   
+  0C37E   call     0x1cee0                                          ; LogWrite
+  0C383   mov      r9d, 2                                        
+  0C389   lea      rdx, [rip + 0x6dc88]                             ; "hh"
+  0C390   lea      r8d, [r9 + 1]                                 
+  0C394   mov      rcx, rdi                                      
+  0C397   call     0x2a5d0                                          ; sub_2A5D0
+  0C39C   lea      rdx, [rip + 0x6d0dd]                             ; L"AchievementSessionHandler.cpp"
+  0C3A3   mov      r8d, 0x24c                                    
+  0C3A9   mov      rcx, rbx                                      
+  0C3AC   call     0x14c0                                           ; RefCnt_Release
+  0C3B1   mov      rbx, qword ptr [rsp + 0x90]                   
+  0C3B9   mov      al, 1                                         
+  0C3BB   add      rsp, 0x78                                     
+  0C3BF   pop      r13                                           
+  0C3C1   pop      rdi                                           
+  0C3C2   ret                                                    
+  0C3C3   mov      rcx, qword ptr [rip + 0xab05e]                   ; data_000B7428 = 50399360
+  0C3CA   lea      r8, [rip + 0x6d0af]                              ; L"AchievementSessionHandler.cpp"
+  0C3D1   mov      r9d, 0x251                                    
+  0C3D7   mov      rax, qword ptr [rcx]                          
+  0C3DA   mov      edx, 0x70                                     
+  0C3DF   call     qword ptr [rax + 0x18]                        
+  0C3E2   mov      rbx, rax                                      
+  0C3E5   test     rax, rax                                      
+  0C3E8   je       0xc4b0                                        
+  0C3EE   xor      ecx, ecx                                      
+  0C3F0   call     qword ptr [rip + 0x45f7a]                        ; __imp_MSVCR100.dll!_time64 = 1625271204
+  0C3F6   movzx    ecx, word ptr [rsp + 0xa0]                    
+  0C3FE   mov      dword ptr [rbx + 0xc], 1                      
+  0C405   mov      dword ptr [rbx + 8], 0xa                      
+  0C40C   mov      qword ptr [rbx + 0x10], r13                   
+  0C410   mov      qword ptr [rbx + 0x18], r13                   
+  0C414   mov      qword ptr [rbx + 0x28], r13                   
+  0C418   mov      qword ptr [rbx + 0x30], r13                   
+  0C41C   mov      dword ptr [rbx + 0x38], r13d                  
+  0C420   mov      qword ptr [rbx + 0x40], r13                   
+  0C424   lea      rdx, [rip + 0x6b72d]                             ; rdata_00077B58 -> sub_06580
+  0C42B   mov      qword ptr [rbx], rdx                          
+  0C42E   mov      qword ptr [rbx + 0x48], r13                   
+  0C432   mov      qword ptr [rbx + 0x50], r13                   
+  0C436   mov      qword ptr [rbx + 0x58], r13                   
+  0C43A   mov      qword ptr [rbx + 0x60], r13                   
+  0C43E   lock inc qword ptr [rip + 0xab37a]                        ; data_000B77C0
+  0C446   lock inc qword ptr [rip + 0xab3b2]                        ; data_000B7800 = 18
+  0C44E   mov      qword ptr [rbx + 0x18], rax                   
+  0C452   mov      word ptr [rbx + 0x3a], cx                     
+  0C456   mov      rcx, qword ptr [rip + 0xab34b]                   ; data_000B77A8 = 14087056
+  0C45D   mov      eax, 0x70b                                    
+  0C462   lea      rdx, [rip + 0x7f87f]                             ; rdata_0008BCE8 -> sub_06580
+  0C469   mov      qword ptr [rbx + 0x20], r13                   
+  0C46D   mov      word ptr [rbx + 0x38], ax                     
+  0C471   mov      qword ptr [rbx], rdx                          
+  0C474   lea      rax, [rip + 0xc229d]                             ; data_000CE718
+  0C47B   mov      qword ptr [rbx + 0x28], r13                   
+  0C47F   mov      qword ptr [rbx + 0x30], r13                   
+  0C483   mov      word ptr [rbx + 0x68], r13w                   
+  0C488   mov      qword ptr [rbx + 0x40], rax                   
+  0C48C   mov      rcx, qword ptr [rcx + 0x738]                  
+  0C493   mov      rdx, rbx                                      
+  0C496   call     0x9e10                                           ; sub_09E10
+  0C49B   lea      rdx, [rip + 0x6cfde]                             ; L"AchievementSessionHandler.cpp"
+  0C4A2   mov      r8d, 0x255                                    
+  0C4A8   mov      rcx, rbx                                      
+  0C4AB   call     0x14c0                                           ; RefCnt_Release
+  0C4B0   movsx    eax, word ptr [rsp + 0xa0]                    
+  0C4B8   lea      r9, [rip + 0x6ddd1]                              ; L"[achievement-game], hello success, session:0x%I64x, cluster-id:%d"
+  0C4BF   lea      rdx, [rip + 0x6cfba]                             ; L"AchievementSessionHandler.cpp"
+  0C4C6   mov      dword ptr [rsp + 0x28], eax                   
+  0C4CA   mov      rax, qword ptr [rdi + 0x68]                   
+  0C4CE   mov      r8d, 0x258                                    
+  0C4D4   mov      ecx, 1                                        
+  0C4D9   mov      qword ptr [rsp + 0x20], rax                   
+  0C4DE   call     0x1cee0                                          ; LogWrite
+  0C4E3   movsx    r9d, word ptr [rsp + 0xa0]                    
+  0C4EC   mov      r8d, 2                                        
+  0C4F2   jmp      0xc524                                        
+  0C4F4   mov      rax, qword ptr [rdi + 0x68]                   
+  0C4F8   lea      r9, [rip + 0x6dcf1]                              ; L"[achievement-game], hello failed; cannot create channel, session:0x%I64x"
+  0C4FF   lea      rdx, [rip + 0x6cf7a]                             ; L"AchievementSessionHandler.cpp"
+  0C506   mov      r8d, 0x240                                    
+  0C50C   xor      ecx, ecx                                      
+  0C50E   mov      qword ptr [rsp + 0x20], rax                   
+  0C513   call     0x1cee0                                          ; LogWrite
+  0C518   mov      r9d, 2                                        
+  0C51E   mov      r8d, 3                                        
+  0C524   lea      rdx, [rip + 0x6daed]                             ; "hh"
+  0C52B   mov      rcx, rdi                                      
+  0C52E   call     0x2a5d0                                          ; sub_2A5D0
+  0C533   mov      rbx, qword ptr [rsp + 0x90]                   
+  0C53B   mov      al, 1                                         
+  0C53D   add      rsp, 0x78                                     
+  0C541   pop      r13                                           
+  0C543   pop      rdi                                           
+  0C544   ret                                                    
+  0C545   mov      dword ptr [rsp + 0x40], 0x18                  
+  0C54D   mov      dword ptr [rsp + 0x38], 9                     
+  0C555   mov      dword ptr [rsp + 0x30], eax                   
+  0C559   mov      rax, qword ptr [rdi + 0x68]                   
+  0C55D   mov      dword ptr [rsp + 0x28], ecx                   
+  0C561   lea      r9, [rip + 0x6dab8]                              ; L"[achievement-game], hello failed; invalid version, session:0x%I64x, received-version:%d, received-event:%d, current-version:%d, current-event:%d"
+  0C568   lea      rdx, [rip + 0x6cf11]                             ; L"AchievementSessionHandler.cpp"
+  0C56F   mov      r8d, 0x22f                                    
+  0C575   xor      ecx, ecx                                      
+  0C577   mov      qword ptr [rsp + 0x20], rax                   
+  0C57C   call     0x1cee0                                          ; LogWrite
+  0C581   mov      r9d, 3                                        
+  0C587   mov      r8d, r9d                                      
+  0C58A   jmp      0xc1cc                                        

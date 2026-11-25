@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_25098" attraction-1="cave2:Cave_BaekChung_2" broadcast-category="field" category="attraction" id="25098" max-repeat="-1" retired="y" save-type="nothing">
+  </quest>
+  <!--<acquisition level="43" preceding-quest-check="and" /><mission-step id="1"><mission id="1" required-register-value="1"><case party-broadcast="y" type="killed" progress-mission="y" object2="npc:ME_CT_GeoGeoBoong_0001" /></mission></mission-step><mission-step id="2"><mission id="2" required-register-value="1" reward-1="25098_final_set1"><case party-broadcast="n" type="talk-to-self" progress-mission="y" /></mission></mission-step>-->
+</table>

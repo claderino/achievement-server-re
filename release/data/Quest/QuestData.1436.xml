@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1436" broadcast-category="field" category="epic" completed-list="y" id="1436" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="npc:CH_SA_YuCheon_0009" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Dohousere" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <case object="npc:CH_CT_BiMoo_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0018" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0019" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0020" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object="zone:Zone_Interrogation_P1" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+        <case object="npc:CH_CT_BiMoo_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0018" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0019" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0020" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_SA_JeGukGun_0176" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Interrogation_P1" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <case object="npc:CH_CT_BiMoo_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0018" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0019" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0020" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object2="npc:CH_SA_JeGukGun_0176" party-broadcast="n" progress-mission="y" type="pc-social"/>
+        <case object="npc:CH_CT_BiMoo_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0018" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0019" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0020" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1436_3" zone-1="Zone_Interrogation_P1">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CH_SA_JeGukGun_0176" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_CT_BiMoo_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0018" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0019" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0020" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_SA_YuCheon_0012" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Interrogation_P1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1436_7" type="enter-zone"/>
+        <case object="npc:CH_CT_BiMoo_0017" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0018" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0019" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0020" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1">
+        <case object="zone:Zone_Noire_base" party-broadcast="n" progress-mission="y" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case object="npc:CH_SA_JeGukGun_0177" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Noire_base" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9">
+      <mission id="9" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object2="npc:ME_SA_GeoGeoBoong_0001" party-broadcast="y" progress-mission="y" type="loot"/>
+        <case object2="npc:me_wc_geogeoboong_0001" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1" reset-teleport-recycle-time="y" reward-1="1436_final_set1">
+        <case object="npc:CH_SA_PungEmpire_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_JeGukGun_0071" party-broadcast="n" type="approach"/>
+        <case object="zone:Zone_Sinre" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <case object="npc:CH_CT_BiMoo_0025" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0033" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0027" party-broadcast="n" type="approach"/>
+        <case object="npc:CH_CT_BiMoo_0034" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1437"/>
+    </completion>
+    <transit id="1" zone="Zone_Dohousere_D">
+      <destination mission-step-id="1" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="Zone_Interrogation_D">
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+    </transit>
+    <transit id="3" zone="Zone_Noire_dun">
+      <destination mission-step-id="9" zone-index="1"/>
+    </transit>
+  </quest>
+</table>

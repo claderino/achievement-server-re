@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_807" broadcast-category="field" category="normal" id="807" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" level="45" preceding-quest-1="q_epic_1439" preceding-quest-check="and" preceding-quest-mission-step-1="1">
+      <case acquire-quest="y" completion-count="1" object="npc:CE_CT_Board_0027" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:CH_CT_Monk_0003" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:CH_CT_Monk_0003" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1" quest-decision="qd_807_2" rollback="none" zone-1="zone_sooryungool_daily">
+      <mission id="1" required-register-value="1">
+        <case idx="1" object="npc:CH_CT_Monk_0002" party-broadcast="y" progress-mission="y" type="npc-bleeding-occured"/>
+        <case idx="1" object="npc:CH_CT_Monk_0009" party-broadcast="y" progress-mission="y" type="npc-bleeding-occured"/>
+        <case idx="1" object="npc:CH_CT_Monk_0016" party-broadcast="y" progress-mission="y" type="npc-bleeding-occured"/>
+        <case idx="1" object="npc:CH_CT_Monk_0005" party-broadcast="y" progress-mission="y" type="npc-bleeding-occured"/>
+        <case idx="1" object="npc:CH_CT_Monk_0014" party-broadcast="y" progress-mission="y" type="npc-bleeding-occured"/>
+        <case object="npc:CH_CT_Monk_0002" party-broadcast="n" progress-mission="reaction-only" type="npc-manipulate"/>
+        <case object="npc:CH_CT_Monk_0009" party-broadcast="n" progress-mission="reaction-only" type="npc-manipulate"/>
+        <case object="npc:CH_CT_Monk_0016" party-broadcast="n" progress-mission="reaction-only" type="npc-manipulate"/>
+        <case object="npc:CH_CT_Monk_0005" party-broadcast="n" progress-mission="reaction-only" type="npc-manipulate"/>
+        <case object="npc:CH_CT_Monk_0014" party-broadcast="n" progress-mission="reaction-only" type="npc-manipulate"/>
+        <case object="npc:CH_CT_Monk_0010" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_807_1" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" rollback="none">
+      <mission id="2" required-register-value="1" reward-1="807_final_set1" reward-2="807_final_set2">
+        <case fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+        <case completion-count="1" object="npc:CH_CT_Monk_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="1" completion-count-op="lt" object="npc:CH_CT_Monk_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

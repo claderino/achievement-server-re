@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1073" broadcast-category="field" category="normal" district-1="suwal" id="1073" max-repeat="1" save-type="all">
+    <acquisition level="37" preceding-quest-1="q_epic_908" preceding-quest-check="and" preceding-quest-mission-step-1="3">
+      <case acquire-quest="y" object="npc:ch_pungjeohoe_0009" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="7">
+        <case object2="npc:me_grassbeast_0013" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case loot-item="quest_grocery_soowolpyungwon_0002" object2="npc:me_grassbeast_0012" party-broadcast="n" progress-mission="reaction-only" type="loot"/>
+        <case grocery="quest_grocery_soowolpyungwon_0002" object2="zoneenv2:e_stack_03" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1073_3" required-item-1="quest_grocery_soowolpyungwon_0002" required-item-depot="bag" required-item-loss="y" type="manipulate"/>
+        <case grocery="quest_grocery_soowolpyungwon_0002" object2="zoneenv2:e_stack_02" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1073_2" required-item-1="quest_grocery_soowolpyungwon_0002" required-item-depot="bag" required-item-loss="y" type="manipulate"/>
+        <case grocery="quest_grocery_soowolpyungwon_0002" object2="zoneenv2:e_stack_01" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1073_1" required-item-1="quest_grocery_soowolpyungwon_0002" required-item-depot="bag" required-item-loss="y" type="manipulate"/>
+        <case grocery="quest_grocery_soowolpyungwon_0002" object2="zoneenv2:e_stack_06" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1073_6" required-item-1="quest_grocery_soowolpyungwon_0002" required-item-depot="bag" required-item-loss="y" type="manipulate"/>
+        <case grocery="quest_grocery_soowolpyungwon_0002" object2="zoneenv2:e_stack_05" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1073_5" required-item-1="quest_grocery_soowolpyungwon_0002" required-item-depot="bag" required-item-loss="y" type="manipulate"/>
+        <case grocery="quest_grocery_soowolpyungwon_0002" object2="zoneenv2:e_stack_04" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1073_4" required-item-1="quest_grocery_soowolpyungwon_0002" required-item-depot="bag" required-item-loss="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1073_final_set1">
+        <case object="npc:ch_nolbu_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

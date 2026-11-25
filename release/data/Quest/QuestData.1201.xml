@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1201" broadcast-category="field" category="normal" district-1="suwal" id="1201" max-repeat="1" save-type="all">
+    <acquisition level="40" preceding-quest-1="q_sub_1187" preceding-quest-2="q_epic_921" preceding-quest-check="and" preceding-quest-mission-step-2="8">
+      <case acquire-quest="y" object="npc:ch_taesangmun_0008" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="15">
+        <case object="npc:mh_samagyo_0048" object2="npc:mh_samagyo_0048" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_samagyo_0049" object2="npc:mh_samagyo_0049" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_samagyo_0050" object2="npc:mh_samagyo_0050" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_samagyo_0051" object2="npc:mh_samagyo_0051" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_samagyo_0053" object2="npc:mh_samagyo_0053" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_samagyo_0054" object2="npc:mh_samagyo_0054" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_samagyo_0055" object2="npc:mh_samagyo_0055" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_samagyo_0056" object2="npc:mh_samagyo_0056" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_samagyo_0057" object2="npc:mh_samagyo_0057" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_samagyo_0058" object2="npc:mh_samagyo_0058" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_samagyo_0059" object2="npc:mh_samagyo_0059" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_samagyo_0061" object2="npc:mh_samagyo_0061" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:mh_samagyo_0062" object2="npc:mh_samagyo_0062" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:me_zombieb_0003" object2="npc:me_zombieb_0003" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:me_zombieb_0010" object2="npc:me_zombieb_0010" party-broadcast="y" progress-mission="y" type="killed"/>
+        <case object="npc:me_zombieb_0011" object2="npc:me_zombieb_0011" party-broadcast="y" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1201_final_set1">
+        <case object="npc:ch_shaman_0004" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

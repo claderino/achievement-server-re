@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1182" broadcast-category="field" category="normal" district-1="suwal" id="1182" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition check-tencent-vitality="n" level="39" preceding-quest-1="q_sub_1181" preceding-quest-check="and" preceding-quest-mission-step-1="2">
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" drop-gadget="y" gadget-required="empty" object="npc:ce_crocodilesharktribe_0001" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" object="npc:CE_Board_0003" party-broadcast="n" type="talk"/>
+      <case acquire-quest="y" completion-count="1" drop-gadget="y" gadget-required="empty" object="npc:ce_crocodilesharktribe_0001" party-broadcast="n" type="talk"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="5">
+        <case object-1="npc:me_zombiebunguk_0001" object-2="npc:me_zombiebunguk_0002" object-3="npc:me_zombiebunguk_0003" object-4="npc:me_skullb_0002" object-5="npc:me_skullb_0003" object2-1="npc:me_zombiebunguk_0001" object2-2="npc:me_zombiebunguk_0002" object2-3="npc:me_zombiebunguk_0003" object2-4="npc:me_skullb_0002" object2-5="npc:me_skullb_0003" party-broadcast="n" progress-mission="n" skill="gadget_q_staffa" skill3="gadget_q_staffa" type="skill"/>
+        <case drop-gadget="y" gadget-required="empty" object="npc:ch_soldier_0001" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+        <case drop-gadget="y" gadget-required="empty" object="npc:ce_crocodilesharktribe_0001" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+        <case drop-gadget="y" gadget-required="empty" object="npc:ce_soldier_0002" party-broadcast="y" progress-mission="y" type="npc-manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1182_1" zone-1="zone_guidosi">
+      <mission id="2" required-register-value="1" reward-1="1182_final_set1" reward-2="1182_final_set2">
+        <case completion-count="1" completion-count-op="lt" gadget-required="dont-care" object="npc:ce_crocodilesharktribe_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case acquire-quest="n" completion-count="0" fee="y" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+        <case acquire-quest="n" completion-count="1" drop-gadget="n" gadget-required="dont-care" object="npc:ce_crocodilesharktribe_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

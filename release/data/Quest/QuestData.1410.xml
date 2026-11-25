@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest activated-faction="factionmain1" alias="q_sub_1410" broadcast-category="field" category="normal" id="1410" main-faction="factionmain1" max-repeat="1" reset-type="daily">
+    <acquisition faction="factionmain1" level="45" preceding-quest-check="and">
+      <case acquire-quest="y" grocery="quest_scroll_backchung_0076" item="quest_scroll_backchung_0076" party-broadcast="n" progress-mission="y" required-item-1="quest_scroll_backchung_0076" required-item-depot="bag" required-item-loss="y" type="talk-to-item"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="4">
+        <case object2="zoneenv2:e_chest_5500herb_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_5500herb_02" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_5500herb_03" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_5500herb_04" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_5500herb_05" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_5500herb_06" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_5500herb_07" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_5500herb_08" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_5500herb_09" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_chest_5500herb_10" party-broadcast="y" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1410_final_set1" reward-2="1410_final_set2">
+        <case object="npc:ch_sa_bff_murimmedic_0001_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

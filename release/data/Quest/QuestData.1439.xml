@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1439" broadcast-category="field" category="epic" completed-list="y" id="1439" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1" quest-decision="qd_1439_17" rollback="none" zone-1="Zone_Noire_base_P">
+      <mission id="1" required-register-value="1">
+        <case object2="zoneenv2:e_Gate_noiokepicA_02_5754" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="zone:Zone_Noire_base_P" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1439_1" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2" quest-decision="qd_1439_3" rollback="none" zone-1="Zone_Noire_base_P">
+      <mission id="2" required-register-value="1">
+        <case object="npc:ch_sa_docheonpung_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Noire_base_P" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1439_15" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_1439_5" rollback="none" zone-1="Zone_Noire_epic">
+      <mission id="3" required-register-value="1">
+        <case object2="zoneenv2:5757_foot_3" party-broadcast="n" progress-mission="y" type="env-entered"/>
+        <case object="zone:Zone_Noire_epic" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1439_4" type="enter-zone"/>
+        <case object="zone:Zone_Noire_base_P" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1439_2" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1439_6" rollback="leave-zone" zone-1="Zone_Noire_epic">
+      <mission id="4" required-register-value="1">
+        <case object2="zoneenv2:e_Gate_noiokepicA_06" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Gate_noiokepicA_05" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Gate_noiokepicA_04" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object2="zoneenv2:e_Gate_noiokepicA_03" party-broadcast="n" progress-mission="y" type="manipulate"/>
+        <case object="zone:Zone_Noire_epic" party-broadcast="n" progress-mission="reaction-only" type="enter-zone"/>
+        <case object="zone:Zone_Noire_base_P" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1439_12" type="enter-zone"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Noire_epic"/>
+    </mission-step>
+    <mission-step id="5" quest-decision="qd_1439_7" rollback="leave-zone" zone-1="Zone_Noire_epic">
+      <mission id="5" required-register-value="1">
+        <case object="npc:CH_SA_SoYangSang_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Noire_epic"/>
+    </mission-step>
+    <mission-step id="6" quest-decision="qd_1439_8" rollback="leave-zone" zone-1="Zone_Noire_epic">
+      <mission id="6" required-register-value="1">
+        <case object2="zoneenv2:5757_foot_1" party-broadcast="n" progress-mission="y" type="env-entered"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Noire_epic"/>
+    </mission-step>
+    <mission-step id="7" quest-decision="qd_1439_9" rollback="leave-zone" zone-1="Zone_Noire_epic">
+      <mission id="7" required-register-value="1">
+        <case object2="npc:MH_SA_Prisoner_0024" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Noire_epic"/>
+    </mission-step>
+    <mission-step id="8" quest-decision="qd_1439_10" rollback="leave-zone" zone-1="Zone_Noire_epic">
+      <mission id="8" required-register-value="1">
+        <case object="npc:CH_SA_PungEmpire_0005" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Noire_epic"/>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1439_11" rollback="leave-zone" zone-1="Zone_Noire_epic">
+      <mission id="9" required-register-value="1">
+        <case object2="zoneenv2:e_Gate_noiokepicC_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Noire_epic"/>
+    </mission-step>
+    <mission-step id="10" rollback="leave-zone">
+      <mission id="10" required-register-value="1">
+        <case object="npc:CH_SA_PungEmpire_0051" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Noire_epic"/>
+    </mission-step>
+    <mission-step id="11" quest-decision="qd_1439_13" rollback="leave-zone" zone-1="Zone_Noire_epic">
+      <mission id="11" required-register-value="1">
+        <case object2="zoneenv2:e_chest_saseul_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Noire_epic"/>
+    </mission-step>
+    <mission-step id="12" quest-decision="qd_1439_14" rollback="leave-zone" zone-1="Zone_Noire_epic">
+      <mission id="12" required-register-value="1">
+        <case idx="1" object="npc:ME_SA_GeoGeoBung_0001" party-broadcast="n" progress-mission="y" type="npc-bleeding-occured"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3" zone-1="Zone_Noire_epic"/>
+    </mission-step>
+    <mission-step id="13" quest-decision="qd_1439_16" rollback="none" zone-1="zone_baekrimsa_phase_re">
+      <mission id="13" required-register-value="1" reward-1="1439_final_set1">
+        <case object="npc:CH_SA_HyunDam_0001" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1440"/>
+    </completion>
+    <transit id="1" zone="Zone_Noire_base">
+      <destination mission-step-id="2" zone-index="1"/>
+      <destination mission-step-id="1" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="12" zone-index="1"/>
+    </transit>
+    <transit id="2" zone="Zone_Noire_epic_D">
+      <destination mission-step-id="12" zone-index="1"/>
+      <destination mission-step-id="11" zone-index="1"/>
+      <destination mission-step-id="10" zone-index="1"/>
+      <destination mission-step-id="9" zone-index="1"/>
+      <destination mission-step-id="8" zone-index="1"/>
+      <destination mission-step-id="7" zone-index="1"/>
+      <destination mission-step-id="6" zone-index="1"/>
+      <destination mission-step-id="5" zone-index="1"/>
+      <destination mission-step-id="4" zone-index="1"/>
+      <destination mission-step-id="3" zone-index="1"/>
+    </transit>
+    <transit id="3" zone="zone_BaekRimSa">
+      <destination mission-step-id="13" zone-index="4"/>
+    </transit>
+  </quest>
+</table>

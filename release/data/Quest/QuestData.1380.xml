@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1380" broadcast-category="field" category="normal" id="1380" main-faction="factionmain2" max-repeat="1" reset-type="daily" retired="y" save-type="all">
+    <acquisition check-tencent-vitality="n" faction="factionmain2" level="50"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="12"/>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1" reward-1="1380_final_set1" reward-2="1380_final_set2"/>
+    </mission-step>
+  </quest>
+</table>

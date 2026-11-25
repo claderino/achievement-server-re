@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1659" category="normal" id="1659" max-repeat="1" reset-type="daily" save-type="all">
+    <acquisition level="50" preceding-quest-1="q_sub_1660" preceding-quest-check="and">
+      <case acquire-quest="y" completion-count="1" object="npc:ch_wc_desperadosisland_0002" party-broadcast="n" progress-mission="n" type="talk" valid-zone-1="zone_musintower_lobby"/>
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:ch_wc_desperadosisland_0002" party-broadcast="n" progress-mission="n" type="talk" valid-zone-1="zone_musintower_lobby"/>
+      <case acquire-quest="y" completion-count="1" completion-count-op="lt" object="npc:ch_wc_desperadosisland_0146" party-broadcast="n" progress-mission="n" type="talk" valid-zone-1="zone_musintower_6426_quest"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object2="npc:mh_wc_desperadoisland_0001" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission id="2" required-register-value="1">
+        <case object2="npc:me_wc_desperadoisland_0002" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission id="3" required-register-value="1">
+        <case object2="npc:me_wc_desperadoisland_0005" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission id="4" required-register-value="1">
+        <case object2="npc:mh_wc_desperadoisland_0003" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1">
+        <case completion-count="1" completion-count-op="le" object2="npc:mh_wc_desperadoisland_0004" party-broadcast="n" progress-mission="y" quest-decision="qd_1659_1" type="killed"/>
+        <case completion-count="1" object2="npc:mh_wc_desperadoisland_0004" party-broadcast="n" progress-mission="y" type="killed"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1" reward-1="1659_final_set1" reward-2="1659_final_set2">
+        <case completion-count="1" completion-count-op="lt" object="npc:ch_wc_desperadosisland_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case completion-count="1" completion-count-op="lt" fee="n" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+        <case completion-count="1" fee="n" party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+        <case completion-count="1" object="npc:ch_wc_desperadosisland_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case object2="zoneenv2:6435_foot_1" party-broadcast="n" progress-mission="y" type="env-entered"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_1246" broadcast-category="field" category="normal" id="1246" max-repeat="1" reset-type="daily" retired="y" save-type="all">
+    <acquisition check-tencent-vitality="n" level="16">
+      <case acquire-quest="y" party-broadcast="n" type="talk-to-self"/>
+    </acquisition>
+    <mission-step id="1">
+      <mission check-tencent-vitality="n" id="1" required-register-value="1">
+        <case object2="zoneenv2:e_chest_burner_01" party-broadcast="n" progress-mission="y" type="manipulate"/>
+      </mission>
+    </mission-step>
+    <mission-step id="2">
+      <mission check-tencent-vitality="n" id="2" required-register-value="1">
+        <case object2="npc:ch_jr_dweller_0001" party-broadcast="n" progress-mission="y" type="pc-social"/>
+      </mission>
+    </mission-step>
+    <mission-step id="3">
+      <mission check-tencent-vitality="n" id="3" required-register-value="1">
+        <case object="npc:ch_jr_dweller_0001" party-broadcast="n" progress-mission="n" type="approach"/>
+        <case object2="npc:Ctzn_LynM_DokChoGeoSa_Foc_001" party-broadcast="n" progress-mission="y" type="pc-social"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4">
+      <mission check-tencent-vitality="n" id="4" required-register-value="1">
+        <case object="npc:Ctzn_LynM_DokChoGeoSa_Foc_001" party-broadcast="n" type="approach"/>
+        <case object2="npc:me_jr_kingfrog_0002" party-broadcast="n" progress-mission="y" type="loot"/>
+      </mission>
+    </mission-step>
+    <mission-step id="5">
+      <mission check-tencent-vitality="n" id="5" required-register-value="1" reward-1="1246_final_set1" reward-2="1246_final_set2">
+        <case party-broadcast="n" progress-mission="y" type="talk-to-self"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

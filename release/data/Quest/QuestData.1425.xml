@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_epic_1425" category="epic" completed-list="y" id="1425" max-repeat="1" save-type="all">
+    <acquisition level="1"/>
+    <mission-step id="1">
+      <mission id="1" required-register-value="1">
+        <case object="zone:zone_richtown_h2" party-broadcast="n" progress-mission="y" quest-decision="qd_1425_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="4" quest-decision="qd_1425_5" rollback="leave-zone" zone-1="Zone_Richtown_h2">
+      <mission id="4" required-register-value="1" reset-teleport-recycle-time="y">
+        <case object="npc:CH_SA_Citizen_0081" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+      <mission-step-fail rollback-step-id="3"/>
+    </mission-step>
+    <mission-step id="2" rollback="leave-zone">
+      <mission id="2" required-register-value="1">
+        <case object2="npc:CH_SA_Citizen_0080" party-broadcast="n" progress-mission="y" type="pc-social"/>
+        <case object="npc:CH_SA_Citizen_0079" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission-step-fail rollback-step-id="1"/>
+    </mission-step>
+    <mission-step id="3" quest-decision="qd_1425_4" zone-1="Zone_Richtown_h2">
+      <mission id="3" required-register-value="1">
+        <case object="npc:CH_SA_Citizen_0079" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="npc:CH_SA_Citizen_0080" party-broadcast="n" type="approach"/>
+        <case object="zone:Zone_Richtown_h2" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1425_3" type="enter-zone"/>
+      </mission>
+    </mission-step>
+    <mission-step id="8">
+      <mission id="8" required-register-value="1">
+        <case grocery="Quest_Grocery_BackChung_0035" object="npc:ch_sa_citizen_0076" party-broadcast="n" progress-mission="y" required-item-1="Quest_Grocery_BackChung_0035" required-item-depot="bag" required-item-loss="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="9" quest-decision="qd_1425_2" zone-1="Zone_Richtown_h1">
+      <mission id="9" required-register-value="1">
+        <case object="npc:CH_SA_YuCheon_0003" party-broadcast="n" progress-mission="y" type="talk"/>
+        <case object="zone:Zone_Richtown_h1" party-broadcast="n" progress-mission="reaction-only" quest-decision="qd_1425_1" type="enter-zone"/>
+        <case object="npc:ch_sa_citizen_0076" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="10">
+      <mission id="10" required-register-value="1">
+        <case drop-gadget="y" gadget="Q_Vase_0001" gadget-required="not-a" object2="zoneenv2:e_Chest_baramflower_01" party-broadcast="y" progress-mission="reaction-only" type="manipulate"/>
+        <case gadget="Q_Vase_0001" gadget-required="carry-and-remove" object2="zoneenv2:e_chest_baramfire_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <case object="npc:CH_SA_YuCheon_0003" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <mission-step id="12" quest-decision="qd_1425_9" zone-1="Zone_Richtown_h1">
+      <mission id="12" required-register-value="1" reset-teleport-recycle-time="y">
+        <case item="Quest_Grocery_BackChung_0023" party-broadcast="n" progress-mission="y" type="talk-to-item"/>
+      </mission>
+    </mission-step>
+    <mission-step id="13" quest-decision="qd_1425_7" zone-1="zone_windplain">
+      <mission id="13" required-register-value="1">
+        <case object="npc:CH_SA_JeGukGun_0044" party-broadcast="n" progress-mission="reaction-only" type="approach"/>
+        <case acquire-quest="y" grocery="Quest_Grocery_BackChung_0023" object="npc:CH_SA_JeGukGun_0044" party-broadcast="n" progress-mission="y" required-item-1="Quest_Grocery_BackChung_0023" required-item-depot="bag" required-item-loss="y" type="talk"/>
+        <fixed-reward slot-1="item:Quest_Scroll_BackChung_0084"/>
+      </mission>
+    </mission-step>
+    <mission-step completion-type="or" id="14" quest-decision="qd_1425_8" zone-1="zone_windplain">
+      <mission id="14" required-register-value="1" reset-teleport-recycle-time="y">
+        <case item="Quest_Scroll_BackChung_0084" party-broadcast="n" required-item-depot="none" required-item-loss="n" type="talk-to-item"/>
+        <case grocery="Quest_Scroll_BackChung_0084" object="npc:ch_sa_bff_murimmedic_0001" party-broadcast="n" progress-mission="y" required-item-1="Quest_Scroll_BackChung_0084" required-item-depot="bag" required-item-loss="y" type="talk">
+          <filter-set name="무림맹">
+            <filter subject2="case:talked:pc" type="active-faction" value="factionmain1"/>
+          </filter-set>
+        </case>
+        <case object="npc:ch_sa_jegukgun_0044" party-broadcast="n" type="approach"/>
+      </mission>
+      <mission id="15" required-register-value="1" reset-teleport-recycle-time="y">
+        <case item="Quest_Scroll_BackChung_0084" party-broadcast="n" required-item-depot="none" required-item-loss="n" type="talk-to-item"/>
+        <case grocery="Quest_Scroll_BackChung_0084" object="npc:ch_sa_bff_honcheonmedic_0001" party-broadcast="n" progress-mission="y" required-item-1="Quest_Scroll_BackChung_0084" required-item-depot="bag" required-item-loss="y" type="talk">
+          <filter-set name="혼천교">
+            <filter subject2="case:talked:pc" type="active-faction" value="factionmain2"/>
+          </filter-set>
+        </case>
+        <case object="npc:ch_sa_jegukgun_0044" party-broadcast="n" type="approach"/>
+      </mission>
+    </mission-step>
+    <completion>
+      <next-quest quest="q_epic_1426"/>
+    </completion>
+    <mission-step id="11" rollback="leave-zone">
+      <mission id="11" required-register-value="1">
+        <case object2="zoneenv2:e_chest_5512letter_01" party-broadcast="y" progress-mission="y" type="manipulate"/>
+        <fixed-reward slot-1="item:Quest_Grocery_BackChung_0023"/>
+      </mission>
+      <mission-step-fail rollback-step-id="9"/>
+    </mission-step>
+    <mission-step id="5">
+      <mission id="5" required-register-value="1">
+        <case drop-gadget="y" gadget="q_rainbow_baga" object="npc:CH_SA_Citizen_0384" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="6">
+      <mission id="6" required-register-value="1" reset-teleport-recycle-time="y">
+        <case drop-gadget="y" gadget="q_rainbow_baga" gadget-required="not-a" object="npc:CH_SA_Citizen_0384" party-broadcast="n" progress-mission="reaction-only" type="talk"/>
+        <case gadget="q_rainbow_baga" gadget-required="carry-and-remove" object="npc:CH_SA_BaramContents_0002" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+    <mission-step id="7">
+      <mission id="7" required-register-value="1" reset-teleport-recycle-time="y">
+        <case gadget-required="dont-care" object="npc:CH_SA_Citizen_0384" party-broadcast="n" progress-mission="y" type="talk"/>
+        <fixed-reward slot-1="item:Quest_Grocery_BackChung_0035"/>
+      </mission>
+    </mission-step>
+    <mission-step id="15" zone-1="zone_windplain">
+      <mission id="16" required-register-value="1" reward-1="1425_final_set1">
+        <case object="npc:ch_sa_jegukgun_0044" party-broadcast="n" progress-mission="y" type="talk"/>
+      </mission>
+    </mission-step>
+  </quest>
+</table>

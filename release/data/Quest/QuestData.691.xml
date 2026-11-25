@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><table release-module="QuestData" release-side="achievement" type="quest" version="1.262">
+  <quest alias="q_sub_691" attraction-1="classic-field-zone:NoklimdovillageClassic" attraction-2="cave2:cave_baekchung_13" attraction-3="dungeon:dungeon_noklimdotreasurehouse" attraction-4="dungeon:dungeon_takmagul" broadcast-category="field" category="normal" id="691" max-repeat="1" retired="y" save-type="all">
+  </quest>
+  <!--<acquisition level="45" preceding-quest-check="and"><case party-broadcast="n" type="talk" object="npc:CE_CT_Lion_0006" acquire-quest="y" /></acquisition><mission-step id="1"><mission id="1" required-register-value="1" reward-1="691_final_set1"><case party-broadcast="n" type="talk" object="npc:CE_CT_GulGulB_0003" progress-mission="y" /><case party-broadcast="n" type="approach" object="npc:CE_CT_Lion_0006" /></mission></mission-step>-->
+</table>
