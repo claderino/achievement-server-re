@@ -102,6 +102,7 @@ public:
     bool Run(int runMode);
     bool StartServiceMode();
     void TimerLoop();
+    void SelectNetworkAddresses();
 
 protected:
     static Daemon* instance_;
@@ -124,7 +125,7 @@ public:
 
     virtual const wchar_t* GetServiceName() override { return L"BnS AchievementDaemon"; }
     virtual const wchar_t* GetLogTag() override { return L"achievement-daemon"; }
-    virtual const wchar_t* GetName() override { return L"AchievementDaemon"; }
+    virtual const wchar_t* GetName() override { return L"Blade&Soul OuterWorld AchievementDaemon"; }
     virtual const wchar_t* GetDescription() override { return L"Blade&Soul OuterWorld AchievementDaemon"; }
     virtual void PrintVersion() override;
     virtual bool InitLog() override;

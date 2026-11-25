@@ -3,6 +3,9 @@
 // WinServiceConsole.cpp. All service names, version strings, log strings and line numbers are
 // reproduced verbatim from REPORT_daemon.md.
 #include "AchievementDaemon.h"
+#include <winsock2.h>
+#include <ws2tcpip.h>
+#include "../BloodLib/Daemon.h"
 #include "DataManager.h"
 #include "AchievementGameChannel.h"
 #include "AchievementEventManager.h"
@@ -357,10 +360,38 @@ void Daemon::SetConfigPath(const wchar_t* p) {
 
 int Daemon::GetTimerInterval() { return 1000; }
 int Daemon::GetTimerMaxTime() { return 20; }
+void Daemon::SelectNetworkAddresses() {
+    DWORD size = _countof(hostname_);
+    if (!GetComputerNameW(hostname_, &size)) wcscpy_s(hostname_, L"");
+    wcscpy_s(publicAddress_, L"0.0.0.0");
+    wcscpy_s(internalAddress_, L"127.0.0.1");
+    // First non-loopback IPv4 of this host (matches the original's internal address choice).
+    char name[256] = "";
+    // Ask the routing stack which local IPv4 it would use for an outbound connection;
+    // this is the address the original reports as "internal".
+    SOCKET probe = WSASocketW(AF_INET, SOCK_DGRAM, IPPROTO_UDP, NULL, 0, 0);
+    if (probe != INVALID_SOCKET) {
+        sockaddr_in remote; memset(&remote, 0, sizeof(remote));
+        remote.sin_family = AF_INET;
+        remote.sin_port = htons(53);
+        remote.sin_addr.s_addr = inet_addr("8.8.8.8");
+        if (connect(probe, reinterpret_cast<sockaddr*>(&remote), sizeof(remote)) == 0) {
+            sockaddr_in local; int len = sizeof(local);
+            if (getsockname(probe, reinterpret_cast<sockaddr*>(&local), &len) == 0) {
+                u32 ip = ntohl(local.sin_addr.s_addr);
+                swprintf_s(internalAddress_, 20, L"%u.%u.%u.%u",
+                           (ip >> 24) & 0xFF, (ip >> 16) & 0xFF, (ip >> 8) & 0xFF, ip & 0xFF);
+            }
+        }
+        closesocket(probe);
+    }
+}
+
 bool Daemon::SetStatus(int) { return true; }
 bool Daemon::Cooldown() { return true; }
 
 bool Daemon::Run(int runMode) {
+    u64 loadStart = GetTickCount64();
     srand((unsigned)time(NULL));
     if (runMode == 0) SetCurrentDirectoryW(exeDir_);
     if (!config_) {
@@ -376,6 +407,7 @@ bool Daemon::Run(int runMode) {
     // The original installs the crash handler at daemon start; dumps land in <log-path>\fatal.
     blood::CrashHandler_Init(config_->Data()->logPath, config_->Data()->dumpType);
     if (!InitLog()) return false;
+    SelectNetworkAddresses();
     LogLine(1, L"src\\Daemon.cpp", 0x1e3,
             L"[%s], Starting, daemon: %s, version: %s, desc: %s",
             GetLogTag(), GetName(), version_, GetDescription());
@@ -396,7 +428,7 @@ bool Daemon::Run(int runMode) {
     SetStatus(4);
     LogLine(1, L"src\\Daemon.cpp", 0x212,
             L"[%s], start, daemon: %s, version: %s, loading time: %I64d",
-            GetLogTag(), GetName(), version_, (int64_t)0);
+            GetLogTag(), GetName(), version_, (int64_t)(GetTickCount64() - loadStart));
     if (!OnStart()) {
         LogLine(0, L"src\\Daemon.cpp", 0x20a, L"[%s], onStart fail, daemon: %s",
                 GetLogTag(), GetName());
@@ -491,9 +523,14 @@ bool AchievementDaemon::InitLog() {
     blood::Log_Create();
     blood::Log* log = blood::TheLog();
     if (log) {
+        // Log_Create() already starts the log thread when a blood::Daemon instance exists.
+        // Only start our local thread when that did not happen, otherwise every record is
+        // flushed twice by two Log::Run loops.
+        blood::Daemon* base = blood::Daemon::Instance();
+        bool alreadyStarted = base && base->Threads() && log->running;
         static blood::ThreadManager logThreads;
         static bool logStarted = false;
-        if (!logStarted) {
+        if (!alreadyStarted && !logStarted) {
             if (logThreads.Init(1)) { logThreads.Start(log, NULL); logStarted = true; }
         }
         if (cfg->logPath && *cfg->logPath)

@@ -45,7 +45,9 @@ LogFile::LogFile(const wchar_t* logPath, DWORD newCodePage)
       reservedF4(0) {
     memset(lastName, 0, sizeof(lastName));
     memset(lastWritten, 0, sizeof(lastWritten));
-    (void)logPath;
+    // Initialize the file medium (base name, buffer, rotation) - without this the
+    // daemon logs into a void because WriteLog/Flush have no file name.
+    Initialize(logPath);
 }
 
 LogFile::~LogFile() {
@@ -162,7 +164,7 @@ void LogFile::FormatLine(LogBuffer* record) {
     _wsplitpath_s(record->file ? record->file : L"", NULL, 0, NULL, 0,
                   name, MAX_PATH, extension, MAX_PATH);
     wchar_t line[64];
-    swprintf_s(line, 64, L"%d,", record->line);
+    swprintf_s(line, 64, L",%d,", record->line);   // original: File.cpp,123,(level),msg
     wchar_t level[64];
     swprintf_s(level, 64, L"(%s),", LogLevelName(record->level));
 
@@ -172,7 +174,7 @@ void LogFile::FormatLine(LogBuffer* record) {
     AppendWide(line);
     AppendWide(level);
     AppendWide(record->message);
-    static const char terminator[3] = { 0x0D, 0x0A, 0x00 };
+    static const char terminator[2] = { 0x0D, 0x0A };   // no NUL: the original writes CRLF only
     AppendBytes(terminator, sizeof(terminator));
 }
 
@@ -197,8 +199,10 @@ void LogFile::Flush() {
     MakeName(&local, name);
     HANDLE file = INVALID_HANDLE_VALUE;
     for (int attempt = 0; attempt < 100; ++attempt) {
+        // OPEN_ALWAYS preserves earlier flushes; CREATE_ALWAYS truncated the file on every
+        // flush, leaving only the last batch of log lines.
         file = CreateFileW(name, GENERIC_WRITE, FILE_SHARE_READ | FILE_SHARE_WRITE, NULL,
-                           CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL | FILE_FLAG_SEQUENTIAL_SCAN,
+                           OPEN_ALWAYS, FILE_ATTRIBUTE_NORMAL | FILE_FLAG_SEQUENTIAL_SCAN,
                            NULL);
         if (file != INVALID_HANDLE_VALUE) break;
         Sleep(100);
