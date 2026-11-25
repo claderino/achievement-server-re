@@ -6,6 +6,7 @@
 #include "Pc.h"
 
 #include "../BloodLib/BloodLib.h"
+#include "../BloodLib/Daemon.h"
 #include "../BloodLib/Timer.h"
 #include "../BloodLib/Packet.h"
 #include "../BloodLib/Session.h"
@@ -16,6 +17,10 @@
 
 namespace achievement {
 
+// Set by Daemon::Run while the console is open (text or window); console output is
+// mirrored here so the window shows the same lines as the log file.
+blood::Console* g_daemonConsole = nullptr;
+
 // The application code logs through achievement::LogWrite(level, file, line, fmt, ...)
 // (original sub_1CEE0 in this build: no tag / __FUNCTION__ arguments, the tag is baked into
 // every format string). Forward to the BloodLib implementation.
@@ -24,6 +29,8 @@ void LogWrite(int level, const wchar_t* file, int line, const wchar_t* fmt, ...)
     va_start(ap, fmt);
     blood::LogWriteV(level, file, line, fmt, ap);
     va_end(ap);
+    // Console mirroring lives in blood::WriteFormattedV so LogLine and LogWrite
+    // both reach the window; do not duplicate it here.
 }
 
 // Free-function shim over blood::TimerQueue::Add (used by AchievementSessionHandler.cpp).

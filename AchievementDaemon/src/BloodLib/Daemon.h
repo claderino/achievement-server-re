@@ -9,6 +9,7 @@ namespace blood {
 
 class Daemon;
 class Log;
+class LogBuffer;
 class DaemonConfig;
 class DelayedRelease;
 
@@ -20,12 +21,15 @@ public:
     virtual void SetState(int state) = 0;
     virtual void SetTitle(const wchar_t* title) = 0;
     virtual void Print(int level, const wchar_t* format, ...) = 0;
+    virtual bool WriteLog(LogBuffer* record) { (void)record; return false; }
     virtual bool IsWindowConsole() const { return false; }
     virtual HWND Hwnd() const { return NULL; }
 };
 
 Console* CreateConsole(int runMode);
 Console* CreateWindowConsole();
+void SetLogConsole(Console* console);   // mirror log lines into the active console
+void SetConsoleStopEvent(HANDLE stopEvent);   // window console exit/shutdown callback
 Console* CreateServiceConsole();
 bool runAsServiceConsole(Daemon* daemon);
 void ServiceMainEntry(Daemon* daemon);

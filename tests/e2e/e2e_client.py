@@ -46,7 +46,7 @@ def recv_frame(sock):
 
 PCDBID = 0x1122334455
 TID = 0x1111
-REG_ID = 14       # exists in the data tables
+REG_ID = 174      # teleport-count: persistent, max-value 5000 (no 100 clamp)
 REG_DELTA = 7
 PCNAME = "RETestPc"
 

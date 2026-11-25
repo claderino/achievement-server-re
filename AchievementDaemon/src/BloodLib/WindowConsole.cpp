@@ -24,15 +24,20 @@ const wchar_t* StateText(int s) {
     return (s >= 0 && s < 10) ? kNames[s] : kNames[0];
 }
 
+static HANDLE g_consoleStopEvent = NULL;
+void SetConsoleStopEventInternal(HANDLE stopEvent) { g_consoleStopEvent = stopEvent; }
+
 void ExitCallback() {
     Daemon* d = Daemon::Instance();
     if (d) SetEvent(d->StopEvent());       // original 2CFC0: only signals the stop event
+    else if (g_consoleStopEvent) SetEvent(g_consoleStopEvent);
 }
 
 void ReloadCallback() { PipeConsole_QueueCommand(L"reload-req"); }
 void ShutdownCallback() {
     Daemon* d = Daemon::Instance();
     if (d) (void)d->Cooldown();
+    else if (g_consoleStopEvent) SetEvent(g_consoleStopEvent);
 }
 int HookStub() { return 0; }               // original 18610: ret 0
 
@@ -109,6 +114,12 @@ public:
             if (dll_.DestroyConsoleWindow) dll_.DestroyConsoleWindow(window_);
             window_ = NULL;
         }
+        while (pendingHead_) {
+            PendingRecord* next = pendingHead_->next;
+            pendingHead_->record->Release();
+            delete pendingHead_;
+            pendingHead_ = next;
+        }
         if (dll_.IsOpen()) ConsoleDll_Close(&dll_);
     }
 
@@ -147,9 +158,16 @@ public:
         }
     }
 
-    bool WriteLog(LogBuffer* record) {
-        if (record == NULL) return true;
-        ProcessLogRecords(record);
+    bool WriteLog(LogBuffer* record) override {
+        if (record == NULL || !record->enabled || window_ == NULL) return true;
+        // bsConsole_sv64.dll keeps the LogBuffer pointer in its own ring buffer and
+        // renders it later, so hold a reference until the window is destroyed.
+        record->AddRef();
+        PendingRecord* pending = new PendingRecord;
+        pending->record = record;
+        pending->next = pendingHead_;
+        pendingHead_ = pending;
+        window_->EnqueueLogRecord(record);
         return true;
     }
 
@@ -158,6 +176,9 @@ public:
     void RunWindow() { if (window_) window_->ShowRun(); }
 
 private:
+    struct PendingRecord { LogBuffer* record; PendingRecord* next; };
+    PendingRecord* pendingHead_ = NULL;
+
     static DWORD WINAPI StartedThunk(void* arg) {
         static_cast<WindowConsoleThread*>(arg)->Run();
         return 0;
@@ -177,6 +198,8 @@ bool WindowConsoleThread::Run() {
 }
 
 } // anonymous namespace
+
+void SetConsoleStopEvent(HANDLE stopEvent) { SetConsoleStopEventInternal(stopEvent); }
 
 Console* CreateWindowConsole() { return new WindowConsole; }
 

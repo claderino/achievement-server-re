@@ -8,6 +8,10 @@
 SOURCE_FILE("Log.cpp");
 
 namespace blood {
+
+static Console* g_logConsole = nullptr;
+void SetLogConsole(Console* console) { g_logConsole = console; }
+
 namespace {
 
 alignas(8) unsigned char g_logStorage[sizeof(Log)];
@@ -29,6 +33,14 @@ void WriteFormattedV(int level, const wchar_t* file, int line, const wchar_t* fm
         va_end(copy);
     }
     log->Dispatch(record);
+    // Mirror every log line into the active console (text or window) so the daemon
+    // window shows the same output as the log file, like the original.
+    if (g_logConsole) {
+        // The window console displays log records in its main output pane; other
+        // consoles only have a status line.
+        if (!g_logConsole->WriteLog(record))
+            g_logConsole->Print(level, L"%s", record->message);
+    }
     record->Release();
 }
 

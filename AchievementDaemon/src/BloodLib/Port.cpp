@@ -19,7 +19,9 @@ public:
         InitializeCriticalSectionAndSpinCount(&arenaLock_, 4000);
     }
     ~SessionPool() {
-        for (size_t i = 0; i < recycled_.size(); ++i) recycled_[i]->~Session();
+        // recycled_ entries are raw arena slots: Free() already destroyed any Session
+        // that was actually constructed, and untouched slots have no vptr at all.
+        // Explicitly calling ~Session() here dereferences a null vtable on shutdown.
         for (size_t i = 0; i < arenas_.size(); ++i) VirtualFree(arenas_[i], 0, MEM_RELEASE);
         arenas_.clear();
         DeleteCriticalSection(&arenaLock_);

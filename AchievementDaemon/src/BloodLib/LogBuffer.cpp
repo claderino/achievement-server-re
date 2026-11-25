@@ -41,6 +41,9 @@ LogBufferObjectVtbl g_objectVtbl = {
 LogBufferRefVtbl g_refVtbl = {
     &RefAddRefThunk, &RefReleaseThunk, &RefGetLevelThunk, &RefEnabledThunk, &TimestampThunk
 };
+// bsConsole_sv64.dll treats +0x18 as an ILogBufferRef object pointer: its first word
+// must be the vtable pointer. All records share this one holder.
+void* g_refVtableHolder[1] = { reinterpret_cast<void*>(&g_refVtbl) };
 
 thread_local std::vector<void*> t_freeBlocks;
 std::vector<void*> g_deadBlocks;
@@ -100,7 +103,7 @@ static_assert(offsetof(LogBuffer, message) == 0x8E, "LogBuffer ABI");
 static_assert(sizeof(LogBuffer) == 0x1000, "LogBuffer ABI");
 
 LogBuffer::LogBuffer()
-    : vt(&g_objectVtbl), sizeTag(0x10A), refCount(1), refVt(&g_refVtbl), level(LogError),
+    : vt(&g_objectVtbl), sizeTag(0x10A), refCount(1), refVt(&g_refVtableHolder), level(LogError),
       file(L""), line(0), enabled(true), reserved8D(0) {
     memset(reserved10, 0, sizeof(reserved10));
     memset(next, 0, sizeof(next));

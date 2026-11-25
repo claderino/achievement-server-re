@@ -10,7 +10,10 @@ release/
 ├── bin/
 │   ├── AchievementDaemon.exe     <- OUR reconstructed build (C++17, see ../AchievementDaemon)
 │   ├── XmlReader_sv64.dll        <- original companion DLL (SHA-256 identical to production)
-│   ├── bsConsole_sv64.dll        <- original companion DLL (SHA-256 identical to production)
+│   ├── bsConsole_sv64.dll        <- reconstructed console DLL (ranking's proven build) so the
+│   │                                window renders log records in the main pane without the
+│   │                                original DLL's ABI crash; production original kept as
+│   │                                bsConsole_sv64.original.dll
 │   ├── GeoData_sv64.dll, dbghelp.dll, AchievementDaemon.man   <- copied from production bin
 │   ├── achievementd.config.xml   <- BYTE-IDENTICAL to the production config (SHA-256
 │   │                                8D90103A...); ports 22200/32200 and all root,

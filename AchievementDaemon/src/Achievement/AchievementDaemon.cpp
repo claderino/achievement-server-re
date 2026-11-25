@@ -31,6 +31,8 @@
 
 namespace achievement {
 
+extern blood::Console* g_daemonConsole;   // defined in AchievementGlue.cpp
+
 namespace {
 
 const wchar_t* const kDaemonFile = L"AchievementDaemon.cpp";
@@ -398,9 +400,11 @@ bool Daemon::Run(int runMode) {
                 GetLogTag(), runMode);
         return false;
     }
+    g_daemonConsole = console;
+    blood::SetLogConsole(console);
     struct ConsoleGuard {
         blood::Console* c;
-        ~ConsoleGuard() { if (c) c->Close(); }
+        ~ConsoleGuard() { if (c) c->Close(); g_daemonConsole = nullptr; blood::SetLogConsole(nullptr); }
     } consoleGuard{console};
     srand((unsigned)time(NULL));
     if (runMode == 0) SetCurrentDirectoryW(exeDir_);
@@ -427,6 +431,7 @@ bool Daemon::Run(int runMode) {
 
     SetState(3);
     stopEvent_ = CreateEventW(NULL, FALSE, FALSE, NULL);
+    blood::SetConsoleStopEvent(stopEvent_);
     if (!Initialize()) {
         LogLine(0, kDaemonFile, 0xd7, L"[achievement-daemon], failed to initialize data manager.");
         return false;
@@ -454,6 +459,9 @@ bool Daemon::Run(int runMode) {
     TimerLoop();
     LogLine(1, L"src\\Daemon.cpp", 0x21a, L"[%s], stop, daemon: %s, version: %s",
             GetLogTag(), GetName(), version_);
+    // Stop console mirroring before the window and its record ring are torn down.
+    blood::SetLogConsole(nullptr);
+    g_daemonConsole = nullptr;
     SetStatus(2);
     Shutdown();
     SetStatus(1);
