@@ -151,52 +151,54 @@ void AchievementLog::WriteEvents(const SYSTEMTIME& now, std::vector<AchievementE
                      local.tm_year + 1900, local.tm_mon + 1, local.tm_mday,
                      local.tm_hour, local.tm_min, local.tm_sec, L"", L"");
 
+        // The original writes a fixed-width CSV: 7 header fields (tid BEFORE pcdbid)
+        // followed by 60 descriptor slots, most of them empty.
         AppendFormat(line_, L"%I64d,%s,%d,%I64d,%I64d,%d,%s", sequence_, wall,
-                     static_cast<int>(event->EventId()), event->PcDbId(), event->Tid(),
+                     static_cast<int>(event->EventId()), event->Tid(), event->PcDbId(),
                      static_cast<int>(event->ClusterId()), eventTime);
 
         bool complete = true;
+        std::wstring slots[60];
         const EventDescriptor* desc = event->Descriptor();
-        if (desc && desc->fields && desc->fieldCount > 0 &&
-            desc->fieldCount < 4096) {
+        if (desc && desc->fields && desc->fieldCount > 0 && desc->fieldCount < 4096) {
             const u8* base = reinterpret_cast<const u8*>(event);
             for (int i = 0; i < desc->fieldCount; ++i) {
                 const EventField& f = desc->fields[i];
                 if (f.objectOffset < 0 || f.objectOffset > 0x1000) { complete = false; break; }
                 const u8* p = base + f.objectOffset;
+                // Descriptor aliasCode is the CSV slot for numeric fields. The original's
+                // string fields use a byte-offset encoding (40 -> slot 30).
+                int slot = f.aliasCode;
+                if (f.type == EventFieldString && slot >= 10) slot -= 10;
+                wchar_t value[256] = L"";
                 switch (f.type) {
                 case EventFieldU8:
-                    AppendFormat(line_, L",%d", static_cast<int>(*reinterpret_cast<const i8*>(p)));
+                    _snwprintf_s(value, 256, L"%d", static_cast<int>(*reinterpret_cast<const i8*>(p)));
                     break;
                 case EventFieldU16:
-                    AppendFormat(line_, L",%d", static_cast<int>(*reinterpret_cast<const i16*>(p)));
+                    _snwprintf_s(value, 256, L"%d", static_cast<int>(*reinterpret_cast<const i16*>(p)));
                     break;
                 case EventFieldU32:
-                    AppendFormat(line_, L",%d", *reinterpret_cast<const i32*>(p));
+                    _snwprintf_s(value, 256, L"%d", *reinterpret_cast<const i32*>(p));
                     break;
-                case EventFieldU64: {
-                    // Alias lookup (Descriptor kind 3 with a 0x28..0x3b length) is performed by
-                    // the DataManager tables in the original; UNVERIFIED which alias codes map
-                    // where, so the plain signed value is written here.
-                    AppendFormat(line_, L",%I64d", *reinterpret_cast<const i64*>(p));
+                case EventFieldU64:
+                    _snwprintf_s(value, 256, L"%I64d", *reinterpret_cast<const i64*>(p));
                     break;
-                }
                 case EventFieldO16: {
                     struct Guid { u32 d1; u16 d2, d3; u8 d4[8]; } g{};
                     memcpy(&g, p, sizeof(g));
-                    AppendFormat(line_, L",%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X",
-                                 g.d1, g.d2, g.d3, g.d4[0], g.d4[1], g.d4[2], g.d4[3],
-                                 g.d4[4], g.d4[5], g.d4[6], g.d4[7]);
+                    _snwprintf_s(value, 256,
+                        L"%08X-%04X-%04X-%02X%02X-%02X%02X-%02X%02X%02X%02X",
+                        g.d1, g.d2, g.d3, g.d4[0], g.d4[1], g.d4[2], g.d4[3],
+                        g.d4[4], g.d4[5], g.d4[6], g.d4[7]);
                     break;
                 }
                 case EventFieldString: {
-                    const wchar_t* s = *reinterpret_cast<wchar_t* const*>(p);
+                    const wchar_t* ss = *reinterpret_cast<wchar_t* const*>(p);
                     i16 n = 0;
                     if (f.lengthOffset >= 0 && f.lengthOffset < 0x1000)
                         n = *reinterpret_cast<const i16*>(base + f.lengthOffset);
-                    line_.push_back(L',');
-                    if (s && n > 0 && line_.size() + static_cast<size_t>(n) < kMaxLineChars)
-                        line_.append(s, static_cast<size_t>(n));
+                    if (ss && n > 0 && n < 128) wcsncpy_s(value, 256, ss, static_cast<size_t>(n));
                     break;
                 }
                 default:
@@ -204,7 +206,11 @@ void AchievementLog::WriteEvents(const SYSTEMTIME& now, std::vector<AchievementE
                     break;
                 }
                 if (!complete) break;
+                if (slot >= 0 && slot < 60) slots[slot] = value;
             }
+        }
+        if (complete) {
+            for (const std::wstring& sv : slots) { line_.push_back(L','); line_ += sv; }
         }
         line_ += L"\r\n";
         if (!complete || line_.size() >= kMaxLineChars) {

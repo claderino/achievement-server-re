@@ -635,6 +635,7 @@ bool AchievementDaemon::Initialize() {
         SYSTEMTIME startTime;
         GetLocalTime(&startTime);
         static blood::ThreadManager logThreads;
+        logThreads.Init(1);   // Start() fails when the manager has no slot array
         static_cast<AchievementLog*>(achievementLog_)->Start(
             static_cast<blood::u32>(cfg->logCodepage), cfg->logPath, &logThreads, startTime);
     }
@@ -682,6 +683,7 @@ bool AchievementDaemon::Initialize() {
 
     // 8. daemon start event (id 1805 / 0x70d, 0x70 bytes).
     AchievementDaemonStartEvent* startEvent = new AchievementDaemonStartEvent();
+    startEvent->SetTime(_time64(nullptr));   // the original stamps the start event with wall time
     if (g_daemonEventManager) AchievementEventManager_PostEvent(g_daemonEventManager, startEvent);
     if (g_daemonLog) AchievementLog_PostEvent(g_daemonLog, startEvent);
     startEvent->Release();
